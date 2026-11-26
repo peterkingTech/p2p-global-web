@@ -6,7 +6,7 @@ import Prose from "@/components/sections/Prose";
 import Reveal from "@/components/motion/Reveal";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { pageMetadata } from "@/lib/seo";
-import { learningExperienceKeys, learningWorkflowKeys, coreFoundationCourses, coreFoundationTotalLessons } from "@/content/copy";
+import { learningExperienceKeys, learningWorkflowKeys, coreFoundationCourses, coreFoundationLessonsDisplay } from "@/content/copy";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("KingdomSchoolPage");
@@ -58,7 +58,7 @@ export default async function KingdomSchoolPage() {
         <div className="mx-auto grid max-w-5xl items-center gap-12 px-6 md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
           <Reveal>
             <p className="type-eyebrow text-sage">{t("foundationsEyebrow")}</p>
-            <p className="font-display mt-6 text-[7rem] leading-none tracking-tight sm:text-[9rem]">{coreFoundationTotalLessons}</p>
+            <p className="font-display mt-6 text-[7rem] leading-none tracking-tight sm:text-[9rem]">{coreFoundationLessonsDisplay}</p>
           </Reveal>
           <Reveal delay={0.1}>
             <h2 className="type-section">{t("foundationsHeading")}</h2>
@@ -76,7 +76,7 @@ export default async function KingdomSchoolPage() {
               ))}
               <div className="flex items-baseline justify-between gap-6 py-4">
                 <dt className="font-medium text-paper">{t("totalLabel")}</dt>
-                <dd className="shrink-0 font-display text-xl text-gold">{coreFoundationTotalLessons}</dd>
+                <dd className="shrink-0 font-display text-lg text-gold">{t("totalValue")}</dd>
               </div>
             </dl>
           </Reveal>

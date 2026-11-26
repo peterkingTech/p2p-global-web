@@ -113,7 +113,7 @@
     },
     "kingdomSchool": {
       "title": "Kingdom School & Learning",
-      "description": "Core Foundations (188 published lessons across 3 courses), Kingdom Stories, the Learning Centre, Study Together, and evaluation."
+      "description": "Core Foundations (more than 180 lessons, and growing), Kingdom Stories, the Learning Centre, Study Together, and evaluation."
     },
     "bible": {
       "title": "Bible & Deep Study",
@@ -856,7 +856,7 @@
   },
   "KingdomSchoolPage": {
     "metaTitle": "Kingdom School & Learning",
-    "metaDescription": "How learning works in P2P: Kingdom School and Core Foundations (188 published lessons across 3 courses), Kingdom Stories, the Learning Centre and Study Together.",
+    "metaDescription": "How learning works in P2P: Kingdom School and Core Foundations (more than 180 lessons, and growing), Kingdom Stories, the Learning Centre and Study Together.",
     "heroEyebrow": "Kingdom School & Learning",
     "heroTitle": "Learning that leads to growth.",
     "heroSubtitle": "Free, at your own pace, rooted in Scripture — and shared with others.",
@@ -884,8 +884,8 @@
       }
     },
     "foundationsEyebrow": "Core Foundations",
-    "foundationsHeading": "188 published lessons. Tracked from the beginning.",
-    "foundationsBody1": "Core Foundations is the core discipleship curriculum of Kingdom School. It currently contains 188 published lessons across three courses, and it is tracked from the very beginning of a participant's growth journey.",
+    "foundationsHeading": "More than 180 lessons, and growing.",
+    "foundationsBody1": "Core Foundations is the core discipleship curriculum of Kingdom School. It contains more than 180 lessons across three courses, and growing. It is tracked from the very beginning of a participant's growth journey.",
     "foundationsBody2": "Core Foundations is a foundation, not a finish line. People continue learning beyond it — through further Kingdom School learning, Bible reading and study, Kingdom Stories, learning plans and other learning experiences.",
     "coursesLabel": "Three courses",
     "courses": {
@@ -894,7 +894,7 @@
       "orientation": "Peer-to-Peer Orientation"
     },
     "lessonsCount": "{count} lessons",
-    "totalLabel": "Total published lessons",
+    "totalLabel": "Total lessons",
     "workflowEyebrow": "The Learning Centre",
     "workflowHeading": "A clear, structured workflow",
     "workflowBody": "The Learning Centre keeps learning organized around four simple states:",
@@ -927,7 +927,8 @@
       "Submitting an attempt is not an achievement, and failed attempts are never presented as growth.",
       "AI is not the evaluator. People help people grow."
     ],
-    "continueEyebrow": "Keep Exploring"
+    "continueEyebrow": "Keep Exploring",
+    "totalValue": "More than 180, and growing"
   },
   "LivingTreePage": {
     "metaTitle": "The Living Tree",

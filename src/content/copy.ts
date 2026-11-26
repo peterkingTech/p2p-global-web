@@ -306,6 +306,8 @@ export const coreFoundationCourses = [
   { key: "orientation", lessons: 6 },
 ] as const;
 export const coreFoundationTotalLessons = coreFoundationCourses.reduce((sum, c) => sum + c.lessons, 0);
+/** Public display of the total: shown as a growing figure rather than an exact count. */
+export const coreFoundationLessonsDisplay = "180+";
 
 export const learningExperienceKeys = ["kingdomSchool", "stories", "learningCentre", "studyTogether"] as const;
 export const learningWorkflowKeys = ["todo", "submitted", "feedback", "waiting"] as const;
