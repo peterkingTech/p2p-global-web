@@ -7,14 +7,21 @@
     "fullName": "Peer to Peer Global Discipleship Network",
     "centerLine1": "Nie nasze dzieło. Jego dzieło.",
     "centerLine2": "Nie nasza chwała. Jego chwała.",
-    "centerLine3": "Jezus Chrystus w centrum."
+    "centerLine3": "Jezus Chrystus w centrum.",
+    "tagline": "Każdy uczy się od kogoś i pomaga komuś wzrastać.",
+    "positioning": "Przygotowujemy wierzących do wzrastania w Chrystusie. Każdy uczy się od kogoś. Każdy pomaga komuś wzrastać. Zakorzenieni w Piśmie. W centrum Jezus. Dla Jego chwały."
   },
   "Nav": {
     "vision": "Wizja",
     "howItWorks": "Jak to działa",
     "experienceP2p": "Doświadcz P2P",
     "openMenu": "Otwórz menu",
-    "closeMenu": "Zamknij menu"
+    "closeMenu": "Zamknij menu",
+    "learning": "Nauka",
+    "stories": "Kingdom Stories",
+    "explore": "Poznaj P2P",
+    "primary": "Główna nawigacja",
+    "skipToContent": "Przejdź do treści"
   },
   "Footer": {
     "vision": "Wizja",
@@ -29,35 +36,99 @@
     "privacy": "Prywatność",
     "terms": "Warunki",
     "contact": "Kontakt",
-    "poweredBy": "Wspierane przez Amen Kingdom Tech Ministry"
+    "poweredBy": "Wspierane przez Amen Kingdom Tech Ministry",
+    "groupUnderstand": "Zrozum P2P",
+    "groupLearn": "Ucz się i wzrastaj",
+    "groupCommunity": "Wspólnota",
+    "groupAbout": "O nas",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Biblia i studium pogłębione",
+    "livingTree": "Żywe Drzewo",
+    "peerGuide": "Przewodnicy",
+    "gifts": "Dary i służba",
+    "messaging": "Wiadomości i P2P Mail",
+    "about": "O P2P",
+    "join": "Doświadcz P2P",
+    "freeNote": "Bezpłatnie dla osób indywidualnych, rodzin, kościołów, szkół, organizacji, społeczności oraz innych grup i instytucji.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Stopka",
+    "films": "Filmy o P2P",
+    "learning": "Nauka"
   },
   "Hero": {
     "ctaExperience": "Doświadcz P2P",
-    "understandVsExperience": "Ta strona pomaga zrozumieć P2P. Aplikacja to miejsce, w którym tego doświadczasz.",
-    "discoverJourney": "Odkryj podróż ↓"
+    "understandLine1": "Ta strona pomaga zrozumieć P2P.",
+    "understandLine2": "Aplikacja to miejsce, w którym tego doświadczasz.",
+    "discoverJourney": "Odkryj podróż ↓",
+    "titleLine1": "Każdy uczy się od kogoś.",
+    "titleLine2": "Każdy pomaga komuś wzrastać.",
+    "tagline1": "Przygotowujemy wierzących do wzrastania w Chrystusie.",
+    "tagline2": "Zakorzenieni w Piśmie. W centrum Jezus. Dla Jego chwały.",
+    "description": "P2P Global to sieć uczniostwa od człowieka do człowieka — ludzie pomagają innym wzrastać przez Pismo, naukę, relacje, stosowanie w życiu i służbę.",
+    "ctaVision": "Poznaj wizję",
+    "imageAlt": "Ludzie siedzący w kręgu wspólnie studiują otwarte Biblie"
   },
   "HeroVideo": {
     "ariaLabel": "Wiele rąk razem trzymających Biblię"
   },
   "ExploreFurther": {
-    "eyebrow": "Zgłęb temat"
+    "eyebrow": "Zgłęb temat",
+    "heading": "Zrozum każdą część, zanim jej doświadczysz.",
+    "body": "Każda część P2P jest wyjaśniona na osobnej stronie. Przeczytaj to, co jest dla ciebie ważne teraz, albo wróć później — doświadczasz tego w aplikacji."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
-      "title": "Pierwsze kroki"
+      "title": "Pierwsze kroki",
+      "description": "Jak zaczyna się droga — od rejestracji do wspólnej drogi z przewodnikiem."
     },
     "generationalForest": {
-      "title": "Las Pokoleń"
+      "title": "Las Pokoleń",
+      "description": "Jak uczniostwo pomnaża się przez pokolenia relacji."
     },
     "prayer": {
-      "title": "Modlitwa"
+      "title": "Modlitwa",
+      "description": "Modlitwa wpleciona w codzienne uczniostwo, dostępna w aplikacji w sekcji „Więcej”."
     },
     "grain": {
-      "title": "Ziarno i Zaproszenia"
+      "title": "Ziarno i Zaproszenia",
+      "description": "Zapraszanie innych na tę drogę — świadectwo, a nie wynik."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Uporządkowana nauka o Królestwie, zaczynająca się od Core Foundations (ponad 180 lekcji, a będzie ich więcej)."
+    },
+    "bible": {
+      "title": "Biblia i studium pogłębione",
+      "description": "Zwykłe czytanie Pisma, prowadzone studium Biblii i studium pogłębione dla głębszego zrozumienia."
+    },
+    "livingTree": {
+      "title": "Żywe Drzewo",
+      "description": "Jak widać wzrost: uczestnictwo, nauka, stosowanie i służba."
+    },
+    "peerGuide": {
+      "title": "Przewodnicy",
+      "description": "Towarzyszenie komuś — i stawanie się zdolnym, by prowadzić kogoś innego."
+    },
+    "studyTogether": {
+      "title": "Studiujmy razem",
+      "description": "Wspólne doświadczenie nauki, które wspiera każdy obszar uczenia się."
+    },
+    "messaging": {
+      "title": "Wiadomości i P2P Mail",
+      "description": "Prywatne rozmowy, prywatne grupy, połączenia i oficjalna skrzynka P2P Mail."
+    },
+    "profile": {
+      "title": "Mój profil",
+      "description": "Twoja droga w jednym miejscu — twoje Żywe Drzewo, etap wzrostu i kamienie milowe."
+    },
+    "learning": {
+      "title": "Nauka",
+      "description": "Jak ludzie się uczą, rozumieją, uczestniczą i wzrastają — Centrum nauki, wspólne studium i ocena."
     }
   },
   "JesusCenter": {
-    "heading": "Jezus Chrystus w centrum."
+    "heading": "Jezus Chrystus w centrum.",
+    "body": "P2P nie jest bohaterem tej historii. Jest narzędziem, które pomaga wierzącym uczyć się, wzrastać, iść razem z innymi, służyć i pomnażać się. Nie zastępuje Jezusa Chrystusa, Pisma, Ducha Świętego, lokalnego kościoła ani pastorów i liderów, których Bóg dał swojemu Kościołowi."
   },
   "Scripture": {
     "vision": {
@@ -68,7 +139,8 @@
     "mission": {
       "eyebrow": "Misja",
       "reference": "2 Tymoteusza 2:2",
-      "text": "A co słyszałeś ode mnie wobec wielu świadków, to powierz wiernym ludziom, którzy będą zdolni nauczać także innych."
+      "text": "A co słyszałeś ode mnie wobec wielu świadków, to powierz wiernym ludziom, którzy będą zdolni nauczać także innych.",
+      "footer": "Każdy uczy się od kogoś i pomaga komuś wzrastać. To jest wzór uczniostwa P2P."
     },
     "gifts": {
       "reference": "1 Piotra 4:10",
@@ -111,13 +183,16 @@
     "eyebrow": "Jak rozmnażają się uczniowie",
     "steps": {
       "learn": {
-        "title": "UCZĘ SIĘ"
+        "title": "UCZĘ SIĘ",
+        "body": "Otrzymywać od przewodnika — Pismo, rozmowę i naukę."
       },
       "grow": {
-        "title": "WZRASTAM"
+        "title": "WZRASTAM",
+        "body": "Korzenie sięgają głębiej. Nauka jest rozumiana i stosowana. Wiara dojrzewa."
       },
       "helpSomeone": {
-        "title": "POMAGAM KOMUŚ WZRASTAĆ"
+        "title": "POMAGAM KOMUŚ WZRASTAĆ",
+        "body": "Iść obok kogoś i dzielić się tym, czego mnie nauczono — w relacji, nie w hierarchii."
       },
       "theyHelp": {
         "title": "ONI POMAGAJĄ KOMUŚ WZRASTAĆ",
@@ -126,28 +201,56 @@
       "multiply": {
         "title": "UCZNIOWIE SIĘ ROZMNAŻAJĄ",
         "body": "Wpływ pokoleniowy się rozszerza."
+      },
+      "nations": {
+        "title": "NARODY",
+        "body": "Wizja: ziemia napełniona poznaniem chwały Pana."
       }
-    }
+    },
+    "heading": "Jedna osoba pomaga drugiej wzrastać",
+    "body": "Jedna osoba się uczy. Jedna osoba wzrasta. Jedna osoba pomaga drugiej wzrastać. Ta z kolei pomaga wzrastać komuś innemu. To pokoleniowy wzór z 2 Tm 2,2.",
+    "ctaPeerGuide": "Przewodnicy",
+    "ctaForest": "Las pokoleń"
   },
   "TreeJourney": {
     "heading": "Podróż, Nie Status",
     "stages": {
       "sprout": {
-        "title": "KIEŁEK"
+        "title": "KIEŁEK",
+        "body": "Pierwsze oznaki wzrostu — uczestnictwo i nauka się rozpoczęły."
       },
       "young": {
-        "title": "MŁODE DRZEWO"
+        "title": "MŁODE DRZEWO",
+        "body": "Korzenie pogłębiane przez naukę i wzrost, który staje się widoczny w praktyce."
       },
       "fruitful": {
-        "title": "OWOCUJĄCE DRZEWO"
+        "title": "OWOCUJĄCE DRZEWO",
+        "body": "Nauka zastosowana w życiu i dzielona w służbie — owoc, który inni mogą zobaczyć."
       },
       "forestBuilder": {
-        "title": "BUDOWNICZY LASU"
+        "title": "BUDOWNICZY LASU",
+        "body": "Pomaganie innym wzrastać, a oni pomagają kolejnym — uczniostwo się pomnaża."
       },
       "forestNations": {
-        "title": "LAS NARODÓW"
+        "title": "LAS NARODÓW",
+        "body": "Wizja z Ha 2,14 — horyzont wizji, a nie twierdzenie o obecnym zasięgu."
+      },
+      "seed": {
+        "title": "UŚPIONE ZIARNO",
+        "body": "Droga się zaczyna. Coś zostało zasiane."
       }
-    }
+    },
+    "eyebrow": "Żywe Drzewo",
+    "body": "Żywe Drzewo pokazuje rozwój uczestnika w uczniostwie — oznaki jego uczestnictwa, nauki, stosowania w życiu i służby. To nie gra, ranking ani miara czyjejkolwiek wartości.",
+    "ariaLabel": "Etapy wzrostu Żywego Drzewa P2P",
+    "dimensionsEyebrow": "Wzrost widać w czterech wymiarach",
+    "dimensions": {
+      "participation": "Uczestnictwo",
+      "learning": "Nauka",
+      "application": "Stosowanie",
+      "service": "Służba"
+    },
+    "learnMore": "Jak widać wzrost"
   },
   "BodyOfChristEngine": {
     "eyebrow": "Każdy Wierzący Ma Dary",
@@ -185,6 +288,11 @@
         "title": "DARY SŁUŻBY",
         "examples": "Ewangelizacja, modlitwa i wstawiennictwo, uwielbienie, uczniostwo, nauczanie biblijne",
         "outcome": "ROZMNAŻANIE DUCHOWE"
+      },
+      "practical": {
+        "title": "POMOC PRAKTYCZNA",
+        "examples": "Gościnność, transport, tłumaczenie, organizacja, codzienna pomoc dla potrzebujących",
+        "outcome": "WZMACNIANIE INNYCH"
       }
     },
     "examples": {
@@ -220,7 +328,8 @@
         ],
         "body": "Tworzy materiały wizualne, wspiera społeczności uwielbienia i wnosi wkład w materiały uczniostwa."
       }
-    }
+    },
+    "intro": "Ciało Chrystusa ma wiele członków, a wierzący mają różne dary. To, czego się uczysz, może kształtować sposób, w jaki służysz, a wiedza, doświadczenie i umiejętności, które dał ci Bóg, mogą wzmocnić kogoś innego. Uczniostwo staje się służbą — a służba to wierne szafarstwo, nie status."
   },
   "KingdomServiceNetwork": {
     "eyebrow": "Wizja Tego, Jak Służą Wierzący",
@@ -243,25 +352,40 @@
       "translation": "Dostępny do pomocy w tłumaczeniu materiałów uczniostwa",
       "programming": "Dostępny do nauczania programowania",
       "worshipMusic": "Mogę pomóc w uwielbieniu i muzyce"
-    }
+    },
+    "disclaimer": "To przykłady ilustrujące wizję, a nie działający katalog. P2P nie jest platformą handlową, serwisem dla freelancerów ani katalogiem płatnych usług — w jego centrum są służba, szafarstwo i wspieranie innych. Każda funkcja odkrywania darów wymagałaby ochrony, prywatności i moderacji odpowiednich do tego, co jest oferowane."
   },
   "Ecosystem": {
     "explore": "Odkryj",
     "items": {
       "prayer": {
-        "title": "MODLITWA"
+        "title": "MODLITWA",
+        "body": "Modlitwa wpleciona w codzienne uczniostwo — prawdziwi ludzie, prawdziwe modlitwy, bez rankingów."
       },
       "family": {
-        "title": "RODZINA"
+        "title": "RODZINA",
+        "body": "Krąg Rodzinny — gromadzić się, uczyć, modlić i wzrastać razem w domu."
       },
       "church": {
-        "title": "KOŚCIÓŁ"
+        "title": "KOŚCIÓŁ",
+        "body": "P2P służy lokalnemu kościołowi i jego wspólnocie uczniostwa. Nie zastępuje go."
       },
       "missions": {
         "title": "MISJE",
         "body": "Zobacz pole. Posłuchaj historii. Módl się za pracowników."
+      },
+      "study": {
+        "title": "STUDIUJMY RAZEM",
+        "body": "Wspólna nauka, która wspiera każdy etap drogi uczenia się."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Poznawanie historii Bożego ludu i Jego Kościoła."
       }
-    }
+    },
+    "eyebrow": "Gdzie przeżywa się uczniostwo",
+    "heading": "Rodziny. Kościoły. Społeczności.",
+    "intro": "Uczniostwo opiera się na relacjach. P2P wspiera je tam, gdzie ludzie już należą — w domu, w lokalnym kościele i w społecznościach, którym służą."
   },
   "GlobalCommunity": {
     "eyebrow": "Globalna Społeczność",
@@ -282,75 +406,1442 @@
     }
   },
   "KingdomStoriesPreview": {
-    "readStory": "Przeczytaj historię"
+    "readStory": "Przeczytaj historię",
+    "eyebrow": "Kingdom Stories",
+    "heading": "Poznaj historię Bożego ludu",
+    "body": "Od historii biblijnej i życia Jezusa po Kościół pierwotny, Ojców Kościoła, historię chrześcijaństwa i rozprzestrzenianie się Ewangelii — opowiedziane starannie, by zrozumieć, a nie tylko przejrzeć.",
+    "exploreAll": "Poznaj Kingdom Stories"
   },
   "Faq": {
     "eyebrow": "Pytania",
-    "heading": "Najczęściej Zadawane Pytania",
+    "heading": "Często zadawane pytania",
     "items": {
       "whatIsP2p": {
-        "q": "Czym jest P2P?"
+        "q": "Czym jest P2P?",
+        "a": "P2P Global — Peer to Peer Global Discipleship Network — przygotowuje wierzących do wzrastania w Chrystusie. Każdy uczy się od kogoś i każdy pomaga komuś wzrastać. Jest zakorzenione w Piśmie, ma Jezusa w centrum i istnieje dla Jego chwały."
       },
       "whoBuilt": {
         "q": "Kto stworzył P2P?",
-        "a": "P2P Global Discipleship Network jest wspierana przez Amen Kingdom Tech Ministry — służbę technologiczną, która projektuje i buduje strony internetowe, aplikacje i systemy cyfrowe dla kościołów, organizacji i firm."
+        "a": "P2P Global Discipleship Network działa dzięki Amen Kingdom Tech Ministry — służbie technologicznej, która projektuje i tworzy strony internetowe, aplikacje i systemy cyfrowe dla kościołów, organizacji i firm."
       },
       "whatIsAmen": {
         "q": "Czym jest Amen Kingdom Tech Ministry?",
-        "a": "Ukierunkowana na cel służba technologiczna, założona w posłuszeństwie Bożemu wezwaniu w erze cyfrowej, istniejąca, aby wiernie Go reprezentować na różnych górach wpływu w świecie technologii. Nazwa AMEN odzwierciedla zgodę z tym, co Bóg czyni poprzez budowane przez nią systemy — prowadzone przez Ducha Świętego, a nie tylko trendy, i budowane z doskonałością, precyzją i uczciwością."
+        "a": "To służba technologiczna z jasnym celem, założona z posłuszeństwa Bożemu powołaniu w erze cyfrowej, by wiernie reprezentować Go na różnych górach wpływu w świecie technologii. Nazwa AMEN wyraża zgodę z tym, co Bóg czyni przez tworzone systemy — prowadzone przez Ducha Świętego, a nie tylko przez trendy, i budowane z doskonałością, precyzją i uczciwością."
       },
       "commercial": {
-        "q": "Czy P2P jest produktem komercyjnym stworzonym przez Amen Kingdom Tech?",
-        "a": "Nie. P2P jest wyrazem służby tego samego powołania, a nie biznesem — właśnie dlatego każda funkcja jest bezpłatna."
+        "q": "Czy P2P to komercyjny produkt stworzony przez Amen Kingdom Tech?",
+        "a": "Nie. P2P jest wyrazem tego samego powołania jako służba, a nie biznes — właśnie dlatego każda funkcja jest bezpłatna."
       },
       "replaceChurch": {
-        "q": "Czy P2P zastępuje mój lokalny Kościół?"
+        "q": "Czy P2P zastępuje mój lokalny kościół?",
+        "a": "Nie. P2P powstało, by umacniać lokalny kościół, a nie z nim konkurować. Nie zastępuje pastorów ani prawowitego przywództwa kościoła. Członkostwo, opieka duszpasterska i sakramenty pozostają tam, gdzie ich miejsce — w twojej wspólnocie."
       },
       "therapyReplacement": {
         "q": "Czy P2P zastępuje terapię lub profesjonalne poradnictwo?",
-        "a": "Nie. Tam, gdzie P2P dotyka opieki i dobrostanu, jest to zachęta rówieśnicza obok profesjonalnej pomocy, nigdy jej zastępstwo. Każdy w kryzysie powinien skontaktować się z licencjonowanym specjalistą lub lokalnymi służbami ratunkowymi."
+        "a": "Nie. Tam, gdzie P2P dotyka troski i dobrostanu, jest to zachęta między równymi obok profesjonalnej pomocy, nigdy jej zamiennik. Każdy w kryzysie powinien zwrócić się do uprawnionego specjalisty lub lokalnych służb ratunkowych."
       },
       "giftsMarketplace": {
-        "q": "Czy Sieć Darów i Służby to rynek, na którym płacę za pomoc?"
+        "q": "Czy Sieć Darów i Służby to rynek, na którym płacę za pomoc?",
+        "a": "Nie. To wizja tego, jak wierzący mogą służyć sobie nawzajem swoimi darami — nie rynek komercyjny, platforma dla freelancerów ani katalog płatnych usług. Każda funkcja odkrywania darów wymagałaby ochrony, prywatności i moderacji odpowiednich do tego, co jest oferowane."
       },
       "whoCanJoin": {
         "q": "Kto może dołączyć do P2P?",
-        "a": "Każdy, kto chce wzrastać jako uczeń Jezusa i pomóc komuś innemu robić to samo — zarówno nowi, jak i wieloletni wierzący. Przewodnik rówieśniczy to po prostu ktoś nieco dalej na drodze, nie odległy autorytet."
+        "a": "Każdy, kto chce wzrastać jako uczeń Jezusa i pomóc komuś innemu robić to samo — zarówno nowi wierzący, jak i ci, którzy wierzą od dawna. Przewodnik to po prostu ktoś, kto jest nieco dalej na drodze, a nie odległy autorytet."
       },
       "cost": {
-        "q": "Czy dołączenie wiąże się z kosztami?"
+        "q": "Czy dołączenie coś kosztuje?",
+        "a": "Nie — P2P jest bezpłatne dla osób indywidualnych, rodzin, kościołów, szkół, organizacji, społeczności oraz innych grup i instytucji. Nie ma subskrypcji, płatnego członkostwa premium ani opłat. To nie model biznesowy, lecz służba, prowadzona w dążeniu do Bożej wizji, by ziemia napełniła się poznaniem chwały Pana, jak wody wypełniają morze (Ha 2,14)."
       },
       "whyFree": {
         "q": "Dlaczego wszystko jest bezpłatne?",
-        "a": "Ponieważ P2P istnieje, by służyć tej wizji, a nie by generować z niej dochód. Pobieranie opłat za uczniostwo, modlitwę lub narzędzia pomagające komuś wzrastać byłoby sprzeczne z samym celem, dla którego ta sieć została zbudowana."
+        "a": "Ponieważ P2P istnieje, by służyć tej wizji, a nie by na niej zarabiać. Pobieranie opłat za uczniostwo, modlitwę czy narzędzia, które pomagają komuś wzrastać, działałoby przeciwko temu, do czego ta sieć została stworzona."
       },
       "churchFree": {
-        "q": "Czy mój Kościół również może korzystać z P2P za darmo?"
+        "q": "Czy mój kościół też może korzystać z P2P bezpłatnie?",
+        "a": "Tak. Kościoły, szkoły, organizacje, rodziny i osoby indywidualne korzystają z tej samej bezpłatnej sieci — bez płatnego poziomu, bez planu premium i bez niczego ukrytego za opłatą."
       },
       "websiteVsApp": {
-        "q": "Czym ta strona różni się od aplikacji P2P?"
+        "q": "Czym ta strona różni się od aplikacji P2P?",
+        "a": "Ta strona pomaga ci zrozumieć P2P — czym jest, dlaczego istnieje i jak działa. W aplikacji mobilnej tego doświadczasz: Pismo, nauka, relacje, modlitwa, rodziny i kościoły. Tam, gdzie coś opisanego tutaj jest kierunkiem, a nie obecną funkcją, strona o tym mówi."
       },
       "peerGuide": {
-        "q": "Czym jest przewodnik rówieśniczy?"
+        "q": "Kim jest przewodnik?",
+        "a": "Przewodnik to współwierzący, który idzie obok ciebie — dzieli się tym, czego się nauczył, pomaga ci zrozumieć i stosować Pismo oraz zachęca cię do dalszego wzrostu, aż sam będziesz w stanie prowadzić kogoś innego. Przewodnik nie zastępuje twojego pastora ani lokalnego kościoła."
       },
       "livingTree": {
-        "q": "Czym jest Żywe Drzewo?"
+        "q": "Czym jest Żywe Drzewo?",
+        "a": "Żywe Drzewo przedstawia twój rozwój w uczniostwie i dowody, które za nim stoją — twoje uczestnictwo, naukę, stosowanie i służbę. Nie jest symbolem statusu, grą, duchowym rankingiem ani miarą twojej wartości."
       },
       "grain": {
         "q": "Czym jest Ziarno?",
-        "a": "Ziarno to twój rejestr zbiorów. Każda osoba, która dołącza do P2P Global poprzez twój osobisty link zapraszający, dodaje jedno ziarno do twojego profilu. Oparte na Ewangelii Jana 12:24 — ziarno pszenicy, które pada w ziemię i obumiera, wydaje wiele owocu."
+        "a": "Ziarno to twój zapis żniwa. Każda osoba, która dołączy do P2P Global przez twój osobisty link zaproszenia, dodaje jedno Ziarno do twojego profilu. Opiera się to na J 12,24 — ziarno pszenicy, które wpadłszy w ziemię obumrze, przynosi plon obfity."
       },
       "kingdomSchool": {
-        "q": "Czym jest Kingdom School?"
+        "q": "Czym jest Kingdom School?",
+        "a": "Kingdom School to uporządkowana nauka uczniostwa w P2P. Zaczyna się od Core Foundations, które obecnie obejmuje 188 opublikowanych lekcji w trzech kursach — Ewangelia i zbawienie (84 lekcje), Chrześcijański fundament (98 lekcji) i Wprowadzenie do Peer-to-Peer (6 lekcji) — śledzonych od początku drogi wzrostu uczestnika, a nauka trwa dalej, obok studium Biblii, Kingdom Stories i innych doświadczeń nauki."
       },
       "generationalForest": {
-        "q": "Czym jest Las Pokoleń?"
+        "q": "Czym jest Las pokoleń?",
+        "a": "Las pokoleń przedstawia relacje uczniostwa i to, jak pomnażają się przez pokolenia — ludzi, którzy pomogli komuś wzrastać, i tych, którym oni z kolei pomagają. To obraz relacji, a nie mapa osób czy narodów, do których dotarto."
+      },
+      "growthStages": {
+        "q": "Jakie są etapy wzrostu?",
+        "a": "Uśpione Ziarno, Kiełek, Młode Drzewo, Owocujące Drzewo, Budowniczy Lasu i Las Narodów. Uczestnik przechodzi przez nie w miarę gromadzenia dowodów uczestnictwa, nauki, stosowania i służby — a nie dzięki spędzonemu czasowi czy podjętym próbom. Las Narodów to wynik na poziomie wizji, a nie twierdzenie, że P2P dotarło do każdego narodu."
+      },
+      "languages": {
+        "q": "W jakich językach dostępne jest P2P?",
+        "a": "Tę stronę można oglądać w wielu językach, a tłumaczenia są wciąż uzupełniane — tam, gdzie strona nie została jeszcze przetłumaczona, wyświetla się po angielsku. Celem jest, by ludzie mogli się uczyć w języku, który rozumieją najlepiej."
+      },
+      "isAiTeacher": {
+        "q": "Czy SI uczy lub ocenia ludzi w P2P?",
+        "a": "Nie. P2P nie przedstawia SI jako nauczyciela, mentora, pasterza ani duchowego oceniającego. Model polega na tym, że ludzie pomagają ludziom wzrastać — przez Pismo, naukę, relacje, stosowanie i służbę."
+      },
+      "peerGuideChange": {
+        "q": "Co się stanie, jeśli zmieni się mój przewodnik?",
+        "a": "Każdy uczestnik ma w danym czasie jednego aktywnego przewodnika w głównej relacji mentorskiej, choć przewodnik może iść z kilkoma osobami. Inni ludzie, pastorzy i pasterze także mogą przyczyniać się do twojego wzrostu. Zmiana przewodnika nie zeruje twojego rozwoju."
+      },
+      "evaluation": {
+        "q": "Jak oceniana jest nauka?",
+        "a": "Uczestnik kończy naukę i jej sprawdzian, który oceniają wykwalifikowani ludzie spośród uczestników. Pytania sprawdzające muszą być niezależnie zatwierdzone, zanim nauka będzie mogła być uznana za ocenioną, a ocena dotyczy tego konkretnego elementu nauki. Osoby, które ukończyły i zaliczyły dany element, mogą uzyskać uprawnienia do oceniania tego samego elementu. Przesłanie próby nie jest osiągnięciem, nieudane próby nie są przedstawiane jako wzrost, a SI nie jest oceniającym."
+      },
+      "bibleDeepStudy": {
+        "q": "Czy Biblia jest częścią Nauki?",
+        "a": "Nie — Biblia to główne doświadczenie z własnym miejscem w aplikacji, oddzielone od Nauki, ponieważ Pismo jest centralne dla wszystkiego w P2P. Obejmuje zwykłe czytanie Pisma i wspierane studium Biblii. Studium pogłębione to odrębne doświadczenie w ramach Studium Biblii, by sięgnąć dalej; nie zastępuje zwykłego czytania Biblii."
+      },
+      "p2pMail": {
+        "q": "Czym jest P2P Mail?",
+        "a": "P2P Mail to oficjalna skrzynka P2P — osobny obszar w Wiadomościach, oddzielony od twoich osobistych rozmów. Nie jest zwykłym kontem e-mail i nie zastępuje zewnętrznych usług poczty."
+      },
+      "privacy": {
+        "q": "Czy liderzy kościoła widzą moje prywatne refleksje?",
+        "a": "Nie. Prywatne refleksje są domyślnie prywatne. Grupy są domyślnie prywatne — dostęp mają tylko osoby dodane lub zaproszone, które mają uprawnienia."
       }
     }
   },
   "FinalCTA": {
     "headingLine1": "Każdy uczy się od kogoś.",
     "question": "Komu pomożesz wzrastać?",
-    "ctaExperience": "Doświadcz P2P"
+    "ctaExperience": "Doświadcz P2P",
+    "headingLine2": "Każdy pomaga komuś wzrastać.",
+    "ctaExplore": "Poznaj wizję",
+    "freeNote": "Bezpłatnie dla osób indywidualnych, rodzin, kościołów, szkół, organizacji, społeczności oraz innych grup i instytucji."
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global to sieć uczniostwa od człowieka do człowieka, która przygotowuje wierzących do wzrastania w Chrystusie. Każdy uczy się od kogoś. Każdy pomaga komuś wzrastać. Zakorzenieni w Piśmie. W centrum Jezus. Dla Jego chwały.",
+    "shortDescription": "Każdy uczy się od kogoś i pomaga komuś wzrastać."
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Od człowieka do człowieka",
+    "heading": "Uczniostwo przekazywane od osoby do osoby",
+    "subheading": "To nie platforma uczy ludzi, lecz ludzie pomagają innym wzrastać — przez Pismo, relacje, stosowanie w życiu i służbę.",
+    "learnMore": "Zobacz, jak to działa",
+    "steps": {
+      "learn": {
+        "title": "Ucz się od kogoś",
+        "body": "Każdy uczestnik idzie razem z przewodnikiem — bratem lub siostrą w wierze, którzy dzielą się tym, czego się nauczyli, i pomagają zrozumieć i stosować Pismo."
+      },
+      "grow": {
+        "title": "Wzrastaj w Chrystusie",
+        "body": "Wzrost jest zakorzeniony w Piśmie i widoczny w życiu: nauka zrozumiana, zastosowana i przeżywana w służbie."
+      },
+      "guide": {
+        "title": "Pomóż komuś wzrastać",
+        "body": "To, co otrzymałeś, przekazujesz dalej. Z czasem każdy uczestnik staje się zdolny towarzyszyć komuś innemu — według wzoru z 2 Tm 2,2."
+      }
+    },
+    "notEyebrow": "Czego P2P nie zastępuje",
+    "notItems": [
+      "P2P nie zastępuje Jezusa Chrystusa, Pisma, Ducha Świętego, lokalnego kościoła ani prawowitych pastorów i liderów kościoła.",
+      "P2P nie przedstawia SI jako nauczyciela, mentora, pasterza ani duchowego oceniającego. To ludzie pomagają ludziom wzrastać."
+    ]
+  },
+  "LearningJourney": {
+    "eyebrow": "Pismo i nauka",
+    "heading": "Zakorzenieni w Piśmie. Uczymy się razem.",
+    "body": "Nauka w P2P to nie jeden kurs ani biblioteka treści. Łączy czytanie Biblii, uporządkowane uczniostwo, historię Kościoła i wspólne studium — zawsze wskazując na samo Pismo.",
+    "items": {
+      "bible": {
+        "title": "Biblia",
+        "body": "Biblia to główny obszar aplikacji, oddzielony od nauki — zwykłe czytanie Pisma, prowadzone studium Biblii i studium pogłębione dla głębszego zrozumienia."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Uporządkowana nauka uczniostwa, zaczynająca się od Core Foundations — obecnie 188 opublikowanych lekcji w trzech kursach, przechodzonych od samego początku drogi — i sięgająca dalej."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Poznawanie historii Bożego ludu — od historii biblijnej i życia Jezusa po Kościół pierwotny, historię chrześcijaństwa i rozprzestrzenianie się Ewangelii."
+      },
+      "studyTogether": {
+        "title": "Studiujmy razem",
+        "body": "Nauka u boku innych, aby zrozumienie było dzielone, sprawdzane i stosowane — a nie tylko przyswajane w samotności."
+      }
+    },
+    "ctaLearning": "Poznaj Kingdom School",
+    "ctaBible": "Biblia i studium pogłębione"
+  },
+  "AppExperience": {
+    "eyebrow": "Zrozum tutaj. Doświadczaj w aplikacji.",
+    "heading": "Gdzie przeżywa się P2P",
+    "body": "Ta strona wyjaśnia P2P. W aplikacji mobilnej ludzie naprawdę uczestniczą — w Piśmie, nauce, relacjach, modlitwie, w rodzinie i w kościele. Oto jej główne obszary:",
+    "areas": {
+      "home": {
+        "title": "Start",
+        "body": "Osobisty punkt wyjścia — kontynuuj swoją drogę uczniostwa, zobacz, co jest ważne teraz, i przejdź do ważnych części P2P."
+      },
+      "learning": {
+        "title": "Nauka",
+        "body": "Główny obszar nauki: Kingdom School, Kingdom Stories, Centrum nauki, wspólne studium i inne prowadzone doświadczenia nauki."
+      },
+      "bible": {
+        "title": "Biblia",
+        "body": "Pismo ma swoje własne miejsce, oddzielone od nauki — zwykłe czytanie Biblii i prowadzone studium Biblii, w tym studium pogłębione."
+      },
+      "messages": {
+        "title": "Wiadomości",
+        "body": "Prywatne rozmowy i relacje uczniostwa — z P2P Mail, oficjalną skrzynką P2P, w osobnym miejscu."
+      },
+      "profile": {
+        "title": "Mój profil",
+        "body": "Twoja droga w jednym miejscu, w tym twoje Żywe Drzewo i kamienie milowe pokazujące, jak wzrastasz."
+      },
+      "more": {
+        "title": "Więcej",
+        "body": "Dodatkowe obszary, w tym Modlitwa i Odkrywaj."
+      }
+    },
+    "cta": "Doświadcz P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Nie znaleziono strony",
+    "eyebrow": "404",
+    "heading": "Nie znaleziono tej strony.",
+    "body": "Strona mogła zostać przeniesiona. Możesz wrócić na stronę główną albo zobaczyć, jak działa P2P.",
+    "home": "Wróć na stronę główną",
+    "howItWorks": "Jak działa P2P"
+  },
+  "ErrorPage": {
+    "eyebrow": "Coś poszło nie tak",
+    "heading": "Nie udało się wczytać tej strony.",
+    "retry": "Spróbuj ponownie",
+    "home": "Wróć na stronę główną"
+  },
+  "Films": {
+    "metaTitle": "Filmy o P2P",
+    "metaDescription": "Jedenaście krótkich filmów przedstawiających P2P Global — wizję, przewodników, kościoły, rodziny, Biblię, naukę i życie, które z niej wyrasta.",
+    "heroEyebrow": "O P2P",
+    "heroTitle": "Poznaj wizję, cel i doświadczenia P2P Global.",
+    "heroSubtitle": "Jedenaście filmów — od „The Habakkuk 2:14 Movement” po to, jak nauka staje się życiem.",
+    "featuredEyebrow": "Film główny",
+    "groupEyebrow": "Część {n}",
+    "groups": {
+      "vision": "Nasza wizja",
+      "together": "Wzrastamy razem",
+      "living": "Uczymy się i żyjemy"
+    },
+    "playLabel": "Odtwórz {title}",
+    "close": "Zamknij",
+    "filmLabel": "Film",
+    "watch": "Obejrzyj · {duration}",
+    "languageNote": "Wybierz głos i napisy przyciskiem języka w odtwarzaczu. Kolejne języki pojawią się, gdy zostaną sprawdzone i opublikowane.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Jak wody wypełniają morze",
+    "homeBody": "Zacznij od filmu, który przedstawia ruch — duchową potrzebę, wezwanie do poznania i życia Słowem Bożym, odpowiedzialność za przekazywanie go dalej i wizję ziemi napełnionej Jego chwałą. Dziesięć kolejnych krótkich filmów wyjaśnia każdą część P2P.",
+    "homeCta": "Zobacz wszystkie jedenaście filmów",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Ruch P2P — jego wizja, biblijny fundament i globalna misja uczniostwa."
+      },
+      "02": {
+        "title": "Wizja P2P Global",
+        "description": "Dlaczego istnieje P2P: jego wizja i misja oraz dlaczego ważne jest, by każdy uczył się od kogoś i pomagał komuś wzrastać."
+      },
+      "03": {
+        "title": "Witaj w P2P",
+        "description": "Powitanie w P2P i podstawowe doświadczenie sieci."
+      },
+      "04": {
+        "title": "Kim jest przewodnik?",
+        "description": "Towarzyszenie od człowieka do człowieka: relacja przewodnika z uczącym się i to, jak działają relacje uczniostwa."
+      },
+      "05": {
+        "title": "Kościół, który czyni uczniów",
+        "description": "Jak P2P wspiera kościoły i ich wspólnoty uczniostwa."
+      },
+      "06": {
+        "title": "Biblia i studium pogłębione",
+        "description": "Doświadczenie Biblii w P2P i studium pogłębione dla głębszego zrozumienia."
+      },
+      "07": {
+        "title": "Nauka z P2P",
+        "description": "Jak działa nauka w P2P."
+      },
+      "08": {
+        "title": "Uczniostwo zaczyna się w domu",
+        "description": "Uczniostwo w rodzinie i Krąg Rodzinny."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Doświadczenie biblijnych opowieści Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Uporządkowana nauka biblijna, która buduje mocny fundament."
+      },
+      "11": {
+        "title": "Od nauki do życia",
+        "description": "Jak nauka prowadzi do stosowania, przemienionych relacji i służby."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Obejrzyj film",
+    "learnHeading": "Czego dowiesz się z tego filmu",
+    "01": {
+      "learn": [
+        "O duchowej potrzebie i wezwaniu do poznania i życia Słowem Bożym.",
+        "O naszej odpowiedzialności, by przekazywać je dalej — przez relacje i przez pokolenia.",
+        "O wizji ziemi napełnionej poznaniem chwały Pana."
+      ],
+      "action": "Zobacz wszystkie filmy"
+    },
+    "02": {
+      "learn": [
+        "Dlaczego istnieje P2P.",
+        "Jego wizję (Ha 2,14) i misję (2 Tm 2,2).",
+        "Dlaczego ważne jest, by każdy uczył się od kogoś i pomagał komuś wzrastać."
+      ],
+      "action": "Zobacz, jak działa P2P"
+    },
+    "03": {
+      "learn": [
+        "Czym jest P2P i jakie powitanie oferuje.",
+        "Podstawowe doświadczenie sieci.",
+        "Gdzie zaczyna się twoja droga."
+      ],
+      "action": "Doświadcz P2P"
+    },
+    "04": {
+      "learn": [
+        "Kim jest przewodnik i dlaczego istnieje towarzyszenie od człowieka do człowieka.",
+        "Relację przewodnika z uczącym się i to, jak wspiera ona uczniostwo.",
+        "Że przewodnik nigdy nie zastępuje Chrystusa, Pisma, Ducha Świętego ani lokalnego kościoła."
+      ],
+      "action": "Zobacz, jak pomnaża się uczniostwo"
+    },
+    "05": {
+      "learn": [
+        "Jak P2P wspiera dzieło uczniostwa w kościele.",
+        "Jak wspólnota kościoła uczy się i wzrasta razem.",
+        "Jak P2P służy lokalnemu kościołowi, zamiast go zastępować."
+      ],
+      "action": "Przedstaw P2P swojemu kościołowi"
+    },
+    "06": {
+      "learn": [
+        "Doświadczenie Biblii w P2P.",
+        "Czym jest studium pogłębione i czym różni się od zwykłego czytania Biblii.",
+        "Dlaczego Pismo jest w centrum wszystkiego w P2P."
+      ],
+      "action": "Zobacz, jak działa nauka"
+    },
+    "07": {
+      "learn": [
+        "Jak działa nauka w P2P.",
+        "Że nauka oznacza rozumienie, uczestnictwo, ocenę i stosowanie — nie tylko oglądanie.",
+        "Jak to, czego się uczysz, przygotowuje cię, by pomóc komuś innemu wzrastać."
+      ],
+      "action": "Poznaj Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Jak rodziny uczą się razem i studiują Pismo.",
+        "Jak rodziny modlą się razem i wzajemnie się zachęcają.",
+        "Jak Krąg Rodzinny pomaga rodzinie wzrastać razem."
+      ],
+      "action": "Doświadcz P2P jako rodzina"
+    },
+    "09": {
+      "learn": [
+        "Doświadczenie biblijnych opowieści Kingdom Stories.",
+        "Jak opowieści pomagają zrozumieć Pismo i historię Bożego ludu.",
+        "Jak każdy rozdział prowadzi do refleksji i stosowania w życiu."
+      ],
+      "action": "Wejdź w opowieść"
+    },
+    "10": {
+      "learn": [
+        "Cel uporządkowanej nauki biblijnej.",
+        "Jak Core Foundations buduje mocny fundament.",
+        "Jak nauka trwa dalej poza fundamentami."
+      ],
+      "action": "Zobacz, jak działa nauka"
+    },
+    "11": {
+      "learn": [
+        "Jak nauka prowadzi do stosowania w życiu.",
+        "Jak kształtuje codzienne życie, relacje i decyzje.",
+        "Jak nauka staje się służbą innym."
+      ],
+      "action": "Poznaj dary i służbę"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "O P2P",
+    "languagesLabel": "Dźwięk i napisy",
+    "voice": "Głos",
+    "subtitles": "Napisy",
+    "off": "Wyłączone",
+    "original": "oryginał",
+    "man": "mężczyzna",
+    "woman": "kobieta",
+    "done": "Gotowe",
+    "speedTitle": "Szybkość odtwarzania",
+    "speedLabel": "Szybkość odtwarzania {speed}x",
+    "normal": "Normalna",
+    "speedUnavailable": "Ta szybkość nie jest dostępna na tym urządzeniu.",
+    "play": "Odtwórz",
+    "pause": "Pauza",
+    "position": "Pozycja odtwarzania",
+    "subtitlesOn": "Włącz napisy",
+    "subtitlesOff": "Wyłącz napisy",
+    "fullscreen": "Pełny ekran",
+    "exitFullscreen": "Zamknij pełny ekran",
+    "close": "Zamknij",
+    "thanks": "Dziękujemy za obejrzenie",
+    "watchAgain": "Obejrzyj ponownie",
+    "error": "Nie udało się odtworzyć filmu. Sprawdź połączenie i spróbuj ponownie. Twoja pozycja została zapisana.",
+    "retry": "Spróbuj ponownie",
+    "englishOnly": "Ten film jest po angielsku. Inne języki pojawią się tutaj, gdy zostaną opublikowane.",
+    "audioMissing": "Lektor w języku {lang} nie jest jeszcze dostępny — oryginalny dźwięk z napisami w języku {lang}.",
+    "allMissing": "Ten film nie jest jeszcze dostępny w języku {lang} — oryginalny dźwięk i angielskie napisy."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Las pokoleń",
+    "metaDescription": "Jak uczniostwo pomnaża się przez pokolenia relacji — zasada z 2 Tm 2,2.",
+    "heroEyebrow": "Las pokoleń",
+    "heroTitle": "Uczniostwo przez pokolenia.",
+    "heroSubtitle": "Jedna osoba pomaga drugiej wzrastać — a ta pomaga komuś kolejnemu.",
+    "prose1Eyebrow": "Co przedstawia",
+    "prose1Heading": "Las relacji",
+    "prose1Body": "Żywe Drzewo pokazuje wzrost jednego uczestnika. Las pokoleń przedstawia relacje między uczestnikami i pomnażanie się uczniostwa przez pokolenia — ludzi, którzy pomogli komuś wzrastać, i tych, którym oni z kolei pomagają.",
+    "layersEyebrow": "Zasada pokoleń",
+    "layersHeading": "2 Tm 2,2 — pokolenie po pokoleniu",
+    "prose2Eyebrow": "Uczciwy obraz",
+    "prose2Heading": "Relacje, nie tablica wyników",
+    "prose2Body": "Las pokoleń nie jest mapą osób ani narodów, do których dotarto, ani miarą czyjegokolwiek znaczenia. Przedstawia prawdziwe relacje uczniostwa. P2P nie będzie twierdzić, że osiągnęło zasięg lub wyniki, których nie zweryfikowano."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Jedna osoba się uczy",
+      "detail": "Ktoś otrzymuje to, czym się z nim dzielą — Pismo, zrozumienie i zachętę."
+    },
+    "grows": {
+      "label": "Jedna osoba wzrasta",
+      "detail": "Nauka zapuszcza korzenie i jest stosowana w życiu i w służbie."
+    },
+    "helps": {
+      "label": "Jedna osoba pomaga drugiej wzrastać",
+      "detail": "Ten, kto wzrósł, idzie obok kogoś innego."
+    },
+    "continues": {
+      "label": "Ta osoba pomaga wzrastać komuś kolejnemu",
+      "detail": "Wzór trwa dalej i zaczyna się następne pokolenie uczniostwa."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Ziarno i zaproszenia",
+    "metaDescription": "Twój osobisty zapis żniwa i sposób zapraszania innych do Kingdom School.",
+    "heroEyebrow": "Ziarno i zaproszenia",
+    "heroTitle": "Ziarno pszenicy, które wpada w ziemię.",
+    "heroSubtitle": "Twój osobisty zapis tych, których zaprosiłeś — i owocu, który przychodzi potem.",
+    "prose1Eyebrow": "Czym jest Ziarno",
+    "prose1Heading": "Nie wynik. Świadectwo.",
+    "prose1Body1": "Każda osoba, która dołączy do P2P Global przez twój osobisty link zaproszenia, dodaje jedno Ziarno do twojego profilu. Opiera się to na J 12,24 — ziarno pszenicy, które wpadłszy w ziemię obumrze, przynosi plon obfity. Ziarno nie jest liczbą w rankingu ani walutą do wydania. To cichy, trwały zapis tych, których zabrałeś ze sobą w drogę.",
+    "prose1Body2": "Twój osobisty link zaproszenia znajduje się w twoim profilu. Podziel się nim z kimś, a jeśli dołączy, to jest Ziarno — małe, konkretne wspomnienie jeszcze jednej osoby, która teraz idzie tą drogą."
+  },
+  "ProfilePage": {
+    "metaTitle": "Mój profil",
+    "metaDescription": "Mój profil zbiera drogę uczniostwa uczestnika — w tym jego Żywe Drzewo, etap wzrostu i kamienie milowe.",
+    "heroEyebrow": "Mój profil",
+    "heroTitle": "Twoja droga, w jednym miejscu.",
+    "heroSubtitle": "Osobisty wgląd w twój wzrost — nie publiczny pokaz.",
+    "prose1Eyebrow": "Czym jest",
+    "prose1Heading": "Osobisty zapis wzrostu",
+    "prose1Body": "Mój profil to jeden z głównych obszarów aplikacji. Zbiera twoją drogę uczniostwa, w tym twoje Żywe Drzewo i kamienie milowe, które pokazują, jak wzrastasz — co już osiągnąłeś i co jeszcze przed tobą.",
+    "featuresEyebrow": "W twoim profilu",
+    "featuresHeading": "Co łączy Mój profil"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Twoje Żywe Drzewo",
+      "body": "Obraz twojego rozwoju w uczniostwie i dowodów, które za nim stoją."
+    },
+    "stage": {
+      "title": "Twój etap wzrostu",
+      "body": "Gdzie jesteś na drodze, począwszy od Uśpionego Ziarna — i dlaczego."
+    },
+    "milestones": {
+      "title": "Kamienie milowe",
+      "body": "Co osiągnąłeś, co pozostało i jak przyczyniają się do tego uczestnictwo, nauka, stosowanie i służba."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Modlitwa",
+    "metaDescription": "Modlitwa grzesznika, biblioteka modlitw, kreator wyznania i dziennik modlitwy w P2P Global.",
+    "heroEyebrow": "Modlitwa",
+    "heroTitle": "Modlitwa wbudowana w aplikację, a nie doczepiona.",
+    "heroSubtitle": "Modlitwa jako część codziennego uczniostwa — pod ręką, nie schowana.",
+    "prose1Eyebrow": "Dlaczego tu jest",
+    "prose1Heading": "Modlitwa staje się uczestnictwem",
+    "prose1Body": "Uczniostwo bez modlitwy to tylko informacja. W aplikacji Modlitwa znajduje się w sekcji „Więcej” — pod ręką obok wszystkiego innego, jako część codziennego uczniostwa.",
+    "toolsEyebrow": "Narzędzia modlitwy",
+    "toolsHeading": "Cztery sposoby modlitwy"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Modlitwa grzesznika",
+      "body": "Święty ekran — zawsze dostępny. Modlitwa oddania dla każdego, kto chce zacząć z Jezusem lub na nowo oddać Mu swoje życie. Kiedy ją pomodlisz — możesz od razu powiedzieć o tym swojemu przewodnikowi."
+    },
+    "library": {
+      "title": "Biblioteka modlitw",
+      "body": "Cztery kategorie — Łaska i miłosierdzie, Przychylność, Uzdrowienie oraz Wyznania i deklaracje. Biblijne modlitwy oparte na Piśmie, dostępne w każdej chwili."
+    },
+    "confessionBuilder": {
+      "title": "Kreator wyznania",
+      "body": "Ułóż swoje osobiste codzienne wyznanie. Wybierz fragmenty Pisma. Uporządkuj je. Ustaw poranne powiadomienie. Budź się z własnymi słowami wiary."
+    },
+    "journal": {
+      "title": "Dziennik modlitwy",
+      "body": "Zapisuj swoje modlitwy. Oznaczaj je jako wysłuchane. Twoje wysłuchane modlitwy stają się twoim osobistym zapisem świadectwa — dowodem Bożej wierności w twoim życiu."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Przewodnicy",
+    "metaDescription": "Kim jest przewodnik, jak działa relacja z przewodnikiem i jak każdy uczestnik może stać się zdolny prowadzić kogoś innego.",
+    "heroEyebrow": "Przewodnicy",
+    "heroTitle": "Ktoś, kto idzie obok ciebie.",
+    "heroSubtitle": "Współwierzący, który dzieli się tym, czego się nauczył — i pomaga ci stać się kimś, kto pomoże innym.",
+    "prose1Eyebrow": "Kim jest przewodnik",
+    "prose1Heading": "Ktoś równy, kto idzie obok",
+    "prose1Body": "Paweł uczył Tymoteusza. Tymoteusz miał powierzyć to, co otrzymał, wiernym ludziom, którzy będą uczyć także innych. Ten łańcuch opierał się na relacjach, a nie na instytucjach — a P2P istnieje po to, by ten sam wzór był dziś praktyczny.",
+    "whatTheyDoEyebrow": "Co robią",
+    "whatTheyDoHeading": "Co robi przewodnik",
+    "relationshipEyebrow": "Jak działa ta relacja",
+    "relationshipHeading": "Jasna i trwała",
+    "churchEyebrow": "U boku Kościoła",
+    "churchHeading": "Nie zastępuje przywództwa duszpasterskiego",
+    "churchBody": "Relacja z przewodnikiem wspiera lokalny kościół. Nie zastępuje pastorów, pasterzy ani prawowitego przywództwa kościoła i nigdy nie zajmuje miejsca troski, którą daje lokalna wspólnota.",
+    "becomingEyebrow": "Zostać przewodnikiem",
+    "becomingHeading": "Co otrzymujesz, przekazujesz dalej"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Przewodnik to współuczestnik, który towarzyszy innemu uczestnikowi na jego drodze uczniostwa. Nie pastor i nie autorytet nad tobą — ktoś równy, kto dzieli się tym, czego się nauczył.",
+    "whatTheyDo": [
+      "Idzie obok innego uczestnika",
+      "Dzieli się tym, czego się nauczył",
+      "Pomaga drugiej osobie zrozumieć i stosować Pismo",
+      "Zachęca do dalszej nauki i wzrostu",
+      "Pomaga uczestnikowi stać się zdolnym do prowadzenia kogoś innego"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Jeden aktywny przewodnik",
+        "body": "Każdy uczestnik ma w danym czasie jednego aktywnego przewodnika, aby relacja była jasna."
+      },
+      "multiple": {
+        "title": "Przewodnik może iść z kilkoma osobami",
+        "body": "Przewodnik może wspierać więcej niż jednego uczestnika."
+      },
+      "many": {
+        "title": "Inni też mają wkład",
+        "body": "Inni ludzie — w tym pastorzy i pasterze — także mogą przyczyniać się do rozwoju uczestnika, podczas gdy główna relacja z przewodnikiem pozostaje jasna."
+      },
+      "lasting": {
+        "title": "Rozwój nigdy nie jest zerowany",
+        "body": "Zmiana przewodnika nie zeruje rozwoju uczestnika. Jego wzrost i historia wkładu pozostają."
+      }
+    },
+    "becomingAGuide": "Celem każdej relacji z przewodnikiem jest to, by uczestnik stał się zdolny prowadzić kogoś innego. Jedna osoba się uczy. Jedna osoba wzrasta. Jedna osoba pomaga drugiej wzrastać. Ta osoba pomaga wzrastać komuś kolejnemu. To jest wzór z 2 Tm 2,2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Wiadomości i P2P Mail",
+    "metaDescription": "Prywatne rozmowy, prywatne grupy, komunikacja rodzinna i kościelna, połączenia oraz oficjalna skrzynka P2P Mail.",
+    "heroEyebrow": "Wiadomości",
+    "heroTitle": "Komunikacja, która służy uczniostwu.",
+    "heroSubtitle": "Prywatne rozmowy i relacje — stworzone, by iść razem, a nie dla mediów społecznościowych.",
+    "featuresEyebrow": "Sposoby kontaktu",
+    "featuresHeading": "Wiadomości, grupy i połączenia",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Oficjalna skrzynka P2P",
+    "mailBody1": "P2P Mail to oficjalny wewnętrzny obszar komunikacji w Wiadomościach. Tu odbierana jest oficjalna komunikacja od P2P — oddzielona od twoich osobistych rozmów.",
+    "mailBody2": "P2P Mail nie jest zwykłym kontem e-mail ani zamiennikiem zewnętrznych usług poczty.",
+    "crisisBody": "P2P to sieć uczniostwa między równymi, a nie służba ratunkowa. Każdy, kto jest w bezpośrednim zagrożeniu lub kryzysie, powinien skontaktować się bezpośrednio z lokalnymi służbami ratunkowymi lub uprawnionym specjalistą."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Wiadomości jeden na jeden",
+      "body": "Prywatne rozmowy z osobami, z którymi idziesz, w tym z twoim przewodnikiem."
+    },
+    "groups": {
+      "title": "Prywatne grupy",
+      "body": "Grupy są domyślnie prywatne — dostęp mają tylko osoby dodane lub zaproszone, które mają uprawnienia."
+    },
+    "familyChurch": {
+      "title": "Rodzina i kościół",
+      "body": "Komunikacja dla twojego Kręgu Rodzinnego i twojej wspólnoty kościelnej."
+    },
+    "studyTogether": {
+      "title": "Studiujmy razem",
+      "body": "Rozmowa związana z tym, czego uczycie się razem."
+    },
+    "audio": {
+      "title": "Połączenia głosowe",
+      "body": "Rozmawiaj z osobami, z którymi idziesz."
+    },
+    "video": {
+      "title": "Połączenia wideo",
+      "body": "Spotykajcie się twarzą w twarz, gdziekolwiek jesteście."
+    },
+    "group": {
+      "title": "Połączenia grupowe",
+      "body": "Połączenia z kilkoma osobami, tam gdzie są dostępne."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School to uporządkowana edukacja o Królestwie w P2P, zaczynająca się od Core Foundations — ponad 180 lekcji, a będzie ich więcej.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Mocny biblijny fundament.",
+    "heroSubtitle": "Uporządkowana edukacja o Królestwie — lekcje, oceny i pogłębione szkolenie, bezpłatnie i we własnym tempie.",
+    "prose1Eyebrow": "Środowisko nauki",
+    "prose1Heading": "Wiele sposobów nauki. Jeden kierunek.",
+    "prose1Body": "Nauka w P2P nie ogranicza się do jednego kursu ani jednego rodzaju treści. Obszar Nauki w aplikacji łączy kilka doświadczeń. Biblia nie jest jednym z nich — to główne doświadczenie z własnym miejscem obok Nauki. Wszystko prowadzi do tego samego celu: zrozumieć Pismo i nim żyć.",
+    "experiencesEyebrow": "W obszarze Nauki",
+    "experiencesHeading": "Jak łączą się doświadczenia nauki",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Uporządkowana nauka uczniostwa. Zaczyna się od Core Foundations i trwa dalej w kolejnych etapach Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Poznawanie historii Bożego ludu — historii biblijnej, Jezusa Chrystusa, Kościoła pierwotnego, historii chrześcijaństwa i rozprzestrzeniania się Ewangelii."
+      },
+      "learningCentre": {
+        "title": "Centrum nauki",
+        "body": "Miejsce, w którym twoja nauka jest uporządkowana, abyś widział, co dalej i co czeka na ocenę."
+      },
+      "studyTogether": {
+        "title": "Studiujmy razem",
+        "body": "Nauka u boku innych, wraz z innymi wspieranymi doświadczeniami nauki."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Ponad 180 lekcji, a będzie ich więcej.",
+    "foundationsBody1": "Core Foundations to podstawowy program uczniostwa w Kingdom School. Zawiera ponad 180 lekcji w trzech kursach, a będzie ich więcej. Jest śledzony od samego początku drogi wzrostu uczestnika.",
+    "foundationsBody2": "Core Foundations to fundament, nie meta. Ludzie uczą się dalej — przez kolejne etapy Kingdom School, czytanie i studiowanie Biblii, Kingdom Stories, plany nauki i inne doświadczenia nauki.",
+    "coursesLabel": "Trzy kursy",
+    "courses": {
+      "gospel": "Ewangelia i zbawienie",
+      "foundation": "Chrześcijański fundament",
+      "orientation": "Wprowadzenie do Peer-to-Peer"
+    },
+    "lessonsCount": "Lekcje: {count}",
+    "totalLabel": "Łącznie lekcji",
+    "workflowEyebrow": "Centrum nauki",
+    "workflowHeading": "Jasny, uporządkowany przebieg",
+    "workflowBody": "Centrum nauki porządkuje naukę wokół czterech prostych stanów:",
+    "workflow": {
+      "todo": {
+        "title": "Do zrobienia",
+        "body": "Nauka gotowa, abyś nad nią pracował."
+      },
+      "submitted": {
+        "title": "Przesłane",
+        "body": "Praca, którą ukończyłeś i oddałeś."
+      },
+      "feedback": {
+        "title": "Informacja zwrotna",
+        "body": "Odpowiedzi, które pomagają ci zrozumieć i dalej wzrastać."
+      },
+      "waiting": {
+        "title": "Czeka na ocenę",
+        "body": "Prace, które wciąż czekają na ocenę."
+      }
+    },
+    "evalEyebrow": "Ocena",
+    "evalHeading": "Jak liczy się nauka",
+    "evalPoints": [
+      "Uczestnik kończy daną naukę i jej sprawdzian.",
+      "Sprawdziany oceniają wykwalifikowani ludzie spośród uczestników.",
+      "Pytania sprawdzające muszą zostać niezależnie zatwierdzone, zanim nauka będzie mogła być uznana za ocenioną.",
+      "Ocena dotyczy konkretnego elementu nauki.",
+      "Osoby, które ukończyły i zaliczyły dany element, mogą uzyskać uprawnienia do oceniania tego samego elementu.",
+      "Przesłanie próby nie jest osiągnięciem, a nieudane próby nigdy nie są przedstawiane jako wzrost.",
+      "SI nie jest oceniającym. To ludzie pomagają ludziom wzrastać."
+    ],
+    "continueEyebrow": "Odkrywaj dalej",
+    "totalValue": "Ponad 180, a będzie więcej",
+    "introEyebrow": "Czym jest Kingdom School",
+    "introHeading": "Uporządkowana edukacja o Królestwie",
+    "introBody": "Kingdom School to uporządkowana część nauki w P2P: lekcje ułożone w kursy, każda ze sprawdzianem, które budują mocny biblijny fundament. Zaczyna się od Core Foundations i trwa dalej w kolejnych etapach Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Żywe Drzewo",
+    "metaDescription": "Jak w P2P widać wzrost — uczestnictwo, nauka, stosowanie i służba — oraz etapy od Uśpionego Ziarna do Lasu Narodów.",
+    "heroEyebrow": "Żywe Drzewo",
+    "heroTitle": "Wzrost potwierdzony dowodami.",
+    "heroSubtitle": "Obraz rozwoju w uczniostwie — nie status, gra ani ranking.",
+    "prose1Eyebrow": "Czym jest Żywe Drzewo",
+    "prose1Heading": "Obraz prawdziwej drogi",
+    "prose1Body1": "Żywe Drzewo przedstawia rozwój uczestnika w uczniostwie oraz dowody jego uczestnictwa, nauki, stosowania i służby.",
+    "prose1Body2": "Nie jest symbolem statusu, grą, duchowym rankingiem ani miarą wartości człowieka. Wzrost duchowy nie jest rywalizacją. Drzewo pomaga uczestnikowi zobaczyć, gdzie jest, co się do tego przyczyniło i co go czeka.",
+    "dimensionsEyebrow": "Macierz wzrostu",
+    "dimensionsHeading": "Cztery wymiary wzrostu",
+    "dimensionsBody": "Wzrost opiera się na dowodach — nie na samej aktywności i nigdy na nieudanych próbach.",
+    "dimensions": {
+      "participation": {
+        "title": "Uczestnictwo",
+        "body": "Znaczące uczestnictwo w drodze uczniostwa i w relacjach uczniostwa."
+      },
+      "learning": {
+        "title": "Nauka",
+        "body": "Nauka ukończona i zaliczona zatwierdzonym sprawdzianem. Core Foundations obejmuje obecnie 188 opublikowanych lekcji w trzech kursach, a inne uznane doświadczenia nauki także przyczyniają się do szerszej drogi nauki."
+      },
+      "application": {
+        "title": "Stosowanie",
+        "body": "Odrębne, zweryfikowane działania praktyczne, które pokazują, że nauka jest stosowana. Stosowanie się kumuluje — nigdy nie sprowadza się do spędzonych minut, przesłanych formularzy ani ilości aktywności."
+      },
+      "service": {
+        "title": "Służba",
+        "body": "Zatwierdzone, znaczące wkłady. Powtórzone lub nieznaczące wkłady nie są liczone jako osobna znacząca służba."
+      }
+    },
+    "stagesEyebrow": "Etapy wzrostu",
+    "stagesHeading": "Sześć etapów wzrostu uczestnika",
+    "stageOf": "Etap {n} z 6",
+    "milestonesEyebrow": "Kamienie milowe",
+    "milestonesHeading": "Postęp, który możesz zrozumieć",
+    "milestonesBody": "Zamiast jednego wyniku postęp uczestnika wyjaśniają kamienie milowe:",
+    "milestones": [
+      "Co już zostało osiągnięte.",
+      "Jakie dowody przyczyniły się do obecnego etapu.",
+      "Co pozostaje do osiągnięcia.",
+      "Jakie kamienie milowe są potrzebne, by iść dalej.",
+      "Jak przyczyniają się uczestnictwo, nauka, stosowanie i służba."
+    ],
+    "milestonesNote": "Kryteria są wyjaśniane uczestnikom w aplikacji. Szczegółowe wewnętrzne progi nie są tu publikowane.",
+    "treeEyebrow": "Jak rośnie drzewo",
+    "treeHeading": "Naturalne życie jabłoni",
+    "treeBody": "Żywe Drzewo nawiązuje do prawdziwego wzrostu jabłoni — od kiełkującego nasiona do dojrzałego drzewa.",
+    "relationEyebrow": "Dwa powiązane systemy",
+    "relationHeading": "Wzrost drzewa i wzrost uczestnika to nie to samo",
+    "relationBody1": "Wizualny rozwój jabłoni i macierz wzrostu uczestnika są powiązane, ale nie są tym samym systemem. Biologiczne etapy drzewa opisują, jak rośnie obraz. Etapy uczestnika — od Uśpionego Ziarna do Lasu Narodów — opisują rozwój w uczniostwie oparty na dowodach.",
+    "relationBody2": "Etap biologiczny nie jest awansem, a etap uczestnika nie jest opisem botanicznym. Drzewo pomaga uczynić wzrost widocznym; to dowody go określają."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "UŚPIONE ZIARNO",
+      "headline": "Droga się zaczyna.",
+      "body": "Coś zostało zasiane. Uczestnik rozpoczął drogę uczniostwa, a dowody wzrostu dopiero nadejdą."
+    },
+    "sprout": {
+      "title": "KIEŁEK",
+      "headline": "Wzrost się zaczął.",
+      "body": "Widać pierwsze dowody wzrostu — uczestnictwo w drodze i naukę, która zaczyna zapuszczać korzenie."
+    },
+    "youngTree": {
+      "title": "MŁODE DRZEWO",
+      "headline": "Korzenie sięgają głębiej.",
+      "body": "Nauka narasta i jest stosowana. Wzrost staje się stały w więcej niż jednym wymiarze."
+    },
+    "fruitfulTree": {
+      "title": "OWOCUJĄCE DRZEWO",
+      "headline": "Przynosi owoc.",
+      "body": "Nauka jest stosowana w codziennym życiu i dzielona w znaczącej służbie. Owoc uczniostwa jest widoczny — nie tylko dla uczestnika, ale przez niego."
+    },
+    "forestBuilder": {
+      "title": "BUDOWNICZY LASU",
+      "headline": "Pomaga innym wzrastać.",
+      "body": "Uczestnik pomaga innym wzrastać, a uczniostwo zaczyna się pomnażać przez relacje — wzór z 2 Tm 2,2."
+    },
+    "forestOfNations": {
+      "title": "LAS NARODÓW",
+      "headline": "Wizja z Ha 2,14.",
+      "body": "Wynik na poziomie wizji: uczniostwo pomnażające się przez pokolenia i narody, aż ziemia napełni się poznaniem chwały Pana. Nie jest to twierdzenie, że P2P dotarło już do każdego narodu."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Pierwsze kroki",
+    "metaDescription": "Jak zaczyna się droga z P2P — dołączenie, droga z przewodnikiem i rozpoczęcie Core Foundations.",
+    "heroEyebrow": "Pierwsze kroki",
+    "heroTitle": "Jak zaczyna się droga.",
+    "heroSubtitle": "Bez terminów. Bez presji. Jasny obraz tego, co dzieje się najpierw.",
+    "proseEyebrow": "Co dalej",
+    "proseHeading": "Rytm należy do ciebie",
+    "proseBody": "Od tego momentu rytm jest prosty: Pismo, nauka, stosowanie i służba, krok po kroku, u boku twojego przewodnika — aż będziesz gotowy pomóc wzrastać komuś innemu."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories to doświadczenie nauki: historia biblijna, Jezus Chrystus, Kościół pierwotny, Ojcowie Kościoła, historia chrześcijaństwa i rozprzestrzenianie się Ewangelii.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Poznawanie historii Bożego ludu",
+    "heroSubtitle": "Pismo, historia biblijna, Jezus Chrystus, Kościół pierwotny i trwająca historia Kościoła.",
+    "introEyebrow": "Doświadczenie nauki",
+    "introHeading": "Więcej niż inspirujące nagrania audio i wideo",
+    "introBody1": "Kingdom Stories to część Nauki w P2P. Pomaga ludziom zrozumieć Pismo, historię biblijną, Jezusa Chrystusa, Kościół pierwotny, historię chrześcijaństwa i trwającą historię Kościoła.",
+    "introBody2": "Zrozumienie jest ważniejsze niż przeglądanie. Dotarcie do kategorii czy otwarcie opowieści samo w sobie nie dowodzi nauki — liczy się to, co zostało zrozumiane i przeniesione do życia.",
+    "areasEyebrow": "Kierunek treści",
+    "areasHeading": "Sześć obszarów opowieści",
+    "areas": {
+      "biblicalHistory": "Historia biblijna",
+      "jesusChrist": "Jezus Chrystus",
+      "earlyChurch": "Kościół pierwotny i apostołowie",
+      "churchFathers": "Wczesne chrześcijaństwo i Ojcowie Kościoła",
+      "globalChurch": "Historia chrześcijaństwa i Kościół na świecie",
+      "missions": "Misje i rozprzestrzenianie się Ewangelii"
+    },
+    "moreEyebrow": "Dalsza lektura",
+    "moreHeading": "Więcej z historii Kościoła",
+    "readStory": "Przeczytaj historię",
+    "prose1Eyebrow": "Słowo o rzetelności",
+    "prose1Heading": "Historie opowiedziane starannie",
+    "prose1Body1": "To rosnąca biblioteka, a nie źródło zmyślonych statystyk czy niezweryfikowanych twierdzeń. Gdy dzielimy się historią, staramy się przedstawić ją rzetelnie i w odpowiednim kontekście — historia chrześcijaństwa zasługuje na tę samą uczciwość, jakiej oczekiwalibyśmy wobec naszej własnej.",
+    "prose1Body2": "Każdy przegląd jest tu punktem wyjścia, a nie ostatnim słowem w danym temacie. Pogłębiona nauka w każdym obszarze odbywa się w Kingdom Stories w aplikacji."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Wróć do Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Prywatność",
+    "metaDescription": "Polityka prywatności P2P.",
+    "eyebrow": "Informacje prawne",
+    "heading": "Polityka prywatności",
+    "body": "Pełna polityka prywatności zostanie tu opublikowana, zanim P2P zacznie zbierać jakiekolwiek dane osobowe za pośrednictwem tej strony. Obecnie nic na tej stronie nie przechowuje danych osobowych poza tym, co twoja przeglądarka zachowuje lokalnie."
+  },
+  "TermsPage": {
+    "metaTitle": "Regulamin",
+    "metaDescription": "Regulamin korzystania z P2P.",
+    "eyebrow": "Informacje prawne",
+    "heading": "Regulamin korzystania",
+    "body": "Pełny regulamin zostanie tu opublikowany, gdy funkcje P2P zaczną działać. Ta strona ma charakter informacyjny i wyjaśnia P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Dołącz do P2P",
+      "body": "Pobierz aplikację i utwórz konto. Twoja droga zaczyna się na stronie Start — twoim osobistym punkcie wyjścia w P2P."
+    },
+    "peerGuide": {
+      "title": "Idź z przewodnikiem",
+      "body": "Uczniostwo w P2P opiera się na relacjach. Przewodnik idzie obok ciebie, gdy się uczysz — w danym czasie jeden aktywny przewodnik."
+    },
+    "foundations": {
+      "title": "Zacznij Core Foundations",
+      "body": "Core Foundations jest śledzony od samego początku twojej drogi wzrostu. Ucz się we własnym tempie, ukończ każdą lekcję i jej sprawdzian, i stosuj to, czego się uczysz."
+    },
+    "rhythm": {
+      "title": "Wzrastaj dalej — i pomóż komuś innemu",
+      "body": "Czytaj Pismo, ucz się dalej, służ, gdzie możesz. Z czasem będziesz w stanie towarzyszyć komuś innemu."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Doświadcz P2P",
+    "metaDescription": "Jak doświadczyć P2P Global w aplikacji — obecna dostępność i początek drogi.",
+    "eyebrow": "Doświadcz {name}",
+    "heading": "Komu pomożesz wzrastać?",
+    "androidComingSoon": "Android — wkrótce",
+    "iosComingSoon": "iOS również wkrótce",
+    "storeNote": "Strona w Sklepie Play nie jest jeszcze dostępna — wolimy być uczciwi, niż kierować tam, gdzie jeszcze nic nie ma.",
+    "beforeEyebrow": "Zanim zaczniesz",
+    "beforeHeading": "Jak zaczyna się droga",
+    "understandMore": "Chcesz najpierw zrozumieć więcej?",
+    "forChurches": "Dla kościołów",
+    "freeNote": "Bezpłatnie dla osób indywidualnych, rodzin, kościołów, szkół, organizacji, społeczności oraz innych grup i instytucji."
+  },
+  "FaqPage": {
+    "metaTitle": "Najczęstsze pytania",
+    "metaDescription": "Odpowiedzi na często zadawane pytania o P2P — czym jest, czym nie jest i jak ma się do twojego kościoła.",
+    "heroEyebrow": "Najczęstsze pytania",
+    "heroTitle": "Często zadawane pytania"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Zwycięstwa Królestwa",
+    "metaDescription": "Zobacz, co uczynił Bóg — miejsce, w którym wierzący dzielą się historiami Jego działania w ich życiu.",
+    "heroEyebrow": "Zwycięstwa Królestwa",
+    "heroTitle": "Zobacz, co uczynił Bóg",
+    "heroSubtitle": "Przestrzeń, w której społeczność dzieli się tym, co On czyni — w słowach, zdjęciach i filmach.",
+    "prose1Eyebrow": "Czyja chwała",
+    "prose1Heading": "P2P nie jest bohaterem tej historii",
+    "prose1Body": "Gdy ktoś dzieli się zwycięstwem Królestwa, nigdy nie chodzi o wzrost czy zasięg P2P. Historia zawsze wskazuje na Jezusa — na to, co uczynił w czyimś życiu, rodzinie lub społeczności.",
+    "shapeEyebrow": "Jak wygląda zwycięstwo",
+    "shapeHeading": "Czym się tu dzielimy",
+    "shapeBody": "Takie historie znajdą się na tej stronie — kategorie, a nie twierdzenia. Na razie nie opublikowano żadnych konkretnych zwycięstw.",
+    "categories": {
+      "prayer": {
+        "title": "WYSŁUCHANA MODLITWA",
+        "outcome": "Bóg działa w konkretnej, nazwanej potrzebie."
+      },
+      "life": {
+        "title": "ZMIENIONE ŻYCIE",
+        "outcome": "Ktoś poznaje Jezusa lub w Nim wzrasta."
+      },
+      "family": {
+        "title": "ODNOWIONA RODZINA",
+        "outcome": "Pojednanie, uzdrowienie, odnowiona nadzieja w domu."
+      },
+      "group": {
+        "title": "NOWA GRUPA",
+        "outcome": "Wierzący odnajdują się nawzajem i zaczynają razem wzrastać."
+      },
+      "church": {
+        "title": "UMOCNIONY KOŚCIÓŁ",
+        "outcome": "Lokalna wspólnota zachęcona lub przygotowana."
+      },
+      "sent": {
+        "title": "KTOŚ POSŁANY",
+        "outcome": "Wierzący podejmuje służbę lub misję."
+      }
+    },
+    "howEyebrow": "Jak to będzie działać",
+    "howHeading": "Prosty, uczciwy proces",
+    "steps": {
+      "share": {
+        "title": "Podziel się",
+        "body": "Wierzący dzieli się tym, co uczynił Bóg — w słowach, na zdjęciu lub w krótkim filmie."
+      },
+      "reviewed": {
+        "title": "Sprawdzone",
+        "body": "Udostępnione uczciwie i z kontekstem, zanim zostanie opublikowane — bez przesady i bez zmyśleń."
+      },
+      "pointsToHim": {
+        "title": "Wskazuje na Niego",
+        "body": "Publikowane tak, by chwała należała do Jezusa, a nie do P2P czy osoby, która się dzieli."
+      }
+    },
+    "prose2Eyebrow": "Najpierw uczciwość",
+    "prose2Heading": "Żadnych zmyślonych historii",
+    "prose2Body": "Ta strona będzie zawierać prawdziwe świadectwa prawdziwych ludzi, w miarę jak społeczność będzie rosnąć. Do tego czasu nie będziemy zmyślać historii, liczb ani partnerstw tylko po to, by strona wyglądała na pełniejszą, niż jest."
+  },
+  "MissionsPage": {
+    "metaTitle": "Misje",
+    "metaDescription": "Zobacz pole. Usłysz historię. Módl się za robotników. Ucz się z pracy. Idź tam, gdzie posyła cię Bóg.",
+    "heroEyebrow": "Misje",
+    "heroTitle": "Zobacz misję. Usłysz historię.",
+    "heroSubtitle": "Módl się za robotników. Ucz się z pracy. Idź tam, gdzie posyła cię Bóg.",
+    "prose1Eyebrow": "To nie P2P decyduje",
+    "prose1Heading": "P2P nie określa twojego powołania",
+    "prose1Body": "Praca misyjna należy do Boga i jest prowadzona przez lokalny kościół oraz ludzi, których On posyła. Rolą P2P jest jedynie pomaganie wierzącym zobaczyć pole, dobrze się uczyć, modlić się konkretnie i pozostawać w łączności z tym, co On czyni — nigdy decydowanie o czyimś powołaniu.",
+    "prose2Eyebrow": "Przygotowanie ma znaczenie",
+    "prose2Heading": "Wierni, nie tylko pilni",
+    "prose2Body": "Samo serce do misji nie wystarczy — wytrwają ci robotnicy, którzy dobrze się przygotowali: w Piśmie, w charakterze, w pokorze między kulturami i w prawdziwej odpowiedzialności wobec kościoła, który ich posyła. Droga uczniostwa P2P istnieje między innymi po to, by zbudować ten fundament, zanim ktoś wyruszy.",
+    "closingBody": "Módl się za robotników. Dawaj, jak możesz. Idź tam, gdzie On cię posyła.",
+    "closingCta": "Zacznij od uczniostwa",
+    "journey": {
+      "field": {
+        "title": "POLE",
+        "body": "Zobacz, gdzie Bóg działa na świecie."
+      },
+      "story": {
+        "title": "HISTORIA",
+        "body": "Usłysz, jak On działa — opowiedziane uczciwie i bez przesady."
+      },
+      "scripture": {
+        "title": "PISMO",
+        "body": "Opieraj każdą misję na Słowie, a nie tylko na pilności."
+      },
+      "prayer": {
+        "title": "MODLITWA",
+        "body": "Módl się konkretnie za robotników, nie tylko za potrzebę."
+      },
+      "learning": {
+        "title": "NAUKA",
+        "body": "Dowiedz się, czego naprawdę wymaga wierna misja między kulturami."
+      },
+      "response": {
+        "title": "ODPOWIEDŹ",
+        "body": "Odpowiedz tak, jak prowadzi cię Bóg — modlitwą, dawaniem lub wyruszeniem."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Dla kościołów",
+    "metaDescription": "Jak P2P wspiera kościoły i ich wspólnoty uczniostwa — bezpłatnie dla każdego kościoła.",
+    "heroEyebrow": "Dla kościołów",
+    "heroTitle": "Służba lokalnemu kościołowi.",
+    "heroSubtitle": "P2P wspiera kościoły i ich wspólnoty uczniostwa. Nigdy ich nie zastępuje.",
+    "prose1Eyebrow": "Podstawowe zobowiązanie",
+    "prose1Heading": "Bezpłatnie dla każdego kościoła.",
+    "prose1Body1": "P2P jest bezpłatne dla kościołów — oraz dla osób indywidualnych, rodzin, kościołów, szkół, organizacji, społeczności i innych grup i instytucji. Bez subskrypcji, bez płatnego poziomu, bez funkcji ukrytej za opłatą. Mały czy duży, kościół domowy czy ugruntowana wspólnota — każdy kościół jest mile widziany.",
+    "prose1Body2": "P2P istnieje, by służyć lokalnemu kościołowi, a nie by mu coś sprzedawać.",
+    "prose2Eyebrow": "Najważniejsze pytanie",
+    "prose2Heading": "Czy naprawdę czynimy uczniów?",
+    "prose2Body1": "Każdy pastor zna to pytanie. Frekwencję można policzyć. Uczniostwo trudniej zobaczyć: czy ludzie są kształtowani przez Słowo, czy nowi wierzący idą z kimś i czy ktokolwiek jest przygotowywany, by pomóc komuś innemu wzrastać.",
+    "prose2Body2": "P2P pomaga kościołowi pielęgnować relacje uczniostwa w całej jego wspólnocie — ludzie pomagają ludziom wzrastać pod opieką własnego przywództwa kościoła.",
+    "experienceEyebrow": "Doświadczenie kościoła",
+    "experienceHeading": "Co łączy doświadczenie kościoła",
+    "features": {
+      "people": {
+        "title": "Ludzie i relacje",
+        "body": "Wspólnota kościoła i relacje uczniostwa w niej."
+      },
+      "shepherds": {
+        "title": "Pasterz i współpasterz",
+        "body": "Role odzwierciedlające własne przywództwo kościoła i jego troskę o ludzi."
+      },
+      "learning": {
+        "title": "Nauka i program",
+        "body": "Wspólna nauka dla wspólnoty kościoła, w tym Kingdom School."
+      },
+      "bible": {
+        "title": "Biblia i doświadczenia studiowania",
+        "body": "Czytanie Pisma i studium Biblii dla całej wspólnoty."
+      },
+      "prayer": {
+        "title": "Modlitwa",
+        "body": "Modlitwa za siebie nawzajem i ze sobą."
+      },
+      "communication": {
+        "title": "Komunikacja i połączenia",
+        "body": "Wiadomości i połączenia dla wspólnoty kościoła."
+      },
+      "media": {
+        "title": "Media",
+        "body": "Media udostępniane we wspólnocie kościoła."
+      },
+      "assignments": {
+        "title": "Zadania i refleksje",
+        "body": "Zadania do nauki i przestrzeń na osobistą refleksję."
+      },
+      "custom": {
+        "title": "Nauka właściwa dla kościoła",
+        "body": "Własne treści do nauki dostosowane do kontekstu kościoła."
+      }
+    },
+    "noteBody": "Ta strona opisuje planowane doświadczenie kościoła. Konkretne narzędzia przywództwa i uprawnienia są wyjaśniane w aplikacji, gdy stają się dostępne.",
+    "privacyEyebrow": "Prywatność",
+    "privacyHeading": "Prywatne refleksje pozostają prywatne.",
+    "privacyBody1": "Prywatne refleksje są domyślnie prywatne. P2P nie daje liderom kościoła dostępu do treści czyichś prywatnych refleksji.",
+    "privacyBody2": "Grupy są domyślnie prywatne — dostęp mają tylko osoby dodane lub zaproszone, które mają uprawnienia.",
+    "ctaEyebrow": "Zacznij",
+    "ctaHeading": "Wprowadź P2P do swojego kościoła.",
+    "ctaBody": "Zacznij od zrozumienia, jak działa P2P, a potem doświadcz go w aplikacji. Jest bezpłatny dla każdego kościoła.",
+    "ctaButton": "Doświadcz P2P",
+    "ctaSecondary": "Jak działa P2P",
+    "heroImageAlt": "Wieża kościoła na tle czystego nieba"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Rodziny",
+    "metaDescription": "Krąg Rodzinny wspiera wspólne uczniostwo i relacje w rodzinie — spotkania, naukę, modlitwę i wspólny wzrost.",
+    "heroEyebrow": "Rodziny",
+    "heroTitle": "Uczniostwo zaczyna się tam, gdzie żyjemy",
+    "heroSubtitle": "Zanim wydarzy się w grupie czy programie, uczniostwo dzieje się przy kuchennym stole.",
+    "prose1Eyebrow": "Pierwsza klasa",
+    "prose1Heading": "Rodzina jako pierwsze miejsce uczniostwa",
+    "prose1Body": "Księga Powtórzonego Prawa 6 jasno umieszcza odpowiedzialność za przekazywanie wiary w domu — mówienie o Bożym Słowie, „przebywając w swym domu, w czasie podróży, kładąc się spać i wstając”. P2P nie próbuje tego zastąpić. Wspiera to przez Krąg Rodzinny: wspólną przestrzeń dla uczniostwa i relacji w rodzinie.",
+    "prose2Eyebrow": "Nie kolejna aplikacja do obsługi",
+    "prose2Heading": "Rytmy, nie obowiązki",
+    "prose2Body": "Nic z tego nie ma dodawać presji domom, które już są pełne. Celem są małe, powtarzalne rytmy — kilka minut, kilka razy w tygodniu — a nie kolejny obowiązek rywalizujący o czas rodziny.",
+    "rows": {
+      "gather": {
+        "title": "ZBIERZCIE SIĘ",
+        "body": "Rozpocznij spotkanie albo dołącz do niego — prosty sposób, by rodzina zebrała się wokół Pisma, przy stole, w samochodzie lub przed snem."
+      },
+      "learn": {
+        "title": "UCZCIE SIĘ DALEJ",
+        "body": "Wróćcie do wspólnej nauki tam, gdzie skończyliście, aby wzrost w domu miał ciągłość."
+      },
+      "pray": {
+        "title": "MÓDLCIE SIĘ RAZEM",
+        "body": "Modlitwa rodzinna — nazywanie tego, co trudne, i dziękowanie Bogu za to, co dobre."
+      },
+      "connect": {
+        "title": "BĄDŹCIE W KONTAKCIE",
+        "body": "Czat rodzinny i osoby w twoim Kręgu Rodzinnym, aby relacje pozostawały bliskie przez cały tydzień."
+      },
+      "remember": {
+        "title": "PAMIĘTAJCIE DROGĘ",
+        "body": "Historia i najważniejsze chwile — spojrzenie wstecz na to, co Bóg uczynił w waszej rodzinie."
+      }
+    },
+    "circleEyebrow": "Krąg Rodzinny",
+    "circleHeading": "Wspólna przestrzeń dla całej rodziny",
+    "circleItems": [
+      "Dołącz do spotkania",
+      "Ucz się dalej",
+      "Rozpocznij spotkanie",
+      "Czat rodzinny",
+      "Nauka",
+      "Modlitwa",
+      "Ludzie",
+      "Historia i najważniejsze chwile"
+    ],
+    "heroImageAlt": "Rodzina siedząca blisko siebie w domu"
+  },
+  "GiftsPage": {
+    "metaTitle": "Dary i służba",
+    "metaDescription": "Silnik Ciała Chrystusa: jak dary zawodowe, twórcze i duchowe mogą służyć Królestwu.",
+    "heroEyebrow": "Dary i służba",
+    "heroTitle": "Każdy wierzący ma dary",
+    "heroSubtitle": "Uczniostwo to nie tylko otrzymywanie. To także uczenie się dawania tego, co Bóg w tobie złożył.",
+    "prose1Eyebrow": "Ciało Chrystusa",
+    "prose1Heading": "Więcej niż lekcje biblijne",
+    "prose1Body1": "Wierzący nie jest tylko uczniem Pisma. Jest terapeutą, programistą, administratorem, artystą, nauczycielem, liderem uwielbienia — kimś z prawdziwymi umiejętnościami i prawdziwymi darami, które mogą umacniać Królestwo, a nie tylko własną karierę.",
+    "prose1Body2": "To, czego się uczysz, może kształtować to, jak służysz. To, co Bóg w tobie złożył, może umocnić kogoś innego.",
+    "prose2Eyebrow": "Granice",
+    "prose2Heading": "Służba, nie status",
+    "prose2Body": "To celowo nie jest miejsce na wpływy, rankingi czy odznaki „najaktywniejszego uczestnika”. Jedynym słowem, które się tu liczy, jest <strong>służba</strong>. A tam, gdzie troska dotyka wrażliwych obszarów — poradnictwa, zdrowia psychicznego, tematów medycznych — kwalifikacje zawodowe i odpowiednie granice zawsze mają znaczenie; duchowa zachęta nie zastępuje profesjonalnego leczenia, a jedno i drugie może współistnieć.",
+    "heroImageAlt": "Wolontariusze wspólnie pakujący pudła z darami"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Uczniostwo",
+    "metaDescription": "Model uczniostwa P2P: nauka między równymi, wzrost, prowadzenie i pomnażanie oparte na 2 Tm 2,2.",
+    "heroEyebrow": "Uczniostwo",
+    "heroTitle": "Każdy uczy się od kogoś",
+    "heroSubtitle": "Każdy pomaga komuś wzrastać. To cały model P2P.",
+    "prose1Eyebrow": "Biblijny wzór",
+    "prose1Heading": "Ten wzór jest biblijny",
+    "prose1Body1": "Paweł uczył Tymoteusza. Tymoteusz został powołany, by powierzyć to, co otrzymał, wiernym ludziom, którzy potem będą uczyć także innych. To nie jest hierarchia zarządzania — to relacyjny łańcuch wierności, który według Pisma ma trwać dalej, pokolenie po pokoleniu.",
+    "prose1Body2": "P2P istnieje, by ten wzór był praktyczny: Pismo, modlitwa i wspólnota zorganizowane wokół prawdziwych relacji, a nie biernej konsumpcji treści.",
+    "prose2Eyebrow": "Prowadzenie, nie hierarchia",
+    "prose2Heading": "Przewodnik, nie duchowny",
+    "prose2Body": "W P2P „przewodnik” to ktoś, kto idzie obok ciebie — nie tytułowany autorytet stojący nad tobą i nie zastępstwo dla twojego pastora. Prowadzenie kogoś to po prostu dzielenie się w relacji tym, czego cię nauczono. <strong>Każdy, kto wzrósł, może pomóc komuś innemu wzrastać.</strong>",
+    "beginJourney": "Rozpocznij drogę",
+    "heroImageAlt": "Dłonie spoczywające na otwartych Bibliach, gdy ludzie razem studiują Pismo"
+  },
+  "AboutPage": {
+    "metaTitle": "O nas",
+    "metaDescription": "Dlaczego istnieje P2P, jego teologiczny fundament oraz relacja do Pisma i lokalnego kościoła.",
+    "heroEyebrow": "O nas",
+    "heroTitle": "Dlaczego istnieje P2P",
+    "heroSubtitle": "Nie większa platforma. Wierne narzędzie dla starodawnego wzoru.",
+    "prose1Eyebrow": "Fundament teologiczny",
+    "prose1Heading": "Jezus Chrystus w centrum",
+    "prose1Body": "P2P nie jest bohaterem własnej historii. Nie zastępuje Jezusa Chrystusa, Pisma, Ducha Świętego, lokalnego kościoła ani pastorów i prawowitego przywództwa kościoła. Istnieje jako jedno z wielu narzędzi, których Bóg może użyć, by pomagać wierzącym uczyć się, wzrastać, iść z innymi, służyć i się pomnażać.",
+    "prose2Eyebrow": "Filozofia uczniostwa",
+    "prose2Heading": "Między równymi, nie odgórnie",
+    "prose2Body": "Nazwa nie jest przypadkowa. P2P zakłada, że duchowy wzrost jest relacyjny i wzajemny — każdy uczy się od kogoś i każdy, bez względu na to, jak krótko wierzy, ma coś do zaoferowania komuś innemu. Przewodnik to ktoś równy, kto jest nieco dalej, a nie odległy autorytet.",
+    "prose3Eyebrow": "Relacja do Pisma",
+    "prose3Heading": "Słowo ma ostatnie słowo",
+    "prose3Body": "Każdy plan studium, każda podpowiedź i każda treść w P2P mają prowadzić człowieka z powrotem do samej Biblii, a nie zajmować jej miejsca. Jeśli cokolwiek tutaj wydaje się dodawać coś do Pisma lub je podważać, Pismo ma pierwszeństwo — P2P to narzędzie do zgłębiania tekstu, nigdy autorytet nad nim.",
+    "prose4Eyebrow": "Relacja do Kościoła",
+    "prose4Heading": "Narzędzie wspierające, nie zastępstwo",
+    "prose4Body": "P2P zakłada, że każdy wierzący, który z niego korzysta, należy do lokalnego kościoła lub jest do tego kierowany — z jego własnym przywództwem, sakramentami i odpowiedzialnością. Nic tutaj nie ma być jedyną duchową wspólnotą człowieka. Zobacz, jak wygląda to w praktyce, na stronach <churches>Kościoły</churches> i <families>Rodziny</families>.",
+    "prose5Eyebrow": "Patrząc w przyszłość",
+    "prose5Heading": "Wizja wciąż się rozwija",
+    "prose5Body": "Część tego, co opisano na tej stronie, to zamierzony kierunek P2P, a nie twierdzenie, że każda część jest już dostępna. W miarę rozwoju P2P strona będzie aktualizowana, by pokazywać to, co rzeczywiste, i jasno oznaczać to, co dopiero przed nami.",
+    "prose6Eyebrow": "Ludzie, nie maszyny",
+    "prose6Heading": "Ludzie pomagają ludziom wzrastać",
+    "prose6Body": "P2P nie przedstawia SI jako nauczyciela, mentora, pasterza ani duchowego oceniającego. Technologia służy relacjom; nie zastępuje ich."
+  },
+  "VisionPage": {
+    "metaTitle": "Wizja",
+    "metaDescription": "Albowiem ziemia napełni się poznaniem chwały Pana, jak wody wypełniają morze. Wizja stojąca za P2P.",
+    "heroEyebrow": "Wizja",
+    "heroTitle": "Ziemia pełna Jego chwały",
+    "heroSubtitle": "Ha 2,14 nie jest dla P2P sloganem — to horyzont, ku któremu wszystko tu zmierza.",
+    "prose1Eyebrow": "Gdzie to się zaczyna",
+    "prose1Heading": "Wizja większa niż platforma",
+    "prose1Body1": "Ostatecznie P2P nie polega na budowaniu większej platformy, większej bazy użytkowników ani bardziej imponującego produktu. Polega na uczestnictwie — w mały, zwyczajny, wierny sposób — w rozprzestrzenianiu się poznania chwały Pana w każdym mieście i narodzie.",
+    "prose1Body2": "To znaczy, że miarą sukcesu nigdy nie jest sama sieć. Jest nią to, czy ludzie naprawdę głębiej poznają Jezusa Chrystusa i pomagają komuś innemu zrobić to samo.",
+    "prose2Eyebrow": "Jezus w centrum",
+    "prose2Heading": "Nie nasze dzieło. Jego dzieło.",
+    "prose2Body": "P2P jest narzędziem — zestawem narzędzi i relacji, które pomagają wierzącym uczyć się, wzrastać, iść z innymi, służyć, czynić uczniów i się pomnażać. Nie zastępuje Jezusa, Pisma, Ducha Świętego ani lokalnego kościoła. Tam, gdzie ta wizja się spełnia, chwała należy do Niego, a nie do platformy.",
+    "heroImageAlt": "Słońce wschodzące nad spokojnym morzem"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Jak to działa",
+    "metaDescription": "Jak działa P2P Global — uczniostwo od człowieka do człowieka, nauka, Biblia, Żywe Drzewo, przewodnicy, rodziny, kościoły i aplikacja P2P.",
+    "heroEyebrow": "Jak to działa",
+    "heroTitle": "Jak działa P2P",
+    "heroSubtitle": "Od pierwszego kroku po pomaganie komuś innemu wzrastać.",
+    "proseEyebrow": "Najpierw zrozum, potem doświadcz",
+    "proseHeading": "Ta strona wyjaśnia. W aplikacji bierzesz udział.",
+    "proseBody": "Każda część P2P jest tu wyjaśniona prostym językiem, abyś po otwarciu aplikacji już rozumiał, w co wchodzisz. Przeczytaj to, co dla ciebie istotne — albo wszystko.",
+    "topicsEyebrow": "Poznaj każdą część",
+    "topicsHeading": "Jak części do siebie pasują"
+  },
+  "BiblePage": {
+    "metaTitle": "Biblia i studium pogłębione",
+    "metaDescription": "Czytanie Biblii jest kluczową częścią P2P i ma własne miejsce w aplikacji — a studium pogłębione oferuje odrębne doświadczenie dalszego zgłębiania Pisma.",
+    "heroEyebrow": "Biblia",
+    "heroTitle": "Słowo w centrum.",
+    "heroSubtitle": "Czytanie Biblii jest kluczową częścią P2P — dlatego ma własne miejsce w aplikacji, a nie jest ukryte w Nauce.",
+    "prose1Eyebrow": "Dlaczego stoi osobno",
+    "prose1Heading": "Pismo nie jest jedną z wielu funkcji",
+    "prose1Body": "Każda część P2P ma prowadzić ludzi z powrotem do samej Biblii. Dlatego Biblia pozostaje głównym miejscem w aplikacji, oddzielonym od ogólnego obszaru Nauki.",
+    "featuresEyebrow": "Czytanie Pisma",
+    "featuresHeading": "Wokół czego zaprojektowano doświadczenie Biblii",
+    "features": {
+      "text": {
+        "title": "Tekst Biblii",
+        "body": "Czytaj samo Pismo, rozdział po rozdziale."
+      },
+      "audio": {
+        "title": "Biblia audio",
+        "body": "Słuchanie Pisma, tam gdzie wdrożono licencjonowane nagrania."
+      },
+      "translations": {
+        "title": "Wybór przekładu",
+        "body": "Wybór przekładu Biblii spośród tych, które aplikacja ma licencję udostępniać."
+      },
+      "navigation": {
+        "title": "Nawigacja po rozdziałach i wersetach",
+        "body": "Przejdź od razu do szukanego fragmentu."
+      },
+      "search": {
+        "title": "Wyszukiwanie w Piśmie",
+        "body": "Znajduj fragmenty w całym Piśmie."
+      },
+      "compare": {
+        "title": "Porównywanie przekładów",
+        "body": "Czytanie fragmentu w więcej niż jednym dostępnym przekładzie."
+      },
+      "highlight": {
+        "title": "Zaznaczanie",
+        "body": "Zaznaczaj wybrane fragmenty Pisma."
+      },
+      "deeper": {
+        "title": "Głębsze studium",
+        "body": "Droga od czytania do uważniejszego studiowania tekstu."
+      }
+    },
+    "deepEyebrow": "Studium pogłębione",
+    "deepHeading": "Odrębna przestrzeń, by sięgnąć głębiej",
+    "deepBody1": "Studium pogłębione to osobne doświadczenie w ramach Studium Biblii. Różni się od zwykłego czytania Biblii — na czas, gdy chcesz zwolnić i dokładniej przestudiować fragment.",
+    "deepBody2": "Studium pogłębione nie zastępuje zwykłego czytania Biblii. Regularne, proste i modlitewne czytanie Pisma pozostaje sercem drogi.",
+    "availabilityNote": "Konkretne przekłady, wydania i nagrania audio Biblii pojawiają się w aplikacji tylko tam, gdzie zostały wdrożone i pozwala na to ich licencja. Ta strona nie wymienia konkretnych wydań."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Kiełkujące nasiono",
+      "body": "Nasiono wchłania wodę i wychodzi ze stanu spoczynku."
+    },
+    "rootTip": {
+      "title": "Aktywny wierzchołek korzenia",
+      "body": "Pierwszy wierzchołek korzenia wnika w glebę."
+    },
+    "youngRoots": {
+      "title": "Młode korzenie",
+      "body": "Drobne korzenie zaczynają pobierać wodę i składniki odżywcze."
+    },
+    "rootDevelopment": {
+      "title": "Rozwój korzeni",
+      "body": "System korzeniowy rozrasta się i zakotwicza drzewo."
+    },
+    "shootEmergence": {
+      "title": "Wyrastanie pędu",
+      "body": "Zielony pęd przebija powierzchnię ku światłu."
+    },
+    "leafDevelopment": {
+      "title": "Rozwój liści",
+      "body": "Pierwsze prawdziwe liście rozwijają się i zaczynają odżywiać roślinę."
+    },
+    "branchDevelopment": {
+      "title": "Rozwój gałęzi",
+      "body": "Gałęzie wydłużają się i tworzą strukturę drzewa."
+    },
+    "blossom": {
+      "title": "Kwitnienie",
+      "body": "Drzewo kwitnie."
+    },
+    "fruitDevelopment": {
+      "title": "Rozwój owoców",
+      "body": "Zapylone kwiaty nabrzmiewają w rosnące jabłka."
+    },
+    "matureTree": {
+      "title": "Dojrzałe drzewo",
+      "body": "Dojrzałe drzewo owocuje sezon po sezonie, niosąc nasiona dla tego, co przyjdzie potem."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Studiujmy razem",
+    "metaDescription": "Studiujmy razem to wspólne doświadczenie nauki, które wspiera Kingdom School, Studium Biblii, Kingdom Stories i szerszą drogę nauki.",
+    "heroEyebrow": "Studiujmy razem",
+    "heroTitle": "Razem uczy się lepiej.",
+    "heroSubtitle": "Wspólne doświadczenie nauki, które może wspierać każdą część drogi nauki.",
+    "prose1Eyebrow": "Czym jest",
+    "prose1Heading": "Wspólna nauka, nie samotne treści",
+    "prose1Body1": "Studiujmy razem pozwala ludziom uczyć się obok siebie — czytać, dyskutować, zadawać pytania i razem stosować to, czego się uczą. Może wspierać różne obszary nauki w P2P: Kingdom School, Studium Biblii, Kingdom Stories i inne.",
+    "prose1Body2": "Studiujmy razem ma w P2P własną komunikację, aby rozmowa pozostawała związana z tym, czego się uczycie.",
+    "supportsEyebrow": "Gdzie pomaga",
+    "supportsHeading": "Jeden sposób nauki, wiele obszarów",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Wspólne przechodzenie przez naukę w Kingdom School."
+      },
+      "bible": {
+        "title": "Studium Biblii",
+        "body": "Wspólne studiowanie fragmentu Pisma."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Wspólne poznawanie historii Kościoła."
+      },
+      "community": {
+        "title": "Rodziny i kościoły",
+        "body": "Wspólna nauka jako rodzina lub wspólnota kościoła."
+      }
+    },
+    "privateEyebrow": "Domyślnie prywatne",
+    "privateHeading": "Wspólne, ale nie publiczne",
+    "privateBody": "Grupy są domyślnie prywatne — dostęp mają tylko osoby dodane lub zaproszone, które mają uprawnienia. Wspólna nauka nigdy nie zmienia sposobu oceniania nauki danej osoby — każdy element nauki jest nadal oceniany osobno."
+  },
+  "LearningPage": {
+    "metaTitle": "Nauka",
+    "metaDescription": "Jak ludzie uczą się, rozumieją, uczestniczą i wzrastają dzięki P2P — doświadczenia nauki, Centrum nauki i sposób oceniania nauki.",
+    "heroEyebrow": "Nauka",
+    "heroTitle": "Nauka, która prowadzi do wzrostu.",
+    "heroSubtitle": "Zrozumienie, uczestnictwo, ocena i stosowanie — bezpłatnie, we własnym tempie, w oparciu o Pismo i razem z innymi."
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "HISTORIA BIBLIJNA",
+      "body": "Historia, którą opowiada Pismo — stworzenie, patriarchowie, Izrael, królowie, prorocy i wygnanie.",
+      "article": [
+        "Biblia opowiada jedną rozwijającą się historię. Zaczyna od tego, że Bóg stwarza niebo i ziemię, a człowieka na swój obraz, po czym szybko przechodzi do rzeczywistości grzechu i jego skutków. Od Księgi Rodzaju 12 historia zawęża się do jednego człowieka, Abrahama, któremu Bóg obiecał, że przez jego potomstwo będą błogosławione wszystkie rodziny ziemi.",
+        "Ta obietnica przewija się przez historię potomków Abrahama: Izaaka, Jakuba i Józefa; niewolę Izraela w Egipcie i wyjście pod wodzą Mojżesza; przymierze zawarte na Synaju; wejście do Kanaanu; oraz czasy sędziów. Potem nastała monarchia Izraela pod rządami Saula, Dawida i Salomona, a Bóg obiecał Dawidowi trwałe królestwo.",
+        "Po Salomonie królestwo się podzieliło. Prorocy wzywali Izraela i Judę do powrotu do wierności i ostrzegali przed sądem; królestwo północne upadło pod naporem Asyrii, a później Jerozolima padła łupem Babilonu. Ci sami prorocy mówili jednak o odnowie i o nadchodzącym Królu, a po wygnaniu reszta powróciła, by odbudować. Stary Testament kończy się wciąż w oczekiwaniu na spełnienie tej obietnicy."
+      ]
+    },
+    "jesus-christ": {
+      "title": "JEZUS CHRYSTUS",
+      "body": "Kim jest Jezus, czego nauczał i co czynił, Jego śmierć i zmartwychwstanie — centrum całej historii.",
+      "article": [
+        "Cztery Ewangelie — Mateusza, Marka, Łukasza i Jana — opowiadają historię Jezusa z Nazaretu, urodzonego w Betlejem i wychowanego w Galilei. Przedstawiają Go jako wypełnienie obietnic danych Abrahamowi i Dawidowi: Mesjasza, Syna Bożego.",
+        "Jezus głosił, że przybliżyło się królestwo Boże. Powoływał uczniów, by za Nim szli, nauczał z mocą, uzdrawiał chorych i przyjmował grzeszników — a znaczną część swojej służby poświęcił inwestowaniu w małą grupę dwunastu, wzór uczniostwa, który ukształtował wszystko, co nastąpiło potem.",
+        "Ewangelie najwięcej uwagi poświęcają Jego ostatniemu tygodniowi: wjazdowi do Jerozolimy, pojmaniu i ukrzyżowaniu za rządów rzymskiego namiestnika Poncjusza Piłata. Trzeciego dnia, jak świadczą, zmartwychwstał i ukazał się swoim uczniom, posyłając ich, by czynili uczniami wszystkie narody (Mt 28,19–20). Wiara chrześcijańska stoi na tym świadectwie: Jezus Chrystus ukrzyżowany, zmartwychwstały i Pan."
+      ]
+    },
+    "early-church": {
+      "title": "KOŚCIÓŁ PIERWOTNY I APOSTOŁOWIE",
+      "body": "Pięćdziesiątnica, apostołowie i rozprzestrzenianie się Ewangelii opisane w Dziejach Apostolskich i listach Nowego Testamentu.",
+      "article": [
+        "Dzieje Apostolskie zaczynają się tam, gdzie kończą się Ewangelie. Po wniebowstąpieniu Jezusa Duch Święty został wylany na Jego uczniów w dniu Pięćdziesiątnicy w Jerozolimie; Piotr głosił kazanie i ochrzczono około trzech tysięcy ludzi (Dz 2). Pierwsi wierzący trwali w nauce apostołów, we wspólnocie, w łamaniu chleba i w modlitwie.",
+        "Prześladowanie rozproszyło wierzących poza Jerozolimę, a Ewangelia dotarła do Samarii, do etiopskiego dworzanina i do domu rzymskiego setnika Korneliusza. Nawrócenie Szawła z Tarsu — apostoła Pawła — zaowocowało podróżami misyjnymi po Azji Mniejszej i Grecji, a kościoły powstały w takich miastach jak Antiochia, Filippi, Korynt i Efez.",
+        "Listy Nowego Testamentu zostały napisane do wielu z tych młodych kościołów — by uczyć zdrowej nauki, prostować błędy i zachęcać do wiernego życia. Polecenie Pawła dla Tymoteusza, by powierzył to, co usłyszał, wiernym ludziom, którzy będą uczyć także innych (2 Tm 2,2), oddaje relacyjny, pokoleniowy wzór w sercu P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "WCZESNE CHRZEŚCIJAŃSTWO I OJCOWIE KOŚCIOŁA",
+      "body": "Pokolenia po apostołach, które strzegły wiary, starannie ją formułowały i przekazywały dalej.",
+      "article": [
+        "Pokolenia, które przyszły po apostołach, często nazywa się wczesnymi Ojcami Kościoła. Niektórzy z nich — jak Klemens Rzymski, Ignacy Antiocheński i Polikarp ze Smyrny — pisali na przełomie I i II wieku listy, które czyta się do dziś, zachęcając kościoły do jedności i wierności pod presją.",
+        "W II i III wieku pisarze tacy jak Justyn Męczennik, Ireneusz z Lyonu i Tertulian wyjaśniali i bronili wiary przed nieporozumieniami i fałszywą nauką. Ireneusz szczególnie podkreślał ciągłość nauczania apostołów, przekazywanego przez kościoły.",
+        "Po zalegalizowaniu chrześcijaństwa w Cesarstwie Rzymskim na początku IV wieku Kościół zbierał się na soborach, by jasno sformułować wspólne wyznanie. Sobór nicejski w 325 roku potwierdził, że Syn jest w pełni Bogiem — wyznania tego bronił Atanazy za wielką osobistą cenę. Postaci te studiuje się nie dlatego, że były bez wad, ale dlatego, że wiernie przekazały to, co otrzymały."
+      ]
+    },
+    "christian-history": {
+      "title": "HISTORIA CHRZEŚCIJAŃSTWA",
+      "body": "Długa historia Kościoła, od wczesnych wyznań wiary do dziś.",
+      "article": [
+        "Historia Kościoła zaczyna się w I wieku od małej grupy uczniów w Jerozolimie, a Dzieje Apostolskie opisują, jak Ewangelia szybko rozeszła się rzymskimi szlakami handlowymi dzięki podróżom misyjnym Pawła i innych, docierając w ciągu kilku dekad do większości świata śródziemnomorskiego.",
+        "Pierwsze stulecia kształtowały okresy rzymskich prześladowań obok stałej pracy nad wyjaśnianiem podstaw wiary chrześcijańskiej. Sobory takie jak nicejski (325) i chalcedoński (451) wydały wyznania wiary odmawiane do dziś w kościołach na całym świecie, potwierdzające wspólne wyznanie Kościoła o tym, kim jest Jezus.",
+        "W kolejnych wiekach wspólnoty monastyczne przechowywały wiedzę i Pismo przez średniowiecze, Kościoły wschodni i zachodni formalnie rozdzieliły się w 1054 roku, a reformacja XVI wieku — zapoczątkowana wystąpieniem Marcina Lutra wobec Kościoła w Wittenberdze w 1517 roku — odnowiła wezwanie do Pisma jako ostatecznego autorytetu Kościoła. Stamtąd Ewangelia rozprzestrzeniała się dalej przez ruchy misyjne kolejnych stuleci, i w tym miejscu zaczyna się następna kategoria."
+      ]
+    },
+    "revival": {
+      "title": "PRZEBUDZENIE",
+      "body": "Okresy, gdy Bóg działał w niezwykły, powszechnie widoczny sposób.",
+      "article": [
+        "Historia Kościoła obejmuje powracające okresy, w których odnowione przekonanie i modlitwa rozprzestrzeniały się w całych społecznościach szybciej, niż ktokolwiek mógłby to zorganizować. Pierwsze Wielkie Przebudzenie ogarnęło Wielką Brytanię i kolonie amerykańskie w latach 30. i 40. XVIII wieku pod przewodnictwem kaznodziejów takich jak George Whitefield i Jonathan Edwards, a na początku XIX wieku nastąpiło Drugie Wielkie Przebudzenie.",
+        "Przebudzenie walijskie z lat 1904–05, związane z młodym ewangelistą Evanem Robertsem, przyniosło falę nawróceń i publicznej modlitwy w całej Walii, o której pisały ówczesne gazety. Wkrótce potem, w 1906 roku, w Los Angeles pod przewodnictwem Williama J. Seymoura zaczęło się przebudzenie na Azusa Street — spotkania, które historycy powszechnie uznają za punkt wyjścia współczesnego światowego ruchu zielonoświątkowego.",
+        "Przebudzenia, takie jak przebudzenie we Wschodniej Afryce od lat 30. XX wieku, przekształciły całe regionalne kościoły wokół wyznawania grzechów, pojednania i odnowionego uczniostwa. Tym, co łączy te okresy, nie jest formuła — to zwyczajni wierzący odpowiadający na niezwykłe poczucie bliskości Boga, w sposób, który przetrwał samą chwilę."
+      ]
+    },
+    "global-church": {
+      "title": "KOŚCIÓŁ NA ŚWIECIE",
+      "body": "Jak wierzący w różnych kulturach i na różnych kontynentach żyją tą samą wiarą.",
+      "article": [
+        "Jedną z najważniejszych zmian we współczesnej historii Kościoła jest zmiana geograficzna: badacze śledzący globalne chrześcijaństwo — w tym Center for the Study of Global Christianity i Pew Research Center — od dziesięcioleci dokumentują, jak środek ciężkości Kościoła przesunął się z Europy i Ameryki Północnej do Afryki, Azji i Ameryki Łacińskiej, gdzie w ostatnim stuleciu nastąpił najszybszy wzrost.",
+        "Oznacza to, że „typowy” chrześcijanin jest dziś rzadziej Europejczykiem lub mieszkańcem Ameryki Północnej niż niemal kiedykolwiek od czasów Kościoła pierwotnego, a częściej oddaje cześć Bogu w języku, stylu i otoczeniu ukształtowanym przez kulturę zupełnie inną niż te, które wysłały pierwszych nowożytnych misjonarzy.",
+        "Tym, co spaja ten globalny, kulturowo różnorodny Kościół, nie jest jednolitość — jest nim wspólne wyznanie o Jezusie Chrystusie, wyrażane w niezwykle różnych językach, muzyce i formach spotkań. Model P2P od człowieka do człowieka odzwierciedla to samo przekonanie: wiara wędruje przez relacje, a nie dlatego, że jakaś jedna kultura ją posiada."
+      ]
+    },
+    "missions": {
+      "title": "MISJE",
+      "body": "Ci, którzy zostali posłani, by nieść Ewangelię przez kultury i granice.",
+      "article": [
+        "Misja chrześcijańska sięga samego Nowego Testamentu, ale nowożytny ruch misyjny często datuje się od Williama Careya, angielskiego szewca, który został misjonarzem. Jego broszura z 1792 roku i późniejsza praca w Indiach pomogły zapoczątkować falę protestanckich towarzystw misyjnych, które w XIX wieku wysyłały pracowników na cały świat.",
+        "Postaci takie jak Hudson Taylor, który w 1865 roku założył Misję w głębi Chin i jako pierwszy zachęcał misjonarzy do przyjmowania miejscowego stroju i zwyczajów zamiast narzucania kultury zachodniej, ukształtowały sposób, w jaki kolejne pokolenia myślały o przekraczaniu kultur z Ewangelią z szacunkiem, a nie jako przedłużeniu władzy kolonialnej.",
+        "Dziś jednym z najwyraźniejszych trendów w misjach światowych jest ich odwrócenie: kościoły w Afryce, Azji i Ameryce Łacińskiej — wiele z nich założonych przez misjonarzy XIX i XX wieku — wysyłają teraz znaczną liczbę własnych misjonarzy na cały świat, także z powrotem na historycznie chrześcijański Zachód. Misja stała się czymś, co cały światowy Kościół robi razem, we wszystkich kierunkach."
+      ]
+    },
+    "people": {
+      "title": "LUDZIE",
+      "body": "Postaci, których wiara ukształtowała Kościół po nich.",
+      "article": [
+        "Historię Kościoła niosą dalej konkretni ludzie, których życie studiuje się do dziś. Augustyn z Hippony (354–430) po swoim nawróceniu kształtował teologię Zachodu przez ponad tysiąc lat dzięki pismom o łasce, grzechu i naturze Kościoła. Atanazy spędził znaczną część życia na obronie nicejskiego rozumienia Chrystusa przed zaciekłym sprzeciwem, za prawdziwą osobistą cenę.",
+        "Franciszek z Asyżu w XIII wieku uosabiał prostotę i troskę o ubogich w sposób, który do dziś kształtuje to, jak chrześcijanie myślą o posiadaniu i stworzeniu. Reformacja wydała Marcina Lutra, a później Jana Kalwina, natomiast XVIII-wieczne przebudzenie wesleyańskie pod przewodnictwem Johna i Charlesa Wesleyów pozostawiło nie tylko pieśni śpiewane do dziś, ale cały model uczniostwa w małych grupach zbudowany na wzajemnej odpowiedzialności.",
+        "Postaci misyjne, takie jak Hudson Taylor i Amy Carmichael, która przez dziesięciolecia służyła bezbronnym dzieciom w Indiach, przypominają nam, że wierność zwykle mierzy się dziesięcioleciami niepozornej pracy, a nie pojedynczymi dramatycznymi chwilami. Żadna z tych postaci nie była bez wad — ale ich życie jest częścią dziedzictwa, które otrzymał każdy dzisiejszy wierzący."
+      ]
+    },
+    "movements": {
+      "title": "RUCHY",
+      "body": "Chwile, w których uczniostwo pomnażało się szybciej, niż ktokolwiek się spodziewał.",
+      "article": [
+        "Obok pojedynczych postaci historia Kościoła obejmuje całe ruchy zbudowane wokół konkretnego sposobu formowania uczniów. Wczesny monastycyzm, uporządkowany przez Regułę Benedykta z Nursji w VI wieku, stworzył wspólnoty zorganizowane wokół wspólnej modlitwy, pracy i Pisma, które zachowały wiarę przez niespokojne stulecia.",
+        "XVIII-wieczny ruch metodystyczny pod przewodnictwem Johna Wesleya łączył nawróconych w małe „spotkania klasowe” liczące około tuzina osób, które co tydzień spotykały się dla wzajemnej odpowiedzialności i zachęty w wierze — strukturze, której historycy przypisują podtrzymanie szybkiego wzrostu metodyzmu i na której bezpośrednio opierają się dziś modele uczniostwa między równymi.",
+        "W nowszych czasach ruch kościołów domowych, który podtrzymywał Kościół w Chinach przez dziesięciolecia ograniczeń, oraz światowe rozprzestrzenienie się duszpasterstw akademickich i modeli uczniostwa w małych grupach lub komórkach mają wspólny wątek: wiara pomnaża się najszybciej nie tylko przez instytucje, ale przez zwyczajnych wierzących, którzy świadomie inwestują w kilka innych osób."
+      ]
+    },
+    "persecution": {
+      "title": "PRZEŚLADOWANIE I WYTRWAŁOŚĆ",
+      "body": "Cena, jaką ponoszą niektórzy wierzący, i wiara, która ich podtrzymuje.",
+      "article": [
+        "Prześladowanie jest częścią historii Kościoła od jego najwcześniejszych dni — Dzieje Apostolskie opisują ukamienowanie Szczepana, powszechnie uważanego za pierwszego chrześcijańskiego męczennika, a cesarze rzymscy, w tym Neron, a później Dioklecjan, prowadzili zorganizowane prześladowania w pierwszych trzech stuleciach, zanim chrześcijaństwo zostało zalegalizowane w cesarstwie.",
+        "Wczesny Ojciec Kościoła Tertulian pisał, że „krew męczenników jest nasieniem Kościoła” — wzór, który historycy obserwują od tamtej pory: prześladowanie często szło w parze ze wzrostem, zamiast gasić Kościół, w który było wymierzone.",
+        "Prześladowanie chrześcijan trwa w niektórych częściach świata do dziś, a organizacje takie jak Open Doors i Voice of the Martyrs szczegółowo dokumentują te sytuacje dla każdego, kto chce je zrozumieć lub modlić się konkretnie. Nie podajemy tu konkretnych liczb ani twierdzeń, których nie zweryfikowaliśmy — ale mamy tę rzeczywistość przed oczami i kształtuje ona to, jak P2P myśli o modlitwie za prześladowany Kościół jako części zwyczajnego uczniostwa, a nie osobnej sprawie."
+      ]
+    },
+    "christianity-today": {
+      "title": "CHRZEŚCIJAŃSTWO DZIŚ",
+      "body": "Co Bóg czyni w Kościele teraz — opowiedziane uczciwie.",
+      "article": [
+        "Chrześcijaństwo pozostaje największą religią świata pod względem liczby wyznawców, a — jak wspomina powyższa kategoria o Kościele na świecie — jego najszybciej rosnące regiony leżą dziś na Globalnym Południu, a nie na historycznie chrześcijańskim Zachodzie, który w wielu miejscach doświadcza postępującej sekularyzacji, choć migracje i ruchy odnowy przynoszą własne zmiany.",
+        "Narzędzia cyfrowe zmieniły sposób, w jaki wielu wierzących obcuje z Pismem, nauczaniem i wspólnotą — na lepsze i na gorsze. Ta sama technologia, która pozwala wierzącemu w jednym kraju studiować z przewodnikiem w innym, może też sprawić, że wiara stanie się czymś konsumowanym w samotności, zamiast przeżywanym we wspólnocie. To napięcie jest jednym z powodów, dla których istnieje P2P: by używać technologii w służbie prawdziwych relacji, a nie jako ich zamiennika.",
+        "Nic z tego nie jest zakończoną historią. Cokolwiek innego jest prawdą o tej chwili w historii Kościoła, zwyczajne uczniostwo — jedna osoba pomagająca drugiej naśladować Jezusa — pozostaje dokładnie tak samo dostępne i tak samo potrzebne, jak w pierwszym wieku."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "W Kingdom Stories",
+    "topic": "Temat {n}",
+    "chapterCount": "Rozdziały: {count}",
+    "readIntroduction": "Przeczytaj wprowadzenie",
+    "readChapterOne": "Przeczytaj rozdział 1",
+    "body": "To prawdziwa Kingdom Story z aplikacji P2P Global, z oryginalną grafiką i narracją. Przeczytaj i posłuchaj tu wprowadzenia i rozdziału 1 — reszta historii czeka w aplikacji.",
+    "heroAlt": "Złote światło przebijające się przez ciemne chmury nad morzem",
+    "coverAlt": "Ogród z górami, morzem, zwierzętami i dwojgiem ludzi — okładka „Creation: The Beginning of Everything”",
+    "overviewAlt": "Słońce wschodzące nad ciemnym morzem pod pochmurnym niebem",
+    "imageCredit": "Zdjęcie: {credit}",
+    "contents": "Spis treści",
+    "introduction": "Wprowadzenie",
+    "chapterLabel": "Rozdział {n}",
+    "onWebsite": "Czytaj i słuchaj tutaj",
+    "continueInApp": "Kontynuuj w aplikacji",
+    "readerLabel": "Czytnik historii",
+    "listenIntroduction": "Posłuchaj wprowadzenia",
+    "listenChapter": "Posłuchaj tego rozdziału",
+    "centralTheme": "Główny temat",
+    "primaryScripture": "Główny fragment Pisma",
+    "reflection": "Refleksja",
+    "lessons": "Lekcje z tego rozdziału",
+    "reflectionQuestions": "Pytania do refleksji",
+    "reflectionPrivate": "W aplikacji twoje refleksje są prywatne — tylko ty je widzisz.",
+    "comprehensiveCheck": "Sprawdzian zrozumienia",
+    "comprehensiveCheckNote": "W aplikacji współuczestnik, który ukończył ten rozdział, czyta twoją odpowiedź i odpowiada — informacja zwrotna pochodzi od ludzi, nie od SI.",
+    "upNext": "Dalej · Rozdział {n}",
+    "continuesNote": "{remaining, plural, one {Pozostały rozdział czeka} few {Pozostałe # rozdziały czekają} many {Pozostałych # rozdziałów czeka} other {Pozostałe # rozdziału czekają}} w aplikacji P2P Global, gdzie możesz czytać, słuchać, rozważać i studiować razem.",
+    "lockedNote": "Ten rozdział czeka w aplikacji P2P Global, gdzie możesz go przeczytać, posłuchać i nad nim się zastanowić.",
+    "backToChapterOne": "Wróć do rozdziału 1",
+    "moreEyebrow": "Więcej Kingdom Stories",
+    "moreHeading": "Więcej historii w aplikacji",
+    "inAppBadge": "W aplikacji",
+    "closing": "Odkryj historię. Poznaj prawdę. Kontynuuj swoją drogę w aplikacji P2P Global.",
+    "cta": "Doświadcz Kingdom Stories w aplikacji"
   }
 }

@@ -1,0 +1,713 @@
+{
+  "LanguageSwitcher": {
+    "label": "Ngôn ngữ"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global là mạng lưới môn đồ hóa từ người sang người, trang bị cho tín hữu để tăng trưởng trong Đấng Christ. Ai cũng học từ một người nào đó. Ai cũng giúp một người nào đó tăng trưởng. Đâm rễ trong Kinh Thánh. Lấy Chúa Giê-xu làm trung tâm. Vì vinh quang của Ngài.",
+    "shortDescription": "Ai cũng học từ một người nào đó và giúp một người nào đó tăng trưởng."
+  },
+  "Brand": {
+    "tagline": "Ai cũng học từ một người nào đó và giúp một người nào đó tăng trưởng.",
+    "positioning": "Trang bị cho tín hữu để tăng trưởng trong Đấng Christ. Ai cũng học từ một người nào đó. Ai cũng giúp một người nào đó tăng trưởng. Đâm rễ trong Kinh Thánh. Lấy Chúa Giê-xu làm trung tâm. Vì vinh quang của Ngài.",
+    "centerLine1": "Không phải công việc của chúng ta. Là công việc của Ngài.",
+    "centerLine2": "Không phải vinh quang của chúng ta. Là vinh quang của Ngài.",
+    "centerLine3": "Chúa Giê-xu Christ là trung tâm."
+  },
+  "Nav": {
+    "vision": "Khải tượng",
+    "howItWorks": "Cách hoạt động",
+    "learning": "Học tập",
+    "stories": "Kingdom Stories",
+    "explore": "Khám phá P2P",
+    "experienceP2p": "Trải nghiệm P2P",
+    "openMenu": "Mở menu",
+    "closeMenu": "Đóng menu",
+    "primary": "Điều hướng chính",
+    "skipToContent": "Chuyển đến nội dung"
+  },
+  "Footer": {
+    "groupUnderstand": "Hiểu về P2P",
+    "groupLearn": "Học tập và tăng trưởng",
+    "groupCommunity": "Cộng đồng",
+    "groupAbout": "Giới thiệu",
+    "vision": "Khải tượng",
+    "howItWorks": "Cách hoạt động",
+    "discipleship": "Môn đồ hóa",
+    "missions": "Truyền giáo",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Chiến thắng của Vương quốc",
+    "families": "Gia đình",
+    "churches": "Hội thánh",
+    "faq": "Câu hỏi thường gặp",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "contact": "Liên hệ",
+    "poweredBy": "Được hỗ trợ bởi Amen Kingdom Tech Ministry",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Kinh Thánh và nghiên cứu chuyên sâu",
+    "livingTree": "Cây Sự Sống",
+    "peerGuide": "Người đồng hành",
+    "gifts": "Ân tứ và phục vụ",
+    "messaging": "Tin nhắn và P2P Mail",
+    "about": "Về P2P",
+    "join": "Trải nghiệm P2P",
+    "freeNote": "Miễn phí cho cá nhân, gia đình, hội thánh, trường học, tổ chức, cộng đồng và các nhóm, cơ quan khác.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Chân trang",
+    "films": "Phim về P2P",
+    "learning": "Học tập"
+  },
+  "Hero": {
+    "titleLine1": "Ai cũng học từ một người nào đó.",
+    "titleLine2": "Ai cũng giúp một người nào đó tăng trưởng.",
+    "tagline1": "Trang bị cho tín hữu để tăng trưởng trong Đấng Christ.",
+    "tagline2": "Đâm rễ trong Kinh Thánh. Lấy Chúa Giê-xu làm trung tâm. Vì vinh quang của Ngài.",
+    "description": "P2P Global là mạng lưới môn đồ hóa từ người sang người — những người giúp người khác tăng trưởng qua Kinh Thánh, học tập, các mối quan hệ, sự áp dụng và phục vụ.",
+    "ctaExperience": "Trải nghiệm P2P",
+    "ctaVision": "Khám phá khải tượng",
+    "understandLine1": "Trang web này giúp bạn hiểu về P2P.",
+    "understandLine2": "Ứng dụng là nơi bạn trải nghiệm điều đó.",
+    "discoverJourney": "Khám phá hành trình ↓",
+    "imageAlt": "Mọi người ngồi thành vòng tròn, cùng nhau học Kinh Thánh đang mở"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Nhiều bàn tay cùng nâng một quyển Kinh Thánh"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Từ người sang người",
+    "heading": "Môn đồ hóa được truyền từ người này sang người khác",
+    "subheading": "Không phải một nền tảng dạy dỗ con người, mà là con người giúp người khác tăng trưởng — qua Kinh Thánh, các mối quan hệ, sự áp dụng và phục vụ.",
+    "learnMore": "Xem cách hoạt động",
+    "steps": {
+      "learn": {
+        "title": "Học từ một người nào đó",
+        "body": "Mỗi người tham gia bước đi cùng một người đồng hành — một anh chị em trong đức tin, chia sẻ những gì mình đã học và giúp hiểu cũng như áp dụng Kinh Thánh."
+      },
+      "grow": {
+        "title": "Tăng trưởng trong Đấng Christ",
+        "body": "Sự tăng trưởng đâm rễ trong Kinh Thánh và được thấy trong đời sống: điều học được hiểu, áp dụng và sống ra trong sự phục vụ."
+      },
+      "guide": {
+        "title": "Giúp một người nào đó tăng trưởng",
+        "body": "Điều bạn đã nhận, bạn truyền lại. Theo thời gian, mỗi người tham gia trở nên có khả năng đồng hành với người khác — theo khuôn mẫu của 2 Ti-mô-thê 2:2."
+      }
+    },
+    "notEyebrow": "Những điều P2P không thay thế",
+    "notItems": [
+      "P2P không thay thế Chúa Giê-xu Christ, Kinh Thánh, Đức Thánh Linh, hội thánh địa phương, hay các mục sư và người lãnh đạo hợp pháp của hội thánh.",
+      "P2P không trình bày AI như một giáo viên, người cố vấn, mục tử hay người đánh giá thuộc linh. Chính con người giúp con người tăng trưởng."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Đi sâu hơn",
+    "heading": "Hiểu từng phần trước khi bạn trải nghiệm.",
+    "body": "Mỗi phần của P2P được giải thích trên trang riêng. Hãy đọc điều quan trọng với bạn bây giờ, hoặc quay lại sau — bạn trải nghiệm điều đó trong ứng dụng."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Bắt đầu",
+      "description": "Hành trình bắt đầu như thế nào — từ đăng ký đến bước đi cùng một người đồng hành."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Sự đào tạo có hệ thống trong Vương quốc, bắt đầu với Core Foundations (hơn 180 bài học, và còn tiếp tục tăng)."
+    },
+    "bible": {
+      "title": "Kinh Thánh và nghiên cứu chuyên sâu",
+      "description": "Đọc Kinh Thánh hằng ngày, học Kinh Thánh có hướng dẫn, và nghiên cứu chuyên sâu để hiểu sâu hơn."
+    },
+    "livingTree": {
+      "title": "Cây Sự Sống",
+      "description": "Sự tăng trưởng được thể hiện thế nào: tham gia, học tập, áp dụng và phục vụ."
+    },
+    "peerGuide": {
+      "title": "Người đồng hành",
+      "description": "Đồng hành với một người — và trở nên có khả năng hướng dẫn người khác."
+    },
+    "studyTogether": {
+      "title": "Cùng nhau học",
+      "description": "Một trải nghiệm học tập chung hỗ trợ mọi lĩnh vực học tập."
+    },
+    "generationalForest": {
+      "title": "Khu Rừng Các Thế Hệ",
+      "description": "Môn đồ hóa nhân lên như thế nào qua các thế hệ của những mối quan hệ."
+    },
+    "messaging": {
+      "title": "Tin nhắn và P2P Mail",
+      "description": "Trò chuyện riêng, nhóm riêng, cuộc gọi và hộp thư chính thức P2P Mail."
+    },
+    "prayer": {
+      "title": "Cầu nguyện",
+      "description": "Sự cầu nguyện được đan vào đời sống môn đồ hằng ngày, có trong ứng dụng ở mục «Thêm»."
+    },
+    "profile": {
+      "title": "Hồ sơ của tôi",
+      "description": "Hành trình của bạn ở một nơi — Cây Sự Sống, giai đoạn tăng trưởng và các cột mốc của bạn."
+    },
+    "grain": {
+      "title": "Hạt giống và Lời mời",
+      "description": "Mời người khác bước vào hành trình — một lời chứng, không phải điểm số."
+    },
+    "learning": {
+      "title": "Học tập",
+      "description": "Cách mọi người học, hiểu, tham gia và tăng trưởng — Trung tâm Học tập, cùng nhau học và đánh giá."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Chúa Giê-xu Christ là trung tâm.",
+    "body": "P2P không phải là nhân vật chính của câu chuyện này. Đó là một công cụ giúp tín hữu học tập, tăng trưởng, bước đi cùng người khác, phục vụ và nhân lên. P2P không thay thế Chúa Giê-xu Christ, Kinh Thánh, Đức Thánh Linh, hội thánh địa phương, hay các mục sư và người lãnh đạo mà Đức Chúa Trời ban cho Hội Thánh Ngài."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Khải tượng",
+      "reference": "Ha-ba-cúc 2:14",
+      "text": "Vì đất sẽ đầy dẫy sự hiểu biết về vinh quang của Đức Giê-hô-va, như nước phủ lấp biển."
+    },
+    "mission": {
+      "eyebrow": "Sứ mệnh",
+      "reference": "2 Ti-mô-thê 2:2",
+      "text": "Những gì con đã nghe nơi ta trước mặt nhiều nhân chứng, hãy giao phó cho những người trung tín, là những người có khả năng dạy dỗ người khác nữa.",
+      "footer": "Ai cũng học từ một người nào đó và giúp một người nào đó tăng trưởng. Đây là khuôn mẫu môn đồ hóa của P2P."
+    },
+    "gifts": {
+      "reference": "1 Phi-e-rơ 4:10",
+      "text": "Mỗi người hãy dùng ân tứ mình đã nhận để phục vụ người khác, như những người quản lý trung tín về ân điển của Đức Chúa Trời."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Hình ảnh chủ đạo",
+    "heading": "Từ Hạt Giống đến Các Dân Tộc",
+    "body": "Công việc của Đức Chúa Trời thường bắt đầu theo những cách trông có vẻ nhỏ bé. Một người. Một cuộc trò chuyện. Một câu Kinh Thánh. Một hành động vâng phục. Rồi sự nhân lên bắt đầu."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Một hạt giống",
+      "title": "MỘT HẠT GIỐNG",
+      "body": "Một người nghe Phúc Âm."
+    },
+    "tree": {
+      "stage": "Trở thành cây",
+      "title": "TRỞ THÀNH CÂY",
+      "body": "Đâm rễ trong giáo lý. Tăng trưởng trong đức tin. Môn đồ hóa không chỉ là thu thập thông tin — rễ đâm sâu hơn, phẩm chất tăng trưởng, đức tin trưởng thành."
+    },
+    "forest": {
+      "stage": "Cây thành rừng",
+      "title": "CÂY THÀNH RỪNG",
+      "body": "Môn đồ nhân lên qua các thế hệ. Một môn đồ giúp người khác, người ấy lại giúp người khác nữa. Tiến trình trở thành liên thế hệ."
+    },
+    "continents": {
+      "stage": "Rừng lan khắp các châu lục",
+      "title": "RỪNG LAN KHẮP CÁC CHÂU LỤC",
+      "body": "Các thành phố và quốc gia đầy dẫy tín hữu. Đây là khải tượng — không phải một tuyên bố về con số hiện tại."
+    },
+    "glory": {
+      "stage": "Đất phủ đầy vinh quang Ngài",
+      "title": "ĐẤT PHỦ ĐẦY VINH QUANG NGÀI",
+      "body": "Như nước phủ lấp biển. — Ha-ba-cúc 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Môn đồ nhân lên như thế nào",
+    "heading": "Một người giúp một người khác tăng trưởng",
+    "body": "Một người học. Một người tăng trưởng. Một người giúp một người khác tăng trưởng. Người ấy lại giúp một người khác tăng trưởng. Đây là khuôn mẫu các thế hệ của 2 Ti-mô-thê 2:2.",
+    "steps": {
+      "learn": {
+        "title": "TÔI HỌC",
+        "body": "Tiếp nhận từ một người đồng hành — Kinh Thánh, trò chuyện và học tập."
+      },
+      "grow": {
+        "title": "TÔI TĂNG TRƯỞNG",
+        "body": "Rễ đâm sâu hơn. Sự dạy dỗ được hiểu và áp dụng. Đức tin trưởng thành."
+      },
+      "helpSomeone": {
+        "title": "TÔI GIÚP MỘT NGƯỜI TĂNG TRƯỞNG",
+        "body": "Bước đi bên cạnh một người và chia sẻ những gì tôi đã được dạy — trong mối quan hệ, không phải trong thứ bậc."
+      },
+      "theyHelp": {
+        "title": "HỌ GIÚP MỘT NGƯỜI TĂNG TRƯỞNG",
+        "body": "Môn đồ hóa thế hệ thứ hai bắt đầu."
+      },
+      "multiply": {
+        "title": "MÔN ĐỒ NHÂN LÊN",
+        "body": "Ảnh hưởng qua các thế hệ được mở rộng."
+      },
+      "nations": {
+        "title": "CÁC DÂN TỘC",
+        "body": "Khải tượng: đất đầy dẫy sự hiểu biết về vinh quang của Đức Giê-hô-va."
+      }
+    },
+    "ctaPeerGuide": "Người đồng hành",
+    "ctaForest": "Khu Rừng Các Thế Hệ"
+  },
+  "TreeJourney": {
+    "eyebrow": "Cây Sự Sống",
+    "heading": "Một hành trình, không phải địa vị",
+    "body": "Cây Sự Sống cho thấy sự phát triển của người tham gia trong môn đồ hóa — những dấu hiệu của sự tham gia, học tập, áp dụng và phục vụ. Đó không phải trò chơi, không phải bảng xếp hạng, cũng không phải thước đo giá trị của bất kỳ ai.",
+    "ariaLabel": "Các giai đoạn tăng trưởng của Cây Sự Sống P2P",
+    "dimensionsEyebrow": "Sự tăng trưởng thể hiện qua bốn khía cạnh",
+    "dimensions": {
+      "participation": "Tham gia",
+      "learning": "Học tập",
+      "application": "Áp dụng",
+      "service": "Phục vụ"
+    },
+    "learnMore": "Sự tăng trưởng được thể hiện thế nào",
+    "stages": {
+      "seed": {
+        "title": "HẠT GIỐNG ĐANG NGỦ",
+        "body": "Hành trình bắt đầu. Một điều gì đó đã được gieo."
+      },
+      "sprout": {
+        "title": "MẦM NON",
+        "body": "Những dấu hiệu tăng trưởng đầu tiên — sự tham gia và học tập đã bắt đầu."
+      },
+      "young": {
+        "title": "CÂY NON",
+        "body": "Rễ đâm sâu hơn qua học tập, và sự tăng trưởng bắt đầu thấy được trong thực hành."
+      },
+      "fruitful": {
+        "title": "CÂY KẾT TRÁI",
+        "body": "Điều học được áp dụng vào đời sống và chia sẻ trong phục vụ — trái mà người khác có thể thấy."
+      },
+      "forestBuilder": {
+        "title": "NGƯỜI XÂY DỰNG RỪNG",
+        "body": "Giúp người khác tăng trưởng, và họ lại giúp người khác — môn đồ hóa nhân lên."
+      },
+      "forestNations": {
+        "title": "RỪNG CỦA CÁC DÂN TỘC",
+        "body": "Khải tượng Ha-ba-cúc 2:14 — một chân trời khải tượng, không phải tuyên bố về phạm vi hiện tại."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Mỗi tín hữu đều có ân tứ",
+    "heading": "Cỗ Máy Thân Thể Đấng Christ",
+    "intro": "Thân thể Đấng Christ có nhiều chi thể, và tín hữu có những ân tứ khác nhau. Điều bạn học có thể định hình cách bạn phục vụ, và kiến thức, kinh nghiệm, kỹ năng Đức Chúa Trời ban cho bạn có thể làm vững mạnh người khác. Môn đồ hóa trở thành phục vụ — và phục vụ là quản lý trung tín, không phải địa vị.",
+    "exampleEyebrow": "Minh họa — Ví dụ",
+    "exampleHeading": "Ân tứ của bạn có thể phục vụ một người",
+    "discoverGifts": "Khám phá khải tượng về ân tứ",
+    "categories": {
+      "care": {
+        "title": "CHĂM SÓC & SỨC KHỎE",
+        "examples": "Tâm lý học, trị liệu, tư vấn, hỗ trợ sức khỏe tinh thần, chăm sóc xã hội",
+        "outcome": "NHÓM CHỮA LÀNH & KHÍCH LỆ"
+      },
+      "practical": {
+        "title": "GIÚP ĐỠ THỰC TẾ",
+        "examples": "Tiếp đãi, đưa đón, phiên dịch, tổ chức, giúp đỡ hằng ngày cho người có nhu cầu",
+        "outcome": "LÀM VỮNG MẠNH NGƯỜI KHÁC"
+      },
+      "tech": {
+        "title": "CÔNG NGHỆ & KỸ THUẬT SỐ",
+        "examples": "Lập trình, thiết kế UI/UX, an ninh mạng, phát triển web & ứng dụng di động",
+        "outcome": "PHÁT TRIỂN ỨNG DỤNG & CÔNG CỤ"
+      },
+      "leadership": {
+        "title": "LÃNH ĐẠO & QUẢN TRỊ",
+        "examples": "Quản trị, quản lý dự án, tài chính, vận hành, chiến lược",
+        "outcome": "TỔ CHỨC & MỞ RỘNG"
+      },
+      "creative": {
+        "title": "SÁNG TẠO & TRUYỀN THÔNG",
+        "examples": "Âm nhạc, nhiếp ảnh, viết lách, thiết kế, video, kể chuyện",
+        "outcome": "NỘI DUNG & KỂ CHUYỆN"
+      },
+      "education": {
+        "title": "GIÁO DỤC",
+        "examples": "Giảng dạy, hướng dẫn ngôn ngữ, kèm học, xây dựng chương trình học",
+        "outcome": "HỌC TẬP & ĐÀO TẠO"
+      },
+      "ministry": {
+        "title": "ÂN TỨ MỤC VỤ",
+        "examples": "Truyền giảng, cầu nguyện & cầu thay, thờ phượng, môn đồ hóa, giảng dạy Kinh Thánh",
+        "outcome": "SỰ NHÂN LÊN THUỘC LINH"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "NHÀ TRỊ LIỆU + MÔN ĐỒ",
+        "tags": [
+          "Tư vấn",
+          "Môn đồ hóa"
+        ],
+        "body": "Dẫn dắt một nhóm khích lệ lấy Kinh Thánh làm trung tâm cho những người đang trải qua giai đoạn khó khăn. Sự chăm sóc chuyên môn và sự nâng đỡ thuộc linh có thể đi cùng nhau — cái này không thay thế cái kia."
+      },
+      "programmer": {
+        "title": "LẬP TRÌNH VIÊN + NHÀ TRUYỀN GIÁO",
+        "tags": [
+          "Lập trình",
+          "Truyền giảng"
+        ],
+        "body": "Giúp xây dựng công cụ kỹ thuật số, hướng dẫn các nhà phát triển và hỗ trợ truyền giảng trực tuyến."
+      },
+      "administrator": {
+        "title": "NGƯỜI QUẢN TRỊ + NGƯỜI CỐ VẤN",
+        "tags": [
+          "Vận hành",
+          "Lãnh đạo"
+        ],
+        "body": "Giúp tổ chức các nhóm môn đồ, điều phối các đội và hỗ trợ các chương trình cầu nguyện."
+      },
+      "artist": {
+        "title": "NGHỆ SĨ + NGƯỜI HƯỚNG DẪN THỜ PHƯỢNG",
+        "tags": [
+          "Thiết kế",
+          "Thờ phượng"
+        ],
+        "body": "Tạo tài liệu hình ảnh, hỗ trợ các cộng đồng thờ phượng và đóng góp tài liệu môn đồ hóa."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Khải tượng về cách tín hữu phục vụ",
+    "heading": "Ân tứ của bạn có thể đáp ứng một nhu cầu",
+    "intro": "Thân thể Đấng Christ mạnh mẽ nhất khi người ta không chỉ hỏi «Tôi có thể nhận được gì?» mà còn hỏi «Tôi có thể cho đi điều gì?»",
+    "lookingForHelp": "Đang tìm sự giúp đỡ",
+    "offeringGift": "Dâng hiến ân tứ của bạn",
+    "queries": {
+      "programmers": "Tìm lập trình viên Cơ Đốc gần tôi",
+      "translator": "Cần người dịch cho nội dung môn đồ hóa",
+      "accountability": "Tìm bạn đồng hành chịu trách nhiệm trong cầu nguyện",
+      "worship": "Tìm người có kinh nghiệm trong thờ phượng",
+      "website": "Cần giúp đỡ về trang web mục vụ",
+      "english": "Tìm người có thể dạy tiếng Anh"
+    },
+    "offers": {
+      "counseling": "Tư vấn miễn phí cho tín hữu mới",
+      "websiteDesign": "Có thể giúp thiết kế trang web mục vụ",
+      "mentoring": "Cố vấn cho những người trẻ đi làm",
+      "translation": "Sẵn sàng giúp dịch tài liệu môn đồ hóa",
+      "programming": "Sẵn sàng dạy lập trình",
+      "worshipMusic": "Có thể giúp về thờ phượng và âm nhạc"
+    },
+    "disclaimer": "Đây là những ví dụ minh họa khải tượng, không phải một danh bạ đang hoạt động. P2P không phải là chợ thương mại, nền tảng làm việc tự do hay danh bạ dịch vụ trả phí — cốt lõi của nó là phục vụ, quản lý trung tín và nâng đỡ người khác. Bất kỳ tính năng khám phá ân tứ nào cũng cần sự bảo vệ, quyền riêng tư và kiểm duyệt phù hợp với những gì được cung cấp."
+  },
+  "Ecosystem": {
+    "eyebrow": "Nơi môn đồ hóa được sống ra",
+    "heading": "Gia đình. Hội thánh. Cộng đồng.",
+    "intro": "Môn đồ hóa mang tính quan hệ. P2P hỗ trợ điều đó ở nơi mọi người vốn đã thuộc về — trong gia đình, trong hội thánh địa phương và trong những cộng đồng họ phục vụ.",
+    "explore": "Khám phá",
+    "items": {
+      "family": {
+        "title": "GIA ĐÌNH",
+        "body": "Vòng Tròn Gia Đình — cùng nhau quây quần, học tập, cầu nguyện và tăng trưởng tại nhà."
+      },
+      "church": {
+        "title": "HỘI THÁNH",
+        "body": "P2P phục vụ hội thánh địa phương và cộng đồng môn đồ của hội thánh. P2P không thay thế hội thánh."
+      },
+      "study": {
+        "title": "CÙNG NHAU HỌC",
+        "body": "Sự học tập chung hỗ trợ mọi giai đoạn của hành trình học tập."
+      },
+      "prayer": {
+        "title": "CẦU NGUYỆN",
+        "body": "Sự cầu nguyện được đan vào đời sống môn đồ hằng ngày — con người thật, lời cầu nguyện thật, không có xếp hạng."
+      },
+      "missions": {
+        "title": "TRUYỀN GIÁO",
+        "body": "Nhìn thấy cánh đồng. Nghe câu chuyện. Cầu nguyện cho người làm công."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Tìm hiểu câu chuyện của dân Chúa và Hội Thánh Ngài."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Cộng đồng toàn cầu",
+    "headingLine1": "Một Thân Thể.",
+    "headingLine2": "Nhiều Con Người.",
+    "headingLine3": "Một Chúa.",
+    "journeyEyebrow": "Hành trình môn đồ của bạn",
+    "journeySteps": {
+      "discover": "KHÁM PHÁ",
+      "learn": "HỌC",
+      "grow": "TĂNG TRƯỞNG",
+      "walkWithOthers": "ĐỒNG HÀNH CÙNG NGƯỜI KHÁC",
+      "helpSomeone": "GIÚP MỘT NGƯỜI",
+      "serve": "PHỤC VỤ",
+      "disciple": "MÔN ĐỒ HÓA",
+      "multiply": "NHÂN LÊN",
+      "nations": "CÁC DÂN TỘC"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Tìm hiểu câu chuyện của dân Chúa",
+    "body": "Từ lịch sử Kinh Thánh và cuộc đời Chúa Giê-xu đến Hội Thánh đầu tiên, các Giáo phụ, lịch sử Cơ Đốc giáo và sự lan truyền Phúc Âm — được kể cẩn thận, để hiểu chứ không chỉ để lướt qua.",
+    "readStory": "Đọc câu chuyện",
+    "exploreAll": "Khám phá Kingdom Stories"
+  },
+  "FinalCTA": {
+    "headingLine1": "Ai cũng học từ một người nào đó.",
+    "headingLine2": "Ai cũng giúp một người nào đó tăng trưởng.",
+    "question": "Bạn sẽ giúp ai tăng trưởng?",
+    "ctaExperience": "Trải nghiệm P2P",
+    "ctaExplore": "Khám phá khải tượng",
+    "freeNote": "Miễn phí cho cá nhân, gia đình, hội thánh, trường học, tổ chức, cộng đồng và các nhóm, cơ quan khác."
+  },
+  "LearningJourney": {
+    "eyebrow": "Kinh Thánh và học tập",
+    "heading": "Đâm rễ trong Kinh Thánh. Cùng nhau học tập.",
+    "body": "Học tập trong P2P không phải là một khóa học riêng lẻ hay một thư viện nội dung. Nó kết hợp việc đọc Kinh Thánh, môn đồ hóa có hệ thống, lịch sử Hội Thánh và học tập chung — luôn hướng về chính Kinh Thánh.",
+    "items": {
+      "bible": {
+        "title": "Kinh Thánh",
+        "body": "Kinh Thánh là một khu vực chính của ứng dụng, tách biệt với học tập — đọc Kinh Thánh hằng ngày, học có hướng dẫn và nghiên cứu chuyên sâu để hiểu sâu hơn."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Học tập môn đồ hóa có hệ thống, bắt đầu với Core Foundations — hiện có 188 bài học đã xuất bản trong ba khóa học, được học ngay từ đầu hành trình — và tiếp tục xa hơn nữa."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Tìm hiểu câu chuyện của dân Chúa — từ lịch sử Kinh Thánh và cuộc đời Chúa Giê-xu đến Hội Thánh đầu tiên, lịch sử Cơ Đốc giáo và sự lan truyền Phúc Âm."
+      },
+      "studyTogether": {
+        "title": "Cùng nhau học",
+        "body": "Học tập bên cạnh người khác, để sự hiểu biết được chia sẻ, kiểm chứng và áp dụng — chứ không chỉ tiếp nhận một mình."
+      }
+    },
+    "ctaLearning": "Khám phá Kingdom School",
+    "ctaBible": "Kinh Thánh và nghiên cứu chuyên sâu"
+  },
+  "AppExperience": {
+    "eyebrow": "Hiểu ở đây. Trải nghiệm trong ứng dụng.",
+    "heading": "Nơi P2P được sống ra",
+    "body": "Trang web này giải thích về P2P. Ứng dụng di động là nơi mọi người thật sự tham gia — vào Kinh Thánh, học tập, các mối quan hệ, cầu nguyện, gia đình và hội thánh. Đây là các khu vực chính của ứng dụng:",
+    "areas": {
+      "home": {
+        "title": "Trang chủ",
+        "body": "Điểm khởi đầu của riêng bạn — tiếp tục hành trình môn đồ, xem điều gì quan trọng lúc này và đi đến các phần quan trọng của P2P."
+      },
+      "learning": {
+        "title": "Học tập",
+        "body": "Khu vực học tập chính: Kingdom School, Kingdom Stories, Trung tâm Học tập, cùng nhau học và các trải nghiệm học tập có hướng dẫn khác."
+      },
+      "bible": {
+        "title": "Kinh Thánh",
+        "body": "Kinh Thánh có chỗ riêng, tách biệt với học tập — đọc Kinh Thánh hằng ngày và học có hướng dẫn, bao gồm nghiên cứu chuyên sâu."
+      },
+      "messages": {
+        "title": "Tin nhắn",
+        "body": "Trò chuyện riêng và các mối quan hệ môn đồ — cùng với P2P Mail, hộp thư chính thức của P2P, trong không gian riêng."
+      },
+      "profile": {
+        "title": "Hồ sơ của tôi",
+        "body": "Hành trình của bạn ở một nơi, bao gồm Cây Sự Sống và các cột mốc cho thấy bạn đang tăng trưởng thế nào."
+      },
+      "more": {
+        "title": "Thêm",
+        "body": "Các khu vực khác, bao gồm Cầu nguyện và Khám phá."
+      }
+    },
+    "cta": "Trải nghiệm P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Không tìm thấy trang",
+    "eyebrow": "404",
+    "heading": "Không tìm thấy trang này.",
+    "body": "Trang này có thể đã được di chuyển. Bạn có thể quay về trang chủ hoặc xem P2P hoạt động như thế nào.",
+    "home": "Về trang chủ",
+    "howItWorks": "P2P hoạt động như thế nào"
+  },
+  "ErrorPage": {
+    "eyebrow": "Đã xảy ra lỗi",
+    "heading": "Không thể tải trang này.",
+    "retry": "Thử lại",
+    "home": "Về trang chủ"
+  },
+  "Films": {
+    "metaTitle": "Phim về P2P",
+    "metaDescription": "Mười một phim ngắn giới thiệu P2P Global — khải tượng, người đồng hành, hội thánh, gia đình, Kinh Thánh, học tập và đời sống nảy sinh từ đó.",
+    "heroEyebrow": "Về P2P",
+    "heroTitle": "Khám phá khải tượng, mục đích và trải nghiệm của P2P Global.",
+    "heroSubtitle": "Mười một phim — từ «The Habakkuk 2:14 Movement» đến cách học tập trở thành đời sống.",
+    "featuredEyebrow": "Phim nổi bật",
+    "groupEyebrow": "Phần {n}",
+    "groups": {
+      "vision": "Khải tượng của chúng tôi",
+      "together": "Cùng nhau tăng trưởng",
+      "living": "Học tập và sống"
+    },
+    "playLabel": "Phát {title}",
+    "close": "Đóng",
+    "filmLabel": "Phim",
+    "watch": "Xem · {duration}",
+    "languageNote": "Chọn giọng đọc và phụ đề bằng nút ngôn ngữ trong trình phát. Các ngôn ngữ khác sẽ xuất hiện khi được duyệt và xuất bản.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Như nước phủ lấp biển",
+    "homeBody": "Hãy bắt đầu với bộ phim giới thiệu phong trào — nhu cầu thuộc linh, lời kêu gọi biết và sống theo Lời Đức Chúa Trời, trách nhiệm truyền lại Lời ấy, và khải tượng về một trái đất đầy dẫy vinh quang Ngài. Mười phim ngắn khác giải thích từng phần của P2P.",
+    "homeCta": "Xem cả mười một phim",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Phong trào P2P — khải tượng, nền tảng Kinh Thánh và sứ mệnh môn đồ hóa toàn cầu."
+      },
+      "02": {
+        "title": "Khải tượng của P2P Global",
+        "description": "Vì sao P2P tồn tại: khải tượng và sứ mệnh, và vì sao điều quan trọng là ai cũng học từ một người nào đó và giúp một người nào đó tăng trưởng."
+      },
+      "03": {
+        "title": "Chào mừng đến với P2P",
+        "description": "Lời chào mừng đến với P2P và trải nghiệm cơ bản của mạng lưới."
+      },
+      "04": {
+        "title": "Người đồng hành là ai?",
+        "description": "Đồng hành từ người sang người: mối quan hệ giữa người đồng hành và người học, và cách các mối quan hệ môn đồ vận hành."
+      },
+      "05": {
+        "title": "Hội thánh môn đồ hóa",
+        "description": "P2P hỗ trợ các hội thánh và cộng đồng môn đồ của họ như thế nào."
+      },
+      "06": {
+        "title": "Kinh Thánh và nghiên cứu chuyên sâu",
+        "description": "Trải nghiệm Kinh Thánh trong P2P, và nghiên cứu chuyên sâu để hiểu sâu hơn."
+      },
+      "07": {
+        "title": "Học tập cùng P2P",
+        "description": "Việc học tập trong P2P diễn ra như thế nào."
+      },
+      "08": {
+        "title": "Môn đồ hóa bắt đầu từ gia đình",
+        "description": "Môn đồ hóa trong gia đình và Vòng Tròn Gia Đình."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Trải nghiệm câu chuyện Kinh Thánh của Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Học Kinh Thánh có hệ thống để xây dựng một nền tảng vững chắc."
+      },
+      "11": {
+        "title": "Từ học tập đến đời sống",
+        "description": "Học tập dẫn đến sự áp dụng, những mối quan hệ được biến đổi và sự phục vụ như thế nào."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Xem phim",
+    "learnHeading": "Những gì bạn sẽ học trong phim này",
+    "01": {
+      "learn": [
+        "Nhu cầu thuộc linh, và lời kêu gọi biết và sống theo Lời Đức Chúa Trời.",
+        "Trách nhiệm của chúng ta trong việc truyền lại Lời ấy — qua các mối quan hệ và qua nhiều thế hệ.",
+        "Khải tượng về một trái đất đầy dẫy sự hiểu biết về vinh quang của Đức Giê-hô-va."
+      ],
+      "action": "Xem tất cả phim"
+    },
+    "02": {
+      "learn": [
+        "Vì sao P2P tồn tại.",
+        "Khải tượng (Ha-ba-cúc 2:14) và sứ mệnh (2 Ti-mô-thê 2:2).",
+        "Vì sao điều quan trọng là ai cũng học từ một người nào đó và giúp một người nào đó tăng trưởng."
+      ],
+      "action": "Xem P2P hoạt động thế nào"
+    },
+    "03": {
+      "learn": [
+        "P2P là gì, và sự chào đón mà P2P mang lại.",
+        "Trải nghiệm cơ bản của mạng lưới.",
+        "Hành trình của bạn bắt đầu từ đâu."
+      ],
+      "action": "Trải nghiệm P2P"
+    },
+    "04": {
+      "learn": [
+        "Người đồng hành là ai, và vì sao có sự đồng hành từ người sang người.",
+        "Mối quan hệ giữa người đồng hành và người học, và cách nó hỗ trợ môn đồ hóa.",
+        "Rằng người đồng hành không bao giờ thay thế Đấng Christ, Kinh Thánh, Đức Thánh Linh hay hội thánh địa phương."
+      ],
+      "action": "Xem môn đồ hóa nhân lên thế nào"
+    },
+    "05": {
+      "learn": [
+        "P2P hỗ trợ công tác môn đồ hóa của một hội thánh như thế nào.",
+        "Một cộng đồng hội thánh cùng nhau học tập và tăng trưởng như thế nào.",
+        "P2P phục vụ hội thánh địa phương thay vì thay thế hội thánh như thế nào."
+      ],
+      "action": "Giới thiệu P2P cho hội thánh của bạn"
+    },
+    "06": {
+      "learn": [
+        "Trải nghiệm Kinh Thánh trong P2P.",
+        "Nghiên cứu chuyên sâu là gì, và khác với việc đọc Kinh Thánh hằng ngày ra sao.",
+        "Vì sao Kinh Thánh là trung tâm của mọi điều trong P2P."
+      ],
+      "action": "Xem việc học tập diễn ra thế nào"
+    },
+    "07": {
+      "learn": [
+        "Việc học tập trong P2P diễn ra như thế nào.",
+        "Rằng học tập nghĩa là hiểu, tham gia, được đánh giá và áp dụng — không chỉ là xem.",
+        "Những gì bạn học chuẩn bị cho bạn giúp người khác tăng trưởng như thế nào."
+      ],
+      "action": "Khám phá Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Các gia đình cùng nhau học tập và nghiên cứu Kinh Thánh như thế nào.",
+        "Các gia đình cùng nhau cầu nguyện và khích lệ nhau như thế nào.",
+        "Vòng Tròn Gia Đình giúp một gia đình cùng nhau tăng trưởng như thế nào."
+      ],
+      "action": "Trải nghiệm P2P cùng gia đình"
+    },
+    "09": {
+      "learn": [
+        "Trải nghiệm câu chuyện Kinh Thánh của Kingdom Stories.",
+        "Các câu chuyện giúp hiểu Kinh Thánh và lịch sử dân Chúa như thế nào.",
+        "Mỗi chương dẫn đến suy ngẫm và áp dụng như thế nào."
+      ],
+      "action": "Bước vào một câu chuyện"
+    },
+    "10": {
+      "learn": [
+        "Mục đích của việc học Kinh Thánh có hệ thống.",
+        "Core Foundations xây dựng một nền tảng vững chắc như thế nào.",
+        "Việc học tiếp tục vượt ra ngoài những điều nền tảng như thế nào."
+      ],
+      "action": "Xem việc học tập diễn ra thế nào"
+    },
+    "11": {
+      "learn": [
+        "Học tập dẫn đến sự áp dụng như thế nào.",
+        "Nó định hình đời sống hằng ngày, các mối quan hệ và quyết định như thế nào.",
+        "Học tập trở thành sự phục vụ người khác như thế nào."
+      ],
+      "action": "Khám phá ân tứ và phục vụ"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Về P2P",
+    "languagesLabel": "Âm thanh và phụ đề",
+    "voice": "Giọng đọc",
+    "subtitles": "Phụ đề",
+    "off": "Tắt",
+    "original": "gốc",
+    "man": "nam",
+    "woman": "nữ",
+    "done": "Xong",
+    "speedTitle": "Tốc độ phát",
+    "speedLabel": "Tốc độ phát {speed}x",
+    "normal": "Bình thường",
+    "speedUnavailable": "Tốc độ này không khả dụng trên thiết bị này.",
+    "play": "Phát",
+    "pause": "Tạm dừng",
+    "position": "Vị trí phát",
+    "subtitlesOn": "Bật phụ đề",
+    "subtitlesOff": "Tắt phụ đề",
+    "fullscreen": "Toàn màn hình",
+    "exitFullscreen": "Thoát toàn màn hình",
+    "close": "Đóng",
+    "thanks": "Cảm ơn bạn đã xem",
+    "watchAgain": "Xem lại",
+    "error": "Không thể phát video. Hãy kiểm tra kết nối và thử lại. Vị trí của bạn đã được lưu.",
+    "retry": "Thử lại",
+    "englishOnly": "Phim này bằng tiếng Anh. Các ngôn ngữ khác sẽ xuất hiện ở đây khi được xuất bản.",
+    "audioMissing": "Chưa có giọng đọc tiếng {lang} — âm thanh gốc với phụ đề tiếng {lang}.",
+    "allMissing": "Video này chưa có bằng tiếng {lang} — âm thanh gốc và phụ đề tiếng Anh."
+  }
+}

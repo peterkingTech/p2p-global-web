@@ -27,6 +27,7 @@ export default async function DiscipleshipPage() {
         <p>{t("prose1Body2")}</p>
       </Prose>
 
+
       <DiscipleMultiplication />
 
       <Prose eyebrow={t("prose2Eyebrow")} heading={t("prose2Heading")}>

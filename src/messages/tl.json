@@ -1,0 +1,713 @@
+{
+  "LanguageSwitcher": {
+    "label": "Wika"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "Ang P2P Global ay isang network ng pagdidisipulo mula sa tao patungo sa tao na naghahanda sa mga mananampalataya upang lumago kay Cristo. Bawat isa ay natututo mula sa isang tao. Bawat isa ay tumutulong sa isang tao na lumago. Nakaugat sa Kasulatan. Si Jesus ang sentro. Para sa Kanyang kaluwalhatian.",
+    "shortDescription": "Bawat isa ay natututo mula sa isang tao at tumutulong sa isang tao na lumago."
+  },
+  "Brand": {
+    "tagline": "Bawat isa ay natututo mula sa isang tao at tumutulong sa isang tao na lumago.",
+    "positioning": "Inihahanda ang mga mananampalataya upang lumago kay Cristo. Bawat isa ay natututo mula sa isang tao. Bawat isa ay tumutulong sa isang tao na lumago. Nakaugat sa Kasulatan. Si Jesus ang sentro. Para sa Kanyang kaluwalhatian.",
+    "centerLine1": "Hindi namin gawa. Gawa Niya.",
+    "centerLine2": "Hindi namin kaluwalhatian. Kaluwalhatian Niya.",
+    "centerLine3": "Si Jesu-Cristo ang sentro."
+  },
+  "Nav": {
+    "vision": "Bisyon",
+    "howItWorks": "Paano Ito Gumagana",
+    "learning": "Pag-aaral",
+    "stories": "Kingdom Stories",
+    "explore": "Tuklasin ang P2P",
+    "experienceP2p": "Maranasan ang P2P",
+    "openMenu": "Buksan ang menu",
+    "closeMenu": "Isara ang menu",
+    "primary": "Pangunahing nabigasyon",
+    "skipToContent": "Lumaktaw sa nilalaman"
+  },
+  "Footer": {
+    "groupUnderstand": "Unawain ang P2P",
+    "groupLearn": "Matuto at lumago",
+    "groupCommunity": "Komunidad",
+    "groupAbout": "Tungkol sa amin",
+    "vision": "Bisyon",
+    "howItWorks": "Paano Ito Gumagana",
+    "discipleship": "Pagdidisipulo",
+    "missions": "Misyon",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Mga Tagumpay ng Kaharian",
+    "families": "Mga pamilya",
+    "churches": "Mga simbahan",
+    "faq": "Mga madalas itanong",
+    "privacy": "Privacy",
+    "terms": "Mga tuntunin",
+    "contact": "Makipag-ugnayan",
+    "poweredBy": "Pinapatakbo ng Amen Kingdom Tech Ministry",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Bibliya at malalimang pag-aaral",
+    "livingTree": "Ang Buhay na Puno",
+    "peerGuide": "Mga gabay",
+    "gifts": "Mga kaloob at paglilingkod",
+    "messaging": "Mga mensahe at P2P Mail",
+    "about": "Tungkol sa P2P",
+    "join": "Maranasan ang P2P",
+    "freeNote": "Libre para sa mga indibidwal, pamilya, simbahan, paaralan, organisasyon, komunidad, at iba pang grupo at institusyon.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Footer",
+    "films": "Mga pelikula tungkol sa P2P",
+    "learning": "Pag-aaral"
+  },
+  "Hero": {
+    "titleLine1": "Bawat isa ay natututo mula sa isang tao.",
+    "titleLine2": "Bawat isa ay tumutulong sa isang tao na lumago.",
+    "tagline1": "Inihahanda ang mga mananampalataya upang lumago kay Cristo.",
+    "tagline2": "Nakaugat sa Kasulatan. Si Jesus ang sentro. Para sa Kanyang kaluwalhatian.",
+    "description": "Ang P2P Global ay isang network ng pagdidisipulo mula sa tao patungo sa tao — mga taong tumutulong sa iba na lumago sa pamamagitan ng Kasulatan, pag-aaral, ugnayan, pagsasabuhay, at paglilingkod.",
+    "ctaExperience": "Maranasan ang P2P",
+    "ctaVision": "Tuklasin ang bisyon",
+    "understandLine1": "Tinutulungan ka ng website na ito na maunawaan ang P2P.",
+    "understandLine2": "Sa app mo ito mararanasan.",
+    "discoverJourney": "Tuklasin ang paglalakbay ↓",
+    "imageAlt": "Mga taong nakaupo nang pabilog at sama-samang nag-aaral ng nakabukas na Bibliya"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Maraming kamay na sama-samang nagtataas ng isang Bibliya"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Mula sa tao patungo sa tao",
+    "heading": "Pagdidisipulo na ipinapasa mula sa isang tao patungo sa iba",
+    "subheading": "Hindi isang plataporma na nagtuturo sa mga tao, kundi mga taong tumutulong sa iba na lumago — sa pamamagitan ng Kasulatan, ugnayan, pagsasabuhay, at paglilingkod.",
+    "learnMore": "Tingnan kung paano ito gumagana",
+    "steps": {
+      "learn": {
+        "title": "Matuto mula sa isang tao",
+        "body": "Bawat kalahok ay lumalakad kasama ang isang gabay — isang kapatid sa pananampalataya na nagbabahagi ng natutunan niya at tumutulong na maunawaan at maisabuhay ang Kasulatan."
+      },
+      "grow": {
+        "title": "Lumago kay Cristo",
+        "body": "Ang paglago ay nakaugat sa Kasulatan at nakikita sa buhay: pag-aaral na nauunawaan, naisasabuhay, at ipinamumuhay sa paglilingkod."
+      },
+      "guide": {
+        "title": "Tulungan ang isang tao na lumago",
+        "body": "Ang natanggap mo, ipinapasa mo. Sa paglipas ng panahon, bawat kalahok ay nagiging kayang samahan ang iba — ayon sa huwaran ng 2 Timoteo 2:2."
+      }
+    },
+    "notEyebrow": "Ang hindi pinapalitan ng P2P",
+    "notItems": [
+      "Hindi pinapalitan ng P2P si Jesu-Cristo, ang Kasulatan, ang Banal na Espiritu, ang lokal na simbahan, o ang mga lehitimong pastor at lider ng simbahan.",
+      "Hindi ipinapakita ng P2P ang AI bilang guro, mentor, pastol, o espirituwal na tagasuri. Mga tao ang tumutulong sa mga tao na lumago."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Mas malalim pa",
+    "heading": "Unawain ang bawat bahagi bago mo ito maranasan.",
+    "body": "Ang bawat bahagi ng P2P ay ipinaliliwanag sa sarili nitong pahina. Basahin ang mahalaga sa iyo ngayon, o bumalik mamaya — sa app mo ito mararanasan."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Pagsisimula",
+      "description": "Paano nagsisimula ang paglalakbay — mula sa pag-sign up hanggang sa paglakad kasama ang isang gabay."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Organisadong paghubog sa Kaharian, nagsisimula sa Core Foundations (mahigit 180 aralin, at dumarami pa)."
+    },
+    "bible": {
+      "title": "Bibliya at malalimang pag-aaral",
+      "description": "Pang-araw-araw na pagbasa ng Kasulatan, ginagabayang pag-aaral ng Bibliya, at malalimang pag-aaral para sa mas malalim na pag-unawa."
+    },
+    "livingTree": {
+      "title": "Ang Buhay na Puno",
+      "description": "Paano nakikita ang paglago: pakikilahok, pag-aaral, pagsasabuhay, at paglilingkod."
+    },
+    "peerGuide": {
+      "title": "Mga gabay",
+      "description": "Pagsama sa isang tao — at pagiging handang gumabay sa iba."
+    },
+    "studyTogether": {
+      "title": "Sama-samang pag-aaral",
+      "description": "Isang pinagsasaluhang karanasan sa pag-aaral na sumusuporta sa bawat larangan ng pag-aaral."
+    },
+    "generationalForest": {
+      "title": "Ang Kagubatan ng mga Henerasyon",
+      "description": "Paano dumarami ang pagdidisipulo sa pamamagitan ng mga henerasyon ng ugnayan."
+    },
+    "messaging": {
+      "title": "Mga mensahe at P2P Mail",
+      "description": "Mga pribadong usapan, pribadong grupo, tawag, at ang opisyal na inbox na P2P Mail."
+    },
+    "prayer": {
+      "title": "Panalangin",
+      "description": "Panalanging hinabi sa pang-araw-araw na pagdidisipulo, makikita sa app sa ilalim ng «Iba pa»."
+    },
+    "profile": {
+      "title": "Aking profile",
+      "description": "Ang iyong paglalakbay sa iisang lugar — ang iyong Buhay na Puno, yugto ng paglago, at mga milestone."
+    },
+    "grain": {
+      "title": "Butil at mga Paanyaya",
+      "description": "Pag-aanyaya sa iba sa paglalakbay — isang patotoo, hindi iskor."
+    },
+    "learning": {
+      "title": "Pag-aaral",
+      "description": "Paano natututo, nakauunawa, nakikilahok, at lumalago ang mga tao — ang Learning Center, sama-samang pag-aaral, at pagtatasa."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Si Jesu-Cristo ang sentro.",
+    "body": "Hindi ang P2P ang bida sa kuwentong ito. Ito ay isang kasangkapan na tumutulong sa mga mananampalataya na matuto, lumago, lumakad kasama ang iba, maglingkod, at dumami. Hindi nito pinapalitan si Jesu-Cristo, ang Kasulatan, ang Banal na Espiritu, ang lokal na simbahan, o ang mga pastor at lider na ibinigay ng Diyos sa Kanyang Iglesia."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Bisyon",
+      "reference": "Habakuk 2:14",
+      "text": "Sapagkat ang lupa ay mapupuno ng kaalaman sa kaluwalhatian ng PANGINOON, gaya ng tubig na tumatakip sa dagat."
+    },
+    "mission": {
+      "eyebrow": "Misyon",
+      "reference": "2 Timoteo 2:2",
+      "text": "At ang mga bagay na narinig mo sa akin sa harap ng maraming saksi, ipagkatiwala mo ang mga ito sa mga taong tapat na may kakayahang magturo rin sa iba.",
+      "footer": "Bawat isa ay natututo mula sa isang tao at tumutulong sa isang tao na lumago. Ito ang huwaran ng pagdidisipulo ng P2P."
+    },
+    "gifts": {
+      "reference": "1 Pedro 4:10",
+      "text": "Bawat isa sa inyo ay gamitin ang kaloob na natanggap niya upang paglingkuran ang iba, bilang mga tapat na katiwala ng biyaya ng Diyos."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Ang pangunahing larawan",
+    "heading": "Mula sa Binhi hanggang sa mga Bansa",
+    "body": "Kadalasang nagsisimula ang gawa ng Diyos sa mga paraang mukhang maliit. Isang tao. Isang usapan. Isang talata ng Kasulatan. Isang pagsunod. Pagkatapos ay nagsisimula ang pagdami."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Isang binhi",
+      "title": "ISANG BINHI",
+      "body": "Isang tao ang nakarinig ng ebanghelyo."
+    },
+    "tree": {
+      "stage": "Nagiging puno",
+      "title": "NAGIGING PUNO",
+      "body": "Nakaugat sa doktrina. Lumalago sa pananampalataya. Ang pagdidisipulo ay hindi lamang pag-iipon ng impormasyon — lumalalim ang ugat, lumalago ang pagkatao, at gumugulang ang pananampalataya."
+    },
+    "forest": {
+      "stage": "Nagiging kagubatan ang mga puno",
+      "title": "NAGIGING KAGUBATAN ANG MGA PUNO",
+      "body": "Dumarami ang mga disipulo sa bawat henerasyon. Tinutulungan ng isang disipulo ang iba, na tumutulong naman sa iba pa. Nagiging pang-henerasyon ang proseso."
+    },
+    "continents": {
+      "stage": "Lumalaganap ang kagubatan sa mga kontinente",
+      "title": "LUMALAGANAP ANG KAGUBATAN SA MGA KONTINENTE",
+      "body": "Mga lungsod at bansang puno ng mananampalataya. Ito ang bisyon — hindi isang pahayag tungkol sa kasalukuyang bilang."
+    },
+    "glory": {
+      "stage": "Ang lupa ay natatakpan ng Kanyang kaluwalhatian",
+      "title": "ANG LUPA AY NATATAKPAN NG KANYANG KALUWALHATIAN",
+      "body": "Gaya ng tubig na tumatakip sa dagat. — Habakuk 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Paano dumarami ang mga disipulo",
+    "heading": "Isang tao ang tumutulong sa iba na lumago",
+    "body": "Isang tao ang natututo. Isang tao ang lumalago. Isang tao ang tumutulong sa iba na lumago. Ang taong iyon naman ay tumutulong sa iba pa na lumago. Ito ang pang-henerasyong huwaran ng 2 Timoteo 2:2.",
+    "steps": {
+      "learn": {
+        "title": "NATUTUTO AKO",
+        "body": "Tumatanggap mula sa isang gabay — Kasulatan, usapan, at pag-aaral."
+      },
+      "grow": {
+        "title": "LUMALAGO AKO",
+        "body": "Lumalalim ang mga ugat. Nauunawaan at naisasabuhay ang turo. Gumugulang ang pananampalataya."
+      },
+      "helpSomeone": {
+        "title": "TINUTULUNGAN KO ANG ISANG TAO NA LUMAGO",
+        "body": "Paglakad sa tabi ng isang tao at pagbabahagi ng itinuro sa akin — sa ugnayan, hindi sa herarkiya."
+      },
+      "theyHelp": {
+        "title": "TINUTULUNGAN NILA ANG ISANG TAO NA LUMAGO",
+        "body": "Nagsisimula ang ikalawang henerasyon ng pagdidisipulo."
+      },
+      "multiply": {
+        "title": "DUMARAMI ANG MGA DISIPULO",
+        "body": "Lumalawak ang epekto sa bawat henerasyon."
+      },
+      "nations": {
+        "title": "MGA BANSA",
+        "body": "Ang bisyon: isang lupang puno ng kaalaman sa kaluwalhatian ng PANGINOON."
+      }
+    },
+    "ctaPeerGuide": "Mga gabay",
+    "ctaForest": "Ang Kagubatan ng mga Henerasyon"
+  },
+  "TreeJourney": {
+    "eyebrow": "Ang Buhay na Puno",
+    "heading": "Isang paglalakbay, hindi katayuan",
+    "body": "Ipinapakita ng Buhay na Puno ang paglago ng isang kalahok sa pagdidisipulo — ang mga tanda ng kanyang pakikilahok, pag-aaral, pagsasabuhay, at paglilingkod. Hindi ito laro, hindi ranggo, at hindi sukatan ng halaga ng sinuman.",
+    "ariaLabel": "Mga yugto ng paglago ng Buhay na Puno ng P2P",
+    "dimensionsEyebrow": "Nakikita ang paglago sa apat na dimensyon",
+    "dimensions": {
+      "participation": "Pakikilahok",
+      "learning": "Pag-aaral",
+      "application": "Pagsasabuhay",
+      "service": "Paglilingkod"
+    },
+    "learnMore": "Paano nakikita ang paglago",
+    "stages": {
+      "seed": {
+        "title": "NATUTULOG NA BINHI",
+        "body": "Nagsisimula ang paglalakbay. May naitanim na."
+      },
+      "sprout": {
+        "title": "USBONG",
+        "body": "Ang mga unang tanda ng paglago — nagsimula na ang pakikilahok at pag-aaral."
+      },
+      "young": {
+        "title": "BATANG PUNO",
+        "body": "Mga ugat na lumalalim sa pamamagitan ng pag-aaral, at paglagong nagsisimulang makita sa gawa."
+      },
+      "fruitful": {
+        "title": "MABUNGANG PUNO",
+        "body": "Pag-aaral na naisasabuhay at ibinabahagi sa paglilingkod — bungang nakikita ng iba."
+      },
+      "forestBuilder": {
+        "title": "TAGAPAGTAYO NG KAGUBATAN",
+        "body": "Pagtulong sa iba na lumago, na tumutulong naman sa iba — dumarami ang pagdidisipulo."
+      },
+      "forestNations": {
+        "title": "KAGUBATAN NG MGA BANSA",
+        "body": "Ang bisyon ng Habakuk 2:14 — isang abot-tanaw ng bisyon, hindi pahayag tungkol sa kasalukuyang abot."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Bawat mananampalataya ay may kaloob",
+    "heading": "Ang Makina ng Katawan ni Cristo",
+    "intro": "Ang katawan ni Cristo ay may maraming bahagi, at ang mga mananampalataya ay may iba't ibang kaloob. Ang natututunan mo ay maaaring humubog sa paraan ng iyong paglilingkod, at ang kaalaman, karanasan, at kasanayang ibinigay sa iyo ng Diyos ay maaaring magpalakas sa iba. Ang pagdidisipulo ay nagiging paglilingkod — at ang paglilingkod ay tapat na pangangasiwa, hindi katayuan.",
+    "exampleEyebrow": "Paglalarawan — Halimbawa",
+    "exampleHeading": "Ang iyong kaloob ay maaaring maglingkod sa iba",
+    "discoverGifts": "Tuklasin ang bisyon tungkol sa mga kaloob",
+    "categories": {
+      "care": {
+        "title": "PAG-AARUGA AT KALUSUGAN",
+        "examples": "Sikolohiya, therapy, pagpapayo, suporta sa kalusugang pangkaisipan, gawaing panlipunan",
+        "outcome": "MGA GRUPO NG PAGPAPAGALING AT PAGPAPALAKAS-LOOB"
+      },
+      "practical": {
+        "title": "PRAKTIKAL NA TULONG",
+        "examples": "Pagtanggap sa bisita, transportasyon, pagsasalin, pag-oorganisa, araw-araw na tulong sa nangangailangan",
+        "outcome": "PAGPAPALAKAS SA IBA"
+      },
+      "tech": {
+        "title": "TEKNOLOHIYA AT DIGITAL",
+        "examples": "Programming, disenyo ng UI/UX, cybersecurity, paggawa ng web at mobile app",
+        "outcome": "PAGGAWA NG APP AT KASANGKAPAN"
+      },
+      "leadership": {
+        "title": "PAMUMUNO AT ADMINISTRASYON",
+        "examples": "Administrasyon, pamamahala ng proyekto, pananalapi, operasyon, estratehiya",
+        "outcome": "ORGANISASYON AT PAGPAPALAWAK"
+      },
+      "creative": {
+        "title": "SINING AT MIDYA",
+        "examples": "Musika, potograpiya, pagsusulat, disenyo, video, pagkukuwento",
+        "outcome": "NILALAMAN AT PAGKUKUWENTO"
+      },
+      "education": {
+        "title": "EDUKASYON",
+        "examples": "Pagtuturo, pagtuturo ng wika, tutoring, paggawa ng kurikulum",
+        "outcome": "PAG-AARAL AT PAGSASANAY"
+      },
+      "ministry": {
+        "title": "MGA KALOOB SA MINISTERYO",
+        "examples": "Ebanghelismo, panalangin at pamamagitan, pagsamba, pagdidisipulo, pagtuturo ng Bibliya",
+        "outcome": "ESPIRITUWAL NA PAGDAMI"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "THERAPIST + DISIPULO",
+        "tags": [
+          "Pagpapayo",
+          "Pagdidisipulo"
+        ],
+        "body": "Namumuno sa isang grupo ng pagpapalakas-loob na nakasentro sa Kasulatan para sa mga dumaraan sa mahihirap na panahon. Maaaring magkasama ang propesyonal na pag-aaruga at espirituwal na suporta — hindi pinapalitan ng isa ang isa."
+      },
+      "programmer": {
+        "title": "PROGRAMMER + MISYONERO",
+        "tags": [
+          "Programming",
+          "Ebanghelismo"
+        ],
+        "body": "Tumutulong gumawa ng mga digital na kasangkapan, gumagabay sa mga developer, at sumusuporta sa digital na pag-abot."
+      },
+      "administrator": {
+        "title": "ADMINISTRADOR + MENTOR",
+        "tags": [
+          "Operasyon",
+          "Pamumuno"
+        ],
+        "body": "Tumutulong mag-organisa ng mga grupo ng pagdidisipulo, mag-ugnay ng mga team, at sumuporta sa mga gawaing panalangin."
+      },
+      "artist": {
+        "title": "ARTISTA + LIDER NG PAGSAMBA",
+        "tags": [
+          "Disenyo",
+          "Pagsamba"
+        ],
+        "body": "Gumagawa ng mga biswal na materyales, sumusuporta sa mga komunidad ng pagsamba, at nag-aambag ng mga materyales sa pagdidisipulo."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Isang bisyon kung paano naglilingkod ang mga mananampalataya",
+    "heading": "Ang iyong kaloob ay maaaring tumugon sa isang pangangailangan",
+    "intro": "Pinakamalakas ang Katawan ni Cristo kapag ang mga tao ay hindi lamang nagtatanong ng «Ano ang matatanggap ko?» kundi pati na rin ng «Ano ang maibibigay ko?»",
+    "lookingForHelp": "Naghahanap ng tulong",
+    "offeringGift": "Inaalok ang iyong kaloob",
+    "queries": {
+      "programmers": "Maghanap ng mga Kristiyanong programmer malapit sa akin",
+      "translator": "Kailangan ng tagasalin para sa nilalaman ng pagdidisipulo",
+      "accountability": "Maghanap ng accountability partner sa panalangin",
+      "worship": "Naghahanap ng may karanasan sa pagsamba",
+      "website": "Kailangan ng tulong sa website ng ministeryo",
+      "english": "Naghahanap ng makapagtuturo ng Ingles"
+    },
+    "offers": {
+      "counseling": "Nag-aalok ng libreng pagpapayo sa mga bagong mananampalataya",
+      "websiteDesign": "Makatutulong sa disenyo ng website ng ministeryo",
+      "mentoring": "Gumagabay sa mga batang propesyonal",
+      "translation": "Handang tumulong magsalin ng mga materyales sa pagdidisipulo",
+      "programming": "Handang magturo ng programming",
+      "worshipMusic": "Makatutulong sa pagsamba at musika"
+    },
+    "disclaimer": "Ang mga ito ay mga halimbawang naglalarawan ng bisyon, hindi isang aktibong direktoryo. Ang P2P ay hindi isang komersyal na pamilihan, hindi plataporma ng freelance, at hindi direktoryo ng bayad na serbisyo — ang puso nito ay paglilingkod, pangangasiwa, at pagsuporta sa iba. Ang anumang tampok para sa pagtuklas ng mga kaloob ay mangangailangan ng proteksyon, privacy, at moderasyon na angkop sa iniaalok."
+  },
+  "Ecosystem": {
+    "eyebrow": "Kung saan ipinamumuhay ang pagdidisipulo",
+    "heading": "Mga pamilya. Mga simbahan. Mga komunidad.",
+    "intro": "Ang pagdidisipulo ay nakabatay sa ugnayan. Sinusuportahan ito ng P2P kung saan kabilang na ang mga tao — sa tahanan, sa lokal na simbahan, at sa mga komunidad na kanilang pinaglilingkuran.",
+    "explore": "Tuklasin",
+    "items": {
+      "family": {
+        "title": "PAMILYA",
+        "body": "Ang Family Circle — sama-samang pagtitipon, pag-aaral, pananalangin, at paglago sa tahanan."
+      },
+      "church": {
+        "title": "SIMBAHAN",
+        "body": "Naglilingkod ang P2P sa lokal na simbahan at sa komunidad nito ng pagdidisipulo. Hindi nito ito pinapalitan."
+      },
+      "study": {
+        "title": "SAMA-SAMANG PAG-AARAL",
+        "body": "Pinagsasaluhang pag-aaral na sumusuporta sa bawat yugto ng paglalakbay sa pag-aaral."
+      },
+      "prayer": {
+        "title": "PANALANGIN",
+        "body": "Panalanging hinabi sa pang-araw-araw na pagdidisipulo — tunay na tao, tunay na panalangin, walang ranggo."
+      },
+      "missions": {
+        "title": "MISYON",
+        "body": "Tingnan ang bukid. Pakinggan ang kuwento. Ipanalangin ang mga manggagawa."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Pag-aaral ng kuwento ng bayan ng Diyos at ng Kanyang Iglesia."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Pandaigdigang komunidad",
+    "headingLine1": "Iisang Katawan.",
+    "headingLine2": "Maraming Tao.",
+    "headingLine3": "Iisang Panginoon.",
+    "journeyEyebrow": "Ang iyong paglalakbay sa pagdidisipulo",
+    "journeySteps": {
+      "discover": "TUKLASIN",
+      "learn": "MATUTO",
+      "grow": "LUMAGO",
+      "walkWithOthers": "LUMAKAD KASAMA ANG IBA",
+      "helpSomeone": "TUMULONG SA IBA",
+      "serve": "MAGLINGKOD",
+      "disciple": "MAGDISIPULO",
+      "multiply": "DUMAMI",
+      "nations": "MGA BANSA"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Alamin ang kuwento ng bayan ng Diyos",
+    "body": "Mula sa kasaysayan ng Bibliya at buhay ni Jesus hanggang sa unang Iglesia, mga Ama ng Iglesia, kasaysayang Kristiyano, at paglaganap ng ebanghelyo — maingat na isinalaysay, upang maunawaan, hindi lamang basta mabasa.",
+    "readStory": "Basahin ang kuwento",
+    "exploreAll": "Tuklasin ang Kingdom Stories"
+  },
+  "FinalCTA": {
+    "headingLine1": "Bawat isa ay natututo mula sa isang tao.",
+    "headingLine2": "Bawat isa ay tumutulong sa isang tao na lumago.",
+    "question": "Sino ang tutulungan mong lumago?",
+    "ctaExperience": "Maranasan ang P2P",
+    "ctaExplore": "Tuklasin ang bisyon",
+    "freeNote": "Libre para sa mga indibidwal, pamilya, simbahan, paaralan, organisasyon, komunidad, at iba pang grupo at institusyon."
+  },
+  "LearningJourney": {
+    "eyebrow": "Kasulatan at pag-aaral",
+    "heading": "Nakaugat sa Kasulatan. Sama-samang natututo.",
+    "body": "Ang pag-aaral sa P2P ay hindi iisang kurso o aklatan ng nilalaman. Pinagsasama nito ang pagbasa ng Bibliya, organisadong pagdidisipulo, kasaysayan ng Iglesia, at sama-samang pag-aaral — palaging nakaturo sa Kasulatan mismo.",
+    "items": {
+      "bible": {
+        "title": "Ang Bibliya",
+        "body": "Ang Bibliya ay pangunahing bahagi ng app, hiwalay sa pag-aaral — pang-araw-araw na pagbasa ng Kasulatan, ginagabayang pag-aaral, at malalimang pag-aaral para sa mas malalim na pag-unawa."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Organisadong pag-aaral sa pagdidisipulo, nagsisimula sa Core Foundations — sa ngayon ay 188 nailathalang aralin sa tatlong kurso, sinusundan mula pa sa simula ng paglalakbay — at nagpapatuloy pa."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Pag-aaral ng kuwento ng bayan ng Diyos — mula sa kasaysayan ng Bibliya at buhay ni Jesus hanggang sa unang Iglesia, kasaysayang Kristiyano, at paglaganap ng ebanghelyo."
+      },
+      "studyTogether": {
+        "title": "Sama-samang pag-aaral",
+        "body": "Pag-aaral kasama ang iba, upang ang pag-unawa ay maibahagi, masubok, at maisabuhay — hindi lamang matanggap nang mag-isa."
+      }
+    },
+    "ctaLearning": "Tuklasin ang Kingdom School",
+    "ctaBible": "Bibliya at malalimang pag-aaral"
+  },
+  "AppExperience": {
+    "eyebrow": "Unawain dito. Maranasan sa app.",
+    "heading": "Kung saan ipinamumuhay ang P2P",
+    "body": "Ipinaliliwanag ng website na ito ang P2P. Sa mobile app talagang nakikilahok ang mga tao — sa Kasulatan, pag-aaral, ugnayan, panalangin, pamilya, at simbahan. Ito ang mga pangunahing bahagi nito:",
+    "areas": {
+      "home": {
+        "title": "Home",
+        "body": "Isang personal na panimulang punto — ipagpatuloy ang iyong paglalakbay sa pagdidisipulo, tingnan ang mahalaga ngayon, at pumunta sa mahahalagang bahagi ng P2P."
+      },
+      "learning": {
+        "title": "Pag-aaral",
+        "body": "Ang pangunahing bahagi ng pag-aaral: Kingdom School, Kingdom Stories, ang Learning Center, sama-samang pag-aaral, at iba pang ginagabayang karanasan sa pag-aaral."
+      },
+      "bible": {
+        "title": "Bibliya",
+        "body": "May sariling lugar ang Kasulatan, hiwalay sa pag-aaral — pang-araw-araw na pagbasa ng Bibliya at ginagabayang pag-aaral, kasama ang malalimang pag-aaral."
+      },
+      "messages": {
+        "title": "Mga mensahe",
+        "body": "Mga pribadong usapan at ugnayan sa pagdidisipulo — kasama ang P2P Mail, ang opisyal na inbox ng P2P, sa sarili nitong lugar."
+      },
+      "profile": {
+        "title": "Aking profile",
+        "body": "Ang iyong paglalakbay sa iisang lugar, kasama ang iyong Buhay na Puno at ang mga milestone na nagpapakita kung paano ka lumalago."
+      },
+      "more": {
+        "title": "Iba pa",
+        "body": "Mga karagdagang bahagi, kabilang ang Panalangin at Tuklasin."
+      }
+    },
+    "cta": "Maranasan ang P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Hindi nahanap ang pahina",
+    "eyebrow": "404",
+    "heading": "Hindi nahanap ang pahinang ito.",
+    "body": "Maaaring nailipat na ang pahina. Maaari kang bumalik sa home o tingnan kung paano gumagana ang P2P.",
+    "home": "Bumalik sa home",
+    "howItWorks": "Paano gumagana ang P2P"
+  },
+  "ErrorPage": {
+    "eyebrow": "May nangyaring mali",
+    "heading": "Hindi ma-load ang pahinang ito.",
+    "retry": "Subukang muli",
+    "home": "Bumalik sa home"
+  },
+  "Films": {
+    "metaTitle": "Mga pelikula tungkol sa P2P",
+    "metaDescription": "Labing-isang maiikling pelikula na nagpapakilala sa P2P Global — ang bisyon, mga gabay, mga simbahan, mga pamilya, ang Bibliya, pag-aaral, at ang buhay na nagmumula rito.",
+    "heroEyebrow": "Tungkol sa P2P",
+    "heroTitle": "Tuklasin ang bisyon, layunin, at mga karanasan ng P2P Global.",
+    "heroSubtitle": "Labing-isang pelikula — mula sa «The Habakkuk 2:14 Movement» hanggang sa kung paano nagiging buhay ang pag-aaral.",
+    "featuredEyebrow": "Tampok na pelikula",
+    "groupEyebrow": "Bahagi {n}",
+    "groups": {
+      "vision": "Ang aming bisyon",
+      "together": "Sama-samang paglago",
+      "living": "Pag-aaral at pamumuhay"
+    },
+    "playLabel": "I-play ang {title}",
+    "close": "Isara",
+    "filmLabel": "Pelikula",
+    "watch": "Panoorin · {duration}",
+    "languageNote": "Pumili ng boses at subtitle gamit ang language button sa player. Lalabas ang iba pang wika kapag nasuri at nailathala na.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Gaya ng tubig na tumatakip sa dagat",
+    "homeBody": "Magsimula sa pelikulang nagpapakilala sa kilusan — ang espirituwal na pangangailangan, ang panawagang kilalanin at isabuhay ang Salita ng Diyos, ang pananagutang ipasa ito, at ang bisyon ng isang lupang puno ng Kanyang kaluwalhatian. Sampu pang maiikling pelikula ang nagpapaliwanag sa bawat bahagi ng P2P.",
+    "homeCta": "Panoorin ang lahat ng labing-isang pelikula",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Ang kilusang P2P — ang bisyon nito, ang pundasyon nito sa Bibliya, at ang pandaigdigang misyon nito ng pagdidisipulo."
+      },
+      "02": {
+        "title": "Ang bisyon ng P2P Global",
+        "description": "Bakit umiiral ang P2P: ang bisyon at misyon nito, at kung bakit mahalaga na bawat isa ay matuto mula sa isang tao at tumulong sa isang tao na lumago."
+      },
+      "03": {
+        "title": "Maligayang pagdating sa P2P",
+        "description": "Pagtanggap sa P2P at ang pangunahing karanasan ng network."
+      },
+      "04": {
+        "title": "Ano ang isang gabay?",
+        "description": "Pagsama mula sa tao patungo sa tao: ang ugnayan ng gabay at ng nag-aaral, at kung paano gumagana ang mga ugnayan sa pagdidisipulo."
+      },
+      "05": {
+        "title": "Isang simbahang nagdidisipulo",
+        "description": "Paano sinusuportahan ng P2P ang mga simbahan at ang kanilang mga komunidad ng pagdidisipulo."
+      },
+      "06": {
+        "title": "Ang Bibliya at malalimang pag-aaral",
+        "description": "Ang karanasan sa Bibliya sa P2P, at malalimang pag-aaral para sa mas malalim na pag-unawa."
+      },
+      "07": {
+        "title": "Pag-aaral kasama ang P2P",
+        "description": "Paano gumagana ang pag-aaral sa P2P."
+      },
+      "08": {
+        "title": "Nagsisimula sa tahanan ang pagdidisipulo",
+        "description": "Pagdidisipulo sa pamilya at ang Family Circle."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Ang karanasan sa mga kuwento ng Bibliya ng Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Organisadong pag-aaral ng Bibliya na nagtatayo ng matibay na pundasyon."
+      },
+      "11": {
+        "title": "Mula sa pag-aaral tungo sa buhay",
+        "description": "Paano humahantong ang pag-aaral sa pagsasabuhay, binagong ugnayan, at paglilingkod."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Panoorin ang pelikula",
+    "learnHeading": "Ang matututunan mo sa pelikulang ito",
+    "01": {
+      "learn": [
+        "Ang espirituwal na pangangailangan, at ang panawagang kilalanin at isabuhay ang Salita ng Diyos.",
+        "Ang ating pananagutang ipasa ito — sa pamamagitan ng ugnayan at sa bawat henerasyon.",
+        "Ang bisyon ng isang lupang puno ng kaalaman sa kaluwalhatian ng PANGINOON."
+      ],
+      "action": "Tingnan ang lahat ng pelikula"
+    },
+    "02": {
+      "learn": [
+        "Bakit umiiral ang P2P.",
+        "Ang bisyon nito (Habakuk 2:14) at ang misyon nito (2 Timoteo 2:2).",
+        "Kung bakit mahalaga na bawat isa ay matuto mula sa isang tao at tumulong sa isang tao na lumago."
+      ],
+      "action": "Tingnan kung paano gumagana ang P2P"
+    },
+    "03": {
+      "learn": [
+        "Ano ang P2P, at ang pagtanggap na iniaalok nito.",
+        "Ang pangunahing karanasan ng network.",
+        "Kung saan nagsisimula ang iyong paglalakbay."
+      ],
+      "action": "Maranasan ang P2P"
+    },
+    "04": {
+      "learn": [
+        "Ano ang isang gabay, at kung bakit may pagsama mula sa tao patungo sa tao.",
+        "Ang ugnayan ng gabay at ng nag-aaral, at kung paano nito sinusuportahan ang pagdidisipulo.",
+        "Na ang isang gabay ay hindi kailanman pumapalit kay Cristo, sa Kasulatan, sa Banal na Espiritu, o sa lokal na simbahan."
+      ],
+      "action": "Tingnan kung paano dumarami ang pagdidisipulo"
+    },
+    "05": {
+      "learn": [
+        "Paano sinusuportahan ng P2P ang gawain ng pagdidisipulo ng isang simbahan.",
+        "Paano sama-samang natututo at lumalago ang isang komunidad ng simbahan.",
+        "Paano naglilingkod ang P2P sa lokal na simbahan sa halip na palitan ito."
+      ],
+      "action": "Ipakilala ang P2P sa iyong simbahan"
+    },
+    "06": {
+      "learn": [
+        "Ang karanasan sa Bibliya sa P2P.",
+        "Ano ang malalimang pag-aaral, at kung paano ito naiiba sa pang-araw-araw na pagbasa ng Bibliya.",
+        "Kung bakit ang Kasulatan ang nasa sentro ng lahat sa P2P."
+      ],
+      "action": "Tingnan kung paano gumagana ang pag-aaral"
+    },
+    "07": {
+      "learn": [
+        "Paano gumagana ang pag-aaral sa P2P.",
+        "Na ang pag-aaral ay nangangahulugang pag-unawa, pakikilahok, pagtatasa, at pagsasabuhay — hindi lamang panonood.",
+        "Kung paano ka inihahanda ng iyong natututunan upang tulungan ang iba na lumago."
+      ],
+      "action": "Tuklasin ang Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Paano sama-samang natututo at nag-aaral ng Kasulatan ang mga pamilya.",
+        "Paano sama-samang nananalangin at nagpapalakas-loob sa isa't isa ang mga pamilya.",
+        "Paano tinutulungan ng Family Circle ang isang pamilya na sama-samang lumago."
+      ],
+      "action": "Maranasan ang P2P bilang pamilya"
+    },
+    "09": {
+      "learn": [
+        "Ang karanasan sa mga kuwento ng Bibliya ng Kingdom Stories.",
+        "Paano tumutulong ang mga kuwento na maunawaan ang Kasulatan at ang kasaysayan ng bayan ng Diyos.",
+        "Paano humahantong ang bawat kabanata sa pagninilay at pagsasabuhay."
+      ],
+      "action": "Pumasok sa isang kuwento"
+    },
+    "10": {
+      "learn": [
+        "Ang layunin ng organisadong pag-aaral ng Bibliya.",
+        "Paano nagtatayo ng matibay na pundasyon ang Core Foundations.",
+        "Paano nagpapatuloy ang pag-aaral lampas sa mga pundasyon."
+      ],
+      "action": "Tingnan kung paano gumagana ang pag-aaral"
+    },
+    "11": {
+      "learn": [
+        "Paano humahantong ang pag-aaral sa pagsasabuhay.",
+        "Paano nito hinuhubog ang pang-araw-araw na buhay, ugnayan, at mga desisyon.",
+        "Paano nagiging paglilingkod sa iba ang pag-aaral."
+      ],
+      "action": "Tuklasin ang mga kaloob at paglilingkod"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Tungkol sa P2P",
+    "languagesLabel": "Audio at subtitle",
+    "voice": "Boses",
+    "subtitles": "Subtitle",
+    "off": "Naka-off",
+    "original": "orihinal",
+    "man": "lalaki",
+    "woman": "babae",
+    "done": "Tapos na",
+    "speedTitle": "Bilis ng pag-play",
+    "speedLabel": "Bilis ng pag-play {speed}x",
+    "normal": "Normal",
+    "speedUnavailable": "Hindi available ang bilis na ito sa device na ito.",
+    "play": "I-play",
+    "pause": "I-pause",
+    "position": "Posisyon ng pag-play",
+    "subtitlesOn": "I-on ang subtitle",
+    "subtitlesOff": "I-off ang subtitle",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Lumabas sa full screen",
+    "close": "Isara",
+    "thanks": "Salamat sa panonood",
+    "watchAgain": "Panoorin muli",
+    "error": "Hindi ma-play ang video. Suriin ang iyong koneksyon at subukang muli. Na-save ang iyong posisyon.",
+    "retry": "Subukang muli",
+    "englishOnly": "Nasa Ingles ang pelikulang ito. Lalabas dito ang iba pang wika kapag nailathala na.",
+    "audioMissing": "Wala pang boses sa {lang} — orihinal na audio na may subtitle sa {lang}.",
+    "allMissing": "Wala pa ang video na ito sa {lang} — orihinal na audio at subtitle sa Ingles."
+  }
+}

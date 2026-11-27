@@ -7,14 +7,21 @@
     "fullName": "Peer to Peer Global Discipleship Network",
     "centerLine1": "Niet ons werk. Zijn werk.",
     "centerLine2": "Niet onze eer. Zijn eer.",
-    "centerLine3": "Jezus Christus centraal."
+    "centerLine3": "Jezus Christus centraal.",
+    "tagline": "Iedereen leert van iemand en helpt iemand groeien.",
+    "positioning": "Gelovigen toerusten om te groeien in Christus. Iedereen leert van iemand. Iedereen helpt iemand groeien. Geworteld in de Schrift. Met Jezus in het midden. Tot zijn eer."
   },
   "Nav": {
     "vision": "Visie",
     "howItWorks": "Hoe het werkt",
     "experienceP2p": "Ervaar P2P",
     "openMenu": "Menu openen",
-    "closeMenu": "Menu sluiten"
+    "closeMenu": "Menu sluiten",
+    "learning": "Leren",
+    "stories": "Kingdom Stories",
+    "explore": "Ontdek P2P",
+    "primary": "Hoofdnavigatie",
+    "skipToContent": "Naar de inhoud"
   },
   "Footer": {
     "vision": "Visie",
@@ -29,35 +36,99 @@
     "privacy": "Privacy",
     "terms": "Voorwaarden",
     "contact": "Contact",
-    "poweredBy": "Mogelijk gemaakt door Amen Kingdom Tech Ministry"
+    "poweredBy": "Mogelijk gemaakt door Amen Kingdom Tech Ministry",
+    "groupUnderstand": "P2P begrijpen",
+    "groupLearn": "Leren en groeien",
+    "groupCommunity": "Gemeenschap",
+    "groupAbout": "Over ons",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Bijbel en verdiepende studie",
+    "livingTree": "De Levende Boom",
+    "peerGuide": "Peer-gidsen",
+    "gifts": "Gaven en dienst",
+    "messaging": "Berichten en P2P Mail",
+    "about": "Over P2P",
+    "join": "Beleef P2P",
+    "freeNote": "Gratis voor personen, gezinnen, kerken, scholen, organisaties, gemeenschappen en andere groepen en instellingen.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Voettekst",
+    "films": "Films over P2P",
+    "learning": "Leren"
   },
   "Hero": {
     "ctaExperience": "Ervaar P2P",
-    "understandVsExperience": "Deze website helpt je P2P te begrijpen. De app is waar je het echt ervaart.",
-    "discoverJourney": "Ontdek de reis ↓"
+    "understandLine1": "Deze website helpt je P2P te begrijpen.",
+    "understandLine2": "De app is waar je het echt ervaart.",
+    "discoverJourney": "Ontdek de reis ↓",
+    "titleLine1": "Iedereen leert van iemand.",
+    "titleLine2": "Iedereen helpt iemand groeien.",
+    "tagline1": "Gelovigen toerusten om te groeien in Christus.",
+    "tagline2": "Geworteld in de Schrift. Met Jezus in het midden. Tot zijn eer.",
+    "description": "P2P Global is een netwerk voor discipelschap van persoon tot persoon — mensen die anderen helpen groeien door de Schrift, leren, relaties, toepassing en dienst.",
+    "ctaVision": "Ontdek de visie",
+    "imageAlt": "Mensen zitten in een kring en bestuderen samen opengeslagen Bijbels"
   },
   "HeroVideo": {
     "ariaLabel": "Veel handen die samen een Bijbel vasthouden"
   },
   "ExploreFurther": {
-    "eyebrow": "Verdiep je verder"
+    "eyebrow": "Verdiep je verder",
+    "heading": "Begrijp elk onderdeel voordat je het beleeft.",
+    "body": "Elk onderdeel van P2P wordt op een eigen pagina uitgelegd. Lees wat nu voor jou belangrijk is, of kom later terug — in de app beleef je het."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
-      "title": "Aan de slag"
+      "title": "Aan de slag",
+      "description": "Hoe de reis begint — van aanmelden tot oplopen met een peer-gids."
     },
     "generationalForest": {
-      "title": "Het Generationele Woud"
+      "title": "Het Generationele Woud",
+      "description": "Hoe discipelschap zich vermenigvuldigt door generaties van relaties."
     },
     "prayer": {
-      "title": "Gebed"
+      "title": "Gebed",
+      "description": "Gebed verweven met het dagelijkse discipelschap, in de app te vinden onder ‘Meer’."
     },
     "grain": {
-      "title": "Graan en Uitnodigingen"
+      "title": "Graan en Uitnodigingen",
+      "description": "Anderen uitnodigen voor de reis — een getuigenis, geen score."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Gestructureerde vorming in het Koninkrijk, te beginnen met Core Foundations (meer dan 180 lessen, en het worden er meer)."
+    },
+    "bible": {
+      "title": "Bijbel en verdiepende studie",
+      "description": "Het gewone lezen van de Schrift, begeleide bijbelstudie en verdiepende studie voor meer inzicht."
+    },
+    "livingTree": {
+      "title": "De Levende Boom",
+      "description": "Hoe groei zichtbaar wordt: deelname, leren, toepassing en dienst."
+    },
+    "peerGuide": {
+      "title": "Peer-gidsen",
+      "description": "Iemand begeleiden — en zelf in staat worden om iemand anders te gidsen."
+    },
+    "studyTogether": {
+      "title": "Samen studeren",
+      "description": "Een gedeelde leerervaring die elk leergebied ondersteunt."
+    },
+    "messaging": {
+      "title": "Berichten en P2P Mail",
+      "description": "Privégesprekken, privégroepen, oproepen en de officiële inbox P2P Mail."
+    },
+    "profile": {
+      "title": "Mijn profiel",
+      "description": "Je reis op één plek — je Levende Boom, je groeifase en je mijlpalen."
+    },
+    "learning": {
+      "title": "Leren",
+      "description": "Hoe mensen leren, begrijpen, deelnemen en groeien — het Leercentrum, samen studeren en toetsing."
     }
   },
   "JesusCenter": {
-    "heading": "Jezus Christus centraal."
+    "heading": "Jezus Christus centraal.",
+    "body": "P2P is niet de held van dit verhaal. Het is een instrument dat gelovigen helpt te leren, te groeien, met anderen op te lopen, te dienen en zich te vermenigvuldigen. Het vervangt Jezus Christus, de Schrift, de Heilige Geest, de plaatselijke kerk en de voorgangers en leiders die God aan zijn kerk heeft gegeven niet."
   },
   "Scripture": {
     "vision": {
@@ -68,7 +139,8 @@
     "mission": {
       "eyebrow": "Missie",
       "reference": "2 Timoteüs 2:2",
-      "text": "En hetgeen gij van mij gehoord hebt onder vele getuigen, dat vertrouw aan getrouwe mensen, welke bekwaam zullen zijn om ook anderen te leren."
+      "text": "En hetgeen gij van mij gehoord hebt onder vele getuigen, dat vertrouw aan getrouwe mensen, welke bekwaam zullen zijn om ook anderen te leren.",
+      "footer": "Iedereen leert van iemand en helpt iemand groeien. Dat is het discipelschapspatroon van P2P."
     },
     "gifts": {
       "reference": "1 Petrus 4:10",
@@ -111,13 +183,16 @@
     "eyebrow": "Hoe discipelen zich vermenigvuldigen",
     "steps": {
       "learn": {
-        "title": "IK LEER"
+        "title": "IK LEER",
+        "body": "Ontvangen van een peer-gids — de Schrift, gesprekken en leren."
       },
       "grow": {
-        "title": "IK GROEI"
+        "title": "IK GROEI",
+        "body": "Wortels gaan dieper. Onderwijs wordt begrepen en toegepast. Het geloof wordt volwassen."
       },
       "helpSomeone": {
-        "title": "IK HELP IEMAND GROEIEN"
+        "title": "IK HELP IEMAND GROEIEN",
+        "body": "Naast iemand meelopen en delen wat mij is geleerd — in relatie, niet in hiërarchie."
       },
       "theyHelp": {
         "title": "ZIJ HELPEN IEMAND GROEIEN",
@@ -126,28 +201,56 @@
       "multiply": {
         "title": "DISCIPELEN VERMENIGVULDIGEN ZICH",
         "body": "Generationele impact breidt zich uit."
+      },
+      "nations": {
+        "title": "DE VOLKEN",
+        "body": "De visie: de aarde vol van de kennis van de heerlijkheid van de Heer."
       }
-    }
+    },
+    "heading": "De een helpt de ander groeien",
+    "body": "Iemand leert. Iemand groeit. Iemand helpt een ander groeien. Die persoon helpt op zijn beurt weer iemand anders groeien. Dat is het generatiepatroon van 2 Timoteüs 2:2.",
+    "ctaPeerGuide": "Peer-gidsen",
+    "ctaForest": "Het Generatiebos"
   },
   "TreeJourney": {
     "heading": "Een Reis, Geen Status",
     "stages": {
       "sprout": {
-        "title": "KIEM"
+        "title": "KIEM",
+        "body": "De eerste tekenen van groei — deelname en leren zijn begonnen."
       },
       "young": {
-        "title": "JONGE BOOM"
+        "title": "JONGE BOOM",
+        "body": "Wortels die door leren dieper gaan, en groei die in de praktijk zichtbaar wordt."
       },
       "fruitful": {
-        "title": "VRUCHTBARE BOOM"
+        "title": "VRUCHTBARE BOOM",
+        "body": "Leren dat in het leven wordt toegepast en in dienst wordt gedeeld — vrucht die anderen kunnen zien."
       },
       "forestBuilder": {
-        "title": "WOUDBOUWER"
+        "title": "WOUDBOUWER",
+        "body": "Anderen helpen groeien, die op hun beurt weer anderen helpen — discipelschap vermenigvuldigt zich."
       },
       "forestNations": {
-        "title": "WOUD DER NATIES"
+        "title": "WOUD DER NATIES",
+        "body": "De visie van Habakuk 2:14 — een horizon van visie, geen bewering over het huidige bereik."
+      },
+      "seed": {
+        "title": "SLAPEND ZAAD",
+        "body": "De reis begint. Er is iets geplant."
       }
-    }
+    },
+    "eyebrow": "De Levende Boom",
+    "body": "De Levende Boom maakt zichtbaar hoe een deelnemer zich ontwikkelt in discipelschap — de tekenen van deelname, leren, toepassing en dienst. Het is geen spel, geen ranglijst en geen maatstaf voor iemands waarde.",
+    "ariaLabel": "Groeifasen van de Levende Boom van P2P",
+    "dimensionsEyebrow": "Groei is zichtbaar in vier dimensies",
+    "dimensions": {
+      "participation": "Deelname",
+      "learning": "Leren",
+      "application": "Toepassing",
+      "service": "Dienst"
+    },
+    "learnMore": "Hoe groei zichtbaar wordt"
   },
   "BodyOfChristEngine": {
     "eyebrow": "Elke Gelovige Heeft Gaven",
@@ -185,6 +288,11 @@
         "title": "BEDIENINGSGAVEN",
         "examples": "Evangelisatie, gebed en voorbede, aanbidding, discipelschap, Bijbelonderwijs",
         "outcome": "GEESTELIJKE VERMENIGVULDIGING"
+      },
+      "practical": {
+        "title": "PRAKTISCHE HULP",
+        "examples": "Gastvrijheid, vervoer, vertaling, organisatie, dagelijkse hulp voor wie het nodig heeft",
+        "outcome": "ANDEREN VERSTERKEN"
       }
     },
     "examples": {
@@ -220,7 +328,8 @@
         ],
         "body": "Creëert visuele middelen, ondersteunt aanbiddingsgemeenschappen en draagt bij aan discipelschapsmateriaal."
       }
-    }
+    },
+    "intro": "Het lichaam van Christus heeft veel leden, en gelovigen hebben verschillende gaven. Wat je leert kan vormgeven hoe je dient, en de kennis, ervaring en vaardigheden die God je heeft gegeven kunnen iemand anders versterken. Discipelschap wordt dienst — en dienst is trouw rentmeesterschap, geen status."
   },
   "KingdomServiceNetwork": {
     "eyebrow": "Een Visie op Hoe Gelovigen Dienen",
@@ -243,25 +352,40 @@
       "translation": "Beschikbaar om te helpen bij het vertalen van discipelschapsmateriaal",
       "programming": "Beschikbaar om programmeren te onderwijzen",
       "worshipMusic": "Kan helpen met aanbidding en muziek"
-    }
+    },
+    "disclaimer": "Dit zijn voorbeelden die de visie illustreren, geen actieve gids. P2P is geen commerciële marktplaats, geen freelanceplatform en geen gids voor betaalde diensten — het hart ervan is dienst, rentmeesterschap en anderen ondersteunen. Elke functie om gaven te ontdekken zou bescherming, privacy en moderatie vereisen die passen bij wat er wordt aangeboden."
   },
   "Ecosystem": {
     "explore": "Verken",
     "items": {
       "prayer": {
-        "title": "GEBED"
+        "title": "GEBED",
+        "body": "Gebed verweven met het dagelijkse discipelschap — echte mensen, echte gebeden, geen ranglijsten."
       },
       "family": {
-        "title": "GEZIN"
+        "title": "GEZIN",
+        "body": "De Gezinskring — samenkomen, leren, bidden en samen groeien thuis."
       },
       "church": {
-        "title": "KERK"
+        "title": "KERK",
+        "body": "P2P dient de plaatselijke kerk en haar discipelschapsgemeenschap. Het vervangt haar niet."
       },
       "missions": {
         "title": "ZENDING",
         "body": "Zie het veld. Hoor het verhaal. Bid voor de werkers."
+      },
+      "study": {
+        "title": "SAMEN STUDEREN",
+        "body": "Gedeeld leren dat elke fase van de leerreis ondersteunt."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Het verhaal van Gods volk en zijn kerk leren kennen."
       }
-    }
+    },
+    "eyebrow": "Waar discipelschap wordt geleefd",
+    "heading": "Gezinnen. Kerken. Gemeenschappen.",
+    "intro": "Discipelschap is relationeel. P2P ondersteunt het waar mensen al thuishoren — thuis, in de plaatselijke kerk en in de gemeenschappen die zij dienen."
   },
   "GlobalCommunity": {
     "eyebrow": "Wereldwijde Gemeenschap",
@@ -282,7 +406,11 @@
     }
   },
   "KingdomStoriesPreview": {
-    "readStory": "Lees het verhaal"
+    "readStory": "Lees het verhaal",
+    "eyebrow": "Kingdom Stories",
+    "heading": "Leer het verhaal van Gods volk kennen",
+    "body": "Van de bijbelse geschiedenis en het leven van Jezus tot de vroege kerk, de kerkvaders, de christelijke geschiedenis en de verspreiding van het evangelie — zorgvuldig verteld, om te begrijpen en niet alleen door te bladeren.",
+    "exploreAll": "Ontdek Kingdom Stories"
   },
   "Faq": {
     "eyebrow": "Vragen",
@@ -351,6 +479,301 @@
   "FinalCTA": {
     "headingLine1": "Iedereen leert van iemand.",
     "question": "Wie ga jij helpen groeien?",
-    "ctaExperience": "Ervaar P2P"
+    "ctaExperience": "Ervaar P2P",
+    "headingLine2": "Iedereen helpt iemand groeien.",
+    "ctaExplore": "Ontdek de visie",
+    "freeNote": "Gratis voor personen, gezinnen, kerken, scholen, organisaties, gemeenschappen en andere groepen en instellingen."
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global is een netwerk voor discipelschap van persoon tot persoon dat gelovigen toerust om te groeien in Christus. Iedereen leert van iemand. Iedereen helpt iemand groeien. Geworteld in de Schrift. Met Jezus in het midden. Tot zijn eer.",
+    "shortDescription": "Iedereen leert van iemand en helpt iemand groeien."
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Van persoon tot persoon",
+    "heading": "Discipelschap dat van persoon tot persoon wordt doorgegeven",
+    "subheading": "Geen platform dat mensen onderwijst, maar mensen die anderen helpen groeien — door de Schrift, relaties, toepassing en dienst.",
+    "learnMore": "Bekijk hoe het werkt",
+    "steps": {
+      "learn": {
+        "title": "Leer van iemand",
+        "body": "Elke deelnemer loopt op met een peer-gids — een broer of zus in het geloof die deelt wat hij of zij heeft geleerd en helpt de Schrift te begrijpen en toe te passen."
+      },
+      "grow": {
+        "title": "Groei in Christus",
+        "body": "Groei is geworteld in de Schrift en zichtbaar in het leven: leren dat begrepen, toegepast en in dienst geleefd wordt."
+      },
+      "guide": {
+        "title": "Help iemand groeien",
+        "body": "Wat je hebt ontvangen, geef je door. Na verloop van tijd wordt elke deelnemer in staat om iemand anders te begeleiden — naar het patroon van 2 Timoteüs 2:2."
+      }
+    },
+    "notEyebrow": "Wat P2P niet vervangt",
+    "notItems": [
+      "P2P vervangt Jezus Christus, de Schrift, de Heilige Geest, de plaatselijke kerk en de rechtmatige voorgangers en leiders van de kerk niet.",
+      "P2P presenteert AI niet als leraar, mentor, herder of geestelijke beoordelaar. Het zijn mensen die mensen helpen groeien."
+    ]
+  },
+  "LearningJourney": {
+    "eyebrow": "Schrift en leren",
+    "heading": "Geworteld in de Schrift. Samen leren.",
+    "body": "Leren in P2P is geen losse cursus en geen bibliotheek met content. Het brengt bijbellezen, gestructureerd discipelschap, kerkgeschiedenis en gezamenlijke studie samen — en wijst altijd naar de Schrift zelf.",
+    "items": {
+      "bible": {
+        "title": "De Bijbel",
+        "body": "De Bijbel is een hoofdonderdeel van de app, los van leren — gewoon lezen van de Schrift, begeleide bijbelstudie en verdiepende studie voor meer inzicht."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Gestructureerd leren in discipelschap, te beginnen met Core Foundations — op dit moment 188 gepubliceerde lessen in drie cursussen, gevolgd vanaf het allereerste begin van de reis — en verder daarna."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Het verhaal van Gods volk leren kennen — van de bijbelse geschiedenis en het leven van Jezus tot de vroege kerk, de christelijke geschiedenis en de verspreiding van het evangelie."
+      },
+      "studyTogether": {
+        "title": "Samen studeren",
+        "body": "Leren naast anderen, zodat inzicht wordt gedeeld, getoetst en toegepast — en niet alleen in je eentje wordt geconsumeerd."
+      }
+    },
+    "ctaLearning": "Ontdek Kingdom School",
+    "ctaBible": "Bijbel en verdiepende studie"
+  },
+  "AppExperience": {
+    "eyebrow": "Begrijp het hier. Beleef het in de app.",
+    "heading": "Waar P2P wordt geleefd",
+    "body": "Deze website legt P2P uit. In de mobiele app nemen mensen echt deel — aan de Schrift, leren, relaties, gebed, gezin en kerk. Dit zijn de belangrijkste onderdelen:",
+    "areas": {
+      "home": {
+        "title": "Start",
+        "body": "Een persoonlijk beginpunt — ga verder met je discipelschapsreis, zie wat nu belangrijk is en ga naar de belangrijke onderdelen van P2P."
+      },
+      "learning": {
+        "title": "Leren",
+        "body": "Het centrale leergebied: Kingdom School, Kingdom Stories, het Leercentrum, samen studeren en andere begeleide leerervaringen."
+      },
+      "bible": {
+        "title": "Bijbel",
+        "body": "De Schrift heeft een eigen plek, los van leren — gewoon bijbellezen en begeleide bijbelstudie, inclusief verdiepende studie."
+      },
+      "messages": {
+        "title": "Berichten",
+        "body": "Privégesprekken en discipelschapsrelaties — met P2P Mail, de officiële inbox van P2P, op een eigen plek."
+      },
+      "profile": {
+        "title": "Mijn profiel",
+        "body": "Je reis op één plek, inclusief je Levende Boom en de mijlpalen die laten zien hoe je groeit."
+      },
+      "more": {
+        "title": "Meer",
+        "body": "Extra onderdelen, waaronder Gebed en Ontdekken."
+      }
+    },
+    "cta": "Beleef P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Pagina niet gevonden",
+    "eyebrow": "404",
+    "heading": "Deze pagina is niet gevonden.",
+    "body": "De pagina is mogelijk verplaatst. Je kunt teruggaan naar de startpagina of bekijken hoe P2P werkt.",
+    "home": "Terug naar start",
+    "howItWorks": "Hoe P2P werkt"
+  },
+  "ErrorPage": {
+    "eyebrow": "Er ging iets mis",
+    "heading": "Deze pagina kon niet worden geladen.",
+    "retry": "Opnieuw proberen",
+    "home": "Terug naar start"
+  },
+  "Films": {
+    "metaTitle": "Films over P2P",
+    "metaDescription": "Elf korte films die P2P Global voorstellen — de visie, peer-gidsen, kerken, gezinnen, de Bijbel, leren en het leven dat daaruit voortkomt.",
+    "heroEyebrow": "Over P2P",
+    "heroTitle": "Ontdek de visie, het doel en de ervaringen van P2P Global.",
+    "heroSubtitle": "Elf films — van ‘The Habakkuk 2:14 Movement’ tot hoe leren leven wordt.",
+    "featuredEyebrow": "Uitgelichte film",
+    "groupEyebrow": "Deel {n}",
+    "groups": {
+      "vision": "Onze visie",
+      "together": "Samen groeien",
+      "living": "Leren en leven"
+    },
+    "playLabel": "{title} afspelen",
+    "close": "Sluiten",
+    "filmLabel": "Film",
+    "watch": "Bekijken · {duration}",
+    "languageNote": "Kies een stem en ondertitels met de taalknop in de speler. Er verschijnen meer talen zodra ze zijn nagekeken en gepubliceerd.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Zoals de wateren de zee bedekken",
+    "homeBody": "Begin met de film die de beweging voorstelt — de geestelijke nood, de roeping om Gods Woord te kennen en te leven, de verantwoordelijkheid om het door te geven en de visie van een aarde vol van zijn heerlijkheid. Tien andere korte films leggen elk onderdeel van P2P uit.",
+    "homeCta": "Bekijk alle elf films",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "De P2P-beweging — haar visie, bijbelse fundament en wereldwijde missie van discipelschap."
+      },
+      "02": {
+        "title": "De visie van P2P Global",
+        "description": "Waarom P2P bestaat: de visie en missie, en waarom het belangrijk is dat iedereen van iemand leert en iemand helpt groeien."
+      },
+      "03": {
+        "title": "Welkom bij P2P",
+        "description": "Een welkom bij P2P en de basiservaring van het netwerk."
+      },
+      "04": {
+        "title": "Wat is een peer-gids?",
+        "description": "Begeleiding van persoon tot persoon: de relatie tussen gids en leerling, en hoe discipelschapsrelaties werken."
+      },
+      "05": {
+        "title": "Een kerk die discipelen maakt",
+        "description": "Hoe P2P kerken en hun discipelschapsgemeenschappen ondersteunt."
+      },
+      "06": {
+        "title": "De Bijbel en verdiepende studie",
+        "description": "De bijbelervaring in P2P en verdiepende studie voor meer inzicht."
+      },
+      "07": {
+        "title": "Leren met P2P",
+        "description": "Hoe leren werkt in P2P."
+      },
+      "08": {
+        "title": "Discipelschap begint thuis",
+        "description": "Discipelschap in het gezin en de Gezinskring."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "De bijbelverhaalervaring van Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Gestructureerd bijbels leren dat een stevig fundament legt."
+      },
+      "11": {
+        "title": "Van leren naar leven",
+        "description": "Hoe leren leidt tot toepassing, veranderde relaties en dienst."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Bekijk de film",
+    "learnHeading": "Wat je in deze film leert",
+    "01": {
+      "learn": [
+        "De geestelijke nood en de roeping om Gods Woord te kennen en te leven.",
+        "Onze verantwoordelijkheid om het door te geven — via relaties en over generaties heen.",
+        "De visie van een aarde vol van de kennis van de heerlijkheid van de Heer."
+      ],
+      "action": "Bekijk alle films"
+    },
+    "02": {
+      "learn": [
+        "Waarom P2P bestaat.",
+        "De visie (Habakuk 2:14) en de missie (2 Timoteüs 2:2).",
+        "Waarom het belangrijk is dat iedereen van iemand leert en iemand helpt groeien."
+      ],
+      "action": "Bekijk hoe P2P werkt"
+    },
+    "03": {
+      "learn": [
+        "Wat P2P is en het welkom dat het biedt.",
+        "De basiservaring van het netwerk.",
+        "Waar je reis begint."
+      ],
+      "action": "Beleef P2P"
+    },
+    "04": {
+      "learn": [
+        "Wat een peer-gids is en waarom begeleiding van persoon tot persoon bestaat.",
+        "De relatie tussen gids en leerling, en hoe die discipelschap ondersteunt.",
+        "Dat een peer-gids nooit Christus, de Schrift, de Heilige Geest of de plaatselijke kerk vervangt."
+      ],
+      "action": "Zie hoe discipelschap zich vermenigvuldigt"
+    },
+    "05": {
+      "learn": [
+        "Hoe P2P het discipelschapswerk van een kerk ondersteunt.",
+        "Hoe een kerkgemeenschap samen leert en groeit.",
+        "Hoe P2P de plaatselijke kerk dient in plaats van haar te vervangen."
+      ],
+      "action": "Stel P2P voor aan je kerk"
+    },
+    "06": {
+      "learn": [
+        "De bijbelervaring in P2P.",
+        "Wat verdiepende studie is en hoe die verschilt van gewoon bijbellezen.",
+        "Waarom de Schrift in P2P in het centrum van alles staat."
+      ],
+      "action": "Bekijk hoe leren werkt"
+    },
+    "07": {
+      "learn": [
+        "Hoe leren werkt in P2P.",
+        "Dat leren betekent: begrijpen, deelnemen, getoetst worden en toepassen — niet alleen kijken.",
+        "Hoe wat je leert je voorbereidt om iemand anders te helpen groeien."
+      ],
+      "action": "Ontdek Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Hoe gezinnen samen leren en de Schrift bestuderen.",
+        "Hoe gezinnen samen bidden en elkaar bemoedigen.",
+        "Hoe de Gezinskring een gezin helpt samen te groeien."
+      ],
+      "action": "Beleef P2P als gezin"
+    },
+    "09": {
+      "learn": [
+        "De bijbelverhaalervaring van Kingdom Stories.",
+        "Hoe verhalen helpen de Schrift en de geschiedenis van Gods volk te begrijpen.",
+        "Hoe elk hoofdstuk leidt tot bezinning en toepassing."
+      ],
+      "action": "Stap in een verhaal"
+    },
+    "10": {
+      "learn": [
+        "Het doel van gestructureerd bijbels leren.",
+        "Hoe Core Foundations een stevig fundament legt.",
+        "Hoe het leren verdergaat na de basis."
+      ],
+      "action": "Bekijk hoe leren werkt"
+    },
+    "11": {
+      "learn": [
+        "Hoe leren leidt tot toepassing.",
+        "Hoe het het dagelijks leven, relaties en beslissingen vormt.",
+        "Hoe leren dienst aan anderen wordt."
+      ],
+      "action": "Ontdek gaven en dienst"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Over P2P",
+    "languagesLabel": "Audio en ondertitels",
+    "voice": "Stem",
+    "subtitles": "Ondertitels",
+    "off": "Uit",
+    "original": "origineel",
+    "man": "man",
+    "woman": "vrouw",
+    "done": "Klaar",
+    "speedTitle": "Afspeelsnelheid",
+    "speedLabel": "Afspeelsnelheid {speed}x",
+    "normal": "Normaal",
+    "speedUnavailable": "Deze snelheid is niet beschikbaar op dit apparaat.",
+    "play": "Afspelen",
+    "pause": "Pauzeren",
+    "position": "Afspeelpositie",
+    "subtitlesOn": "Ondertitels aanzetten",
+    "subtitlesOff": "Ondertitels uitzetten",
+    "fullscreen": "Volledig scherm",
+    "exitFullscreen": "Volledig scherm sluiten",
+    "close": "Sluiten",
+    "thanks": "Bedankt voor het kijken",
+    "watchAgain": "Opnieuw bekijken",
+    "error": "De video kon niet worden afgespeeld. Controleer je verbinding en probeer het opnieuw. Je positie is opgeslagen.",
+    "retry": "Opnieuw proberen",
+    "englishOnly": "Deze film is in het Engels. Andere talen verschijnen hier zodra ze zijn gepubliceerd.",
+    "audioMissing": "De voice-over in het {lang} is nog niet beschikbaar — originele audio met ondertitels in het {lang}.",
+    "allMissing": "Deze video is nog niet beschikbaar in het {lang} — originele audio en Engelse ondertitels."
   }
 }

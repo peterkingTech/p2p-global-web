@@ -5,6 +5,7 @@ import HowItActuallyWorks from "@/components/sections/HowItActuallyWorks";
 import LearningJourney from "@/components/sections/LearningJourney";
 import AppExperience from "@/components/sections/AppExperience";
 import JesusCenter from "@/components/sections/JesusCenter";
+import MovementFilmFeature from "@/components/films/MovementFilmFeature";
 import ScriptureFull from "@/components/sections/ScriptureFull";
 import SeedToNations from "@/components/sections/SeedToNations";
 import DiscipleMultiplication from "@/components/sections/DiscipleMultiplication";
@@ -39,12 +40,14 @@ export default async function Home() {
   return (
     <>
       <Hero />
+      <MovementFilmFeature />
       <div id="vision">
         <ScriptureFull
           eyebrow={tVision("eyebrow")}
           reference={tVision("reference")}
           text={tVision("text")}
           mediaKey="vision"
+          filmId="02"
         />
       </div>
       <ScriptureFull
@@ -55,6 +58,7 @@ export default async function Home() {
         footer={tMission("footer")}
         reverse
         tone="forest"
+        filmId="04"
       />
       <JesusCenter />
       <div id="how-it-works">
@@ -75,7 +79,7 @@ export default async function Home() {
       <SeedToNations />
       <GlobalCommunity />
       <div id="app">
-        <AppExperience />
+        <AppExperience filmId="03" />
       </div>
       <Faq scope="core" tone="dark" />
       <FinalCTA />

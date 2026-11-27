@@ -1,0 +1,1845 @@
+{
+  "LanguageSwitcher": {
+    "label": "Èdè"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global jẹ́ nẹ́tíwọ̀ọ̀kì ìdàpọ̀ ọmọ-ẹ̀yìn láti ọ̀dọ̀ ènìyàn kan sí ẹlòmíràn, tí ó ń mú àwọn onígbàgbọ́ gbaradì láti dàgbà nínú Kristi. Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan. Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà. Ó ta gbòǹgbò nínú Ìwé Mímọ́. Jésù ló wà ní àárín. Fún ògo Rẹ̀.",
+    "shortDescription": "Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan, ó sì ń ran ẹnìkan lọ́wọ́ láti dàgbà."
+  },
+  "Brand": {
+    "tagline": "Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan, ó sì ń ran ẹnìkan lọ́wọ́ láti dàgbà.",
+    "positioning": "Mímú àwọn onígbàgbọ́ gbaradì láti dàgbà nínú Kristi. Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan. Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà. Ó ta gbòǹgbò nínú Ìwé Mímọ́. Jésù ló wà ní àárín. Fún ògo Rẹ̀.",
+    "centerLine1": "Kì í ṣe iṣẹ́ wa. Iṣẹ́ Rẹ̀ ni.",
+    "centerLine2": "Kì í ṣe ògo wa. Ògo Rẹ̀ ni.",
+    "centerLine3": "Jésù Kristi ló wà ní àárín."
+  },
+  "Nav": {
+    "vision": "Ìran",
+    "howItWorks": "Bí Ó Ṣe Ń Ṣiṣẹ́",
+    "learning": "Ẹ̀kọ́",
+    "stories": "Kingdom Stories",
+    "explore": "Mọ̀ nípa P2P",
+    "experienceP2p": "Ní ìrírí P2P",
+    "openMenu": "Ṣí àkójọ",
+    "closeMenu": "Pa àkójọ dé",
+    "primary": "Ìtọ́sọ́nà pàtàkì",
+    "skipToContent": "Lọ sí àkóónú"
+  },
+  "Footer": {
+    "groupUnderstand": "Lóye P2P",
+    "groupLearn": "Kọ́ ẹ̀kọ́ kí o sì dàgbà",
+    "groupCommunity": "Àwùjọ",
+    "groupAbout": "Nípa wa",
+    "vision": "Ìran",
+    "howItWorks": "Bí Ó Ṣe Ń Ṣiṣẹ́",
+    "discipleship": "Ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "missions": "Iṣẹ́ ìránṣẹ́",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Ìṣẹ́gun Ìjọba",
+    "families": "Àwọn ìdílé",
+    "churches": "Àwọn ìjọ",
+    "faq": "Àwọn ìbéèrè tí a sábà máa ń béèrè",
+    "privacy": "Ìpamọ́",
+    "terms": "Àwọn òfin",
+    "contact": "Kàn sí wa",
+    "poweredBy": "Amen Kingdom Tech Ministry ló ń ṣe àtìlẹ́yìn rẹ̀",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Bíbélì àti ẹ̀kọ́ jíjinlẹ̀",
+    "livingTree": "Igi Alààyè",
+    "peerGuide": "Àwọn atọ́nà",
+    "gifts": "Ẹ̀bùn àti iṣẹ́ ìsìn",
+    "messaging": "Ìfiránṣẹ́ àti P2P Mail",
+    "about": "Nípa P2P",
+    "join": "Ní ìrírí P2P",
+    "freeNote": "Ọ̀fẹ́ ni fún ẹnìkọ̀ọ̀kan, ìdílé, ìjọ, ilé ìwé, àjọ, àwùjọ àti àwọn ẹgbẹ́ àti ilé iṣẹ́ mìíràn.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Ìsàlẹ̀ ojú-ewé",
+    "films": "Àwọn fíìmù nípa P2P",
+    "learning": "Ẹ̀kọ́"
+  },
+  "Hero": {
+    "titleLine1": "Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan.",
+    "titleLine2": "Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà.",
+    "tagline1": "Mímú àwọn onígbàgbọ́ gbaradì láti dàgbà nínú Kristi.",
+    "tagline2": "Ó ta gbòǹgbò nínú Ìwé Mímọ́. Jésù ló wà ní àárín. Fún ògo Rẹ̀.",
+    "description": "P2P Global jẹ́ nẹ́tíwọ̀ọ̀kì ìdàpọ̀ ọmọ-ẹ̀yìn láti ọ̀dọ̀ ènìyàn kan sí ẹlòmíràn — àwọn ènìyàn tí ń ran àwọn mìíràn lọ́wọ́ láti dàgbà nípasẹ̀ Ìwé Mímọ́, ẹ̀kọ́, ìbáṣepọ̀, ìmúlò àti iṣẹ́ ìsìn.",
+    "ctaExperience": "Ní ìrírí P2P",
+    "ctaVision": "Mọ̀ nípa ìran náà",
+    "understandLine1": "Ojú òpó wẹ́ẹ̀bù yìí ń ràn ọ́ lọ́wọ́ láti lóye P2P.",
+    "understandLine2": "Inú áàpù ni o ti ń ní ìrírí rẹ̀.",
+    "discoverJourney": "Ṣàwárí ìrìn àjò náà ↓",
+    "imageAlt": "Àwọn ènìyàn jókòó ní àyíká, wọ́n ń kẹ́kọ̀ọ́ Bíbélì tí ó ṣí sílẹ̀ papọ̀"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Ọ̀pọ̀lọpọ̀ ọwọ́ papọ̀ gbé Bíbélì kan sókè"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Láti ọ̀dọ̀ ènìyàn sí ènìyàn",
+    "heading": "Ìdàpọ̀ ọmọ-ẹ̀yìn tí ń kọjá láti ọ̀dọ̀ ènìyàn kan sí ẹlòmíràn",
+    "subheading": "Kì í ṣe pèpéle tí ń kọ́ àwọn ènìyàn, bí kò ṣe àwọn ènìyàn tí ń ran àwọn mìíràn lọ́wọ́ láti dàgbà — nípasẹ̀ Ìwé Mímọ́, ìbáṣepọ̀, ìmúlò àti iṣẹ́ ìsìn.",
+    "learnMore": "Wo bí ó ṣe ń ṣiṣẹ́",
+    "steps": {
+      "learn": {
+        "title": "Kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan",
+        "body": "Olùkópa kọ̀ọ̀kan ń bá atọ́nà kan rìn — arákùnrin tàbí arábìnrin nínú ìgbàgbọ́ tí ó ń pín ohun tí ó ti kọ́, tí ó sì ń ṣèrànwọ́ láti lóye àti láti lo Ìwé Mímọ́."
+      },
+      "grow": {
+        "title": "Dàgbà nínú Kristi",
+        "body": "Ìdàgbàsókè ta gbòǹgbò nínú Ìwé Mímọ́, a sì ń rí i nínú ìgbésí ayé: ẹ̀kọ́ tí a lóye, tí a lò, tí a sì gbé nínú iṣẹ́ ìsìn."
+      },
+      "guide": {
+        "title": "Ran ẹnìkan lọ́wọ́ láti dàgbà",
+        "body": "Ohun tí o ti gbà, o ń fi lé ẹlòmíràn lọ́wọ́. Bí àkókò ti ń lọ, olùkópa kọ̀ọ̀kan á di ẹni tí ó lè bá ẹlòmíràn rìn — gẹ́gẹ́ bí àpẹẹrẹ 2 Tímótì 2:2."
+      }
+    },
+    "notEyebrow": "Ohun tí P2P kò rọ́pò",
+    "notItems": [
+      "P2P kò rọ́pò Jésù Kristi, Ìwé Mímọ́, Ẹ̀mí Mímọ́, ìjọ àdúgbò, tàbí àwọn olùṣọ́-àgùntàn àti aṣáájú ìjọ tí ó tọ́.",
+      "P2P kò gbé AI kalẹ̀ gẹ́gẹ́ bí olùkọ́, olùtọ́sọ́nà, olùṣọ́-àgùntàn tàbí olùyẹ̀wò nípa ẹ̀mí. Àwọn ènìyàn ló ń ran àwọn ènìyàn lọ́wọ́ láti dàgbà."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Wọ inú rẹ̀ jinlẹ̀",
+    "heading": "Lóye apá kọ̀ọ̀kan kí o tó ní ìrírí rẹ̀.",
+    "body": "A ṣàlàyé apá kọ̀ọ̀kan P2P lórí ojú-ewé tirẹ̀. Ka ohun tí ó ṣe pàtàkì sí ọ báyìí, tàbí padà wá lẹ́yìn náà — inú áàpù ni o ti ń ní ìrírí rẹ̀."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Bíbẹ̀rẹ̀",
+      "description": "Bí ìrìn àjò náà ṣe ń bẹ̀rẹ̀ — láti ìforúkọsílẹ̀ dé bíbá atọ́nà kan rìn."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Ìdálẹ́kọ̀ọ́ Ìjọba tí a ṣètò dáradára, tí ó bẹ̀rẹ̀ pẹ̀lú Core Foundations (ẹ̀kọ́ tí ó ju 180 lọ, wọ́n sì ń pọ̀ sí i)."
+    },
+    "bible": {
+      "title": "Bíbélì àti ẹ̀kọ́ jíjinlẹ̀",
+      "description": "Kíka Ìwé Mímọ́ lójoojúmọ́, ẹ̀kọ́ Bíbélì pẹ̀lú ìtọ́sọ́nà, àti ẹ̀kọ́ jíjinlẹ̀ fún òye tí ó jinlẹ̀ sí i."
+    },
+    "livingTree": {
+      "title": "Igi Alààyè",
+      "description": "Bí ìdàgbàsókè ṣe ń hàn: ìkópa, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn."
+    },
+    "peerGuide": {
+      "title": "Àwọn atọ́nà",
+      "description": "Bíbá ẹnìkan rìn — àti dídi ẹni tí ó lè tọ́ ẹlòmíràn sọ́nà."
+    },
+    "studyTogether": {
+      "title": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+      "description": "Ìrírí ẹ̀kọ́ tí a jọ ń pín, tí ó ń ṣe àtìlẹ́yìn fún gbogbo apá ẹ̀kọ́."
+    },
+    "generationalForest": {
+      "title": "Igbó Ìran-dé-Ìran",
+      "description": "Bí ìdàpọ̀ ọmọ-ẹ̀yìn ṣe ń pọ̀ sí i láti ìran dé ìran nípasẹ̀ ìbáṣepọ̀."
+    },
+    "messaging": {
+      "title": "Ìfiránṣẹ́ àti P2P Mail",
+      "description": "Ìjíròrò àdáni, ẹgbẹ́ àdáni, ìpè, àti àpótí ìfiránṣẹ́ oníṣẹ́ P2P Mail."
+    },
+    "prayer": {
+      "title": "Àdúrà",
+      "description": "Àdúrà tí a hun mọ́ ìgbésí ayé ọmọ-ẹ̀yìn lójoojúmọ́, ó wà nínú áàpù lábẹ́ «Síwájú sí i»."
+    },
+    "profile": {
+      "title": "Àkọsílẹ̀ mi",
+      "description": "Ìrìn àjò rẹ ní ibì kan — Igi Alààyè rẹ, ìpele ìdàgbàsókè rẹ àti àwọn àmì-ìlọsíwájú rẹ."
+    },
+    "grain": {
+      "title": "Hóró àti Ìpè",
+      "description": "Pípe àwọn mìíràn sínú ìrìn àjò náà — ẹ̀rí ni, kì í ṣe àmì-ayò."
+    },
+    "learning": {
+      "title": "Ẹ̀kọ́",
+      "description": "Bí àwọn ènìyàn ṣe ń kọ́ ẹ̀kọ́, lóye, kópa àti dàgbà — Ibùdó Ẹ̀kọ́, kíkẹ́kọ̀ọ́ papọ̀ àti ìdánwò."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Jésù Kristi ló wà ní àárín.",
+    "body": "P2P kì í ṣe akọni ìtàn yìí. Ohun èlò ni, tí ó ń ran àwọn onígbàgbọ́ lọ́wọ́ láti kọ́ ẹ̀kọ́, dàgbà, bá àwọn mìíràn rìn, sìn àti pọ̀ sí i. Kò rọ́pò Jésù Kristi, Ìwé Mímọ́, Ẹ̀mí Mímọ́, ìjọ àdúgbò, tàbí àwọn olùṣọ́-àgùntàn àti aṣáájú tí Ọlọ́run fi fún Ìjọ Rẹ̀."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Ìran",
+      "reference": "Hábákúkù 2:14",
+      "text": "Nítorí ayé yóò kún fún ìmọ̀ ògo Olúwa, bí omi ti bo òkun."
+    },
+    "mission": {
+      "eyebrow": "Iṣẹ́ ìránṣẹ́",
+      "reference": "2 Tímótì 2:2",
+      "text": "Àwọn ohun tí ìwọ sì ti gbọ́ lọ́dọ̀ mi láàárín ọ̀pọ̀lọpọ̀ ẹlẹ́rìí, àwọn náà ni kí o fi lé àwọn olóòótọ́ ènìyàn lọ́wọ́, tí yóò lè kọ́ àwọn ẹlòmíràn pẹ̀lú.",
+      "footer": "Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan, ó sì ń ran ẹnìkan lọ́wọ́ láti dàgbà. Èyí ni àpẹẹrẹ ìdàpọ̀ ọmọ-ẹ̀yìn P2P."
+    },
+    "gifts": {
+      "reference": "1 Pétérù 4:10",
+      "text": "Kí olúkúlùkù yín máa lo ẹ̀bùn yòówù tí ó gbà láti sin àwọn ẹlòmíràn, gẹ́gẹ́ bí ìríjú rere ti oore-ọ̀fẹ́ Ọlọ́run."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Àkàwé tí ó ga jù",
+    "heading": "Láti Irúgbìn dé Orílẹ̀-èdè",
+    "body": "Iṣẹ́ Ọlọ́run sábà máa ń bẹ̀rẹ̀ ní ọ̀nà tí ó dàbí ohun kékeré. Ènìyàn kan. Ìjíròrò kan. Ìwé Mímọ́ kan. Ìgbọràn kan. Lẹ́yìn náà ìpọ̀sí bẹ̀rẹ̀."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Irúgbìn kan ṣoṣo",
+      "title": "IRÚGBÌN KAN ṢOṢO",
+      "body": "Ènìyàn kan gbọ́ ìhìn rere."
+    },
+    "tree": {
+      "stage": "Ó di igi",
+      "title": "Ó DI IGI",
+      "body": "Ó ta gbòǹgbò nínú ẹ̀kọ́. Ó ń dàgbà nínú ìgbàgbọ́. Ìdàpọ̀ ọmọ-ẹ̀yìn kì í ṣe kíkó ìmọ̀ jọ lásán — gbòǹgbò ń jinlẹ̀, ìwà ń dàgbà, ìgbàgbọ́ ń gbó."
+    },
+    "forest": {
+      "stage": "Àwọn igi di igbó",
+      "title": "ÀWỌN IGI DI IGBÓ",
+      "body": "Àwọn ọmọ-ẹ̀yìn ń pọ̀ sí i láti ìran dé ìran. Ọmọ-ẹ̀yìn kan ń ran ẹlòmíràn lọ́wọ́, ẹni tí ó ń ran ẹlòmíràn lọ́wọ́. Ìlànà náà di ti ìran-dé-ìran."
+    },
+    "continents": {
+      "stage": "Igbó tàn ká àwọn ilẹ̀ ńlá",
+      "title": "IGBÓ TÀN KÁ ÀWỌN ILẸ̀ ŃLÁ",
+      "body": "Àwọn ìlú àti orílẹ̀-èdè kún fún onígbàgbọ́. Èyí ni ìran náà — kì í ṣe ìkéde nípa iye ènìyàn lọ́wọ́lọ́wọ́."
+    },
+    "glory": {
+      "stage": "Ayé kún fún ògo Rẹ̀",
+      "title": "AYÉ KÚN FÚN ÒGO RẸ̀",
+      "body": "Bí omi ti bo òkun. — Hábákúkù 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Bí àwọn ọmọ-ẹ̀yìn ṣe ń pọ̀ sí i",
+    "heading": "Ènìyàn kan ń ran ẹlòmíràn lọ́wọ́ láti dàgbà",
+    "body": "Ènìyàn kan ń kọ́ ẹ̀kọ́. Ènìyàn kan ń dàgbà. Ènìyàn kan ń ran ẹlòmíràn lọ́wọ́ láti dàgbà. Ẹni yẹn náà ń ran ẹlòmíràn lọ́wọ́. Èyí ni àpẹẹrẹ ìran-dé-ìran ti 2 Tímótì 2:2.",
+    "steps": {
+      "learn": {
+        "title": "MO Ń KỌ́ Ẹ̀KỌ́",
+        "body": "Gbígbà lọ́wọ́ atọ́nà — Ìwé Mímọ́, ìjíròrò àti ẹ̀kọ́."
+      },
+      "grow": {
+        "title": "MO Ń DÀGBÀ",
+        "body": "Gbòǹgbò ń jinlẹ̀. A ń lóye ẹ̀kọ́, a sì ń lò ó. Ìgbàgbọ́ ń gbó."
+      },
+      "helpSomeone": {
+        "title": "MO Ń RAN ẸNÌKAN LỌ́WỌ́ LÁTI DÀGBÀ",
+        "body": "Bíbá ẹnìkan rìn àti pípín ohun tí a kọ́ mi — nínú ìbáṣepọ̀, kì í ṣe nínú ipò àṣẹ."
+      },
+      "theyHelp": {
+        "title": "WỌ́N Ń RAN ẸNÌKAN LỌ́WỌ́ LÁTI DÀGBÀ",
+        "body": "Ìran kejì ìdàpọ̀ ọmọ-ẹ̀yìn bẹ̀rẹ̀."
+      },
+      "multiply": {
+        "title": "ÀWỌN ỌMỌ-Ẹ̀YÌN Ń PỌ̀ SÍ I",
+        "body": "Ipa ìran-dé-ìran ń gbòòrò sí i."
+      },
+      "nations": {
+        "title": "ÀWỌN ORÍLẸ̀-ÈDÈ",
+        "body": "Ìran náà: ayé tí ó kún fún ìmọ̀ ògo Olúwa."
+      }
+    },
+    "ctaPeerGuide": "Àwọn atọ́nà",
+    "ctaForest": "Igbó Ìran-dé-Ìran"
+  },
+  "TreeJourney": {
+    "eyebrow": "Igi Alààyè",
+    "heading": "Ìrìn àjò ni, kì í ṣe ipò",
+    "body": "Igi Alààyè ń mú kí a rí ìdàgbàsókè olùkópa nínú ìdàpọ̀ ọmọ-ẹ̀yìn — àwọn àmì ìkópa rẹ̀, ẹ̀kọ́ rẹ̀, ìmúlò rẹ̀ àti iṣẹ́ ìsìn rẹ̀. Kì í ṣe eré, kì í ṣe ìpò-ìdíje, bẹ́ẹ̀ ni kì í ṣe òṣùwọ̀n iye ẹnikẹ́ni.",
+    "ariaLabel": "Àwọn ìpele ìdàgbàsókè Igi Alààyè P2P",
+    "dimensionsEyebrow": "Ìdàgbàsókè ń hàn ní apá mẹ́rin",
+    "dimensions": {
+      "participation": "Ìkópa",
+      "learning": "Ẹ̀kọ́",
+      "application": "Ìmúlò",
+      "service": "Iṣẹ́ ìsìn"
+    },
+    "learnMore": "Bí ìdàgbàsókè ṣe ń hàn",
+    "stages": {
+      "seed": {
+        "title": "IRÚGBÌN TÍ Ó Ń SÙN",
+        "body": "Ìrìn àjò náà bẹ̀rẹ̀. A ti gbin nǹkan kan."
+      },
+      "sprout": {
+        "title": "ÈSO-ÌRÚWÉ",
+        "body": "Àwọn àmì àkọ́kọ́ ìdàgbàsókè — ìkópa àti ẹ̀kọ́ ti bẹ̀rẹ̀."
+      },
+      "young": {
+        "title": "IGI ỌMỌDÉ",
+        "body": "Gbòǹgbò tí ń jinlẹ̀ nípasẹ̀ ẹ̀kọ́, àti ìdàgbàsókè tí ó ń hàn nínú ìṣe."
+      },
+      "fruitful": {
+        "title": "IGI ELÉSO",
+        "body": "Ẹ̀kọ́ tí a lò nínú ìgbésí ayé, tí a sì pín nínú iṣẹ́ ìsìn — èso tí àwọn mìíràn lè rí."
+      },
+      "forestBuilder": {
+        "title": "ẸNI TÍ Ń KỌ́ IGBÓ",
+        "body": "Ríran àwọn mìíràn lọ́wọ́ láti dàgbà, tí àwọn náà ń ran àwọn mìíràn lọ́wọ́ — ìdàpọ̀ ọmọ-ẹ̀yìn ń pọ̀ sí i."
+      },
+      "forestNations": {
+        "title": "IGBÓ ÀWỌN ORÍLẸ̀-ÈDÈ",
+        "body": "Ìran Hábákúkù 2:14 — ojú ọ̀run ìran, kì í ṣe ìkéde nípa bí ó ti dé lọ́wọ́lọ́wọ́."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Gbogbo onígbàgbọ́ ló ní ẹ̀bùn",
+    "heading": "Ẹ̀rọ Ara Kristi",
+    "intro": "Ara Kristi ní ọ̀pọ̀lọpọ̀ ẹ̀yà, àwọn onígbàgbọ́ sì ní ẹ̀bùn oríṣiríṣi. Ohun tí o ń kọ́ lè ṣe àtúnṣe bí o ṣe ń sìn, ìmọ̀, ìrírí àti òye tí Ọlọ́run fún ọ sì lè fún ẹlòmíràn lókun. Ìdàpọ̀ ọmọ-ẹ̀yìn di iṣẹ́ ìsìn — iṣẹ́ ìsìn sì jẹ́ ìríjú olóòótọ́, kì í ṣe ipò.",
+    "exampleEyebrow": "Àpèjúwe — Àpẹẹrẹ",
+    "exampleHeading": "Ẹ̀bùn rẹ lè sin ẹnìkan",
+    "discoverGifts": "Ṣàwárí ìran nípa ẹ̀bùn",
+    "categories": {
+      "care": {
+        "title": "ÌTỌ́JÚ ÀTI ÀLÀÁFÍÀ",
+        "examples": "Ìmọ̀ nípa ọkàn, ìtọ́jú, ìmọ̀ràn, àtìlẹ́yìn ìlera ọpọlọ, ìtọ́jú àwùjọ",
+        "outcome": "ẸGBẸ́ ÌWÒSÀN ÀTI ÌṢÍRÍ"
+      },
+      "practical": {
+        "title": "ÌRÀNLỌ́WỌ́ TÓ WÚLÒ",
+        "examples": "Aájò àlejò, ìrìnnà, ìtúmọ̀ èdè, ìṣètò, ìrànlọ́wọ́ ojoojúmọ́ fún àwọn tí ó wà nínú àìní",
+        "outcome": "FÍFÚN ÀWỌN MÌÍRÀN LÓKUN"
+      },
+      "tech": {
+        "title": "ÌMỌ̀-ẸRỌ ÀTI DÍJÍTÀ",
+        "examples": "Ètò kọ̀ǹpútà, ìṣẹ̀dá UI/UX, ààbò orí ayélujára, ṣíṣe wẹ́ẹ̀bù àti áàpù fóònù",
+        "outcome": "ṢÍṢE ÁÀPÙ ÀTI IRINṢẸ́"
+      },
+      "leadership": {
+        "title": "AṢÁÁJÚ ÀTI ÌṢÀKÓSO",
+        "examples": "Ìṣàkóso, ìṣàkóso iṣẹ́ àkànṣe, ìṣúná owó, ìṣiṣẹ́, ọgbọ́n ìṣètò",
+        "outcome": "ÌṢÈTÒ ÀTI ÌGBÒÒRÒ"
+      },
+      "creative": {
+        "title": "ỌNÀ ÀTI ÌRÒYÌN",
+        "examples": "Orin, yíya fọ́tò, kíkọ̀wé, ìṣẹ̀dá, fídíò, sísọ ìtàn",
+        "outcome": "ÀKÓÓNÚ ÀTI SÍSỌ ÌTÀN"
+      },
+      "education": {
+        "title": "Ẹ̀KỌ́",
+        "examples": "Kíkọ́ni, ìdálẹ́kọ̀ọ́ èdè, ìkọ́ni ẹ̀kọ́ ilé ìwé, ṣíṣe ètò ẹ̀kọ́",
+        "outcome": "Ẹ̀KỌ́ ÀTI ÌDÁLẸ́KỌ̀Ọ́"
+      },
+      "ministry": {
+        "title": "Ẹ̀BÙN IṢẸ́ ÌRÁNṢẸ́",
+        "examples": "Ìwàásù ìhìn rere, àdúrà àti ẹ̀bẹ̀, ìjọsìn, ìdàpọ̀ ọmọ-ẹ̀yìn, kíkọ́ni ní Bíbélì",
+        "outcome": "ÌPỌ̀SÍ NÍ TI Ẹ̀MÍ"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "OLÙTỌ́JÚ + ỌMỌ-Ẹ̀YÌN",
+        "tags": [
+          "Ìmọ̀ràn",
+          "Ìdàpọ̀ ọmọ-ẹ̀yìn"
+        ],
+        "body": "Ó ń darí ẹgbẹ́ ìṣírí tí ó dá lórí Ìwé Mímọ́ fún àwọn tí ń la àkókò líle kọjá. Ìtọ́jú ọ̀jọ̀gbọ́n àti àtìlẹ́yìn ẹ̀mí lè wà papọ̀ — ọ̀kan kò rọ́pò èkejì."
+      },
+      "programmer": {
+        "title": "ONÍṢẸ́ KỌ̀ǸPÚTÀ + AJÍHÌNRERE",
+        "tags": [
+          "Ètò kọ̀ǹpútà",
+          "Ìwàásù ìhìn rere"
+        ],
+        "body": "Ó ń ṣèrànwọ́ láti kọ́ irinṣẹ́ díjítà, ó ń tọ́ àwọn olùṣe áàpù sọ́nà, ó sì ń ṣe àtìlẹ́yìn fún ìwàásù lórí ayélujára."
+      },
+      "administrator": {
+        "title": "ALÁKÒÓSO + OLÙTỌ́SỌ́NÀ",
+        "tags": [
+          "Ìṣiṣẹ́",
+          "Aṣáájú"
+        ],
+        "body": "Ó ń ṣèrànwọ́ láti ṣètò àwọn ẹgbẹ́ ọmọ-ẹ̀yìn, láti ṣe ìṣọ̀kan àwọn ẹgbẹ́ iṣẹ́, àti láti ṣe àtìlẹ́yìn fún àwọn ètò àdúrà."
+      },
+      "artist": {
+        "title": "OLÓRÍ ỌNÀ + AṢÁÁJÚ ÌJỌSÌN",
+        "tags": [
+          "Ìṣẹ̀dá",
+          "Ìjọsìn"
+        ],
+        "body": "Ó ń ṣẹ̀dá àwọn ohun èlò àwòrán, ó ń ṣe àtìlẹ́yìn fún àwùjọ ìjọsìn, ó sì ń dá ohun èlò ìdàpọ̀ ọmọ-ẹ̀yìn sílẹ̀."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Ìran nípa bí àwọn onígbàgbọ́ ṣe ń sìn",
+    "heading": "Ẹ̀bùn rẹ lè pèsè fún àìní kan",
+    "intro": "Ara Kristi lágbára jù lọ nígbà tí àwọn ènìyàn kò béèrè «Kí ni mo lè rí gbà?» nìkan, ṣùgbọ́n tí wọ́n tún ń béèrè «Kí ni mo lè fúnni?»",
+    "lookingForHelp": "Ń wá ìrànlọ́wọ́",
+    "offeringGift": "Ń fi ẹ̀bùn rẹ fúnni",
+    "queries": {
+      "programmers": "Wá àwọn onígbàgbọ́ oníṣẹ́ kọ̀ǹpútà nítòsí mi",
+      "translator": "A nílò atúmọ̀ èdè fún àkóónú ọmọ-ẹ̀yìn",
+      "accountability": "Wá alábàáṣiṣẹ́pọ̀ ìjíhìn fún àdúrà",
+      "worship": "Ń wá ẹni tí ó ní ìrírí nínú ìjọsìn",
+      "website": "A nílò ìrànlọ́wọ́ fún wẹ́ẹ̀bù iṣẹ́ ìránṣẹ́",
+      "english": "Ń wá ẹni tí ó lè kọ́ni ní èdè Gẹ̀ẹ́sì"
+    },
+    "offers": {
+      "counseling": "Ń fúnni ní ìmọ̀ràn ọ̀fẹ́ fún àwọn onígbàgbọ́ tuntun",
+      "websiteDesign": "Lè ṣèrànwọ́ nínú ṣíṣe wẹ́ẹ̀bù iṣẹ́ ìránṣẹ́",
+      "mentoring": "Ń tọ́ àwọn ọ̀dọ́ akọ́ṣẹ́mọṣẹ́ sọ́nà",
+      "translation": "Ó wà láti ṣèrànwọ́ nínú títúmọ̀ ohun èlò ìdàpọ̀ ọmọ-ẹ̀yìn",
+      "programming": "Ó wà láti kọ́ni ní ètò kọ̀ǹpútà",
+      "worshipMusic": "Lè ṣèrànwọ́ nínú ìjọsìn àti orin"
+    },
+    "disclaimer": "Àwọn wọ̀nyí jẹ́ àpẹẹrẹ tí ó ń ṣàpèjúwe ìran náà, kì í ṣe àkójọ tí ó ń ṣiṣẹ́. P2P kì í ṣe ọjà ìṣòwò, pèpéle iṣẹ́ àdáni, tàbí àkójọ iṣẹ́ tí a ń sanwó fún — ọkàn rẹ̀ ni iṣẹ́ ìsìn, ìríjú àti àtìlẹ́yìn fún àwọn mìíràn. Ẹ̀ka èyíkéyìí fún ṣíṣàwárí ẹ̀bùn yóò nílò ààbò, ìpamọ́ àti àbójútó tí ó bá ohun tí a ń pèsè mu."
+  },
+  "Ecosystem": {
+    "eyebrow": "Ibi tí a ti ń gbé ìgbésí ayé ọmọ-ẹ̀yìn",
+    "heading": "Ìdílé. Ìjọ. Àwùjọ.",
+    "intro": "Ìdàpọ̀ ọmọ-ẹ̀yìn dá lórí ìbáṣepọ̀. P2P ń ṣe àtìlẹ́yìn fún un níbi tí àwọn ènìyàn ti jẹ́ ara rẹ̀ tẹ́lẹ̀ — nílé, nínú ìjọ àdúgbò, àti nínú àwùjọ tí wọ́n ń sìn.",
+    "explore": "Ṣàwárí",
+    "items": {
+      "family": {
+        "title": "ÌDÍLÉ",
+        "body": "Àyíká Ìdílé — pípéjọ, kíkọ́ ẹ̀kọ́, gbígbàdúrà àti dídàgbà papọ̀ nílé."
+      },
+      "church": {
+        "title": "ÌJỌ",
+        "body": "P2P ń sin ìjọ àdúgbò àti àwùjọ ọmọ-ẹ̀yìn rẹ̀. Kò rọ́pò rẹ̀."
+      },
+      "study": {
+        "title": "Ẹ JẸ́ KÁ JỌ KẸ́KỌ̀Ọ́",
+        "body": "Ẹ̀kọ́ tí a jọ ń pín, tí ó ń ṣe àtìlẹ́yìn fún gbogbo ìpele ìrìn àjò ẹ̀kọ́."
+      },
+      "prayer": {
+        "title": "ÀDÚRÀ",
+        "body": "Àdúrà tí a hun mọ́ ìgbésí ayé ọmọ-ẹ̀yìn lójoojúmọ́ — ènìyàn gidi, àdúrà gidi, kò sí ìpò-ìdíje."
+      },
+      "missions": {
+        "title": "IṢẸ́ ÌRÁNṢẸ́",
+        "body": "Wo oko náà. Gbọ́ ìtàn náà. Gbàdúrà fún àwọn òṣìṣẹ́."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Kíkọ́ ìtàn àwọn ènìyàn Ọlọ́run àti Ìjọ Rẹ̀."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Àwùjọ àgbáyé",
+    "headingLine1": "Ara Kan.",
+    "headingLine2": "Ọ̀pọ̀lọpọ̀ Ènìyàn.",
+    "headingLine3": "Olúwa Kan.",
+    "journeyEyebrow": "Ìrìn àjò rẹ gẹ́gẹ́ bí ọmọ-ẹ̀yìn",
+    "journeySteps": {
+      "discover": "ṢÀWÁRÍ",
+      "learn": "KỌ́ Ẹ̀KỌ́",
+      "grow": "DÀGBÀ",
+      "walkWithOthers": "BÁ ÀWỌN MÌÍRÀN RÌN",
+      "helpSomeone": "RAN ẸNÌKAN LỌ́WỌ́",
+      "serve": "SÌN",
+      "disciple": "SỌ DI ỌMỌ-Ẹ̀YÌN",
+      "multiply": "PỌ̀ SÍ I",
+      "nations": "ÀWỌN ORÍLẸ̀-ÈDÈ"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Kọ́ ìtàn àwọn ènìyàn Ọlọ́run",
+    "body": "Láti inú ìtàn Bíbélì àti ìgbésí ayé Jésù dé Ìjọ àkọ́kọ́, àwọn Bàbá Ìjọ, ìtàn Kristẹni àti ìtànkálẹ̀ ìhìn rere — a sọ ọ́ pẹ̀lú ìṣọ́ra, kí a lè lóye rẹ̀, kì í ṣe kí a kàn wò ó kọjá.",
+    "readStory": "Ka ìtàn náà",
+    "exploreAll": "Ṣàwárí Kingdom Stories"
+  },
+  "FinalCTA": {
+    "headingLine1": "Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan.",
+    "headingLine2": "Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà.",
+    "question": "Ta ni ìwọ yóò ràn lọ́wọ́ láti dàgbà?",
+    "ctaExperience": "Ní ìrírí P2P",
+    "ctaExplore": "Mọ̀ nípa ìran náà",
+    "freeNote": "Ọ̀fẹ́ ni fún ẹnìkọ̀ọ̀kan, ìdílé, ìjọ, ilé ìwé, àjọ, àwùjọ àti àwọn ẹgbẹ́ àti ilé iṣẹ́ mìíràn."
+  },
+  "LearningJourney": {
+    "eyebrow": "Ìwé Mímọ́ àti ẹ̀kọ́",
+    "heading": "A ta gbòǹgbò nínú Ìwé Mímọ́. A jọ ń kẹ́kọ̀ọ́.",
+    "body": "Ẹ̀kọ́ nínú P2P kì í ṣe ẹ̀kọ́ kan ṣoṣo tàbí ilé ìkàwé àkóónú. Ó so kíka Bíbélì, ìdàpọ̀ ọmọ-ẹ̀yìn tí a ṣètò, ìtàn Ìjọ àti kíkẹ́kọ̀ọ́ papọ̀ pọ̀ — ó sì máa ń tọ́ka sí Ìwé Mímọ́ fúnra rẹ̀ nígbà gbogbo.",
+    "items": {
+      "bible": {
+        "title": "Bíbélì",
+        "body": "Bíbélì jẹ́ apá pàtàkì nínú áàpù, ó yàtọ̀ sí ẹ̀kọ́ — kíka Ìwé Mímọ́ lójoojúmọ́, ẹ̀kọ́ pẹ̀lú ìtọ́sọ́nà, àti ẹ̀kọ́ jíjinlẹ̀ fún òye tí ó jinlẹ̀ sí i."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ẹ̀kọ́ ìdàpọ̀ ọmọ-ẹ̀yìn tí a ṣètò, tí ó bẹ̀rẹ̀ pẹ̀lú Core Foundations — lọ́wọ́lọ́wọ́ ẹ̀kọ́ 188 tí a ti tẹ̀jáde nínú ẹ̀kọ́ mẹ́ta, tí a ń kọ́ láti ìbẹ̀rẹ̀ ìrìn àjò náà — ó sì ń tẹ̀síwájú kọjá ìyẹn."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Kíkọ́ ìtàn àwọn ènìyàn Ọlọ́run — láti inú ìtàn Bíbélì àti ìgbésí ayé Jésù dé Ìjọ àkọ́kọ́, ìtàn Kristẹni àti ìtànkálẹ̀ ìhìn rere."
+      },
+      "studyTogether": {
+        "title": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+        "body": "Kíkọ́ ẹ̀kọ́ pẹ̀lú àwọn mìíràn, kí a lè pín òye, dán an wò, kí a sì lò ó — kì í ṣe kí a kàn gbà á nìkan."
+      }
+    },
+    "ctaLearning": "Ṣàwárí Kingdom School",
+    "ctaBible": "Bíbélì àti ẹ̀kọ́ jíjinlẹ̀"
+  },
+  "AppExperience": {
+    "eyebrow": "Lóye rẹ̀ níbí. Ní ìrírí rẹ̀ nínú áàpù.",
+    "heading": "Ibi tí a ti ń gbé P2P",
+    "body": "Ojú òpó wẹ́ẹ̀bù yìí ń ṣàlàyé P2P. Inú áàpù fóònù ni àwọn ènìyàn ti ń kópa gan-an — nínú Ìwé Mímọ́, ẹ̀kọ́, ìbáṣepọ̀, àdúrà, ìdílé àti ìjọ. Àwọn apá pàtàkì rẹ̀ nìyí:",
+    "areas": {
+      "home": {
+        "title": "Ilé",
+        "body": "Ibi ìbẹ̀rẹ̀ tìrẹ — tẹ̀síwájú nínú ìrìn àjò ọmọ-ẹ̀yìn rẹ, wo ohun tí ó ṣe pàtàkì báyìí, kí o sì dé àwọn apá pàtàkì P2P."
+      },
+      "learning": {
+        "title": "Ẹ̀kọ́",
+        "body": "Apá ẹ̀kọ́ pàtàkì: Kingdom School, Kingdom Stories, Ibùdó Ẹ̀kọ́, kíkẹ́kọ̀ọ́ papọ̀ àti àwọn ìrírí ẹ̀kọ́ mìíràn pẹ̀lú ìtọ́sọ́nà."
+      },
+      "bible": {
+        "title": "Bíbélì",
+        "body": "Ìwé Mímọ́ ní ibi tirẹ̀, ó yàtọ̀ sí ẹ̀kọ́ — kíka Bíbélì lójoojúmọ́ àti ẹ̀kọ́ pẹ̀lú ìtọ́sọ́nà, pẹ̀lú ẹ̀kọ́ jíjinlẹ̀."
+      },
+      "messages": {
+        "title": "Ìfiránṣẹ́",
+        "body": "Ìjíròrò àdáni àti ìbáṣepọ̀ ọmọ-ẹ̀yìn — pẹ̀lú P2P Mail, àpótí ìfiránṣẹ́ oníṣẹ́ ti P2P, ní ibi tirẹ̀."
+      },
+      "profile": {
+        "title": "Àkọsílẹ̀ mi",
+        "body": "Ìrìn àjò rẹ ní ibì kan, pẹ̀lú Igi Alààyè rẹ àti àwọn àmì-ìlọsíwájú tí ó ń fi bí o ṣe ń dàgbà hàn."
+      },
+      "more": {
+        "title": "Síwájú sí i",
+        "body": "Àwọn apá mìíràn, pẹ̀lú Àdúrà àti Ṣàwárí."
+      }
+    },
+    "cta": "Ní ìrírí P2P"
+  },
+  "NotFound": {
+    "metaTitle": "A kò rí ojú-ewé náà",
+    "eyebrow": "404",
+    "heading": "A kò rí ojú-ewé yìí.",
+    "body": "Ó lè jẹ́ pé a ti gbé ojú-ewé náà sí ibòmíràn. O lè padà sí ilé tàbí kí o wo bí P2P ṣe ń ṣiṣẹ́.",
+    "home": "Padà sí ilé",
+    "howItWorks": "Bí P2P ṣe ń ṣiṣẹ́"
+  },
+  "ErrorPage": {
+    "eyebrow": "Nǹkan kan kò lọ dáadáa",
+    "heading": "A kò lè ṣí ojú-ewé yìí.",
+    "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+    "home": "Padà sí ilé"
+  },
+  "Films": {
+    "metaTitle": "Àwọn fíìmù nípa P2P",
+    "metaDescription": "Fíìmù kúkúrú mọ́kànlá tí ó ń ṣàfihàn P2P Global — ìran, àwọn atọ́nà, ìjọ, ìdílé, Bíbélì, ẹ̀kọ́ àti ìgbésí ayé tí ó ń jáde láti inú rẹ̀.",
+    "heroEyebrow": "Nípa P2P",
+    "heroTitle": "Mọ̀ nípa ìran, ète àti ìrírí P2P Global.",
+    "heroSubtitle": "Fíìmù mọ́kànlá — láti «The Habakkuk 2:14 Movement» dé bí ẹ̀kọ́ ṣe ń di ìgbésí ayé.",
+    "featuredEyebrow": "Fíìmù àkànṣe",
+    "groupEyebrow": "Apá {n}",
+    "groups": {
+      "vision": "Ìran wa",
+      "together": "Dídàgbà papọ̀",
+      "living": "Kíkọ́ àti gbígbé"
+    },
+    "playLabel": "Ṣe {title}",
+    "close": "Pa á dé",
+    "filmLabel": "Fíìmù",
+    "watch": "Wò ó · {duration}",
+    "languageNote": "Lo bọ́tìnnì èdè lórí ẹ̀rọ ìṣeré láti yan ohùn àti àkọlé. Àwọn èdè mìíràn yóò fara hàn bí a ṣe ń yẹ̀ wọ́n wò tí a sì ń tẹ̀ wọ́n jáde.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Bí omi ti bo òkun",
+    "homeBody": "Bẹ̀rẹ̀ pẹ̀lú fíìmù tí ó ń ṣàfihàn ẹgbẹ́ náà — àìní ẹ̀mí, ìpè láti mọ Ọ̀rọ̀ Ọlọ́run àti láti gbé e, ojúṣe láti fi lé àwọn mìíràn lọ́wọ́, àti ìran ayé tí ó kún fún ògo Rẹ̀. Fíìmù kúkúrú mẹ́wàá mìíràn ń ṣàlàyé apá kọ̀ọ̀kan P2P.",
+    "homeCta": "Wo gbogbo fíìmù mọ́kànlá",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Ẹgbẹ́ P2P — ìran rẹ̀, ìpìlẹ̀ rẹ̀ nínú Bíbélì, àti iṣẹ́ ìránṣẹ́ ìdàpọ̀ ọmọ-ẹ̀yìn rẹ̀ kárí ayé."
+      },
+      "02": {
+        "title": "Ìran P2P Global",
+        "description": "Ìdí tí P2P fi wà: ìran àti iṣẹ́ ìránṣẹ́ rẹ̀, àti ìdí tí ó fi ṣe pàtàkì kí gbogbo ènìyàn kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan kí wọ́n sì ran ẹnìkan lọ́wọ́ láti dàgbà."
+      },
+      "03": {
+        "title": "Ẹ káàbọ̀ sí P2P",
+        "description": "Ìkíni káàbọ̀ sí P2P àti ìrírí ìpìlẹ̀ nẹ́tíwọ̀ọ̀kì náà."
+      },
+      "04": {
+        "title": "Ta ni atọ́nà?",
+        "description": "Bíbá ẹnìkan rìn láti ọ̀dọ̀ ènìyàn sí ènìyàn: ìbáṣepọ̀ láàárín atọ́nà àti akẹ́kọ̀ọ́, àti bí ìbáṣepọ̀ ọmọ-ẹ̀yìn ṣe ń ṣiṣẹ́."
+      },
+      "05": {
+        "title": "Ìjọ tí ń sọni di ọmọ-ẹ̀yìn",
+        "description": "Bí P2P ṣe ń ṣe àtìlẹ́yìn fún àwọn ìjọ àti àwùjọ ọmọ-ẹ̀yìn wọn."
+      },
+      "06": {
+        "title": "Bíbélì àti ẹ̀kọ́ jíjinlẹ̀",
+        "description": "Ìrírí Bíbélì nínú P2P, àti ẹ̀kọ́ jíjinlẹ̀ fún òye tí ó jinlẹ̀ sí i."
+      },
+      "07": {
+        "title": "Kíkọ́ ẹ̀kọ́ pẹ̀lú P2P",
+        "description": "Bí ẹ̀kọ́ ṣe ń ṣiṣẹ́ nínú P2P."
+      },
+      "08": {
+        "title": "Ìdàpọ̀ ọmọ-ẹ̀yìn ń bẹ̀rẹ̀ nílé",
+        "description": "Ìdàpọ̀ ọmọ-ẹ̀yìn nínú ìdílé àti Àyíká Ìdílé."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Ìrírí ìtàn Bíbélì ti Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Ẹ̀kọ́ Bíbélì tí a ṣètò, tí ó ń kọ́ ìpìlẹ̀ tí ó lágbára."
+      },
+      "11": {
+        "title": "Láti ẹ̀kọ́ dé ìgbésí ayé",
+        "description": "Bí ẹ̀kọ́ ṣe ń yọrí sí ìmúlò, ìbáṣepọ̀ tí a yí padà àti iṣẹ́ ìsìn."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Wo fíìmù náà",
+    "learnHeading": "Ohun tí ìwọ yóò kọ́ nínú fíìmù yìí",
+    "01": {
+      "learn": [
+        "Àìní ẹ̀mí, àti ìpè láti mọ Ọ̀rọ̀ Ọlọ́run àti láti gbé e.",
+        "Ojúṣe wa láti fi lé àwọn mìíràn lọ́wọ́ — nípasẹ̀ ìbáṣepọ̀ àti láti ìran dé ìran.",
+        "Ìran ayé tí ó kún fún ìmọ̀ ògo Olúwa."
+      ],
+      "action": "Wo gbogbo fíìmù"
+    },
+    "02": {
+      "learn": [
+        "Ìdí tí P2P fi wà.",
+        "Ìran rẹ̀ (Hábákúkù 2:14) àti iṣẹ́ ìránṣẹ́ rẹ̀ (2 Tímótì 2:2).",
+        "Ìdí tí ó fi ṣe pàtàkì kí gbogbo ènìyàn kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan kí wọ́n sì ran ẹnìkan lọ́wọ́ láti dàgbà."
+      ],
+      "action": "Wo bí P2P ṣe ń ṣiṣẹ́"
+    },
+    "03": {
+      "learn": [
+        "Ohun tí P2P jẹ́, àti ìkíni káàbọ̀ tí ó ń fúnni.",
+        "Ìrírí ìpìlẹ̀ nẹ́tíwọ̀ọ̀kì náà.",
+        "Ibi tí ìrìn àjò rẹ ti ń bẹ̀rẹ̀."
+      ],
+      "action": "Ní ìrírí P2P"
+    },
+    "04": {
+      "learn": [
+        "Ta ni atọ́nà, àti ìdí tí bíbá ẹnìkan rìn fi wà.",
+        "Ìbáṣepọ̀ láàárín atọ́nà àti akẹ́kọ̀ọ́, àti bí ó ṣe ń ṣe àtìlẹ́yìn fún ìdàpọ̀ ọmọ-ẹ̀yìn.",
+        "Pé atọ́nà kò ní rọ́pò Kristi, Ìwé Mímọ́, Ẹ̀mí Mímọ́ tàbí ìjọ àdúgbò láé."
+      ],
+      "action": "Wo bí ìdàpọ̀ ọmọ-ẹ̀yìn ṣe ń pọ̀ sí i"
+    },
+    "05": {
+      "learn": [
+        "Bí P2P ṣe ń ṣe àtìlẹ́yìn fún iṣẹ́ ìdàpọ̀ ọmọ-ẹ̀yìn ìjọ.",
+        "Bí àwùjọ ìjọ ṣe ń kọ́ ẹ̀kọ́ tí ó sì ń dàgbà papọ̀.",
+        "Bí P2P ṣe ń sin ìjọ àdúgbò dípò kí ó rọ́pò rẹ̀."
+      ],
+      "action": "Ṣàfihàn P2P fún ìjọ rẹ"
+    },
+    "06": {
+      "learn": [
+        "Ìrírí Bíbélì nínú P2P.",
+        "Ohun tí ẹ̀kọ́ jíjinlẹ̀ jẹ́, àti bí ó ṣe yàtọ̀ sí kíka Bíbélì lójoojúmọ́.",
+        "Ìdí tí Ìwé Mímọ́ fi wà ní àárín ohun gbogbo nínú P2P."
+      ],
+      "action": "Wo bí ẹ̀kọ́ ṣe ń ṣiṣẹ́"
+    },
+    "07": {
+      "learn": [
+        "Bí ẹ̀kọ́ ṣe ń ṣiṣẹ́ nínú P2P.",
+        "Pé kíkọ́ ẹ̀kọ́ túmọ̀ sí lílóye, kíkópa, ìdánwò àti ìmúlò — kì í ṣe wíwò lásán.",
+        "Bí ohun tí o ń kọ́ ṣe ń mú ọ gbaradì láti ran ẹlòmíràn lọ́wọ́ láti dàgbà."
+      ],
+      "action": "Ṣàwárí Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Bí àwọn ìdílé ṣe ń kọ́ ẹ̀kọ́ papọ̀ tí wọ́n sì ń kẹ́kọ̀ọ́ Ìwé Mímọ́.",
+        "Bí àwọn ìdílé ṣe ń gbàdúrà papọ̀ tí wọ́n sì ń fún ara wọn ní ìṣírí.",
+        "Bí Àyíká Ìdílé ṣe ń ran ìdílé lọ́wọ́ láti dàgbà papọ̀."
+      ],
+      "action": "Ní ìrírí P2P gẹ́gẹ́ bí ìdílé"
+    },
+    "09": {
+      "learn": [
+        "Ìrírí ìtàn Bíbélì ti Kingdom Stories.",
+        "Bí àwọn ìtàn ṣe ń ṣèrànwọ́ láti lóye Ìwé Mímọ́ àti ìtàn àwọn ènìyàn Ọlọ́run.",
+        "Bí orí kọ̀ọ̀kan ṣe ń tọ́ni sí ìrònújinlẹ̀ àti ìmúlò."
+      ],
+      "action": "Wọ inú ìtàn kan"
+    },
+    "10": {
+      "learn": [
+        "Ète ẹ̀kọ́ Bíbélì tí a ṣètò.",
+        "Bí Core Foundations ṣe ń kọ́ ìpìlẹ̀ tí ó lágbára.",
+        "Bí ẹ̀kọ́ ṣe ń tẹ̀síwájú kọjá ìpìlẹ̀."
+      ],
+      "action": "Wo bí ẹ̀kọ́ ṣe ń ṣiṣẹ́"
+    },
+    "11": {
+      "learn": [
+        "Bí ẹ̀kọ́ ṣe ń yọrí sí ìmúlò.",
+        "Bí ó ṣe ń ṣe àtúnṣe ìgbésí ayé ojoojúmọ́, ìbáṣepọ̀ àti ìpinnu.",
+        "Bí ẹ̀kọ́ ṣe ń di iṣẹ́ ìsìn fún àwọn mìíràn."
+      ],
+      "action": "Ṣàwárí ẹ̀bùn àti iṣẹ́ ìsìn"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Nípa P2P",
+    "languagesLabel": "Ohùn àti àkọlé",
+    "voice": "Ohùn",
+    "subtitles": "Àkọlé",
+    "off": "Pa á",
+    "original": "àtilẹ̀wá",
+    "man": "ọkùnrin",
+    "woman": "obìnrin",
+    "done": "Ó ti parí",
+    "speedTitle": "Ìyára ìṣeré",
+    "speedLabel": "Ìyára ìṣeré {speed}x",
+    "normal": "Déédéé",
+    "speedUnavailable": "Ìyára yìí kò sí lórí ẹ̀rọ yìí.",
+    "play": "Ṣe é",
+    "pause": "Dá dúró",
+    "position": "Ipò ìṣeré",
+    "subtitlesOn": "Tan àkọlé",
+    "subtitlesOff": "Pa àkọlé",
+    "fullscreen": "Ojú-ìbòjú kíkún",
+    "exitFullscreen": "Jáde kúrò ní ojú-ìbòjú kíkún",
+    "close": "Pa á dé",
+    "thanks": "A dúpẹ́ pé o wò ó",
+    "watchAgain": "Wò ó lẹ́ẹ̀kan sí i",
+    "error": "A kò lè ṣe fídíò náà. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì gbìyànjú lẹ́ẹ̀kan sí i. A ti fi ipò rẹ pamọ́.",
+    "retry": "Gbìyànjú lẹ́ẹ̀kan sí i",
+    "englishOnly": "Fíìmù yìí wà ní èdè Gẹ̀ẹ́sì. Àwọn èdè mìíràn yóò fara hàn níbí nígbà tí a bá tẹ̀ wọ́n jáde.",
+    "audioMissing": "Ohùn ní èdè {lang} kò tíì sí — ohùn àtilẹ̀wá pẹ̀lú àkọlé ní èdè {lang}.",
+    "allMissing": "Fídíò yìí kò tíì sí ní èdè {lang} — ohùn àtilẹ̀wá àti àkọlé èdè Gẹ̀ẹ́sì."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Igbó Ìran-dé-Ìran",
+    "metaDescription": "Bí ìdàpọ̀ ọmọ-ẹ̀yìn ṣe ń pọ̀ sí i láti ìran dé ìran nípasẹ̀ ìbáṣepọ̀ — ìlànà 2 Tímótì 2:2.",
+    "heroEyebrow": "Igbó Ìran-dé-Ìran",
+    "heroTitle": "Ìdàpọ̀ ọmọ-ẹ̀yìn láti ìran dé ìran.",
+    "heroSubtitle": "Ènìyàn kan ń ran ẹlòmíràn lọ́wọ́ láti dàgbà — ẹni yẹn náà sì ń ran ẹlòmíràn lọ́wọ́.",
+    "prose1Eyebrow": "Ohun tí ó dúró fún",
+    "prose1Heading": "Igbó ìbáṣepọ̀",
+    "prose1Body": "Igi Alààyè ń fi ìdàgbàsókè olùkópa kan hàn. Igbó Ìran-dé-Ìran dúró fún ìbáṣepọ̀ láàárín àwọn olùkópa àti ìpọ̀sí ìdàpọ̀ ọmọ-ẹ̀yìn láti ìran dé ìran — àwọn tí wọ́n ran ẹnìkan lọ́wọ́ láti dàgbà, àti àwọn tí àwọn náà ń ràn lọ́wọ́.",
+    "layersEyebrow": "Ìlànà Ìran-dé-Ìran",
+    "layersHeading": "2 Tímótì 2:2, ìran kan lẹ́ẹ̀kan",
+    "prose2Eyebrow": "Àwòrán òtítọ́",
+    "prose2Heading": "Ìbáṣepọ̀, kì í ṣe pátákó àmì-ayò",
+    "prose2Body": "Igbó Ìran-dé-Ìran kì í ṣe àwòrán-ilẹ̀ àwọn ènìyàn tàbí orílẹ̀-èdè tí a ti dé, bẹ́ẹ̀ ni kì í ṣe òṣùwọ̀n bí ẹnikẹ́ni ṣe ṣe pàtàkì tó. Ó dúró fún ìbáṣepọ̀ ìdàpọ̀ ọmọ-ẹ̀yìn gidi. P2P kò ní sọ pé òun ti dé ibì kan tàbí ṣe àṣeyọrí tí a kò tíì fìdí rẹ̀ múlẹ̀."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Ènìyàn kan ń kọ́ ẹ̀kọ́",
+      "detail": "Ẹnìkan ń gba ohun tí a pín fún un — Ìwé Mímọ́, òye àti ìṣírí."
+    },
+    "grows": {
+      "label": "Ènìyàn kan ń dàgbà",
+      "detail": "Ẹ̀kọ́ náà ta gbòǹgbò, a sì ń lò ó nínú ìgbésí ayé àti iṣẹ́ ìsìn."
+    },
+    "helps": {
+      "label": "Ènìyàn kan ń ran ẹlòmíràn lọ́wọ́ láti dàgbà",
+      "detail": "Ẹni tí ó ti dàgbà ń bá ẹlòmíràn rìn."
+    },
+    "continues": {
+      "label": "Ẹni yẹn ń ran ẹlòmíràn lọ́wọ́ láti dàgbà",
+      "detail": "Ìlànà náà ń tẹ̀síwájú, ìran tí ó kàn nínú ìdàpọ̀ ọmọ-ẹ̀yìn sì bẹ̀rẹ̀."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Hóró àti Ìpè",
+    "metaDescription": "Àkọsílẹ̀ ìkórè tìrẹ àti bí o ṣe lè pe àwọn mìíràn sí Kingdom School.",
+    "heroEyebrow": "Hóró àti Ìpè",
+    "heroTitle": "Hóró àlìkámà tí ó bọ́ sí ilẹ̀.",
+    "heroSubtitle": "Àkọsílẹ̀ tìrẹ ti àwọn tí o pè wá sínú èyí — àti èso tí ó tẹ̀lé e.",
+    "prose1Eyebrow": "Ohun tí Hóró jẹ́",
+    "prose1Heading": "Kì í ṣe àmì-ayò. Ẹ̀rí ni.",
+    "prose1Body1": "Gbogbo ènìyàn tí ó bá darapọ̀ mọ́ P2P Global nípasẹ̀ ìjápọ̀ ìpè tìrẹ ń fi Hóró kan kún àkọsílẹ̀ rẹ. Ó dá lórí Jòhánù 12:24 — hóró àlìkámà tí ó bọ́ sí ilẹ̀ tí ó sì kú ń so èso púpọ̀. Hóró kì í ṣe nọ́ńbà lórí àtòjọ ìdíje tàbí owó tí o ń ná. Àkọsílẹ̀ ìdákẹ́jẹ́ẹ́ tí kò ní parẹ́ ni, ti àwọn tí o mú wá sínú ìrìn àjò náà pẹ̀lú rẹ.",
+    "prose1Body2": "Ìjápọ̀ ìpè tìrẹ wà nínú àkọsílẹ̀ rẹ. Pín in fún ẹnìkan, bí ó bá sì darapọ̀, Hóró kan nìyẹn — ìrántí kékeré, pàtó, ti ènìyàn kan sí i tí ó ń rìn ní ọ̀nà yìí báyìí."
+  },
+  "ProfilePage": {
+    "metaTitle": "Àkọsílẹ̀ mi",
+    "metaDescription": "Àkọsílẹ̀ mi ń kó ìrìn àjò ọmọ-ẹ̀yìn olùkópa jọ — pẹ̀lú Igi Alààyè rẹ̀, ìpele ìdàgbàsókè rẹ̀ àti àwọn àmì-ìlọsíwájú rẹ̀.",
+    "heroEyebrow": "Àkọsílẹ̀ mi",
+    "heroTitle": "Ìrìn àjò rẹ, ní ibì kan.",
+    "heroSubtitle": "Ìwòye tìrẹ nípa ìdàgbàsókè rẹ — kì í ṣe ìfihàn ní gbangba.",
+    "prose1Eyebrow": "Ohun tí ó jẹ́",
+    "prose1Heading": "Àkọsílẹ̀ ìdàgbàsókè tìrẹ",
+    "prose1Body": "Àkọsílẹ̀ mi jẹ́ ọ̀kan lára àwọn apá pàtàkì áàpù náà. Ó ń kó ìrìn àjò ọmọ-ẹ̀yìn rẹ jọ, pẹ̀lú Igi Alààyè rẹ àti àwọn àmì-ìlọsíwájú tí ó ń fi bí o ṣe ń dàgbà hàn — ohun tí o ti ṣe, àti ohun tí ó wà níwájú.",
+    "featuresEyebrow": "Lórí àkọsílẹ̀ rẹ",
+    "featuresHeading": "Ohun tí Àkọsílẹ̀ mi ń kó jọ"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Igi Alààyè rẹ",
+      "body": "Àwòrán ìdàgbàsókè rẹ nínú ìdàpọ̀ ọmọ-ẹ̀yìn àti ẹ̀rí tí ó wà lẹ́yìn rẹ̀."
+    },
+    "stage": {
+      "title": "Ìpele ìdàgbàsókè rẹ",
+      "body": "Ibi tí o wà nínú ìrìn àjò náà, láti Irúgbìn Tí Ó Ń Sùn síwájú — àti ìdí rẹ̀."
+    },
+    "milestones": {
+      "title": "Àwọn àmì-ìlọsíwájú",
+      "body": "Ohun tí o ti ṣe, ohun tí ó kù, àti bí ìkópa, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn ṣe ń kópa."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Àdúrà",
+    "metaDescription": "Àdúrà ẹlẹ́ṣẹ̀, ilé ìkàwé àdúrà, irinṣẹ́ ìjẹ́wọ́, àti ìwé ìrántí àdúrà nínú P2P Global.",
+    "heroEyebrow": "Àdúrà",
+    "heroTitle": "Àdúrà, tí a kọ́ sínú áàpù, kì í ṣe èyí tí a so mọ́ ọn lásán.",
+    "heroSubtitle": "Àdúrà gẹ́gẹ́ bí apá kan ìgbésí ayé ọmọ-ẹ̀yìn ojoojúmọ́ — ó wà nítòsí, kò fara pamọ́.",
+    "prose1Eyebrow": "Ìdí tí ó fi wà níbí",
+    "prose1Heading": "Àdúrà di ìkópa",
+    "prose1Body": "Ìdàpọ̀ ọmọ-ẹ̀yìn láìsí àdúrà jẹ́ ìmọ̀ lásán. Nínú áàpù, Àdúrà wà lábẹ́ «Síwájú sí i» — ó wà nítòsí pẹ̀lú gbogbo nǹkan mìíràn, gẹ́gẹ́ bí apá kan ìgbésí ayé ọmọ-ẹ̀yìn ojoojúmọ́.",
+    "toolsEyebrow": "Àwọn irinṣẹ́ àdúrà",
+    "toolsHeading": "Ọ̀nà mẹ́rin láti gbàdúrà"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Àdúrà Ẹlẹ́ṣẹ̀",
+      "body": "Ojú-ìbòjú mímọ́ — ó wà nígbà gbogbo. Àdúrà ìfaramọ́ fún ẹnikẹ́ni tí ó fẹ́ bẹ̀rẹ̀ pẹ̀lú Jésù tàbí tí ó fẹ́ tún ìgbésí ayé rẹ̀ fi fún Un. Nígbà tí o bá gbà á — o lè sọ fún atọ́nà rẹ lẹ́sẹ̀kẹsẹ̀."
+    },
+    "library": {
+      "title": "Ilé Ìkàwé Àdúrà",
+      "body": "Ẹ̀ka mẹ́rin — Oore-ọ̀fẹ́ àti Àánú, Ojú rere, Ìwòsàn, àti Ìjẹ́wọ́ àti Ìkéde. Àwọn àdúrà Bíbélì tí ó dá lórí Ìwé Mímọ́, tí ó wà nígbàkigbà."
+    },
+    "confessionBuilder": {
+      "title": "Irinṣẹ́ Ìjẹ́wọ́",
+      "body": "Kọ́ ìjẹ́wọ́ ojoojúmọ́ tìrẹ. Yan àwọn ẹsẹ Bíbélì. Tò wọ́n. Ṣètò ìránnilétí òwúrọ̀. Jí sí ọ̀rọ̀ ìgbàgbọ́ tìrẹ."
+    },
+    "journal": {
+      "title": "Ìwé Ìrántí Àdúrà",
+      "body": "Kọ àwọn àdúrà rẹ sílẹ̀. Sàmì sí wọn bí a ti dáhùn. Àwọn àdúrà rẹ tí a dáhùn di àkọsílẹ̀ ẹ̀rí tìrẹ — ẹ̀rí ìṣòtítọ́ Ọlọ́run nínú ìgbésí ayé rẹ."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Àwọn atọ́nà",
+    "metaDescription": "Ohun tí atọ́nà jẹ́, bí ìbáṣepọ̀ pẹ̀lú atọ́nà ṣe ń ṣiṣẹ́, àti bí olùkópa kọ̀ọ̀kan ṣe lè di ẹni tí ó lè tọ́ ẹlòmíràn sọ́nà.",
+    "heroEyebrow": "Àwọn atọ́nà",
+    "heroTitle": "Ẹnìkan tí ń rìn lẹ́gbẹ̀ẹ́ rẹ.",
+    "heroSubtitle": "Onígbàgbọ́ ẹlẹgbẹ́ tí ó ń pín ohun tí ó ti kọ́ — tí ó sì ń ràn ọ́ lọ́wọ́ láti lè ran ẹlòmíràn lọ́wọ́.",
+    "prose1Eyebrow": "Ta ni atọ́nà",
+    "prose1Heading": "Ẹlẹgbẹ́, tí ń rìn pẹ̀lú rẹ",
+    "prose1Body": "Pọ́ọ̀lù kọ́ Tímótì. Tímótì ní láti fi ohun tí ó gbà lé àwọn olóòótọ́ ènìyàn lọ́wọ́, tí yóò kọ́ àwọn ẹlòmíràn pẹ̀lú. Ẹ̀wọ̀n náà dá lórí ìbáṣepọ̀, kì í ṣe lórí ilé iṣẹ́ — P2P sì wà láti mú ìlànà kan náà wúlò lónìí.",
+    "whatTheyDoEyebrow": "Ohun tí wọ́n ń ṣe",
+    "whatTheyDoHeading": "Ohun tí atọ́nà ń ṣe",
+    "relationshipEyebrow": "Bí ìbáṣepọ̀ náà ṣe ń ṣiṣẹ́",
+    "relationshipHeading": "Ó ṣe kedere, ó sì wà pẹ́",
+    "churchEyebrow": "Lẹ́gbẹ̀ẹ́ ìjọ",
+    "churchHeading": "Kì í ṣe ìrọ́pò fún aṣáájú olùṣọ́-àgùntàn",
+    "churchBody": "Ìbáṣepọ̀ pẹ̀lú atọ́nà ń ṣe àtìlẹ́yìn fún ìjọ àdúgbò. Kò rọ́pò àwọn pásítọ̀, olùṣọ́-àgùntàn tàbí aṣáájú ìjọ tí ó tọ́, kò sì dúró dípò ìtọ́jú tí ìjọ àdúgbò ń pèsè.",
+    "becomingEyebrow": "Dídi atọ́nà",
+    "becomingHeading": "Ohun tí o gbà, o ń fi lé ẹlòmíràn lọ́wọ́"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Atọ́nà jẹ́ olùkópa ẹlẹgbẹ́ tí ó ń bá olùkópa mìíràn rìn nínú ìrìn àjò ọmọ-ẹ̀yìn rẹ̀. Kì í ṣe pásítọ̀, kì í sì ṣe aláṣẹ lórí rẹ — ẹlẹgbẹ́ ni, tí ó ń pín ohun tí ó ti kọ́.",
+    "whatTheyDo": [
+      "Ó ń bá olùkópa mìíràn rìn",
+      "Ó ń pín ohun tí ó ti kọ́",
+      "Ó ń ran ẹni kejì lọ́wọ́ láti lóye àti láti lo Ìwé Mímọ́",
+      "Ó ń fúnni ní ìṣírí láti máa kọ́ ẹ̀kọ́ àti láti máa dàgbà",
+      "Ó ń ran olùkópa lọ́wọ́ láti di ẹni tí ó lè tọ́ ẹlòmíràn sọ́nà"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Atọ́nà kan tí ń ṣiṣẹ́",
+        "body": "Olùkópa kọ̀ọ̀kan ní atọ́nà kan tí ń ṣiṣẹ́ lẹ́ẹ̀kan, kí ìbáṣepọ̀ náà lè ṣe kedere."
+      },
+      "multiple": {
+        "title": "Atọ́nà lè bá ọ̀pọ̀ rìn",
+        "body": "Atọ́nà lè ṣe àtìlẹ́yìn fún olùkópa ju ẹyọ kan lọ."
+      },
+      "many": {
+        "title": "Àwọn mìíràn náà ń kópa",
+        "body": "Àwọn ènìyàn mìíràn — pẹ̀lú àwọn pásítọ̀ àti olùṣọ́-àgùntàn — lè kópa nínú ìdàgbàsókè olùkópa, nígbà tí ìbáṣepọ̀ pàtàkì pẹ̀lú atọ́nà ṣì ṣe kedere."
+      },
+      "lasting": {
+        "title": "A kì í pa ìdàgbàsókè rẹ́ láé",
+        "body": "Yíyí atọ́nà padà kò pa ìdàgbàsókè olùkópa rẹ́. Ìdàgbàsókè rẹ̀ àti àkọsílẹ̀ ìkópa rẹ̀ ṣì wà."
+      }
+    },
+    "becomingAGuide": "Ète gbogbo ìbáṣepọ̀ pẹ̀lú atọ́nà ni pé kí olùkópa di ẹni tí ó lè tọ́ ẹlòmíràn sọ́nà. Ènìyàn kan ń kọ́ ẹ̀kọ́. Ènìyàn kan ń dàgbà. Ènìyàn kan ń ran ẹlòmíràn lọ́wọ́ láti dàgbà. Ẹni yẹn ń ran ẹlòmíràn lọ́wọ́ láti dàgbà. Èyí ni ìlànà 2 Tímótì 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Ìfiránṣẹ́ àti P2P Mail",
+    "metaDescription": "Ìjíròrò àdáni, ẹgbẹ́ àdáni, ìbánisọ̀rọ̀ ìdílé àti ìjọ, ìpè, àti àpótí ìfiránṣẹ́ oníṣẹ́ P2P Mail.",
+    "heroEyebrow": "Ìfiránṣẹ́",
+    "heroTitle": "Ìbánisọ̀rọ̀ tí ń sin ìdàpọ̀ ọmọ-ẹ̀yìn.",
+    "heroSubtitle": "Ìjíròrò àdáni àti ìbáṣepọ̀ — tí a kọ́ fún bíbá ara wa rìn, kì í ṣe fún ìkànnì àjọlò.",
+    "featuresEyebrow": "Ọ̀nà láti sopọ̀",
+    "featuresHeading": "Ìfiránṣẹ́, ẹgbẹ́ àti ìpè",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Àpótí ìfiránṣẹ́ oníṣẹ́ ti P2P",
+    "mailBody1": "P2P Mail ni ibi ìbánisọ̀rọ̀ oníṣẹ́ inú Ìfiránṣẹ́. Ibẹ̀ ni a ti ń gba ìbánisọ̀rọ̀ oníṣẹ́ láti ọ̀dọ̀ P2P — ó yàtọ̀ sí àwọn ìjíròrò tìrẹ.",
+    "mailBody2": "P2P Mail kì í ṣe àkọọ́lẹ̀ ímeèlì lásán, kì í sì ṣe ìrọ́pò fún iṣẹ́ ímeèlì mìíràn.",
+    "crisisBody": "P2P jẹ́ nẹ́tíwọ̀ọ̀kì ìdàpọ̀ ọmọ-ẹ̀yìn láàárín ẹlẹgbẹ́, kì í ṣe iṣẹ́ pàjáwìrì. Ẹnikẹ́ni tí ó wà nínú ewu tàbí ìṣòro lẹ́sẹ̀kẹsẹ̀ gbọ́dọ̀ kàn sí iṣẹ́ pàjáwìrì àdúgbò tàbí ọ̀jọ̀gbọ́n tí ó ní ìwé àṣẹ tààrà."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Ìfiránṣẹ́ ẹni-sí-ẹni",
+      "body": "Ìjíròrò àdáni pẹ̀lú àwọn tí o ń bá rìn, pẹ̀lú atọ́nà rẹ."
+    },
+    "groups": {
+      "title": "Ẹgbẹ́ àdáni",
+      "body": "Ẹgbẹ́ jẹ́ àdáni láti ìbẹ̀rẹ̀ — àwọn tí a fi kún tàbí tí a pè, tí wọ́n sì ní àṣẹ nìkan ló lè wọlé."
+    },
+    "familyChurch": {
+      "title": "Ìdílé àti Ìjọ",
+      "body": "Ìbánisọ̀rọ̀ fún Àyíká Ìdílé rẹ àti àwùjọ ìjọ rẹ."
+    },
+    "studyTogether": {
+      "title": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+      "body": "Ìjíròrò tí ó so mọ́ ohun tí ẹ ń kọ́ papọ̀."
+    },
+    "audio": {
+      "title": "Ìpè ohùn",
+      "body": "Bá àwọn tí o ń bá rìn sọ̀rọ̀."
+    },
+    "video": {
+      "title": "Ìpè fídíò",
+      "body": "Ẹ pàdé ojú sí ojú, níbikíbi tí ẹ bá wà."
+    },
+    "group": {
+      "title": "Ìpè ẹgbẹ́",
+      "body": "Ìpè pẹ̀lú ọ̀pọ̀ ènìyàn, níbi tí ó bá wà."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School jẹ́ ẹ̀kọ́ Ìjọba tí a ṣètò ti P2P, tí ó bẹ̀rẹ̀ pẹ̀lú Core Foundations — ẹ̀kọ́ tí ó ju 180 lọ, wọ́n sì ń pọ̀ sí i.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Ìpìlẹ̀ Bíbélì tí ó lágbára.",
+    "heroSubtitle": "Ẹ̀kọ́ Ìjọba tí a ṣètò — ẹ̀kọ́, ìdánwò àti ìdálẹ́kọ̀ọ́ jíjinlẹ̀, lọ́fẹ̀ẹ́ àti ní ìyára tìrẹ.",
+    "prose1Eyebrow": "Àyíká ẹ̀kọ́",
+    "prose1Heading": "Ọ̀pọ̀ ọ̀nà láti kọ́ ẹ̀kọ́. Ìtọ́sọ́nà kan.",
+    "prose1Body": "Ẹ̀kọ́ nínú P2P kò mọ sí ẹ̀kọ́ kan tàbí oríṣi àkóónú kan. Apá Ẹ̀kọ́ inú áàpù ń kó ọ̀pọ̀ ìrírí jọ. Bíbélì kò sí lára wọn — ìrírí pàtàkì ni, tí ó ní ibi tirẹ̀ lẹ́gbẹ̀ẹ́ Ẹ̀kọ́. Gbogbo rẹ̀ ń tọ́ka sí ète kan náà: lílóye Ìwé Mímọ́ àti gbígbé e.",
+    "experiencesEyebrow": "Nínú Ẹ̀kọ́",
+    "experiencesHeading": "Bí àwọn ìrírí ẹ̀kọ́ ṣe jọra",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ẹ̀kọ́ ìdàpọ̀ ọmọ-ẹ̀yìn tí a ṣètò. Ó bẹ̀rẹ̀ pẹ̀lú Core Foundations, ó sì ń tẹ̀síwájú pẹ̀lú ẹ̀kọ́ Kingdom School mìíràn."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Kíkọ́ ìtàn àwọn ènìyàn Ọlọ́run — ìtàn Bíbélì, Jésù Kristi, Ìjọ àkọ́kọ́, ìtàn Kristẹni àti ìtànkálẹ̀ ìhìn rere."
+      },
+      "learningCentre": {
+        "title": "Ibùdó Ẹ̀kọ́",
+        "body": "Ibi tí a ti ń ṣètò ẹ̀kọ́ rẹ, kí o lè rí ohun tí o máa ṣe tẹ̀lé àti ohun tí ó ń dúró de àyẹ̀wò."
+      },
+      "studyTogether": {
+        "title": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+        "body": "Kíkẹ́kọ̀ọ́ pẹ̀lú àwọn mìíràn, papọ̀ pẹ̀lú àwọn ìrírí ẹ̀kọ́ mìíràn tí a ṣe àtìlẹ́yìn fún."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Ẹ̀kọ́ tí ó ju 180 lọ, wọ́n sì ń pọ̀ sí i.",
+    "foundationsBody1": "Core Foundations ni ètò ẹ̀kọ́ ìdàpọ̀ ọmọ-ẹ̀yìn pàtàkì ti Kingdom School. Ó ní ẹ̀kọ́ tí ó ju 180 lọ nínú ẹ̀kọ́ mẹ́ta, wọ́n sì ń pọ̀ sí i. A ń tọpinpin rẹ̀ láti ìbẹ̀rẹ̀ ìrìn àjò ìdàgbàsókè olùkópa.",
+    "foundationsBody2": "Core Foundations jẹ́ ìpìlẹ̀, kì í ṣe òpin. Àwọn ènìyàn ń tẹ̀síwájú láti kọ́ ẹ̀kọ́ kọjá rẹ̀ — nípasẹ̀ ẹ̀kọ́ Kingdom School mìíràn, kíka àti kíkẹ́kọ̀ọ́ Bíbélì, Kingdom Stories, ètò ẹ̀kọ́ àti àwọn ìrírí ẹ̀kọ́ mìíràn.",
+    "coursesLabel": "Ẹ̀kọ́ mẹ́ta",
+    "courses": {
+      "gospel": "Ìhìn Rere & Ìgbàlà",
+      "foundation": "Ìpìlẹ̀ Kristẹni",
+      "orientation": "Ìfihàn Peer-to-Peer"
+    },
+    "lessonsCount": "Ẹ̀kọ́ {count}",
+    "totalLabel": "Àpapọ̀ ẹ̀kọ́",
+    "workflowEyebrow": "Ibùdó Ẹ̀kọ́",
+    "workflowHeading": "Ìlànà iṣẹ́ tí ó ṣe kedere, tí a ṣètò",
+    "workflowBody": "Ibùdó Ẹ̀kọ́ ń ṣètò ẹ̀kọ́ yí ipò mẹ́rin tí ó rọrùn ká:",
+    "workflow": {
+      "todo": {
+        "title": "Láti ṣe",
+        "body": "Ẹ̀kọ́ tí ó ti ṣetán fún ọ láti ṣiṣẹ́ lé lórí."
+      },
+      "submitted": {
+        "title": "A ti fi ránṣẹ́",
+        "body": "Iṣẹ́ tí o ti parí tí o sì ti fi sílẹ̀."
+      },
+      "feedback": {
+        "title": "Èsì",
+        "body": "Èsì tí ó ń ràn ọ́ lọ́wọ́ láti lóye àti láti máa dàgbà."
+      },
+      "waiting": {
+        "title": "Ń dúró de àyẹ̀wò",
+        "body": "Àwọn ohun tí a fi ránṣẹ́ tí wọ́n ṣì ń dúró de àyẹ̀wò."
+      }
+    },
+    "evalEyebrow": "Ìgbéyẹ̀wò",
+    "evalHeading": "Bí ẹ̀kọ́ ṣe ń kà",
+    "evalPoints": [
+      "Olùkópa parí ẹ̀kọ́ tí ó yẹ àti ìdánwò rẹ̀.",
+      "Àwọn ẹlẹgbẹ́ ènìyàn tí ó tóótun ló ń ṣe àyẹ̀wò ìdánwò.",
+      "A gbọ́dọ̀ fọwọ́ sí àwọn ìbéèrè ìdánwò lọ́tọ̀ọ̀tọ̀ kí ẹ̀kọ́ tó lè kà gẹ́gẹ́ bí èyí tí a ti ṣe àyẹ̀wò rẹ̀.",
+      "Ìgbéyẹ̀wò dá lórí ohun ẹ̀kọ́ pàtó náà.",
+      "Àwọn tí ó ti parí tí wọ́n sì ti yege nínú ohun ẹ̀kọ́ kan lè tóótun láti ṣe àyẹ̀wò ohun kan náà.",
+      "Fífi ìgbìyànjú ránṣẹ́ kì í ṣe àṣeyọrí, a kò sì ní fi ìgbìyànjú tí kò yege hàn gẹ́gẹ́ bí ìdàgbàsókè láé.",
+      "AI kì í ṣe olùyẹ̀wò. Àwọn ènìyàn ló ń ran àwọn ènìyàn lọ́wọ́ láti dàgbà."
+    ],
+    "continueEyebrow": "Máa ṣàwárí",
+    "totalValue": "Ó ju 180 lọ, wọ́n sì ń pọ̀ sí i",
+    "introEyebrow": "Ohun tí Kingdom School jẹ́",
+    "introHeading": "Ẹ̀kọ́ Ìjọba tí a ṣètò",
+    "introBody": "Kingdom School ni apá ẹ̀kọ́ tí a ṣètò nínú P2P: àwọn ẹ̀kọ́ tí a tò sínú ẹ̀kọ́ ńlá, olúkúlùkù pẹ̀lú ìdánwò rẹ̀, tí ó ń kọ́ ìpìlẹ̀ Bíbélì tí ó lágbára. Ó bẹ̀rẹ̀ pẹ̀lú Core Foundations, ó sì ń tẹ̀síwájú pẹ̀lú ẹ̀kọ́ Kingdom School mìíràn."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Igi Alààyè",
+    "metaDescription": "Bí a ṣe ń fi ìdàgbàsókè hàn nínú P2P — ìkópa, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn — àti àwọn ìpele láti Irúgbìn Tí Ó Ń Sùn dé Igbó Àwọn Orílẹ̀-èdè.",
+    "heroEyebrow": "Igi Alààyè",
+    "heroTitle": "Ìdàgbàsókè, tí ẹ̀rí fi hàn.",
+    "heroSubtitle": "Àwòrán ìdàgbàsókè nínú ìdàpọ̀ ọmọ-ẹ̀yìn — kì í ṣe ipò, eré, tàbí ìpò-ìdíje.",
+    "prose1Eyebrow": "Ohun tí Igi Alààyè jẹ́",
+    "prose1Heading": "Àwòrán ìrìn àjò gidi",
+    "prose1Body1": "Igi Alààyè ń fi ìdàgbàsókè olùkópa hàn nínú ìdàpọ̀ ọmọ-ẹ̀yìn àti ẹ̀rí ìkópa rẹ̀, ẹ̀kọ́ rẹ̀, ìmúlò rẹ̀ àti iṣẹ́ ìsìn rẹ̀.",
+    "prose1Body2": "Kì í ṣe àmì ipò, eré, ìpò-ìdíje nípa ẹ̀mí, tàbí òṣùwọ̀n iye ènìyàn. Ìdàgbàsókè nípa ẹ̀mí kì í ṣe ìdíje. Igi náà ń ran olùkópa lọ́wọ́ láti rí ibi tí ó wà, ohun tí ó ti kópa, àti ohun tí ó wà níwájú.",
+    "dimensionsEyebrow": "Àwòṣe Ìdàgbàsókè",
+    "dimensionsHeading": "Apá mẹ́rin ìdàgbàsókè",
+    "dimensionsBody": "Ìdàgbàsókè dá lórí ẹ̀rí — kì í ṣe lórí ìgbòkègbodò nìkan, kì í sì ṣe lórí ìgbìyànjú tí kò yege láé.",
+    "dimensions": {
+      "participation": {
+        "title": "Ìkópa",
+        "body": "Ìkópa tí ó nítumọ̀ nínú ìrìn àjò ọmọ-ẹ̀yìn àti nínú ìbáṣepọ̀ ọmọ-ẹ̀yìn."
+      },
+      "learning": {
+        "title": "Ẹ̀kọ́",
+        "body": "Ẹ̀kọ́ tí a ti parí tí a sì ti yege nínú ìdánwò tí a fọwọ́ sí. Core Foundations ní ẹ̀kọ́ 188 tí a ti tẹ̀jáde nínú ẹ̀kọ́ mẹ́ta lọ́wọ́lọ́wọ́, àwọn ìrírí ẹ̀kọ́ mìíràn tí a mọ̀ sì ń kópa nínú ìrìn àjò ẹ̀kọ́ tí ó gbòòrò."
+      },
+      "application": {
+        "title": "Ìmúlò",
+        "body": "Àwọn ìṣe pàtó, tí a ti fìdí rẹ̀ múlẹ̀, tí ó ń fi hàn pé a ń lo ẹ̀kọ́. Ìmúlò ń kó jọ — a kò ní dín in kù sí ìṣẹ́jú tí a lò, fọ́ọ̀mù tí a fi ránṣẹ́ tàbí iye ìgbòkègbodò láé."
+      },
+      "service": {
+        "title": "Iṣẹ́ ìsìn",
+        "body": "Ìkópa tí a fọwọ́ sí, tí ó nítumọ̀. A kò ka ìkópa àtúnwí tàbí èyí tí kò ṣe pàtàkì sí iṣẹ́ ìsìn tí ó nítumọ̀ lọ́tọ̀."
+      }
+    },
+    "stagesEyebrow": "Àwọn ìpele ìdàgbàsókè",
+    "stagesHeading": "Ìpele mẹ́fà ìdàgbàsókè olùkópa",
+    "stageOf": "Ìpele {n} nínú 6",
+    "milestonesEyebrow": "Àwọn àmì-ìlọsíwájú",
+    "milestonesHeading": "Ìlọsíwájú tí o lè lóye",
+    "milestonesBody": "Dípò àmì-ayò kan ṣoṣo, a ń ṣàlàyé ìlọsíwájú olùkópa nípasẹ̀ àwọn àmì-ìlọsíwájú:",
+    "milestones": [
+      "Ohun tí a ti ṣe tán.",
+      "Ẹ̀rí wo ló kópa nínú ìpele lọ́wọ́lọ́wọ́.",
+      "Ohun tí ó kù láti ṣe.",
+      "Àwọn àmì-ìlọsíwájú wo ni a nílò láti tẹ̀síwájú.",
+      "Bí ìkópa, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn ṣe ń kópa."
+    ],
+    "milestonesNote": "A ń ṣàlàyé àwọn òṣùwọ̀n fún àwọn olùkópa nínú áàpù. A kò tẹ àwọn ààlà inú pàtó jáde níbí.",
+    "treeEyebrow": "Bí igi náà ṣe ń dàgbà",
+    "treeHeading": "Ìgbésí ayé àdánidá igi ápù",
+    "treeBody": "Igi Alààyè gbé ara lé ìdàgbàsókè gidi igi ápù — láti irúgbìn tí ó ń hù dé igi tí ó ti dàgbà.",
+    "relationEyebrow": "Ètò méjì tí ó jọra",
+    "relationHeading": "Ìdàgbàsókè igi náà àti ìdàgbàsókè olùkópa kì í ṣe ọ̀kan náà",
+    "relationBody1": "Ìdàgbàsókè àwòrán igi ápù àti àwòṣe ìdàgbàsókè olùkópa jọra, ṣùgbọ́n wọn kì í ṣe ètò kan náà. Àwọn ìpele àdánidá igi náà ń ṣàpèjúwe bí àwòrán náà ṣe ń dàgbà. Àwọn ìpele olùkópa — láti Irúgbìn Tí Ó Ń Sùn dé Igbó Àwọn Orílẹ̀-èdè — ń ṣàpèjúwe ìdàgbàsókè nínú ìdàpọ̀ ọmọ-ẹ̀yìn tí ó dá lórí ẹ̀rí.",
+    "relationBody2": "Ìpele àdánidá kì í ṣe ìgbéga, ìpele olùkópa kì í sì ṣe àpèjúwe ewéko. Igi náà ń ṣèrànwọ́ láti mú ìdàgbàsókè hàn; ẹ̀rí ló ń túmọ̀ rẹ̀."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "IRÚGBÌN TÍ Ó Ń SÙN",
+      "headline": "Ìrìn àjò náà bẹ̀rẹ̀.",
+      "body": "A ti gbin nǹkan kan. Olùkópa ti bẹ̀rẹ̀ ìrìn àjò ọmọ-ẹ̀yìn, ẹ̀rí ìdàgbàsókè ṣì ń bọ̀."
+    },
+    "sprout": {
+      "title": "ÈSO-ÌRÚWÉ",
+      "headline": "Ìdàgbàsókè ti bẹ̀rẹ̀.",
+      "body": "Ẹ̀rí àkọ́kọ́ ìdàgbàsókè ti hàn — ìkópa nínú ìrìn àjò náà, àti ẹ̀kọ́ tí ó ti bẹ̀rẹ̀ sí í ta gbòǹgbò."
+    },
+    "youngTree": {
+      "title": "IGI ỌMỌDÉ",
+      "headline": "Gbòǹgbò ń jinlẹ̀ sí i.",
+      "body": "Ẹ̀kọ́ ń kọ́ ara rẹ̀ jọ, a sì ń lò ó. Ìdàgbàsókè ń dúró ṣinṣin ní apá ju ẹyọ kan lọ."
+    },
+    "fruitfulTree": {
+      "title": "IGI ELÉSO",
+      "headline": "Ó ń so èso.",
+      "body": "A ń lo ẹ̀kọ́ nínú ìgbésí ayé ojoojúmọ́, a sì ń pín in nínú iṣẹ́ ìsìn tí ó nítumọ̀. Èso ìdàpọ̀ ọmọ-ẹ̀yìn ń hàn — kì í ṣe fún olùkópa nìkan, ṣùgbọ́n nípasẹ̀ rẹ̀."
+    },
+    "forestBuilder": {
+      "title": "ẸNI TÍ Ń KỌ́ IGBÓ",
+      "headline": "Ríran àwọn mìíràn lọ́wọ́ láti dàgbà.",
+      "body": "Olùkópa ń ran àwọn mìíràn lọ́wọ́ láti dàgbà, ìdàpọ̀ ọmọ-ẹ̀yìn sì bẹ̀rẹ̀ sí í pọ̀ sí i nípasẹ̀ ìbáṣepọ̀ — ìlànà 2 Tímótì 2:2."
+    },
+    "forestOfNations": {
+      "title": "IGBÓ ÀWỌN ORÍLẸ̀-ÈDÈ",
+      "headline": "Ìran Hábákúkù 2:14.",
+      "body": "Àbájáde ní ìpele ìran: ìdàpọ̀ ọmọ-ẹ̀yìn tí ń pọ̀ sí i láti ìran dé ìran àti ní gbogbo orílẹ̀-èdè títí ayé yóò fi kún fún ìmọ̀ ògo Olúwa. Kì í ṣe ìkéde pé P2P ti dé gbogbo orílẹ̀-èdè."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Bíbẹ̀rẹ̀",
+    "metaDescription": "Bí ìrìn àjò P2P ṣe ń bẹ̀rẹ̀ — dídarapọ̀, bíbá atọ́nà rìn, àti bíbẹ̀rẹ̀ Core Foundations.",
+    "heroEyebrow": "Bíbẹ̀rẹ̀",
+    "heroTitle": "Bí ìrìn àjò náà ṣe ń bẹ̀rẹ̀.",
+    "heroSubtitle": "Kò sí àkókò ìparí. Kò sí ìfúnpá. Àwòrán tí ó ṣe kedere nípa ohun tí ó kọ́kọ́ ṣẹlẹ̀.",
+    "proseEyebrow": "Ohun tí ó tẹ̀lé",
+    "proseHeading": "Ìwọ ni yóò máa tọ́jú ìlù náà",
+    "proseBody": "Láti ibí, ìlù náà rọrùn: Ìwé Mímọ́, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn, ìgbésẹ̀ kan lẹ́ẹ̀kan, lẹ́gbẹ̀ẹ́ atọ́nà rẹ — títí o fi ṣetán láti ran ẹlòmíràn lọ́wọ́ láti dàgbà."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories jẹ́ ìrírí ẹ̀kọ́: ìtàn Bíbélì, Jésù Kristi, Ìjọ àkọ́kọ́, àwọn Bàbá Ìjọ, ìtàn Kristẹni àti ìtànkálẹ̀ ìhìn rere.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Kíkọ́ Ìtàn Àwọn Ènìyàn Ọlọ́run",
+    "heroSubtitle": "Ìwé Mímọ́, ìtàn Bíbélì, Jésù Kristi, Ìjọ àkọ́kọ́, àti ìtàn Ìjọ tí ó ń tẹ̀síwájú.",
+    "introEyebrow": "Ìrírí ẹ̀kọ́",
+    "introHeading": "Ó ju ohùn àti fídíò ìwúrí lọ",
+    "introBody1": "Kingdom Stories jẹ́ apá kan Ẹ̀kọ́ nínú P2P. Ó ń ran àwọn ènìyàn lọ́wọ́ láti lóye Ìwé Mímọ́, ìtàn Bíbélì, Jésù Kristi, Ìjọ àkọ́kọ́, ìtàn Kristẹni àti ìtàn Ìjọ tí ó ń tẹ̀síwájú.",
+    "introBody2": "Òye ṣe pàtàkì ju wíwò kọjá lọ. Dídé ẹ̀ka kan tàbí ṣíṣí ìtàn kan, fúnra rẹ̀, kò fi ẹ̀kọ́ hàn — ohun tí ó ṣe pàtàkì ni ohun tí a lóye tí a sì gbé wọ inú ìgbésí ayé.",
+    "areasEyebrow": "Ìtọ́sọ́nà àkóónú",
+    "areasHeading": "Apá mẹ́fà ìtàn náà",
+    "areas": {
+      "biblicalHistory": "Ìtàn Bíbélì",
+      "jesusChrist": "Jésù Kristi",
+      "earlyChurch": "Ìjọ Àkọ́kọ́ àti Àwọn Àpọ́sítélì",
+      "churchFathers": "Ẹ̀sìn Kristẹni Àkọ́kọ́ àti Àwọn Bàbá Ìjọ",
+      "globalChurch": "Ìtàn Kristẹni àti Ìjọ Àgbáyé",
+      "missions": "Iṣẹ́ Ìránṣẹ́ àti Ìtànkálẹ̀ Ìhìn Rere"
+    },
+    "moreEyebrow": "Ìwé kíkà síwájú sí i",
+    "moreHeading": "Púpọ̀ sí i láti inú ìtàn Ìjọ",
+    "readStory": "Ka ìtàn náà",
+    "prose1Eyebrow": "Ọ̀rọ̀ nípa ìpéye",
+    "prose1Heading": "Àwọn ìtàn, tí a sọ pẹ̀lú ìṣọ́ra",
+    "prose1Body1": "Èyí jẹ́ ilé ìkàwé tí ó ń dàgbà, kì í ṣe orísun àwọn ìṣirò àtọwọ́dá tàbí ìkéde tí a kò fìdí rẹ̀ múlẹ̀. Níbi tí a bá ti pín ìtàn kan, a ń gbìyànjú láti sọ ọ́ ní pípéye ká sì fún un ní àyíká tí ó yẹ — ìtàn Kristẹni yẹ fún òtítọ́ kan náà tí a ó fẹ́ kí a lò fún ìtàn tiwa.",
+    "prose1Body2": "Àkópọ̀ kọ̀ọ̀kan níbí jẹ́ ìbẹ̀rẹ̀, kì í ṣe ọ̀rọ̀ ìkẹyìn lórí kókó rẹ̀. Ẹ̀kọ́ jíjinlẹ̀ lórí apá kọ̀ọ̀kan ń ṣẹlẹ̀ nínú Kingdom Stories nínú áàpù."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Padà sí Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Ìpamọ́",
+    "metaDescription": "Ìlànà ìpamọ́ P2P.",
+    "eyebrow": "Òfin",
+    "heading": "Ìlànà Ìpamọ́",
+    "body": "A ó tẹ ìlànà ìpamọ́ kíkún jáde níbí kí P2P tó gba ìsọfúnni ti ara ẹni kankan nípasẹ̀ ojú òpó wẹ́ẹ̀bù yìí. Kò sí ohunkóhun lórí ojú òpó yìí tí ó ń tọ́jú ìsọfúnni ti ara ẹni ju ohun tí ẹ̀rọ aṣàwákiri rẹ ń pamọ́ fúnra rẹ̀ lọ."
+  },
+  "TermsPage": {
+    "metaTitle": "Àwọn òfin",
+    "metaDescription": "Àwọn òfin lílo P2P.",
+    "eyebrow": "Òfin",
+    "heading": "Àwọn Òfin Lílò",
+    "body": "A ó tẹ àwọn òfin lílò kíkún jáde níbí bí àwọn ẹ̀ka P2P ṣe ń bẹ̀rẹ̀ iṣẹ́. Ojú òpó wẹ́ẹ̀bù yìí jẹ́ ojú òpó ìsọfúnni tí ó ń ṣàlàyé P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Darapọ̀ mọ́ P2P",
+      "body": "Ṣe ìgbàsílẹ̀ áàpù náà kí o sì ṣẹ̀dá àkọọ́lẹ̀ rẹ. Ìrìn àjò rẹ bẹ̀rẹ̀ láti Ilé — ibi ìbẹ̀rẹ̀ tìrẹ nínú P2P."
+    },
+    "peerGuide": {
+      "title": "Bá atọ́nà rìn",
+      "body": "Ìdàpọ̀ ọmọ-ẹ̀yìn nínú P2P dá lórí ìbáṣepọ̀. Atọ́nà ń bá ọ rìn bí o ṣe ń kọ́ ẹ̀kọ́ — atọ́nà kan tí ń ṣiṣẹ́ lẹ́ẹ̀kan."
+    },
+    "foundations": {
+      "title": "Bẹ̀rẹ̀ Core Foundations",
+      "body": "A ń tọpinpin Core Foundations láti ìbẹ̀rẹ̀ ìrìn àjò ìdàgbàsókè rẹ. Kọ́ ẹ̀kọ́ ní ìyára tìrẹ, parí ẹ̀kọ́ kọ̀ọ̀kan àti ìdánwò rẹ̀, kí o sì lo ohun tí o kọ́."
+    },
+    "rhythm": {
+      "title": "Máa dàgbà — kí o sì ran ẹlòmíràn lọ́wọ́",
+      "body": "Ka Ìwé Mímọ́, máa kọ́ ẹ̀kọ́, sìn níbi tí o bá ti lè ṣe é. Nígbà tí ó bá yá, ìwọ yóò lè bá ẹlòmíràn rìn."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Ní ìrírí P2P",
+    "metaDescription": "Bí o ṣe lè ní ìrírí P2P Global nínú áàpù — ohun tí ó wà lọ́wọ́lọ́wọ́, àti bí ìrìn àjò náà ṣe ń bẹ̀rẹ̀.",
+    "eyebrow": "Ní ìrírí {name}",
+    "heading": "Ta ni Ìwọ Yóò Ràn Lọ́wọ́ Láti Dàgbà?",
+    "androidComingSoon": "Android — Ó ń bọ̀ láìpẹ́",
+    "iosComingSoon": "iOS náà ń bọ̀ láìpẹ́",
+    "storeNote": "Àkọsílẹ̀ Play Store kò tíì jáde — a fẹ́ sọ òtítọ́ ju kí a so ọ́ mọ́ ibi tí kò sí.",
+    "beforeEyebrow": "Kí o tó bẹ̀rẹ̀",
+    "beforeHeading": "Bí ìrìn àjò náà ṣe ń bẹ̀rẹ̀",
+    "understandMore": "Ṣé o fẹ́ lóye síwájú sí i ná?",
+    "forChurches": "Fún Àwọn Ìjọ",
+    "freeNote": "Ọ̀fẹ́ ni fún ẹnìkọ̀ọ̀kan, ìdílé, ìjọ, ilé ìwé, àjọ, àwùjọ àti àwọn ẹgbẹ́ àti ilé iṣẹ́ mìíràn."
+  },
+  "FaqPage": {
+    "metaTitle": "Àwọn ìbéèrè",
+    "metaDescription": "Ìdáhùn sí àwọn ìbéèrè tí a sábà máa ń béèrè nípa P2P — ohun tí ó jẹ́, ohun tí kò jẹ́, àti bí ó ṣe jọ mọ́ ìjọ rẹ.",
+    "heroEyebrow": "Àwọn ìbéèrè",
+    "heroTitle": "Àwọn Ìbéèrè Tí A Sábà Máa Ń Béèrè"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Ìṣẹ́gun Ìjọba",
+    "metaDescription": "Wo ohun tí Ọlọ́run ti ṣe — ibi tí àwọn onígbàgbọ́ ti ń pín ìtàn iṣẹ́ Rẹ̀ nínú ìgbésí ayé wọn.",
+    "heroEyebrow": "Ìṣẹ́gun Ìjọba",
+    "heroTitle": "Wo Ohun Tí Ọlọ́run Ti Ṣe",
+    "heroSubtitle": "Ibi tí àwùjọ ti ń pín ohun tí Ó ń ṣe — ní ọ̀rọ̀, àwòrán àti fídíò.",
+    "prose1Eyebrow": "Ògo ta ni",
+    "prose1Heading": "P2P kì í ṣe ohun tí ìtàn náà dá lé",
+    "prose1Body": "Nígbà tí ẹnìkan bá pín ìṣẹ́gun Ìjọba, kókó rẹ̀ kì í ṣe ìdàgbàsókè tàbí bí P2P ṣe dé tó láé. Ìtàn náà máa ń tọ́ka sí Jésù nígbà gbogbo — ohun tí Ó ti ṣe nínú ìgbésí ayé, ìdílé, tàbí àwùjọ.",
+    "shapeEyebrow": "Ìrísí ìṣẹ́gun",
+    "shapeHeading": "Ohun tí a ń pín níbí",
+    "shapeBody": "Irú àwọn ìtàn tí ojú-ewé yìí yóò ní nìyí — ẹ̀ka, kì í ṣe ìkéde. A kò tíì tẹ ìṣẹ́gun pàtó kankan jáde.",
+    "categories": {
+      "prayer": {
+        "title": "ÀDÚRÀ TÍ A DÁHÙN",
+        "outcome": "Ọlọ́run ń ṣiṣẹ́ nínú àìní pàtó tí a dárúkọ."
+      },
+      "life": {
+        "title": "ÌGBÉSÍ AYÉ TÍ A YÍ PADÀ",
+        "outcome": "Ẹnìkan tí ó wá mọ Jésù, tàbí tí ó ń dàgbà nínú Rẹ̀."
+      },
+      "family": {
+        "title": "ÌDÍLÉ TÍ A MÚ PADÀ BỌ̀ SÍPÒ",
+        "outcome": "Ìlàjà, ìwòsàn, ìrètí tuntun nílé."
+      },
+      "group": {
+        "title": "ẸGBẸ́ TÍ A DÁ SÍLẸ̀",
+        "outcome": "Àwọn onígbàgbọ́ tí wọ́n rí ara wọn tí wọ́n sì bẹ̀rẹ̀ sí í dàgbà papọ̀."
+      },
+      "church": {
+        "title": "ÌJỌ TÍ A FÚN LÓKUN",
+        "outcome": "Ìjọ àdúgbò tí a fún ní ìṣírí tàbí tí a mú gbaradì."
+      },
+      "sent": {
+        "title": "ẸNÌKAN TÍ A RÁN",
+        "outcome": "Onígbàgbọ́ tí ó ń wọ inú iṣẹ́ ìsìn tàbí iṣẹ́ ìránṣẹ́."
+      }
+    },
+    "howEyebrow": "Bí yóò ṣe ṣiṣẹ́",
+    "howHeading": "Ìlànà tí ó rọrùn, tí ó ní òtítọ́",
+    "steps": {
+      "share": {
+        "title": "Pín in",
+        "body": "Onígbàgbọ́ ń pín ohun tí Ọlọ́run ti ṣe — ní ọ̀rọ̀, fọ́tò, tàbí fídíò kúkúrú."
+      },
+      "reviewed": {
+        "title": "A ti ṣàyẹ̀wò rẹ̀",
+        "body": "A pín in pẹ̀lú òtítọ́, pẹ̀lú àyíká rẹ̀, kí a tó tẹ̀ ẹ́ jáde — kò sí àsọdùn, kò sí àtọwọ́dá."
+      },
+      "pointsToHim": {
+        "title": "Ó ń tọ́ka sí I",
+        "body": "A tẹ̀ ẹ́ jáde lọ́nà tí ó ń fi ògo fún Jésù, kì í ṣe fún P2P tàbí fún ẹni tí ó pín in."
+      }
+    },
+    "prose2Eyebrow": "Òtítọ́ lákọ̀ọ́kọ́",
+    "prose2Heading": "Kò sí ìtàn àtọwọ́dá",
+    "prose2Body": "Ojú-ewé yìí yóò ní ẹ̀rí gidi láti ọ̀dọ̀ àwọn ènìyàn gidi bí àwùjọ ṣe ń dàgbà. Títí di ìgbà náà, a kò ní ṣe ìtàn, nọ́ńbà, tàbí àjọṣepọ̀ àtọwọ́dá kí ojú-ewé yìí lè dà bí ẹni pé ó kún ju bí ó ṣe rí lọ."
+  },
+  "MissionsPage": {
+    "metaTitle": "Iṣẹ́ ìránṣẹ́",
+    "metaDescription": "Wo oko náà. Gbọ́ ìtàn náà. Gbàdúrà fún àwọn òṣìṣẹ́. Kọ́ ẹ̀kọ́ láti inú iṣẹ́ náà. Lọ sí ibi tí Ọlọ́run rán ọ.",
+    "heroEyebrow": "Iṣẹ́ ìránṣẹ́",
+    "heroTitle": "Wo Iṣẹ́ Ìránṣẹ́ Náà. Gbọ́ Ìtàn Náà.",
+    "heroSubtitle": "Gbàdúrà fún àwọn òṣìṣẹ́. Kọ́ ẹ̀kọ́ láti inú iṣẹ́ náà. Lọ sí ibi tí Ọlọ́run rán ọ.",
+    "prose1Eyebrow": "Kì í ṣe P2P ló ń pinnu",
+    "prose1Heading": "P2P kò ní pinnu ìpè rẹ",
+    "prose1Body": "Iṣẹ́ ìránṣẹ́ jẹ́ ti Ọlọ́run, a sì ń ṣe é nípasẹ̀ ìjọ àdúgbò àti àwọn ènìyàn tí Ó rán. Ipa P2P ni láti ran àwọn onígbàgbọ́ lọ́wọ́ láti rí oko náà, kọ́ ẹ̀kọ́ dáadáa, gbàdúrà ní pàtó, kí wọ́n sì wà ní ìsopọ̀ pẹ̀lú ohun tí Ó ń ṣe — kì í ṣe láti pinnu ìpè ẹnikẹ́ni fún un láé.",
+    "prose2Eyebrow": "Ìmúrasílẹ̀ ṣe pàtàkì",
+    "prose2Heading": "Olóòótọ́, kì í ṣe ìkánjú nìkan",
+    "prose2Body": "Ọkàn fún iṣẹ́ ìránṣẹ́ nìkan kò tó — àwọn òṣìṣẹ́ tí ó ń pẹ́ ni àwọn tí wọ́n múra sílẹ̀ dáadáa: nínú Ìwé Mímọ́, nínú ìwà, nínú ìrẹ̀lẹ̀ láàárín àṣà ìbílẹ̀ oríṣiríṣi, àti nínú ìjíhìn gidi sí ìjọ tí ó rán wọn. Ọ̀nà ìdàpọ̀ ọmọ-ẹ̀yìn P2P wà ní apá kan láti kọ́ ìpìlẹ̀ yẹn kí ẹnikẹ́ni tó lọ.",
+    "closingBody": "Gbàdúrà fún àwọn òṣìṣẹ́. Fúnni bí o ṣe lè ṣe tó. Lọ sí ibi tí Ó rán ọ.",
+    "closingCta": "Bẹ̀rẹ̀ pẹ̀lú ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "journey": {
+      "field": {
+        "title": "OKO",
+        "body": "Wo ibi tí Ọlọ́run ti ń ṣiṣẹ́ kárí ayé."
+      },
+      "story": {
+        "title": "ÌTÀN",
+        "body": "Gbọ́ bí Ó ṣe ń ṣiṣẹ́, tí a sọ pẹ̀lú òtítọ́ àti láìsí àsọdùn."
+      },
+      "scripture": {
+        "title": "ÌWÉ MÍMỌ́",
+        "body": "Gbé gbogbo iṣẹ́ ìránṣẹ́ ka orí Ọ̀rọ̀ náà, kì í ṣe ìkánjú nìkan."
+      },
+      "prayer": {
+        "title": "ÀDÚRÀ",
+        "body": "Gbàdúrà ní pàtó fún àwọn òṣìṣẹ́, kì í ṣe fún àìní nìkan."
+      },
+      "learning": {
+        "title": "Ẹ̀KỌ́",
+        "body": "Kọ́ ohun tí iṣẹ́ ìránṣẹ́ olóòótọ́ láàárín àṣà ìbílẹ̀ oríṣiríṣi ń béèrè ní tòótọ́."
+      },
+      "response": {
+        "title": "ÌDÁHÙN",
+        "body": "Dáhùn bí Ọlọ́run ṣe ń darí rẹ — nínú àdúrà, nínú fífúnni, tàbí nínú lílọ."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Fún Àwọn Ìjọ",
+    "metaDescription": "Bí P2P ṣe ń ṣe àtìlẹ́yìn fún àwọn ìjọ àti àwùjọ ọmọ-ẹ̀yìn wọn — lọ́fẹ̀ẹ́ fún gbogbo ìjọ.",
+    "heroEyebrow": "Fún Àwọn Ìjọ",
+    "heroTitle": "Sísin ìjọ àdúgbò.",
+    "heroSubtitle": "P2P ń ṣe àtìlẹ́yìn fún àwọn ìjọ àti àwùjọ ọmọ-ẹ̀yìn wọn. Kò rọ́pò wọn láé.",
+    "prose1Eyebrow": "Ìpinnu pàtàkì",
+    "prose1Heading": "Lọ́fẹ̀ẹ́ fún gbogbo ìjọ.",
+    "prose1Body1": "P2P jẹ́ ọ̀fẹ́ fún àwọn ìjọ — àti fún ẹnìkọ̀ọ̀kan, ìdílé, ìjọ, ilé ìwé, àjọ, àwùjọ àti àwọn ẹgbẹ́ àti ilé iṣẹ́ mìíràn. Kò sí owó ìforúkọsílẹ̀, kò sí ìpele tí a ń sanwó fún, kò sí ẹ̀ka tí a fi pamọ́ lẹ́yìn ìdènà owó. Kékeré tàbí ńlá, ìjọ ilé tàbí ìjọ tí ó ti fìdí múlẹ̀, a kí gbogbo ìjọ káàbọ̀.",
+    "prose1Body2": "P2P wà láti sin ìjọ àdúgbò, kì í ṣe láti ta ọjà fún un.",
+    "prose2Eyebrow": "Ìbéèrè tí ó ṣe pàtàkì jù",
+    "prose2Heading": "Ṣé a ń sọ àwọn ènìyàn di ọmọ-ẹ̀yìn ní tòótọ́?",
+    "prose2Body1": "Gbogbo pásítọ̀ mọ ìbéèrè yìí. A lè ka iye àwọn tí ó wá. Ìdàpọ̀ ọmọ-ẹ̀yìn ṣòro láti rí: bóyá Ọ̀rọ̀ náà ń mọ àwọn ènìyàn, bóyá àwọn onígbàgbọ́ tuntun ń bá ẹnìkan rìn, àti bóyá a ń mú ẹnikẹ́ni gbaradì láti ran ẹlòmíràn lọ́wọ́ láti dàgbà.",
+    "prose2Body2": "P2P ń ran ìjọ lọ́wọ́ láti mú ìbáṣepọ̀ ọmọ-ẹ̀yìn dàgbà ní gbogbo àwùjọ rẹ̀ — àwọn ènìyàn tí ń ran àwọn ènìyàn lọ́wọ́ láti dàgbà, lábẹ́ ìtọ́jú àwọn aṣáájú ìjọ fúnra rẹ̀.",
+    "experienceEyebrow": "Ìrírí ìjọ",
+    "experienceHeading": "Ohun tí ìrírí ìjọ ń kó jọ",
+    "features": {
+      "people": {
+        "title": "Àwọn ènìyàn àti ìbáṣepọ̀",
+        "body": "Àwùjọ ìjọ, àti ìbáṣepọ̀ ọmọ-ẹ̀yìn tí ó wà nínú rẹ̀."
+      },
+      "shepherds": {
+        "title": "Olùṣọ́-àgùntàn àti Olùrànlọ́wọ́ Olùṣọ́-àgùntàn",
+        "body": "Àwọn ipa tí ó ń fi aṣáájú ìjọ fúnra rẹ̀ àti ìtọ́jú rẹ̀ fún àwọn ènìyàn rẹ̀ hàn."
+      },
+      "learning": {
+        "title": "Ẹ̀kọ́ àti ètò ẹ̀kọ́",
+        "body": "Ẹ̀kọ́ tí a jọ ń pín fún àwùjọ ìjọ, pẹ̀lú Kingdom School."
+      },
+      "bible": {
+        "title": "Bíbélì àti ìrírí ẹ̀kọ́",
+        "body": "Kíka Ìwé Mímọ́ àti kíkẹ́kọ̀ọ́ Bíbélì fún gbogbo àwùjọ."
+      },
+      "prayer": {
+        "title": "Àdúrà",
+        "body": "Gbígbàdúrà fún ara wa àti pẹ̀lú ara wa."
+      },
+      "communication": {
+        "title": "Ìbánisọ̀rọ̀ àti ìpè",
+        "body": "Ìfiránṣẹ́ àti ìpè fún àwùjọ ìjọ."
+      },
+      "media": {
+        "title": "Mídíà",
+        "body": "Mídíà tí a ń pín láàárín àwùjọ ìjọ."
+      },
+      "assignments": {
+        "title": "Iṣẹ́ àyànfúnni àti ìrònújinlẹ̀",
+        "body": "Iṣẹ́ àyànfúnni ẹ̀kọ́, àti àyè fún ìrònújinlẹ̀ ti ara ẹni."
+      },
+      "custom": {
+        "title": "Ẹ̀kọ́ pàtó fún ìjọ",
+        "body": "Àkóónú ẹ̀kọ́ tí a ṣe fún àyíká ìjọ kan fúnra rẹ̀."
+      }
+    },
+    "noteBody": "Ojú-ewé yìí ń ṣàpèjúwe ìrírí ìjọ tí a ń retí. A ń ṣàlàyé àwọn irinṣẹ́ aṣáájú àti àṣẹ pàtó nínú áàpù bí wọ́n ṣe ń wà.",
+    "privacyEyebrow": "Ìpamọ́",
+    "privacyHeading": "Ìrònújinlẹ̀ àdáni wà ní àdáni.",
+    "privacyBody1": "Ìrònújinlẹ̀ àdáni wà ní àdáni láti ìbẹ̀rẹ̀. P2P kò fún àwọn aṣáájú ìjọ ní àyè láti wo àkóónú ìrònújinlẹ̀ àdáni ẹnikẹ́ni.",
+    "privacyBody2": "Ẹgbẹ́ jẹ́ àdáni láti ìbẹ̀rẹ̀ — àwọn tí a fi kún tàbí tí a pè, tí wọ́n sì ní àṣẹ nìkan ló lè wọlé.",
+    "ctaEyebrow": "Bẹ̀rẹ̀",
+    "ctaHeading": "Mú P2P wá sí ìjọ rẹ.",
+    "ctaBody": "Bẹ̀rẹ̀ nípa lílóye bí P2P ṣe ń ṣiṣẹ́, lẹ́yìn náà ní ìrírí rẹ̀ nínú áàpù. Ọ̀fẹ́ ni fún gbogbo ìjọ.",
+    "ctaButton": "Ní ìrírí P2P",
+    "ctaSecondary": "Bí P2P ṣe ń ṣiṣẹ́",
+    "heroImageAlt": "Ilé gogoro ìjọ lábẹ́ ojú ọ̀run tí ó mọ́"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Àwọn ìdílé",
+    "metaDescription": "Àyíká Ìdílé ń ṣe àtìlẹ́yìn fún ìdàpọ̀ ọmọ-ẹ̀yìn àjọṣe àti ìbáṣepọ̀ láàárín ìdílé — pípéjọ, kíkọ́ ẹ̀kọ́, àdúrà àti dídàgbà papọ̀.",
+    "heroEyebrow": "Àwọn ìdílé",
+    "heroTitle": "Ìdàpọ̀ Ọmọ-ẹ̀yìn Bẹ̀rẹ̀ Níbi Tí A Ń Gbé",
+    "heroSubtitle": "Kí ó tó ṣẹlẹ̀ nínú ẹgbẹ́ tàbí ètò ẹ̀kọ́, ìdàpọ̀ ọmọ-ẹ̀yìn ń ṣẹlẹ̀ lórí tábìlì ilé ìdáná.",
+    "prose1Eyebrow": "Kíláàsì àkọ́kọ́",
+    "prose1Heading": "Ìdílé gẹ́gẹ́ bí àyíká àkọ́kọ́ fún ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "prose1Body": "Diutarónómì 6 gbé ojúṣe fífi ìgbàgbọ́ lé ìran tí ó tẹ̀lé lọ́wọ́ ka ilé — sísọ̀rọ̀ nípa Ọ̀rọ̀ Ọlọ́run «nígbà tí o bá jókòó nínú ilé rẹ, nígbà tí o bá ń rìn ní ọ̀nà, nígbà tí o bá dùbúlẹ̀, àti nígbà tí o bá dìde». P2P kò gbìyànjú láti rọ́pò ìyẹn. Ó ń ṣe àtìlẹ́yìn fún un, nípasẹ̀ Àyíká Ìdílé: àyè àjọṣe fún ìdàpọ̀ ọmọ-ẹ̀yìn àti ìbáṣepọ̀ láàárín ìdílé.",
+    "prose2Eyebrow": "Kì í ṣe áàpù mìíràn láti máa bójú tó",
+    "prose2Heading": "Ìlù, kì í ṣe ìbéèrè dandan",
+    "prose2Body": "Kò sí èyí tí a pète láti fi kún ìfúnpá ilé tí ó ti kún tẹ́lẹ̀. Ète ni ìlù kékeré, tí a lè tún ṣe — ìṣẹ́jú díẹ̀, ìgbà díẹ̀ lọ́sẹ̀ — kì í ṣe ojúṣe mìíràn tí ń bá àkókò ìdílé jà.",
+    "rows": {
+      "gather": {
+        "title": "PÉJỌ",
+        "body": "Bẹ̀rẹ̀ ìpéjọpọ̀, tàbí darapọ̀ mọ́ ọ̀kan — ọ̀nà tí ó rọrùn fún ìdílé láti péjọ yí Ìwé Mímọ́ ká, lórí tábìlì, nínú ọkọ̀ tàbí kí wọ́n tó sùn."
+      },
+      "learn": {
+        "title": "MÁA BÁ Ẹ̀KỌ́ LỌ",
+        "body": "Máa bá ẹ̀kọ́ papọ̀ lọ láti ibi tí ẹ dúró sí, kí ìdàgbàsókè nílé lè máa tẹ̀síwájú."
+      },
+      "pray": {
+        "title": "GBÀDÚRÀ PAPỌ̀",
+        "body": "Àdúrà ìdílé — dídárúkọ ohun tí ó le, àti dídúpẹ́ lọ́wọ́ Ọlọ́run fún ohun tí ó dára."
+      },
+      "connect": {
+        "title": "WÀ NÍ ÌSOPỌ̀",
+        "body": "Ìjíròrò ìdílé àti àwọn ènìyàn nínú Àyíká Ìdílé rẹ, kí ìbáṣepọ̀ lè wà nítòsí ní gbogbo ọ̀sẹ̀."
+      },
+      "remember": {
+        "title": "RÁNTÍ ÌRÌN ÀJÒ NÁÀ",
+        "body": "Ìtàn àti àwọn àkókò pàtàkì — wíwo ẹ̀yìn sí ohun tí Ọlọ́run ti ṣe nínú ìdílé rẹ."
+      }
+    },
+    "circleEyebrow": "Àyíká Ìdílé",
+    "circleHeading": "Àyè àjọṣe fún gbogbo ìdílé",
+    "circleItems": [
+      "Darapọ̀ mọ́ ìpéjọpọ̀",
+      "Máa bá ẹ̀kọ́ lọ",
+      "Bẹ̀rẹ̀ ìpéjọpọ̀",
+      "Ìjíròrò ìdílé",
+      "Ẹ̀kọ́",
+      "Àdúrà",
+      "Àwọn ènìyàn",
+      "Ìtàn àti àwọn àkókò pàtàkì"
+    ],
+    "heroImageAlt": "Ìdílé kan tí wọ́n jókòó súnmọ́ ara wọn nílé"
+  },
+  "GiftsPage": {
+    "metaTitle": "Ẹ̀bùn & Iṣẹ́ Ìsìn",
+    "metaDescription": "Ẹ̀rọ Ara Kristi: bí ẹ̀bùn iṣẹ́, ọnà àti iṣẹ́ ìránṣẹ́ ṣe lè sin Ìjọba náà.",
+    "heroEyebrow": "Ẹ̀bùn & Iṣẹ́ Ìsìn",
+    "heroTitle": "Gbogbo Onígbàgbọ́ Ló Ní Ẹ̀bùn",
+    "heroSubtitle": "Ìdàpọ̀ ọmọ-ẹ̀yìn kì í ṣe gbígbà nìkan. Ó tún jẹ́ kíkọ́ láti fi ohun tí Ọlọ́run fi sínú rẹ fúnni.",
+    "prose1Eyebrow": "Ara Kristi",
+    "prose1Heading": "Ó ju ẹ̀kọ́ Bíbélì lọ",
+    "prose1Body1": "Onígbàgbọ́ kì í ṣe akẹ́kọ̀ọ́ Ìwé Mímọ́ nìkan. Ó jẹ́ olùtọ́jú, olùṣe áàpù, alákòóso, olórí ọnà, olùkọ́, aṣáájú ìjọsìn — ẹnìkan tí ó ní òye gidi àti ẹ̀bùn gidi tí ó lè fún Ìjọba náà lókun, kì í ṣe iṣẹ́ tirẹ̀ nìkan.",
+    "prose1Body2": "Ohun tí o ń kọ́ lè ṣe àtúnṣe bí o ṣe ń sìn. Ohun tí Ọlọ́run fi sínú rẹ lè fún ẹlòmíràn lókun.",
+    "prose2Eyebrow": "Ààlà",
+    "prose2Heading": "Iṣẹ́ ìsìn, kì í ṣe ipò",
+    "prose2Body": "A mọ̀ọ́mọ̀ ṣe é kí èyí má ṣe jẹ́ ibi fún ipa, ìpò-ìdíje, tàbí àmì «olùkópa tí ó ga jù». Ọ̀rọ̀ kan ṣoṣo tí ó ṣe pàtàkì níbí ni <strong>iṣẹ́ ìsìn</strong>. Níbi tí ìtọ́jú bá ti kan àwọn agbègbè ẹlẹgẹ́ — ìmọ̀ràn, ìlera ọpọlọ, ọ̀rọ̀ ìlera — ìwé ẹ̀rí ọ̀jọ̀gbọ́n àti ààlà tí ó yẹ máa ń ṣe pàtàkì nígbà gbogbo; ìṣírí nípa ẹ̀mí kì í ṣe ìrọ́pò fún ìtọ́jú ọ̀jọ̀gbọ́n, àwọn méjèèjì sì lè wà papọ̀.",
+    "heroImageAlt": "Àwọn olùyọ̀ǹda ara ẹni tí ń di àpótí ohun èlò papọ̀"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "metaDescription": "Àwòṣe ìdàpọ̀ ọmọ-ẹ̀yìn P2P: ẹ̀kọ́ láàárín ẹlẹgbẹ́, ìdàgbàsókè, ìtọ́sọ́nà àti ìpọ̀sí tí ó ta gbòǹgbò nínú 2 Tímótì 2:2.",
+    "heroEyebrow": "Ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "heroTitle": "Gbogbo Ènìyàn Ń Kọ́ Ẹ̀kọ́ Lọ́dọ̀ Ẹnìkan",
+    "heroSubtitle": "Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà. Ìyẹn ni gbogbo àwòṣe P2P.",
+    "prose1Eyebrow": "Àpẹẹrẹ Bíbélì",
+    "prose1Heading": "Àpẹẹrẹ náà wá láti inú Bíbélì",
+    "prose1Body1": "Pọ́ọ̀lù kọ́ Tímótì. A pe Tímótì láti fi ohun tí ó gbà lé àwọn olóòótọ́ ènìyàn lọ́wọ́, tí wọn yóò sì kọ́ àwọn ẹlòmíràn pẹ̀lú. Ìyẹn kì í ṣe ipò àṣẹ ìṣàkóso — ẹ̀wọ̀n ìbáṣepọ̀ ìṣòtítọ́ ni, tí Ìwé Mímọ́ retí pé yóò máa tẹ̀síwájú, láti ìran dé ìran.",
+    "prose1Body2": "P2P wà láti mú àpẹẹrẹ náà wúlò: Ìwé Mímọ́, àdúrà, àti àwùjọ tí a ṣètò yí ìbáṣepọ̀ gidi ká, kì í ṣe jíjẹ àkóónú láìkópa.",
+    "prose2Eyebrow": "Ìtọ́sọ́nà, kì í ṣe ipò àṣẹ",
+    "prose2Heading": "Atọ́nà, kì í ṣe àlùfáà",
+    "prose2Body": "Nínú P2P, «atọ́nà» ni ẹnìkan tí ń rìn lẹ́gbẹ̀ẹ́ rẹ — kì í ṣe aláṣẹ oníyè tí ó dúró lórí rẹ, kì í sì ṣe ìrọ́pò fún pásítọ̀ rẹ. Títọ́ ẹnìkan sọ́nà jẹ́ pípín ohun tí a kọ́ ọ, nínú ìbáṣepọ̀. <strong>Ẹnikẹ́ni tí ó ti dàgbà lè ran ẹlòmíràn lọ́wọ́ láti dàgbà.</strong>",
+    "beginJourney": "Bẹ̀rẹ̀ ìrìn àjò náà",
+    "heroImageAlt": "Ọwọ́ tí a gbé lé Bíbélì tí ó ṣí sílẹ̀ bí àwọn ènìyàn ṣe ń kẹ́kọ̀ọ́ Ìwé Mímọ́ papọ̀"
+  },
+  "AboutPage": {
+    "metaTitle": "Nípa wa",
+    "metaDescription": "Ìdí tí P2P fi wà, ìpìlẹ̀ ẹ̀kọ́ nípa Ọlọ́run rẹ̀, àti ìbáṣepọ̀ rẹ̀ pẹ̀lú Ìwé Mímọ́ àti ìjọ àdúgbò.",
+    "heroEyebrow": "Nípa wa",
+    "heroTitle": "Ìdí Tí P2P Fi Wà",
+    "heroSubtitle": "Kì í ṣe pèpéle tí ó tóbi jù. Ohun èlò olóòótọ́ fún àpẹẹrẹ àtijọ́.",
+    "prose1Eyebrow": "Ìpìlẹ̀ ẹ̀kọ́ nípa Ọlọ́run",
+    "prose1Heading": "Jésù Kristi ló wà ní àárín",
+    "prose1Body": "P2P kì í ṣe akọni ìtàn tirẹ̀. Kò rọ́pò Jésù Kristi, Ìwé Mímọ́, Ẹ̀mí Mímọ́, ìjọ àdúgbò, tàbí àwọn pásítọ̀ àti aṣáájú ìjọ tí ó tọ́. Ó wà gẹ́gẹ́ bí ohun èlò kan láàárín ọ̀pọ̀lọpọ̀ tí Ọlọ́run lè lò láti ran àwọn onígbàgbọ́ lọ́wọ́ láti kọ́ ẹ̀kọ́, dàgbà, bá àwọn mìíràn rìn, sìn àti pọ̀ sí i.",
+    "prose2Eyebrow": "Èrò nípa ìdàpọ̀ ọmọ-ẹ̀yìn",
+    "prose2Heading": "Láàárín ẹlẹgbẹ́, kì í ṣe láti òkè wá sísàlẹ̀",
+    "prose2Body": "Orúkọ náà kì í ṣe èèṣì. P2P gbà pé ìdàgbàsókè nípa ẹ̀mí dá lórí ìbáṣepọ̀ ó sì jẹ́ ti ara wa sí ara wa — gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan, gbogbo ènìyàn, bí ó ti wù kí ó jẹ́ tuntun nínú ìgbàgbọ́ tó, ló ní ohun kan láti fún ẹlòmíràn. Atọ́nà jẹ́ ẹlẹgbẹ́ tí ó ti lọ síwájú díẹ̀, kì í ṣe aláṣẹ tí ó jìnnà.",
+    "prose3Eyebrow": "Ìbáṣepọ̀ pẹ̀lú Ìwé Mímọ́",
+    "prose3Heading": "Ọ̀rọ̀ náà ló ní ọ̀rọ̀ ìkẹyìn",
+    "prose3Body": "Gbogbo ètò ẹ̀kọ́, ìtọ́sọ́nà, àti àkóónú nínú P2P ni a pète láti dá ènìyàn padà sí Bíbélì fúnra rẹ̀, kì í ṣe láti dúró dípò rẹ̀. Níbi tí ohunkóhun níbí bá dà bí ẹni pé ó ń fi kún tàbí ń tako ohun tí Ìwé Mímọ́ sọ, Ìwé Mímọ́ ló borí — P2P jẹ́ irinṣẹ́ fún ìbáṣepọ̀ pẹ̀lú ọ̀rọ̀ náà, kì í ṣe aláṣẹ ìrọ́pò lórí rẹ̀ láé.",
+    "prose4Eyebrow": "Ìbáṣepọ̀ pẹ̀lú Ìjọ",
+    "prose4Heading": "Ohun èlò àtìlẹ́yìn, kì í ṣe ìrọ́pò",
+    "prose4Body": "P2P gbà pé gbogbo onígbàgbọ́ tí ó ń lò ó jẹ́ ara ìjọ àdúgbò kan, tàbí pé a ń tọ́ ọ sí dídi ara ọ̀kan — pẹ̀lú aṣáájú tirẹ̀, sákírámẹ́ńtì àti ìjíhìn. Kò sí ohunkóhun níbí tí a ṣe láti jẹ́ àwùjọ ẹ̀mí kan ṣoṣo tí ènìyàn ní. Wo bí èyí ṣe ń ṣiṣẹ́ ní ìṣe lórí ojú-ewé <churches>Àwọn Ìjọ</churches> àti <families>Àwọn Ìdílé</families>.",
+    "prose5Eyebrow": "Wíwo iwájú",
+    "prose5Heading": "Ìran tí ó ṣì ń ṣí sílẹ̀",
+    "prose5Body": "Díẹ̀ lára ohun tí a ṣàpèjúwe lórí ojú òpó yìí ni ìtọ́sọ́nà tí a ń retí fún P2P, kì í ṣe ìkéde pé gbogbo apá ti wà tẹ́lẹ̀. Bí P2P ṣe ń dàgbà, a ó máa ṣe àtúnṣe ojú òpó yìí láti fi ohun tí ó jẹ́ gidi hàn, àti láti sàmì sí ohun tí ó ṣì ń bọ̀ ní kedere.",
+    "prose6Eyebrow": "Àwọn ènìyàn, kì í ṣe ẹ̀rọ",
+    "prose6Heading": "Àwọn ènìyàn ń ran àwọn ènìyàn lọ́wọ́ láti dàgbà",
+    "prose6Body": "P2P kò gbé AI kalẹ̀ gẹ́gẹ́ bí olùkọ́, olùtọ́sọ́nà, olùṣọ́-àgùntàn tàbí olùyẹ̀wò nípa ẹ̀mí. Ìmọ̀-ẹrọ ń sin ìbáṣepọ̀; kò rọ́pò rẹ̀."
+  },
+  "VisionPage": {
+    "metaTitle": "Ìran",
+    "metaDescription": "Nítorí ayé yóò kún fún ìmọ̀ ògo Olúwa, bí omi ti bo òkun. Ìran tí ó wà lẹ́yìn P2P.",
+    "heroEyebrow": "Ìran",
+    "heroTitle": "Ayé Tí Ó Kún Fún Ògo Rẹ̀",
+    "heroSubtitle": "Hábákúkù 2:14 kì í ṣe àkọmọ̀nà fún P2P — òun ni ojú ọ̀run tí gbogbo nǹkan níbí ń tọ́ka sí.",
+    "prose1Eyebrow": "Ibi tí èyí ti bẹ̀rẹ̀",
+    "prose1Heading": "Ìran tí ó tóbi ju pèpéle lọ",
+    "prose1Body1": "Ní ìparí, P2P kì í ṣe nípa kíkọ́ pèpéle tí ó tóbi jù, àwọn olùlò púpọ̀ sí i, tàbí ọjà tí ó wúni lórí jù. Ó jẹ́ nípa kíkópa — ní ọ̀nà kékeré, lásán, olóòótọ́ — nínú ìtànkálẹ̀ ìmọ̀ ògo Olúwa ní gbogbo ìlú àti orílẹ̀-èdè.",
+    "prose1Body2": "Ìyẹn túmọ̀ sí pé òṣùwọ̀n àṣeyọrí kì í ṣe nẹ́tíwọ̀ọ̀kì náà fúnra rẹ̀ láé. Ó jẹ́ bóyá àwọn ènìyàn ń mọ Jésù Kristi jinlẹ̀ sí i ní tòótọ́, tí wọ́n sì ń ran ẹlòmíràn lọ́wọ́ láti ṣe bákan náà.",
+    "prose2Eyebrow": "Jésù ló wà ní àárín",
+    "prose2Heading": "Kì í ṣe iṣẹ́ wa. Iṣẹ́ Rẹ̀ ni.",
+    "prose2Body": "P2P jẹ́ ohun èlò — àkójọ irinṣẹ́ àti ìbáṣepọ̀ tí ó ń ran àwọn onígbàgbọ́ lọ́wọ́ láti kọ́ ẹ̀kọ́, dàgbà, bá àwọn mìíràn rìn, sìn, sọ àwọn ènìyàn di ọmọ-ẹ̀yìn, àti pọ̀ sí i. Kì í ṣe ìrọ́pò fún Jésù, fún Ìwé Mímọ́, fún Ẹ̀mí Mímọ́, tàbí fún ìjọ àdúgbò. Níbi tí ìran yìí bá ti yọrí sí rere, ògo náà jẹ́ tirẹ̀, kì í ṣe ti pèpéle.",
+    "heroImageAlt": "Oòrùn tí ń yọ lórí òkun tí ó dákẹ́ jẹ́ẹ́"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Bí Ó Ṣe Ń Ṣiṣẹ́",
+    "metaDescription": "Bí P2P Global ṣe ń ṣiṣẹ́ — ìdàpọ̀ ọmọ-ẹ̀yìn láàárín ẹlẹgbẹ́, ẹ̀kọ́, Bíbélì, Igi Alààyè, àwọn atọ́nà, ìdílé, ìjọ àti áàpù P2P.",
+    "heroEyebrow": "Bí Ó Ṣe Ń Ṣiṣẹ́",
+    "heroTitle": "Bí P2P Ṣe Ń Ṣiṣẹ́",
+    "heroSubtitle": "Láti ìgbésẹ̀ àkọ́kọ́ rẹ dé ríran ẹlòmíràn lọ́wọ́ láti dàgbà.",
+    "proseEyebrow": "Lóye, lẹ́yìn náà ní ìrírí",
+    "proseHeading": "Ojú òpó wẹ́ẹ̀bù yìí ń ṣàlàyé. Inú áàpù ni o ti ń kópa.",
+    "proseBody": "A ń ṣàlàyé apá kọ̀ọ̀kan P2P níbí ní èdè tí ó rọrùn, kí o lè ti lóye ohun tí o ń wọ̀ nígbà tí o bá ṣí áàpù náà. Ka ohun tí ó kàn ọ́ — tàbí ka gbogbo rẹ̀.",
+    "topicsEyebrow": "Ṣàwárí apá kọ̀ọ̀kan",
+    "topicsHeading": "Bí àwọn apá náà ṣe dọ́gba"
+  },
+  "BiblePage": {
+    "metaTitle": "Bíbélì & Ẹ̀kọ́ Jíjinlẹ̀",
+    "metaDescription": "Kíka Bíbélì jẹ́ apá pàtàkì P2P, tí ó ní ibi tirẹ̀ nínú áàpù — Ẹ̀kọ́ Jíjinlẹ̀ sì ń pèsè ìrírí pàtó fún kíkẹ́kọ̀ọ́ Ìwé Mímọ́ síwájú sí i.",
+    "heroEyebrow": "Bíbélì",
+    "heroTitle": "Ọ̀rọ̀ náà ló wà ní àárín.",
+    "heroSubtitle": "Kíka Bíbélì jẹ́ apá pàtàkì P2P — nítorí náà ó ní ibi tirẹ̀ nínú áàpù, kò fara pamọ́ sínú Ẹ̀kọ́.",
+    "prose1Eyebrow": "Ìdí tí ó fi dá dúró",
+    "prose1Heading": "Ìwé Mímọ́ kì í ṣe ẹ̀ka kan láàárín ọ̀pọ̀lọpọ̀",
+    "prose1Body": "Gbogbo apá P2P ni a pète láti dá àwọn ènìyàn padà sí Bíbélì fúnra rẹ̀. Ìdí nìyẹn tí Bíbélì fi jẹ́ ibi pàtàkì nínú áàpù, tí ó yàtọ̀ sí apá Ẹ̀kọ́ gbogbogbò.",
+    "featuresEyebrow": "Kíka Ìwé Mímọ́",
+    "featuresHeading": "Ohun tí a gbé ìrírí Bíbélì kà",
+    "features": {
+      "text": {
+        "title": "Ọ̀rọ̀ Bíbélì",
+        "body": "Ka Ìwé Mímọ́ fúnra rẹ̀, orí sí orí."
+      },
+      "audio": {
+        "title": "Bíbélì ohùn",
+        "body": "Gbígbọ́ Ìwé Mímọ́, níbi tí a ti fi ohùn tí ó ní ìwé àṣẹ sí."
+      },
+      "translations": {
+        "title": "Yíyan ìtúmọ̀",
+        "body": "Yíyan ìtúmọ̀ Bíbélì, láti inú àwọn tí áàpù ní àṣẹ láti pèsè."
+      },
+      "navigation": {
+        "title": "Ìrìnkiri orí àti ẹsẹ",
+        "body": "Lọ tààrà sí ẹsẹ tí o ń wá."
+      },
+      "search": {
+        "title": "Wíwá Ìwé Mímọ́",
+        "body": "Wá àwọn ẹsẹ jákèjádò Ìwé Mímọ́."
+      },
+      "compare": {
+        "title": "Fífi àwọn ìtúmọ̀ wéra",
+        "body": "Kíka ẹsẹ kan nínú ìtúmọ̀ ju ẹyọ kan lọ tí ó wà."
+      },
+      "highlight": {
+        "title": "Sísàmì sí",
+        "body": "Sàmì sí Ìwé Mímọ́ tí o yàn."
+      },
+      "deeper": {
+        "title": "Ẹ̀kọ́ jíjinlẹ̀ sí i",
+        "body": "Ọ̀nà láti kíkà sí kíkẹ́kọ̀ọ́ ọ̀rọ̀ náà ní àfiyèsí."
+      }
+    },
+    "deepEyebrow": "Ẹ̀kọ́ Jíjinlẹ̀",
+    "deepHeading": "Àyè pàtó fún lílọ jinlẹ̀ sí i",
+    "deepBody1": "Ẹ̀kọ́ Jíjinlẹ̀ jẹ́ ìrírí ọ̀tọ̀ nínú Ẹ̀kọ́ Bíbélì. Ó yàtọ̀ sí kíka Bíbélì lásán — fún ìgbà tí o bá fẹ́ dín ìyára kù kí o sì kẹ́kọ̀ọ́ ẹsẹ kan ní àfiyèsí.",
+    "deepBody2": "Ẹ̀kọ́ Jíjinlẹ̀ kò rọ́pò kíka Bíbélì lásán. Kíka Ìwé Mímọ́ déédéé, ní ìrọ̀rùn àti pẹ̀lú àdúrà, ṣì ni ọkàn ìrìn àjò náà.",
+    "availabilityNote": "Àwọn ìtúmọ̀ Bíbélì, ẹ̀dà àti ohùn pàtó máa ń hàn nínú áàpù níbi tí a bá ti fi wọ́n sí tí ìwé àṣẹ wọn sì gbà á láyè nìkan. Ojú òpó wẹ́ẹ̀bù yìí kò ṣe àtòjọ ẹ̀dà pàtó."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Irúgbìn tí ó ń hù",
+      "body": "Irúgbìn náà ń mu omi ó sì jí kúrò nínú oorun."
+    },
+    "rootTip": {
+      "title": "Orí gbòǹgbò tí ń ṣiṣẹ́",
+      "body": "Orí gbòǹgbò àkọ́kọ́ ń wọ inú ilẹ̀."
+    },
+    "youngRoots": {
+      "title": "Gbòǹgbò ọ̀dọ́",
+      "body": "Àwọn gbòǹgbò kékeré bẹ̀rẹ̀ sí í fa omi àti oúnjẹ."
+    },
+    "rootDevelopment": {
+      "title": "Ìdàgbàsókè gbòǹgbò",
+      "body": "Ètò gbòǹgbò ń tàn kálẹ̀ ó sì ń mú igi náà dúró ṣinṣin."
+    },
+    "shootEmergence": {
+      "title": "Jíjáde èèhù",
+      "body": "Èèhù ewé ń yọ jáde láti ilẹ̀ sí ìmọ́lẹ̀."
+    },
+    "leafDevelopment": {
+      "title": "Ìdàgbàsókè ewé",
+      "body": "Àwọn ewé àkọ́kọ́ gidi ń ṣí sílẹ̀ wọ́n sì bẹ̀rẹ̀ sí í bọ́ ohun ọ̀gbìn náà."
+    },
+    "branchDevelopment": {
+      "title": "Ìdàgbàsókè ẹ̀ka",
+      "body": "Àwọn ẹ̀ka ń nà jáde wọ́n sì ń ṣe ìrísí igi náà."
+    },
+    "blossom": {
+      "title": "Ìtànná",
+      "body": "Igi náà ń tanná."
+    },
+    "fruitDevelopment": {
+      "title": "Ìdàgbàsókè èso",
+      "body": "Àwọn òdòdó tí a ti sọ di olóyún ń wú di ápù tí ń dàgbà."
+    },
+    "matureTree": {
+      "title": "Igi tí ó ti dàgbà",
+      "body": "Igi tí ó ti dàgbà ń so èso láti àkókò dé àkókò, ó ń gbé irúgbìn fún ohun tí ó ń bọ̀."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+    "metaDescription": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́ jẹ́ ìrírí ẹ̀kọ́ àjọṣe tí ó ń ṣe àtìlẹ́yìn fún Kingdom School, Ẹ̀kọ́ Bíbélì, Kingdom Stories àti ìrìn àjò ẹ̀kọ́ tí ó gbòòrò.",
+    "heroEyebrow": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́",
+    "heroTitle": "Ẹ̀kọ́ dára jù nígbà tí a bá pín in.",
+    "heroSubtitle": "Ìrírí ẹ̀kọ́ àjọṣe tí ó lè ṣe àtìlẹ́yìn fún gbogbo apá ìrìn àjò ẹ̀kọ́.",
+    "prose1Eyebrow": "Ohun tí ó jẹ́",
+    "prose1Heading": "Ẹ̀kọ́ àjọṣe, kì í ṣe àkóónú àdáwà",
+    "prose1Body1": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́ ń jẹ́ kí àwọn ènìyàn kọ́ ẹ̀kọ́ pẹ̀lú ara wọn — kíkà, jíjíròrò, bíbéèrè ìbéèrè àti lílo ohun tí wọ́n kọ́ papọ̀. Ó lè ṣe àtìlẹ́yìn fún àwọn apá ẹ̀kọ́ oríṣiríṣi nínú P2P: Kingdom School, Ẹ̀kọ́ Bíbélì, Kingdom Stories àti àwọn mìíràn.",
+    "prose1Body2": "Ẹ jẹ́ ká jọ kẹ́kọ̀ọ́ ní ìbánisọ̀rọ̀ tirẹ̀ nínú P2P, kí ìjíròrò lè wà ní ìsopọ̀ pẹ̀lú ohun tí a ń kọ́.",
+    "supportsEyebrow": "Ibi tí ó ti ń ṣèrànwọ́",
+    "supportsHeading": "Ọ̀nà ẹ̀kọ́ kan, ọ̀pọ̀ apá",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ṣíṣiṣẹ́ lórí ẹ̀kọ́ Kingdom School papọ̀."
+      },
+      "bible": {
+        "title": "Ẹ̀kọ́ Bíbélì",
+        "body": "Kíkẹ́kọ̀ọ́ ẹsẹ Ìwé Mímọ́ kan papọ̀."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Kíkọ́ ìtàn Ìjọ papọ̀."
+      },
+      "community": {
+        "title": "Ìdílé àti ìjọ",
+        "body": "Kíkọ́ ẹ̀kọ́ papọ̀ gẹ́gẹ́ bí ìdílé tàbí àwùjọ ìjọ."
+      }
+    },
+    "privateEyebrow": "Àdáni láti ìbẹ̀rẹ̀",
+    "privateHeading": "A jọ ń pín in, ṣùgbọ́n kì í ṣe ní gbangba",
+    "privateBody": "Ẹgbẹ́ jẹ́ àdáni láti ìbẹ̀rẹ̀ — àwọn tí a fi kún tàbí tí a pè, tí wọ́n sì ní àṣẹ nìkan ló lè wọlé. Kíkẹ́kọ̀ọ́ papọ̀ kò yí bí a ṣe ń ṣe àyẹ̀wò ẹ̀kọ́ ẹnìkọ̀ọ̀kan padà láé — a ṣì ń ṣe àyẹ̀wò ohun ẹ̀kọ́ kọ̀ọ̀kan fúnra rẹ̀."
+  },
+  "LearningPage": {
+    "metaTitle": "Ẹ̀kọ́",
+    "metaDescription": "Bí àwọn ènìyàn ṣe ń kọ́ ẹ̀kọ́, lóye, kópa àti dàgbà nípasẹ̀ P2P — àwọn ìrírí ẹ̀kọ́, Ibùdó Ẹ̀kọ́ àti bí a ṣe ń ṣe àyẹ̀wò ẹ̀kọ́.",
+    "heroEyebrow": "Ẹ̀kọ́",
+    "heroTitle": "Ẹ̀kọ́ tí ó ń yọrí sí ìdàgbàsókè.",
+    "heroSubtitle": "Òye, ìkópa, ìdánwò àti ìmúlò — lọ́fẹ̀ẹ́, ní ìyára tìrẹ, tí ó ta gbòǹgbò nínú Ìwé Mímọ́ tí a sì ń pín pẹ̀lú àwọn mìíràn."
+  },
+  "Faq": {
+    "eyebrow": "Àwọn ìbéèrè",
+    "heading": "Àwọn Ìbéèrè Tí A Sábà Máa Ń Béèrè",
+    "items": {
+      "whatIsP2p": {
+        "q": "Kí ni P2P?",
+        "a": "P2P Global — Peer to Peer Global Discipleship Network — ń mú àwọn onígbàgbọ́ gbaradì láti dàgbà nínú Kristi. Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan, gbogbo ènìyàn sì ń ran ẹnìkan lọ́wọ́ láti dàgbà. Ó ta gbòǹgbò nínú Ìwé Mímọ́, Jésù ló wà ní àárín rẹ̀, ó sì jẹ́ fún ògo Rẹ̀."
+      },
+      "whoBuilt": {
+        "q": "Ta ló kọ́ P2P?",
+        "a": "Amen Kingdom Tech Ministry ló ń ṣe àtìlẹ́yìn fún P2P Global Discipleship Network — iṣẹ́ ìránṣẹ́ ìmọ̀-ẹrọ tí ó ń ṣe ọ̀nà àti kọ́ ojú òpó wẹ́ẹ̀bù, áàpù àti ètò díjítà fún àwọn ìjọ, àjọ àti ilé iṣẹ́."
+      },
+      "whatIsAmen": {
+        "q": "Kí ni Amen Kingdom Tech Ministry?",
+        "a": "Iṣẹ́ ìránṣẹ́ ìmọ̀-ẹrọ tí ó ní ète, tí a dá sílẹ̀ nípasẹ̀ ìgbọràn sí ìpè Ọlọ́run ní àkókò díjítà, tí ó wà láti ṣojú Rẹ̀ pẹ̀lú ìṣòtítọ́ ní àwọn òkè ipa oríṣiríṣi nínú ayé ìmọ̀-ẹrọ. Orúkọ AMEN fi ìfohùnṣọ̀kan hàn pẹ̀lú ohun tí Ọlọ́run ń ṣe nípasẹ̀ àwọn ètò tí ó ń kọ́ — tí Ẹ̀mí Mímọ́ ń darí dípò àṣà ìgbàlódé nìkan, tí a sì kọ́ pẹ̀lú ìtayọ, ìpéye àti ìwà títọ́."
+      },
+      "commercial": {
+        "q": "Ṣé P2P jẹ́ ọjà ìṣòwò tí Amen Kingdom Tech kọ́?",
+        "a": "Rárá. P2P jẹ́ ìfihàn iṣẹ́ ìránṣẹ́ ti ìpè kan náà, kì í ṣe òwò — ìdí nìyẹn gan-an tí gbogbo ẹ̀ka fi jẹ́ ọ̀fẹ́."
+      },
+      "replaceChurch": {
+        "q": "Ṣé P2P ń rọ́pò ìjọ àdúgbò mi?",
+        "a": "Rárá. A kọ́ P2P láti fún ìjọ àdúgbò lókun, kì í ṣe láti bá a díje. Kò rọ́pò àwọn pásítọ̀ tàbí aṣáájú ìjọ tí ó tọ́. Jíjẹ́ ọmọ ìjọ, ìtọ́jú olùṣọ́-àgùntàn àti sákírámẹ́ńtì wà níbi tí wọ́n yẹ — pẹ̀lú ìjọ rẹ."
+      },
+      "therapyReplacement": {
+        "q": "Ṣé P2P jẹ́ ìrọ́pò fún ìtọ́jú tàbí ìmọ̀ràn ọ̀jọ̀gbọ́n?",
+        "a": "Rárá. Níbi tí P2P bá ti kan ìtọ́jú àti àlàáfíà, ìṣírí ẹlẹgbẹ́ ni lẹ́gbẹ̀ẹ́ ìrànlọ́wọ́ ọ̀jọ̀gbọ́n, kì í ṣe ìrọ́pò rẹ̀ láé. Ẹnikẹ́ni tí ó wà nínú ìṣòro gbọ́dọ̀ kàn sí ọ̀jọ̀gbọ́n tí ó ní ìwé àṣẹ tàbí iṣẹ́ pàjáwìrì àdúgbò."
+      },
+      "giftsMarketplace": {
+        "q": "Ṣé Nẹ́tíwọ̀ọ̀kì Ẹ̀bùn & Iṣẹ́ Ìsìn jẹ́ ọjà tí mo ti ń sanwó fún ìrànlọ́wọ́?",
+        "a": "Rárá. Ìran ni nípa bí àwọn onígbàgbọ́ ṣe lè fi ẹ̀bùn wọn sin ara wọn — kì í ṣe ọjà ìṣòwò, pèpéle iṣẹ́ àdáni tàbí àtòjọ iṣẹ́ tí a ń sanwó fún. Ẹ̀ka èyíkéyìí fún ṣíṣàwárí ẹ̀bùn yóò nílò ààbò, ìpamọ́ àti àbójútó tí ó bá ohun tí a ń pèsè mu."
+      },
+      "whoCanJoin": {
+        "q": "Ta ló lè darapọ̀ mọ́ P2P?",
+        "a": "Ẹnikẹ́ni tí ó fẹ́ dàgbà gẹ́gẹ́ bí ọmọ-ẹ̀yìn Jésù tí ó sì fẹ́ ran ẹlòmíràn lọ́wọ́ láti ṣe bákan náà — àwọn onígbàgbọ́ tuntun àti àwọn tí wọ́n ti gbàgbọ́ tipẹ́. Atọ́nà jẹ́ ẹnìkan tí ó ti lọ síwájú díẹ̀ lójú ọ̀nà, kì í ṣe aláṣẹ tí ó jìnnà."
+      },
+      "cost": {
+        "q": "Ṣé owó wà fún dídarapọ̀?",
+        "a": "Rárá — P2P jẹ́ ọ̀fẹ́ fún ẹnìkọ̀ọ̀kan, ìdílé, ìjọ, ilé ìwé, àjọ, àwùjọ àti àwọn ẹgbẹ́ àti ilé iṣẹ́ mìíràn. Kò sí owó ìforúkọsílẹ̀, kò sí ọmọ ẹgbẹ́ àkànṣe tí a ń sanwó fún, kò sì sí ìdènà owó. Èyí kì í ṣe àwòṣe òwò; iṣẹ́ ìránṣẹ́ ni, tí a ń ṣe ní lílépa ìran Ọlọ́run pé ayé yóò kún fún ìmọ̀ ògo Olúwa, bí omi ti bo òkun (Hábákúkù 2:14)."
+      },
+      "whyFree": {
+        "q": "Kí ló dé tí gbogbo nǹkan fi jẹ́ ọ̀fẹ́?",
+        "a": "Nítorí P2P wà láti sin ìran náà, kì í ṣe láti rí owó láti inú rẹ̀. Gbígba owó fún ìdàpọ̀ ọmọ-ẹ̀yìn, àdúrà, tàbí irinṣẹ́ láti ran ẹnìkan lọ́wọ́ láti dàgbà yóò tako ohun tí a kọ́ nẹ́tíwọ̀ọ̀kì yìí fún gan-an."
+      },
+      "churchFree": {
+        "q": "Ṣé ìjọ mi náà lè lo P2P lọ́fẹ̀ẹ́?",
+        "a": "Bẹ́ẹ̀ ni. Àwọn ìjọ, ilé ìwé, àjọ, ìdílé àti ẹnìkọ̀ọ̀kan ló ń lo nẹ́tíwọ̀ọ̀kì ọ̀fẹ́ kan náà — kò sí ìpele tí a ń sanwó fún, kò sí ètò àkànṣe, kò sì sí ohun tí a fi pamọ́ lẹ́yìn ìdènà owó."
+      },
+      "websiteVsApp": {
+        "q": "Báwo ni ojú òpó wẹ́ẹ̀bù yìí ṣe yàtọ̀ sí áàpù P2P?",
+        "a": "Ojú òpó wẹ́ẹ̀bù yìí ń ràn ọ́ lọ́wọ́ láti lóye P2P — ohun tí ó jẹ́, ìdí tí ó fi wà àti bí ó ṣe ń ṣiṣẹ́. Inú áàpù fóònù ni o ti ń ní ìrírí rẹ̀: Ìwé Mímọ́, ẹ̀kọ́, ìbáṣepọ̀, àdúrà, ìdílé àti ìjọ. Níbi tí ohun tí a ṣàpèjúwe níbí bá jẹ́ ìtọ́sọ́nà dípò ẹ̀ka tí ó wà lọ́wọ́lọ́wọ́, ojú òpó náà sọ bẹ́ẹ̀."
+      },
+      "peerGuide": {
+        "q": "Kí ni atọ́nà?",
+        "a": "Atọ́nà jẹ́ onígbàgbọ́ ẹlẹgbẹ́ tí ó ń rìn lẹ́gbẹ̀ẹ́ rẹ — tí ó ń pín ohun tí ó ti kọ́, tí ó ń ràn ọ́ lọ́wọ́ láti lóye àti láti lo Ìwé Mímọ́, tí ó sì ń fún ọ ní ìṣírí láti máa dàgbà títí ìwọ náà yóò fi lè tọ́ ẹlòmíràn sọ́nà. Atọ́nà kò rọ́pò pásítọ̀ rẹ tàbí ìjọ àdúgbò rẹ."
+      },
+      "livingTree": {
+        "q": "Kí ni Igi Alààyè?",
+        "a": "Igi Alààyè ń fi ìdàgbàsókè rẹ hàn nínú ìdàpọ̀ ọmọ-ẹ̀yìn àti ẹ̀rí tí ó wà lẹ́yìn rẹ̀ — ìkópa rẹ, ẹ̀kọ́ rẹ, ìmúlò rẹ àti iṣẹ́ ìsìn rẹ. Kì í ṣe àmì ipò, eré, ìpò-ìdíje nípa ẹ̀mí, tàbí òṣùwọ̀n iye rẹ."
+      },
+      "growthStages": {
+        "q": "Kí ni àwọn ìpele ìdàgbàsókè?",
+        "a": "Irúgbìn Tí Ó Ń Sùn, Èso-ìrúwé, Igi Ọmọdé, Igi Eléso, Ẹni Tí Ń Kọ́ Igbó àti Igbó Àwọn Orílẹ̀-èdè. Olùkópa ń kọjá nínú wọn bí ẹ̀rí ìkópa, ẹ̀kọ́, ìmúlò àti iṣẹ́ ìsìn ṣe ń pọ̀ sí i — kì í ṣe nípasẹ̀ àkókò tí a lò tàbí ìgbìyànjú tí a ṣe. Igbó Àwọn Orílẹ̀-èdè jẹ́ àbájáde ní ìpele ìran, kì í ṣe ìkéde pé P2P ti dé gbogbo orílẹ̀-èdè."
+      },
+      "grain": {
+        "q": "Kí ni Hóró?",
+        "a": "Hóró ni àkọsílẹ̀ ìkórè rẹ. Gbogbo ènìyàn tí ó bá darapọ̀ mọ́ P2P Global nípasẹ̀ ìjápọ̀ ìpè tìrẹ ń fi Hóró kan kún àkọsílẹ̀ rẹ. Ó dá lórí Jòhánù 12:24 — hóró àlìkámà tí ó bọ́ sí ilẹ̀ tí ó sì kú ń so èso púpọ̀."
+      },
+      "kingdomSchool": {
+        "q": "Kí ni Kingdom School?",
+        "a": "Kingdom School ni ẹ̀kọ́ ìdàpọ̀ ọmọ-ẹ̀yìn tí a ṣètò ti P2P. Ó bẹ̀rẹ̀ pẹ̀lú Core Foundations, tí ó ní ẹ̀kọ́ 188 tí a ti tẹ̀jáde lọ́wọ́lọ́wọ́ nínú ẹ̀kọ́ mẹ́ta — Ìhìn Rere & Ìgbàlà (ẹ̀kọ́ 84), Ìpìlẹ̀ Kristẹni (ẹ̀kọ́ 98) àti Ìfihàn Peer-to-Peer (ẹ̀kọ́ 6) — tí a ń tọpinpin láti ìbẹ̀rẹ̀ ìrìn àjò ìdàgbàsókè olùkópa, ẹ̀kọ́ sì ń tẹ̀síwájú kọjá rẹ̀, lẹ́gbẹ̀ẹ́ ẹ̀kọ́ Bíbélì, Kingdom Stories àti àwọn ìrírí ẹ̀kọ́ mìíràn."
+      },
+      "languages": {
+        "q": "Èdè wo ni P2P wà?",
+        "a": "A lè wo ojú òpó wẹ́ẹ̀bù yìí ní ọ̀pọ̀lọpọ̀ èdè, a sì ṣì ń parí àwọn ìtúmọ̀ — níbi tí a kò bá tíì túmọ̀ ojú-ewé kan, a máa fi hàn ní èdè Gẹ̀ẹ́sì. Ète ni pé kí àwọn ènìyàn lè kọ́ ẹ̀kọ́ ní èdè tí wọ́n lóye jù."
+      },
+      "generationalForest": {
+        "q": "Kí ni Igbó Ìran-dé-Ìran?",
+        "a": "Igbó Ìran-dé-Ìran dúró fún ìbáṣepọ̀ ọmọ-ẹ̀yìn àti bí wọ́n ṣe ń pọ̀ sí i láti ìran dé ìran — àwọn tí wọ́n ran ẹnìkan lọ́wọ́ láti dàgbà, àti àwọn tí àwọn náà ń ràn lọ́wọ́. Àwòrán ìbáṣepọ̀ ni, kì í ṣe àwòrán-ilẹ̀ àwọn ènìyàn tàbí orílẹ̀-èdè tí a ti dé."
+      },
+      "isAiTeacher": {
+        "q": "Ṣé AI ń kọ́ni tàbí ń ṣe àyẹ̀wò àwọn ènìyàn lórí P2P?",
+        "a": "Rárá. P2P kò gbé AI kalẹ̀ gẹ́gẹ́ bí olùkọ́, olùtọ́sọ́nà, olùṣọ́-àgùntàn tàbí olùyẹ̀wò nípa ẹ̀mí. Àwòṣe náà ni àwọn ènìyàn tí ń ran àwọn ènìyàn lọ́wọ́ láti dàgbà — nípasẹ̀ Ìwé Mímọ́, ẹ̀kọ́, ìbáṣepọ̀, ìmúlò àti iṣẹ́ ìsìn."
+      },
+      "peerGuideChange": {
+        "q": "Kí ló máa ṣẹlẹ̀ bí atọ́nà mi bá yí padà?",
+        "a": "Olùkópa kọ̀ọ̀kan ní atọ́nà kan tí ń ṣiṣẹ́ lẹ́ẹ̀kan fún ìbáṣepọ̀ ìtọ́sọ́nà pàtàkì, bí ó tilẹ̀ jẹ́ pé atọ́nà lè bá ọ̀pọ̀ ènìyàn rìn. Àwọn ènìyàn mìíràn, pásítọ̀ àti olùṣọ́-àgùntàn náà lè kópa nínú ìdàgbàsókè rẹ. Yíyí atọ́nà padà kò pa ìdàgbàsókè rẹ rẹ́."
+      },
+      "evaluation": {
+        "q": "Báwo ni a ṣe ń ṣe àyẹ̀wò ẹ̀kọ́?",
+        "a": "Olùkópa parí ẹ̀kọ́ àti ìdánwò rẹ̀, tí àwọn ẹlẹgbẹ́ ènìyàn tí ó tóótun ń ṣe àyẹ̀wò rẹ̀. A gbọ́dọ̀ fọwọ́ sí àwọn ìbéèrè ìdánwò lọ́tọ̀ọ̀tọ̀ kí ẹ̀kọ́ tó lè kà gẹ́gẹ́ bí èyí tí a ti ṣe àyẹ̀wò rẹ̀, ìgbéyẹ̀wò sì jẹ mọ́ ohun ẹ̀kọ́ pàtó náà. Àwọn tí ó ti parí tí wọ́n sì ti yege nínú ohun ẹ̀kọ́ kan lè tóótun láti ṣe àyẹ̀wò ohun kan náà. Fífi ìgbìyànjú ránṣẹ́ kì í ṣe àṣeyọrí, a kò fi ìgbìyànjú tí kò yege hàn gẹ́gẹ́ bí ìdàgbàsókè, AI kì í sì ṣe olùyẹ̀wò."
+      },
+      "bibleDeepStudy": {
+        "q": "Ṣé Bíbélì jẹ́ apá kan Ẹ̀kọ́?",
+        "a": "Rárá — Bíbélì jẹ́ ìrírí pàtàkì tí ó ní ibi tirẹ̀ nínú áàpù, tí ó yàtọ̀ sí Ẹ̀kọ́, nítorí Ìwé Mímọ́ ló wà ní àárín gbogbo nǹkan nínú P2P. Ó ní kíka Ìwé Mímọ́ lásán àti ẹ̀kọ́ Bíbélì tí a ṣe àtìlẹ́yìn fún. Ẹ̀kọ́ Jíjinlẹ̀ jẹ́ ìrírí ọ̀tọ̀ nínú Ẹ̀kọ́ Bíbélì fún lílọ síwájú sí i; kò rọ́pò kíka Bíbélì lásán."
+      },
+      "p2pMail": {
+        "q": "Kí ni P2P Mail?",
+        "a": "P2P Mail ni àpótí ìfiránṣẹ́ oníṣẹ́ ti P2P — apá tirẹ̀ nínú Ìfiránṣẹ́, tí ó yàtọ̀ sí àwọn ìjíròrò tìrẹ. Kì í ṣe àkọọ́lẹ̀ ímeèlì lásán, kò sì rọ́pò iṣẹ́ ímeèlì mìíràn."
+      },
+      "privacy": {
+        "q": "Ṣé àwọn aṣáájú ìjọ lè rí ìrònújinlẹ̀ àdáni mi?",
+        "a": "Rárá. Ìrònújinlẹ̀ àdáni wà ní àdáni láti ìbẹ̀rẹ̀. Ẹgbẹ́ jẹ́ àdáni láti ìbẹ̀rẹ̀ — àwọn tí a fi kún tàbí tí a pè, tí wọ́n sì ní àṣẹ nìkan ló lè wọlé."
+      }
+    }
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "ÌTÀN BÍBÉLÌ",
+      "body": "Ìtàn tí Ìwé Mímọ́ sọ — ìṣẹ̀dá, àwọn baba ńlá, Ísírẹ́lì, àwọn ọba, àwọn wòlíì àti ìgbèkùn.",
+      "article": [
+        "Bíbélì sọ ìtàn kan tí ó ń ṣí sílẹ̀. Ó bẹ̀rẹ̀ pẹ̀lú Ọlọ́run tí ó dá ọ̀run àti ayé, àti ènìyàn tí a dá ní àwòrán Rẹ̀, lẹ́yìn náà ó yára yí sí òtítọ́ ẹ̀ṣẹ̀ àti àbájáde rẹ̀. Láti Jẹ́nẹ́sísì 12 síwájú, ìtàn náà dá lé ọkùnrin kan, Ábúráhámù, ẹni tí Ọlọ́run ṣèlérí fún pé nípasẹ̀ irú-ọmọ rẹ̀ ni a ó bùkún gbogbo ìdílé ayé.",
+        "Ìlérí yẹn ń ṣàn la ìtàn àwọn ọmọ Ábúráhámù kọjá: Ísáákì, Jékọ́bù àti Jósẹ́fù; ìgbèkùn Ísírẹ́lì ní Íjíbítì àti Ìjádelọ lábẹ́ Mósè; májẹ̀mú tí a fúnni ní Sínáì; wíwọ ilẹ̀ Kénáánì; àti àkókò àwọn onídàájọ́. Ìjọba ọba Ísírẹ́lì tẹ̀lé e lábẹ́ Sọ́ọ̀lù, Dáfídì àti Sólómọ́nì, Ọlọ́run sì ṣèlérí ìjọba tí yóò wà títí fún Dáfídì.",
+        "Lẹ́yìn Sólómọ́nì, ìjọba náà pín sí méjì. Àwọn wòlíì pe Ísírẹ́lì àti Júdà padà sí ìṣòtítọ́ wọ́n sì kìlọ̀ nípa ìdájọ́; ìjọba àríwá ṣubú sí ọwọ́ Ásíríà, lẹ́yìn náà Jerúsálẹ́mù ṣubú sí ọwọ́ Bábílónì. Síbẹ̀ àwọn wòlíì kan náà sọ̀rọ̀ nípa ìmúpadàbọ̀sípò àti Ọba kan tí ń bọ̀, lẹ́yìn ìgbèkùn, àṣẹ́kù kan padà láti tún kọ́. Májẹ̀mú Láéláé parí nígbà tí wọ́n ṣì ń dúró de ìmúṣẹ ìlérí yẹn."
+      ]
+    },
+    "jesus-christ": {
+      "title": "JÉSÙ KRISTI",
+      "body": "Ẹni tí Jésù jẹ́, ohun tí Ó kọ́ni tí Ó sì ṣe, ikú Rẹ̀ àti àjíǹde Rẹ̀ — àárín gbogbo ìtàn náà.",
+      "article": [
+        "Àwọn Ìhìn Rere mẹ́rin — Mátíù, Máàkù, Lúùkù àti Jòhánù — sọ ìtàn Jésù ará Násárẹ́tì, tí a bí ní Bẹ́tílẹ́hẹ́mù tí a sì tọ́ dàgbà ní Gálílì. Wọ́n gbé E kalẹ̀ gẹ́gẹ́ bí ìmúṣẹ àwọn ìlérí tí a ṣe fún Ábúráhámù àti Dáfídì: Mèsáyà náà, Ọmọ Ọlọ́run.",
+        "Jésù kéde pé ìjọba Ọlọ́run ti dé tòsí. Ó pe àwọn ọmọ-ẹ̀yìn láti tẹ̀lé E, Ó kọ́ni pẹ̀lú àṣẹ, Ó wo àwọn aláìsàn sàn, Ó sì gba àwọn ẹlẹ́ṣẹ̀ — Ó sì lo ọ̀pọ̀lọpọ̀ iṣẹ́ ìránṣẹ́ Rẹ̀ láti fi ara Rẹ̀ jìn fún ẹgbẹ́ kékeré ti méjìlá, àpẹẹrẹ ìdàpọ̀ ọmọ-ẹ̀yìn tí ó mọ gbogbo ohun tí ó tẹ̀lé e.",
+        "Àwọn Ìhìn Rere fún ọ̀sẹ̀ ìkẹyìn Rẹ̀ ní àfiyèsí jù lọ: wíwọ Rẹ̀ sí Jerúsálẹ́mù, mímú Rẹ̀, àti kíkàn Án mọ́ àgbélébùú lábẹ́ gómìnà Róòmù Pọ́ńtíù Pílátù. Ní ọjọ́ kẹta, wọ́n jẹ́rìí pé, Ó jíǹde kúrò nínú òkú Ó sì farahàn àwọn ọmọlẹ́yìn Rẹ̀, Ó rán wọn láti sọ gbogbo orílẹ̀-èdè di ọmọ-ẹ̀yìn (Mátíù 28:19–20). Ìgbàgbọ́ Kristẹni dúró lórí ẹ̀rí yẹn: Jésù Kristi tí a kàn mọ́ àgbélébùú, tí ó jíǹde, tí ó sì jẹ́ Olúwa."
+      ]
+    },
+    "early-church": {
+      "title": "ÌJỌ ÀKỌ́KỌ́ & ÀWỌN ÀPỌ́SÍTÉLÌ",
+      "body": "Pẹ́ńtíkọ́sì, àwọn àpọ́sítélì, àti ìtànkálẹ̀ ìhìn rere tí a kọ sínú Ìṣe àti àwọn lẹ́tà Májẹ̀mú Tuntun.",
+      "article": [
+        "Ìwé Ìṣe bẹ̀rẹ̀ níbi tí àwọn Ìhìn Rere parí sí. Lẹ́yìn ìgòkè re ọ̀run Jésù, a tú Ẹ̀mí Mímọ́ sórí àwọn ọmọlẹ́yìn Rẹ̀ ní Pẹ́ńtíkọ́sì ní Jerúsálẹ́mù; Pétérù wàásù, nǹkan bí ẹgbẹ̀rún mẹ́ta ènìyàn ni a sì batisí (Ìṣe 2). Àwọn onígbàgbọ́ àkọ́kọ́ fi ara wọn jìn fún ẹ̀kọ́ àwọn àpọ́sítélì, ìdàpọ̀, bíbu búrẹ́dì àti àdúrà.",
+        "Inúnibíni tú àwọn onígbàgbọ́ ká kọjá Jerúsálẹ́mù, ìhìn rere sì dé Samáríà, ìjòyè ará Etiópíà kan, àti agbo ilé balógun ọ̀rún Róòmù, Kọ̀nílíù. Ìyípadà Sọ́ọ̀lù ará Tásù — àpọ́sítélì Pọ́ọ̀lù — yọrí sí ìrìn àjò iṣẹ́ ìránṣẹ́ kọjá Éṣíà Kékeré àti Gíríìsì, a sì gbin àwọn ìjọ sí àwọn ìlú bí Áńtíókù, Fílípì, Kọ́ríńtì àti Éfésù.",
+        "A kọ àwọn lẹ́tà Májẹ̀mú Tuntun sí ọ̀pọ̀lọpọ̀ lára àwọn ìjọ ọ̀dọ́ wọ̀nyí — láti kọ́ni ní ẹ̀kọ́ tí ó yè kooro, láti tún àṣìṣe ṣe àti láti fúnni ní ìṣírí fún ìgbésí ayé olóòótọ́. Ìtọ́ni Pọ́ọ̀lù fún Tímótì, láti fi ohun tí ó gbọ́ lé àwọn olóòótọ́ ènìyàn lọ́wọ́ tí wọn yóò kọ́ àwọn ẹlòmíràn pẹ̀lú (2 Tímótì 2:2), kó àpẹẹrẹ ìbáṣepọ̀ àti ìran-dé-ìran tí ó wà ní ọkàn P2P jọ."
+      ]
+    },
+    "church-fathers": {
+      "title": "Ẹ̀SÌN KRISTẸNI ÀKỌ́KỌ́ & ÀWỌN BÀBÁ ÌJỌ",
+      "body": "Àwọn ìran tí ó tẹ̀lé àwọn àpọ́sítélì, tí wọ́n ṣọ́ ìgbàgbọ́, tí wọ́n ṣàlàyé rẹ̀ dáadáa, tí wọ́n sì fi lé ìran tí ó tẹ̀lé lọ́wọ́.",
+      "article": [
+        "A sábà máa ń pe àwọn ìran tí ó tẹ̀lé àwọn àpọ́sítélì ní àwọn Bàbá Ìjọ àkọ́kọ́. Àwọn kan — bí Kílẹ́mẹ́ńtì ará Róòmù, Ìgnátíù ará Áńtíókù àti Pọ́líkápù ará Símínà — kọ àwọn lẹ́tà ní nǹkan bí ìbẹ̀rẹ̀ ọ̀rúndún kejì tí a ṣì ń kà lónìí, tí ó ń fún àwọn ìjọ ní ìṣírí láti wà ní ìṣọ̀kan àti olóòótọ́ lábẹ́ ìfúnpá.",
+        "Ní ọ̀rúndún kejì àti kẹta, àwọn òǹkọ̀wé bí Jọ́stínì Ajẹ́rìíkú, Íréníọ́sì ará Líọ́ọ̀nù àti Tẹ̀túlíánì ṣàlàyé wọ́n sì gbèjà ìgbàgbọ́ lòdì sí àìlóye àti ẹ̀kọ́ èké. Íréníọ́sì ní pàtàkì tẹnu mọ́ ìtẹ̀síwájú ẹ̀kọ́ àwọn àpọ́sítélì, tí a fi lé ìran tí ó tẹ̀lé lọ́wọ́ nípasẹ̀ àwọn ìjọ.",
+        "Lẹ́yìn tí a fàyè gba ẹ̀sìn Kristẹni ní Ilẹ̀ Ọba Róòmù ní ìbẹ̀rẹ̀ ọ̀rúndún kẹrin, Ìjọ péjọ ní àwọn ìgbìmọ̀ láti kéde ìjẹ́wọ́ àjọṣe rẹ̀ ní kedere. Ìgbìmọ̀ Níkíà ní 325 fìdí rẹ̀ múlẹ̀ pé Ọmọ jẹ́ Ọlọ́run ní kíkún — ìjẹ́wọ́ tí Átánásíọ́sì gbèjà ní iye owó ńlá fún ara rẹ̀. A ń kẹ́kọ̀ọ́ nípa àwọn ènìyàn wọ̀nyí kì í ṣe nítorí pé wọn kò ní àléébù, ṣùgbọ́n nítorí pé wọ́n fi ohun tí wọ́n gbà lé ìran tí ó tẹ̀lé lọ́wọ́ pẹ̀lú ìṣòtítọ́."
+      ]
+    },
+    "christian-history": {
+      "title": "ÌTÀN KRISTẸNI",
+      "body": "Ìtàn gígùn Ìjọ, láti àwọn ìjẹ́wọ́ ìgbàgbọ́ àkọ́kọ́ títí di òní.",
+      "article": [
+        "Ìtàn Ìjọ bẹ̀rẹ̀ ní ọ̀rúndún kìíní pẹ̀lú ẹgbẹ́ kékeré àwọn ọmọ-ẹ̀yìn ní Jerúsálẹ́mù, ìwé Ìṣe sì kọ bí ìhìn rere ṣe yára tàn kálẹ̀ ní àwọn ọ̀nà òwò Róòmù nípasẹ̀ ìrìn àjò iṣẹ́ ìránṣẹ́ Pọ́ọ̀lù àti àwọn mìíràn, tí ó dé ọ̀pọ̀lọpọ̀ ayé Mẹditaréníà láàárín ọdún mẹ́wàá díẹ̀.",
+        "Àwọn ọ̀rúndún àkọ́kọ́ ni àkókò inúnibíni Róòmù mọ, pẹ̀lú iṣẹ́ ìdúróṣinṣin ti ṣíṣàlàyé ìgbàgbọ́ Kristẹni pàtàkì. Àwọn ìgbìmọ̀ bí Níkíà (325) àti Kálísédónì (451) mú àwọn ìjẹ́wọ́ ìgbàgbọ́ jáde tí a ṣì ń ká ní àwọn ìjọ kárí ayé lónìí, tí ó ń fìdí ìjẹ́wọ́ àjọṣe Ìjọ múlẹ̀ nípa ẹni tí Jésù jẹ́.",
+        "Ní àwọn ọ̀rúndún tí ó tẹ̀lé e, àwọn àwùjọ ajẹ́jẹ̀ẹ́ ṣọ́ ìmọ̀ àti Ìwé Mímọ́ ní àkókò àárín, Ìjọ Ìlà-oòrùn àti ti Ìwọ̀-oòrùn pínyà ní gbangba ní 1054, Àtúnṣe ọ̀rúndún kẹrìndínlógún — tí ìpèníjà Martin Luther sí Ìjọ ní Wittenberg ní 1517 tanná rẹ̀ — sì sọ ìpè sí Ìwé Mímọ́ gẹ́gẹ́ bí àṣẹ ìkẹyìn Ìjọ di tuntun. Láti ibẹ̀, ìhìn rere ń bá a lọ láti tàn kálẹ̀ nípasẹ̀ àwọn ẹgbẹ́ iṣẹ́ ìránṣẹ́ ti àwọn ọ̀rúndún tí ó tẹ̀lé e — níbi tí ẹ̀ka tí ó kàn ti bẹ̀rẹ̀."
+      ]
+    },
+    "revival": {
+      "title": "ÌSỌJÍ",
+      "body": "Àwọn àkókò tí Ọlọ́run ṣiṣẹ́ ní ọ̀nà àrà ọ̀tọ̀, tí ọ̀pọ̀ ènìyàn rí.",
+      "article": [
+        "Ìtàn Ìjọ ní àwọn àkókò tí ó ń padà wá nínú èyí tí ìdálójú tuntun àti àdúrà tàn kálẹ̀ ní gbogbo àwùjọ yára ju bí ẹnikẹ́ni ṣe lè ṣètò rẹ̀. Ìsọjí Ńlá Àkọ́kọ́ gbá Bírítéènì àti àwọn agbègbè Amẹ́ríkà ní àwọn ọdún 1730–40 lábẹ́ àwọn oníwàásù bí George Whitefield àti Jonathan Edwards, Ìsọjí Ńlá Kejì sì tẹ̀lé e ní ìbẹ̀rẹ̀ àwọn ọdún 1800.",
+        "Ìsọjí Wales ti 1904–05, tí a so mọ́ ajíhìnrere ọ̀dọ́ kan tí orúkọ rẹ̀ ń jẹ́ Evan Roberts, rí ìgbì ìyípadà àti àdúrà gbangba kárí Wales tí àwọn ìwé ìròyìn ìgbà yẹn ròyìn. Láìpẹ́ lẹ́yìn náà, Ìsọjí Azusa Street bẹ̀rẹ̀ ní Los Angeles ní 1906 lábẹ́ William J. Seymour, ìpàdé tí àwọn òpìtàn gbà ní gbogbogbò gẹ́gẹ́ bí ibi ìbẹ̀rẹ̀ ẹgbẹ́ Pẹ́ńtíkọ́sítà àgbáyé ti òde òní.",
+        "Àwọn ìsọjí bí Ìsọjí Ìlà-oòrùn Áfíríkà láti àwọn ọdún 1930 síwájú tún gbogbo àwọn ìjọ agbègbè ṣe yí ìjẹ́wọ́, ìlàjà àti ìdàpọ̀ ọmọ-ẹ̀yìn tuntun ká. Ohun tí àwọn àkókò wọ̀nyí jọ ní kì í ṣe àgbékalẹ̀ — àwọn onígbàgbọ́ lásán ni, tí ń dáhùn sí ìmọ̀lára àrà ọ̀tọ̀ pé Ọlọ́run wà nítòsí, ní ọ̀nà tí ó pẹ́ ju àkókò náà fúnra rẹ̀ lọ."
+      ]
+    },
+    "global-church": {
+      "title": "ÌJỌ ÀGBÁYÉ",
+      "body": "Bí àwọn onígbàgbọ́ ní àwọn àṣà ìbílẹ̀ àti ilẹ̀ ńlá oríṣiríṣi ṣe ń gbé ìgbàgbọ́ kan náà.",
+      "article": [
+        "Ọ̀kan lára àwọn ìyípadà tí ó ṣe pàtàkì jù nínú ìtàn Ìjọ òde òní jẹ mọ́ ilẹ̀: àwọn olùwádìí tí ń tọpinpin ẹ̀sìn Kristẹni àgbáyé — pẹ̀lú Center for the Study of Global Christianity àti Pew Research Center — ti ṣe àkọsílẹ̀ fún ọ̀pọ̀ ọdún mẹ́wàá bí àárín ìwúwo Ìjọ ṣe kúrò ní Yúróòpù àti Àríwá Amẹ́ríkà lọ sí Áfíríkà, Éṣíà, àti Látìn Amẹ́ríkà, níbi tí ìdàgbàsókè tí ó yára jù ti ṣẹlẹ̀ ní ọ̀rúndún tí ó kọjá.",
+        "Ìyẹn túmọ̀ sí pé Kristẹni «tí ó wọ́pọ̀» lónìí kò ṣeé ṣe kí ó jẹ́ ará Yúróòpù tàbí Àríwá Amẹ́ríkà bí ó ti rí ní fere gbogbo àkókò láti ìgbà Ìjọ àkọ́kọ́, ó sì ṣeé ṣe jù kí ó máa jọsìn ní èdè, ọ̀nà, àti àyíká tí àṣà ìbílẹ̀ tí ó yàtọ̀ gan-an sí èyí tí ó rán àwọn míṣọ́nnárì òde òní àkọ́kọ́ ti mọ.",
+        "Ohun tí ó so Ìjọ àgbáyé yìí tí ó ní oríṣiríṣi àṣà papọ̀ kì í ṣe ìbáramu — ìjẹ́wọ́ àjọṣe nípa Jésù Kristi ni, tí a fi hàn nínú èdè, orin, àti ọ̀nà ìpéjọ tí ó yàtọ̀ síra gidigidi. Àwòṣe peer-to-peer ti P2P fúnra rẹ̀ fi ìdálójú kan náà hàn: ìgbàgbọ́ ń rìn nípasẹ̀ ìbáṣepọ̀, kì í ṣe nípasẹ̀ àṣà ìbílẹ̀ kan tí ó ni ín."
+      ]
+    },
+    "missions": {
+      "title": "IṢẸ́ ÌRÁNṢẸ́",
+      "body": "Àwọn tí a rán láti gbé ìhìn rere kọjá àṣà ìbílẹ̀ àti ààlà.",
+      "article": [
+        "Iṣẹ́ ìránṣẹ́ Kristẹni padà sí Májẹ̀mú Tuntun fúnra rẹ̀, ṣùgbọ́n a sábà máa ń ka ẹgbẹ́ iṣẹ́ ìránṣẹ́ òde òní sí William Carey, oníbàtà ará England tí ó di míṣọ́nnárì, ẹni tí ìwé pẹlẹbẹ rẹ̀ ti 1792 àti iṣẹ́ rẹ̀ tí ó tẹ̀lé e ní Íńdíà ṣèrànwọ́ láti bẹ̀rẹ̀ ìgbì àwọn ẹgbẹ́ iṣẹ́ ìránṣẹ́ Pùròtẹ́sítáǹtì tí yóò rán àwọn òṣìṣẹ́ kárí ayé ní ọ̀rúndún kọkàndínlógún.",
+        "Àwọn ènìyàn bí Hudson Taylor, ẹni tí ó dá China Inland Mission sílẹ̀ ní 1865 tí ó sì ṣáájú nínú kí àwọn míṣọ́nnárì máa wọ aṣọ àti tẹ̀lé àṣà àdúgbò dípò fífi àṣà Ìwọ̀-oòrùn lé wọn lọ́wọ́, mọ bí àwọn ìran tí ó tẹ̀lé ṣe ronú nípa rírékọjá àṣà ìbílẹ̀ pẹ̀lú ìhìn rere ní ọ̀wọ̀ dípò gẹ́gẹ́ bí ìfàgùn agbára ìjọba amúnisìn.",
+        "Lónìí, ọ̀kan lára àwọn àṣà tí ó ṣe kedere jù nínú iṣẹ́ ìránṣẹ́ àgbáyé ni ìyípadà rẹ̀: àwọn ìjọ ní Áfíríkà, Éṣíà, àti Látìn Amẹ́ríkà — ọ̀pọ̀lọpọ̀ nínú wọn tí àwọn míṣọ́nnárì ọ̀rúndún kọkàndínlógún àti ogún gbìn — ń rán ọ̀pọ̀lọpọ̀ míṣọ́nnárì tiwọn kárí ayé báyìí, pẹ̀lú padà sí Ìwọ̀-oòrùn tí ó jẹ́ Kristẹni láti ìgbà àtijọ́. Iṣẹ́ ìránṣẹ́ ti di ohun tí gbogbo Ìjọ àgbáyé ń ṣe papọ̀, ní gbogbo ọ̀nà."
+      ]
+    },
+    "people": {
+      "title": "ÀWỌN ÈNÌYÀN",
+      "body": "Àwọn tí ìgbàgbọ́ wọn mọ Ìjọ tí ó tẹ̀lé wọn.",
+      "article": [
+        "Àwọn ènìyàn pàtó ló ń gbé ìtàn Ìjọ síwájú, tí a ṣì ń kẹ́kọ̀ọ́ ìgbésí ayé wọn lónìí. Ọ̀gọ́sítínì ará Hippo (354–430) mọ ẹ̀kọ́ nípa Ọlọ́run ti Ìwọ̀-oòrùn fún ohun tí ó ju ẹgbẹ̀rún ọdún lọ lẹ́yìn ìyípadà rẹ̀ àti àwọn ìwé rẹ̀ lórí oore-ọ̀fẹ́, ẹ̀ṣẹ̀, àti ìwà Ìjọ. Átánásíọ́sì lo ọ̀pọ̀lọpọ̀ ìgbésí ayé rẹ̀ láti gbèjà òye Níkíà nípa Kristi lòdì sí àtakò líle, ní iye owó gidi fún ara rẹ̀.",
+        "Francis ará Assisi ní ọ̀rúndún kẹtàlá fi ìrọ̀rùn àti ìtọ́jú àwọn tálákà hàn ní ọ̀nà tí ó ṣì ń mọ bí àwọn Kristẹni ṣe ń ronú nípa ohun ìní àti ìṣẹ̀dá. Àtúnṣe mú Martin Luther jáde àti lẹ́yìn náà John Calvin, nígbà tí ìsọjí Wesley ti ọ̀rúndún kejìdínlógún lábẹ́ John àti Charles Wesley fi sílẹ̀ kì í ṣe àwọn orin tí a ṣì ń kọ lónìí nìkan, ṣùgbọ́n gbogbo àwòṣe ìdàpọ̀ ọmọ-ẹ̀yìn ẹgbẹ́ kékeré tí a kọ́ yí ìjíhìn fún ara wa ká.",
+        "Àwọn míṣọ́nnárì bí Hudson Taylor àti Amy Carmichael, ẹni tí ó lo ọ̀pọ̀ ọdún mẹ́wàá ní sísin àwọn ọmọdé tí kò ní ààbò ní Íńdíà, ń rán wa létí pé a sábà máa ń wọn ìṣòtítọ́ ní ọ̀pọ̀ ọdún mẹ́wàá iṣẹ́ tí kò lógo, kì í ṣe ní àkókò àrà kan ṣoṣo. Kò sí ẹnìkankan nínú wọn tí kò ní àléébù — ṣùgbọ́n ìgbésí ayé wọn jẹ́ apá kan ogún tí gbogbo onígbàgbọ́ lónìí ti gbà."
+      ]
+    },
+    "movements": {
+      "title": "ÀWỌN Ẹ̀GBẸ́ ÌGBÒKÈGBODÒ",
+      "body": "Àwọn àkókò tí ìdàpọ̀ ọmọ-ẹ̀yìn pọ̀ sí i yára ju bí ẹnikẹ́ni ṣe retí lọ.",
+      "article": [
+        "Lẹ́gbẹ̀ẹ́ àwọn ènìyàn kọ̀ọ̀kan, ìtàn Ìjọ ní gbogbo àwọn ẹgbẹ́ ìgbòkègbodò tí a kọ́ yí ọ̀nà pàtó ti sísọ àwọn ènìyàn di ọmọ-ẹ̀yìn ká. Ìgbésí ayé ajẹ́jẹ̀ẹ́ àkọ́kọ́, tí Òfin Benedict ará Nursia ní ọ̀rúndún kẹfà ṣètò, dá àwọn àwùjọ sílẹ̀ tí a ṣètò yí àdúrà, iṣẹ́, àti Ìwé Mímọ́ àjọṣe ká tí ó ṣọ́ ìgbàgbọ́ la àwọn ọ̀rúndún tí kò dúró ṣinṣin kọjá.",
+        "Ẹgbẹ́ Methodist ti ọ̀rúndún kejìdínlógún lábẹ́ John Wesley ṣètò àwọn tí ó yí padà sínú «ìpàdé kíláàsì» kékeré ti nǹkan bí ènìyàn méjìlá tí ó ń pàdé lọ́sọ̀ọ̀sẹ̀ fún ìjíhìn fún ara wọn àti ìṣírí nínú ìgbàgbọ́ — ètò tí àwọn òpìtàn sọ pé ó gbé ìdàgbàsókè yíyára Methodist ró, tí àwọn àwòṣe ìdàpọ̀ ọmọ-ẹ̀yìn láàárín ẹlẹgbẹ́ sì ń gbé ara lé tààrà lónìí.",
+        "Láìpẹ́ yìí, ẹgbẹ́ ìjọ ilé tí ó gbé Ìjọ Ṣáínà ró la ọ̀pọ̀ ọdún mẹ́wàá ìhámọ́ kọjá, àti ìtànkálẹ̀ àgbáyé àwọn iṣẹ́ ìránṣẹ́ ilé ìwé gíga àti àwòṣe ìdàpọ̀ ọmọ-ẹ̀yìn ẹgbẹ́ kékeré tàbí ìjọ sẹ́ẹ̀lì, gbogbo wọn ní okùn kan náà: ìgbàgbọ́ ń pọ̀ sí i yára jù kì í ṣe nípasẹ̀ ilé iṣẹ́ nìkan, ṣùgbọ́n nípasẹ̀ àwọn onígbàgbọ́ lásán tí wọ́n mọ̀ọ́mọ̀ ń fi ara wọn jìn fún àwọn díẹ̀ mìíràn."
+      ]
+    },
+    "persecution": {
+      "title": "INÚNIBÍNI & ÌFARADÀ",
+      "body": "Iye owó tí àwọn onígbàgbọ́ kan ń san, àti ìgbàgbọ́ tí ó ń gbé wọn ró.",
+      "article": [
+        "Inúnibíni jẹ́ apá kan ìtàn Ìjọ láti ọjọ́ rẹ̀ àkọ́kọ́ — ìwé Ìṣe kọ bí a ṣe sọ Sítéfánù ní òkúta, ẹni tí a gbà ní gbogbogbò gẹ́gẹ́ bí ajẹ́rìíkú Kristẹni àkọ́kọ́, àwọn olú ọba Róòmù pẹ̀lú Nérò àti lẹ́yìn náà Diocletian sì ṣe inúnibíni tí a ṣètò ní ọ̀rúndún mẹ́ta àkọ́kọ́ kí a tó fàyè gba ẹ̀sìn Kristẹni ní ilẹ̀ ọba náà.",
+        "Bàbá Ìjọ àkọ́kọ́ Tẹ̀túlíánì kọ pé «ẹ̀jẹ̀ àwọn ajẹ́rìíkú ni irúgbìn Ìjọ» — àpẹẹrẹ tí àwọn òpìtàn ti ṣàkíyèsí pé ó ń padà wá láti ìgbà náà: inúnibíni sábà máa ń bá ìdàgbàsókè rìn dípò pípa Ìjọ tí ó dojú kọ run.",
+        "Inúnibíni àwọn Kristẹni ṣì ń bá a lọ ní àwọn apá kan ayé lónìí, àwọn àjọ bí Open Doors àti Voice of the Martyrs sì ń ṣe àkọsílẹ̀ àwọn ipò wọ̀nyí ní kúlẹ̀kúlẹ̀ fún ẹnikẹ́ni tí ó fẹ́ lóye tàbí gbàdúrà ní pàtó. A kò ní so àwọn nọ́ńbà tàbí ìkéde pàtó tí a kò tíì fìdí rẹ̀ múlẹ̀ mọ́ ibí — ṣùgbọ́n a fi òtítọ́ náà sọ́kàn, ó sì ń mọ bí P2P ṣe ń ronú nípa àdúrà fún Ìjọ tí a ń ṣe inúnibíni sí gẹ́gẹ́ bí apá kan ìdàpọ̀ ọmọ-ẹ̀yìn lásán, kì í ṣe ọ̀rọ̀ ọ̀tọ̀."
+      ]
+    },
+    "christianity-today": {
+      "title": "Ẹ̀SÌN KRISTẸNI LÓNÌÍ",
+      "body": "Ohun tí Ọlọ́run ń ṣe nínú Ìjọ báyìí, tí a sọ pẹ̀lú òtítọ́.",
+      "article": [
+        "Ẹ̀sìn Kristẹni ṣì jẹ́ ẹ̀sìn tí ó tóbi jù lọ ní ayé ní iye àwọn ọmọlẹ́yìn, àti — bí ẹ̀ka Ìjọ Àgbáyé lókè ṣe fọwọ́ kàn án — àwọn agbègbè rẹ̀ tí ó ń dàgbà yára jù lónìí wà ní Gúúsù Àgbáyé dípò Ìwọ̀-oòrùn tí ó jẹ́ Kristẹni láti ìgbà àtijọ́, èyí tí ó ń rí ìtẹ̀síwájú ìgbésí ayé láìsí ẹ̀sìn ní ọ̀pọ̀lọpọ̀ ibi bí ìṣílọ àti àwọn ẹgbẹ́ ìsọdọ̀tun ṣe ń mú àwọn ìyípadà tiwọn wá.",
+        "Àwọn irinṣẹ́ díjítà ti yí bí ọ̀pọ̀lọpọ̀ onígbàgbọ́ ṣe ń bá Ìwé Mímọ́, ẹ̀kọ́, àti àwùjọ lò padà, sí rere àti sí búburú — ìmọ̀-ẹrọ kan náà tí ó ń jẹ́ kí onígbàgbọ́ ní orílẹ̀-èdè kan kẹ́kọ̀ọ́ lẹ́gbẹ̀ẹ́ atọ́nà ní orílẹ̀-èdè mìíràn tún lè mú kí ìgbàgbọ́ dà bí ohun tí a ń jẹ nìkan dípò kí a gbé e nínú àwùjọ. Ìfàmọ́ra yẹn jẹ́ apá kan ìdí tí P2P fi wà: láti lo ìmọ̀-ẹrọ láti sin ìbáṣepọ̀ gidi, kì í ṣe gẹ́gẹ́ bí ìrọ́pò fún wọn.",
+        "Kò sí èyí tí ó jẹ́ ìtàn tí ó ti parí. Ohunkóhun mìíràn tí ó jẹ́ òtítọ́ nípa àkókò yìí nínú ìtàn Ìjọ, ìdàpọ̀ ọmọ-ẹ̀yìn lásán — ènìyàn kan tí ń ran ẹlòmíràn lọ́wọ́ láti tẹ̀lé Jésù — ṣì wà gẹ́gẹ́ bí ó ti wà, ó sì ṣe pàtàkì gẹ́gẹ́ bí ó ti ṣe pàtàkì ní ọ̀rúndún kìíní."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "Nínú Kingdom Stories",
+    "topic": "Kókó {n}",
+    "chapterCount": "Orí {count}",
+    "readIntroduction": "Ka Ìfihàn",
+    "readChapterOne": "Ka Orí 1",
+    "body": "Èyí jẹ́ Kingdom Story gidi láti inú áàpù P2P Global, pẹ̀lú àwòrán àtilẹ̀wá rẹ̀ àti ohùn ìtàn rẹ̀. Ka kí o sì gbọ́ Ìfihàn àti Orí 1 níbí — ìyókù ìtàn náà ń bá a lọ nínú áàpù.",
+    "heroAlt": "Ìmọ́lẹ̀ wúrà tí ń là kọjá àwọsánmà dúdú lórí òkun",
+    "coverAlt": "Ọgbà kan pẹ̀lú òkè, òkun, ẹranko, àti ènìyàn méjì — èèpo ìwé «Creation: The Beginning of Everything»",
+    "overviewAlt": "Oòrùn tí ń yọ lórí òkun dúdú lábẹ́ ojú ọ̀run tí ó kún fún àwọsánmà",
+    "imageCredit": "Àwòrán: {credit}",
+    "contents": "Àkóónú",
+    "introduction": "Ìfihàn",
+    "chapterLabel": "Orí {n}",
+    "onWebsite": "Ka kí o sì gbọ́ níbí",
+    "continueInApp": "Máa bá a lọ nínú áàpù",
+    "readerLabel": "Olùka ìtàn",
+    "listenIntroduction": "Gbọ́ ìfihàn náà",
+    "listenChapter": "Gbọ́ orí yìí",
+    "centralTheme": "Kókó pàtàkì",
+    "primaryScripture": "Ìwé Mímọ́ pàtàkì",
+    "reflection": "Ìrònújinlẹ̀",
+    "lessons": "Ẹ̀kọ́ lórí Orí Yìí",
+    "reflectionQuestions": "Àwọn Ìbéèrè Ìrònújinlẹ̀",
+    "reflectionPrivate": "Nínú áàpù, ìrònújinlẹ̀ rẹ jẹ́ àdáni — ìwọ nìkan ló lè rí wọn.",
+    "comprehensiveCheck": "Àyẹ̀wò Kíkún",
+    "comprehensiveCheckNote": "Nínú áàpù, ẹlẹgbẹ́ kan tí ó ti parí orí yìí ń ka ìdáhùn rẹ ó sì ń fèsì — èsì wá láti ọ̀dọ̀ ẹlẹgbẹ́, kì í ṣe láti ọ̀dọ̀ AI.",
+    "upNext": "Èyí tí ó kàn · Orí {n}",
+    "continuesNote": "{remaining, plural, one {Orí tí ó kù ń bá a lọ} other {Àwọn orí # tí ó kù ń bá a lọ}} nínú áàpù P2P Global, níbi tí o ti lè kà, gbọ́, ronú jinlẹ̀, kí o sì kẹ́kọ̀ọ́ papọ̀.",
+    "lockedNote": "Orí yìí ń bá a lọ nínú áàpù P2P Global, níbi tí o ti lè kà á, gbọ́ ọ, kí o sì ronú jinlẹ̀ lórí rẹ̀.",
+    "backToChapterOne": "Padà sí Orí 1",
+    "moreEyebrow": "Kingdom Stories Mìíràn",
+    "moreHeading": "Máa bá àwọn ìtàn mìíràn lọ nínú áàpù",
+    "inAppBadge": "Nínú áàpù",
+    "closing": "Ṣàwárí ìtàn náà. Ṣàwárí òtítọ́ náà. Máa bá ìrìn àjò rẹ lọ nínú áàpù P2P Global.",
+    "cta": "Ní ìrírí Kingdom Stories nínú Áàpù"
+  }
+}

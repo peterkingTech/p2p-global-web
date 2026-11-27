@@ -7,6 +7,7 @@ import Reveal from "@/components/motion/Reveal";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { pageMetadata } from "@/lib/seo";
 import { churchFeatureKeys } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("ChurchesPage");
@@ -20,10 +21,13 @@ export default async function ChurchesPage() {
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} mediaKey="churchHero" imageAlt={t("heroImageAlt")} />
 
+      <TopicFilm id="05" actionHref="/join" />
+
       <Prose eyebrow={t("prose1Eyebrow")} heading={t("prose1Heading")}>
         <p>{t("prose1Body1")}</p>
         <p>{t("prose1Body2")}</p>
       </Prose>
+
 
       <Prose eyebrow={t("prose2Eyebrow")} heading={t("prose2Heading")} tone="dark">
         <p>{t("prose2Body1")}</p>

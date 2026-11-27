@@ -1,0 +1,1845 @@
+{
+  "LanguageSwitcher": {
+    "label": "Asụsụ"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global bụ netwọk nke ịzụ ndị na-eso ụzọ site n'otu onye gaa n'onye ọzọ, nke na-akwado ndị kwere ekwe ka ha too n'ime Kraịst. Onye ọ bụla na-amụta ihe n'aka mmadụ. Onye ọ bụla na-enyere mmadụ aka ito. Gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ. Jizọs nọ n'etiti. Maka ebube Ya.",
+    "shortDescription": "Onye ọ bụla na-amụta ihe n'aka mmadụ ma na-enyere mmadụ aka ito."
+  },
+  "Brand": {
+    "tagline": "Onye ọ bụla na-amụta ihe n'aka mmadụ ma na-enyere mmadụ aka ito.",
+    "positioning": "Ịkwado ndị kwere ekwe ka ha too n'ime Kraịst. Onye ọ bụla na-amụta ihe n'aka mmadụ. Onye ọ bụla na-enyere mmadụ aka ito. Gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ. Jizọs nọ n'etiti. Maka ebube Ya.",
+    "centerLine1": "Ọ bụghị ọrụ anyị. Ọ bụ ọrụ Ya.",
+    "centerLine2": "Ọ bụghị ebube anyị. Ọ bụ ebube Ya.",
+    "centerLine3": "Jizọs Kraịst nọ n'etiti."
+  },
+  "Nav": {
+    "vision": "Ọhụụ",
+    "howItWorks": "Otú O Si Arụ Ọrụ",
+    "learning": "Mmụta",
+    "stories": "Kingdom Stories",
+    "explore": "Mara P2P",
+    "experienceP2p": "Nwalee P2P",
+    "openMenu": "Meghee menu",
+    "closeMenu": "Mechie menu",
+    "primary": "Ntụzi ụzọ bụ isi",
+    "skipToContent": "Gaa n'ọdịnaya"
+  },
+  "Footer": {
+    "groupUnderstand": "Ghọta P2P",
+    "groupLearn": "Mụta ma too",
+    "groupCommunity": "Obodo",
+    "groupAbout": "Banyere anyị",
+    "vision": "Ọhụụ",
+    "howItWorks": "Otú O Si Arụ Ọrụ",
+    "discipleship": "Ịbụ onye na-eso ụzọ",
+    "missions": "Ozi ala ọzọ",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Mmeri Alaeze",
+    "families": "Ezinụlọ",
+    "churches": "Ụka",
+    "faq": "Ajụjụ a na-ajụkarị",
+    "privacy": "Nzuzo",
+    "terms": "Usoro",
+    "contact": "Kpọtụrụ anyị",
+    "poweredBy": "Amen Kingdom Tech Ministry na-akwado ya",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Baịbụl na ọmụmụ miri emi",
+    "livingTree": "Osisi Dị Ndụ",
+    "peerGuide": "Ndị nduzi",
+    "gifts": "Onyinye na ije ozi",
+    "messaging": "Ozi na P2P Mail",
+    "about": "Banyere P2P",
+    "join": "Nwalee P2P",
+    "freeNote": "N'efu maka mmadụ n'otu n'otu, ezinụlọ, ụka, ụlọ akwụkwọ, otu dị iche iche, obodo na ụlọ ọrụ ndị ọzọ.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Ala peeji",
+    "films": "Ihe nkiri banyere P2P",
+    "learning": "Mmụta"
+  },
+  "Hero": {
+    "titleLine1": "Onye ọ bụla na-amụta ihe n'aka mmadụ.",
+    "titleLine2": "Onye ọ bụla na-enyere mmadụ aka ito.",
+    "tagline1": "Ịkwado ndị kwere ekwe ka ha too n'ime Kraịst.",
+    "tagline2": "Gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ. Jizọs nọ n'etiti. Maka ebube Ya.",
+    "description": "P2P Global bụ netwọk nke ịzụ ndị na-eso ụzọ site n'otu onye gaa n'onye ọzọ — ndị mmadụ na-enyere ndị ọzọ aka ito site n'Akwụkwọ Nsọ, mmụta, mmekọrịta, itinye ihe n'ọrụ na ije ozi.",
+    "ctaExperience": "Nwalee P2P",
+    "ctaVision": "Mara ọhụụ ahụ",
+    "understandLine1": "Weebụsaịtị a na-enyere gị aka ịghọta P2P.",
+    "understandLine2": "Ọ bụ n'ime ngwa ahụ ka ị na-enweta ya.",
+    "discoverJourney": "Chọpụta njem ahụ ↓",
+    "imageAlt": "Ndị mmadụ nọ ọdụ n'okirikiri na-amụ Baịbụl meghere emeghe ọnụ"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Ọtụtụ aka jikọtara ọnụ na-ebuli otu Baịbụl"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Site n'otu onye gaa n'onye ọzọ",
+    "heading": "Ịzụ ndị na-eso ụzọ nke na-esi n'aka otu onye gaa n'aka onye ọzọ",
+    "subheading": "Ọ bụghị ikpo okwu na-akụziri ndị mmadụ ihe, kama ndị mmadụ na-enyere ndị ọzọ aka ito — site n'Akwụkwọ Nsọ, mmekọrịta, itinye ihe n'ọrụ na ije ozi.",
+    "learnMore": "Hụ otú o si arụ ọrụ",
+    "steps": {
+      "learn": {
+        "title": "Mụta ihe n'aka mmadụ",
+        "body": "Onye ọ bụla so na ya na-eso onye nduzi eje ije — nwanne nwoke ma ọ bụ nwanne nwanyị n'okwukwe, onye na-ekerịta ihe ọ mụtara ma na-enyere aka ịghọta na itinye Akwụkwọ Nsọ n'ọrụ."
+      },
+      "grow": {
+        "title": "Too n'ime Kraịst",
+        "body": "Uto gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ ma a na-ahụ ya na ndụ: mmụta a ghọtara, tinye n'ọrụ, ma bie ya n'ije ozi."
+      },
+      "guide": {
+        "title": "Nyere mmadụ aka ito",
+        "body": "Ihe i nwetara, ị na-enyefe onye ọzọ. Ka oge na-aga, onye ọ bụla so na ya na-enwe ike iso onye ọzọ eje ije — dịka ụkpụrụ nke 2 Timoti 2:2 si dị."
+      }
+    },
+    "notEyebrow": "Ihe P2P anaghị anọchi anya ya",
+    "notItems": [
+      "P2P anaghị anọchi anya Jizọs Kraịst, Akwụkwọ Nsọ, Mmụọ Nsọ, ụka obodo, ma ọ bụ ndị ọzụzụ atụrụ na ndị ndu ụka kwesịrị ekwesị.",
+      "P2P anaghị egosi AI dịka onye nkuzi, onye ndụmọdụ, onye ọzụzụ atụrụ ma ọ bụ onye na-enyocha mmụọ. Ọ bụ ndị mmadụ na-enyere ndị mmadụ aka ito."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Banye n'ime ya karịa",
+    "heading": "Ghọta akụkụ ọ bụla tupu ị nwalee ya.",
+    "body": "A kọwara akụkụ ọ bụla nke P2P na peeji nke ya. Gụọ ihe dị gị mkpa ugbu a, ma ọ bụ laghachi emesịa — ọ bụ n'ime ngwa ahụ ka ị na-enweta ya."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Ịmalite",
+      "description": "Otú njem ahụ si amalite — site n'idebanye aha ruo n'iso onye nduzi eje ije."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Ọzụzụ ahaziri ahazi n'Alaeze, na-amalite na Core Foundations (karịa nkuzi 180, ma ha ka na-abawanye)."
+    },
+    "bible": {
+      "title": "Baịbụl na ọmụmụ miri emi",
+      "description": "Ịgụ Akwụkwọ Nsọ kwa ụbọchị, ọmụmụ Baịbụl a na-eduzi, na ọmụmụ miri emi maka nghọta ka mma."
+    },
+    "livingTree": {
+      "title": "Osisi Dị Ndụ",
+      "description": "Otú uto si apụta: isonye, mmụta, itinye n'ọrụ na ije ozi."
+    },
+    "peerGuide": {
+      "title": "Ndị nduzi",
+      "description": "Iso mmadụ eje ije — na inwe ike iduzi onye ọzọ."
+    },
+    "studyTogether": {
+      "title": "Ka anyị mụọ ọnụ",
+      "description": "Ahụmahụ mmụta a na-ekerịta nke na-akwado akụkụ mmụta ọ bụla."
+    },
+    "generationalForest": {
+      "title": "Ọhịa nke Ọgbọ",
+      "description": "Otú ịzụ ndị na-eso ụzọ si amụba site n'ọgbọ nke mmekọrịta."
+    },
+    "messaging": {
+      "title": "Ozi na P2P Mail",
+      "description": "Mkparịta ụka nzuzo, otu nzuzo, oku, na igbe ozi gọọmentị P2P Mail."
+    },
+    "prayer": {
+      "title": "Ekpere",
+      "description": "Ekpere a kpara n'ime ndụ onye na-eso ụzọ kwa ụbọchị, dị n'ime ngwa ahụ n'okpuru «Ndị ọzọ»."
+    },
+    "profile": {
+      "title": "Profaịlụ m",
+      "description": "Njem gị n'otu ebe — Osisi Dị Ndụ gị, ọkwa uto gị na ihe ndị dị mkpa i ruru."
+    },
+    "grain": {
+      "title": "Mkpụrụ na Òkù",
+      "description": "Ịkpọ ndị ọzọ ka ha sonye na njem ahụ — ọ bụ ịgba akaebe, ọ bụghị akara."
+    },
+    "learning": {
+      "title": "Mmụta",
+      "description": "Otú ndị mmadụ si amụta, ghọta, sonye ma too — Ebe Mmụta, ịmụ ọnụ na nyocha."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Jizọs Kraịst nọ n'etiti.",
+    "body": "P2P abụghị dike nke akụkọ a. Ọ bụ ngwa na-enyere ndị kwere ekwe aka ịmụta, ito, iso ndị ọzọ eje ije, ije ozi na ịmụba. Ọ naghị anọchi anya Jizọs Kraịst, Akwụkwọ Nsọ, Mmụọ Nsọ, ụka obodo, ma ọ bụ ndị ọzụzụ atụrụ na ndị ndu Chineke nyere Nzukọ Ya."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Ọhụụ",
+      "reference": "Habakọk 2:14",
+      "text": "N'ihi na ụwa ga-ejupụta n'ọmụma nke ebube Onyenwe anyị, dịka mmiri si ekpuchi oké osimiri."
+    },
+    "mission": {
+      "eyebrow": "Ozi",
+      "reference": "2 Timoti 2:2",
+      "text": "Ihe ndị ahụ i nụrụ n'ọnụ m n'ihu ọtụtụ ndị àmà, nyefee ha n'aka ndị kwesịrị ntụkwasị obi, bụ́ ndị ga-enwe ike ịkụziri ndị ọzọ kwa.",
+      "footer": "Onye ọ bụla na-amụta ihe n'aka mmadụ ma na-enyere mmadụ aka ito. Nke a bụ ụkpụrụ ịzụ ndị na-eso ụzọ nke P2P."
+    },
+    "gifts": {
+      "reference": "1 Pita 4:10",
+      "text": "Onye ọ bụla n'ime unu kwesịrị iji onyinye ọ bụla ọ natara jeere ndị ọzọ ozi, dịka ndị nlekọta kwesịrị ntụkwasị obi nke amara Chineke."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Ihe atụ kachasị",
+    "heading": "Site na Mkpụrụ ruo na Mba Niile",
+    "body": "Ọrụ Chineke na-amalitekarị n'ụzọ yiri obere ihe. Otu onye. Otu mkparịta ụka. Otu Akwụkwọ Nsọ. Otu omume nrubeisi. Mgbe ahụ ịmụba amalite."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Otu mkpụrụ",
+      "title": "OTU MKPỤRỤ",
+      "body": "Otu onye nụrụ ozi ọma."
+    },
+    "tree": {
+      "stage": "Ghọọ osisi",
+      "title": "GHỌỌ OSISI",
+      "body": "Gbanyere mkpọrọgwụ n'ozizi. Na-eto n'okwukwe. Ịbụ onye na-eso ụzọ abụghị naanị ịchịkọta ihe ọmụma — mkpọrọgwụ na-amị emi, agwa na-eto, okwukwe na-etozu."
+    },
+    "forest": {
+      "stage": "Osisi ghọọ ọhịa",
+      "title": "OSISI GHỌỌ ỌHỊA",
+      "body": "Ndị na-eso ụzọ na-amụba site n'ọgbọ ruo n'ọgbọ. Otu onye na-eso ụzọ na-enyere onye ọzọ aka, onye na-enyere onye ọzọ aka. Usoro ahụ ghọrọ nke ọgbọ."
+    },
+    "continents": {
+      "stage": "Ọhịa gbasaa n'ala dị iche iche",
+      "title": "ỌHỊA GBASAA N'ALA DỊ ICHE ICHE",
+      "body": "Obodo mepere emepe na mba jupụtara na ndị kwere ekwe. Nke a bụ ọhụụ ahụ — ọ bụghị nkwupụta banyere ọnụọgụ ugbu a."
+    },
+    "glory": {
+      "stage": "Ụwa kpuchiri n'ebube Ya",
+      "title": "ỤWA KPUCHIRI N'EBUBE YA",
+      "body": "Dịka mmiri si ekpuchi oké osimiri. — Habakọk 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Otú ndị na-eso ụzọ si amụba",
+    "heading": "Otu onye na-enyere onye ọzọ aka ito",
+    "body": "Otu onye na-amụta. Otu onye na-eto. Otu onye na-enyere onye ọzọ aka ito. Onye ahụ, n'aka nke ya, na-enyere onye ọzọ aka ito. Nke a bụ ụkpụrụ ọgbọ nke 2 Timoti 2:2.",
+    "steps": {
+      "learn": {
+        "title": "A NA M AMỤTA",
+        "body": "Ịnara ihe n'aka onye nduzi — Akwụkwọ Nsọ, mkparịta ụka na mmụta."
+      },
+      "grow": {
+        "title": "A NA M ETO",
+        "body": "Mkpọrọgwụ na-amị emi. A na-aghọta ma tinye nkuzi n'ọrụ. Okwukwe na-etozu."
+      },
+      "helpSomeone": {
+        "title": "A NA M ENYERE MMADỤ AKA ITO",
+        "body": "Iso mmadụ eje ije ma kerịta ihe a kụziiri m — n'ime mmekọrịta, ọ bụghị n'ọkwa."
+      },
+      "theyHelp": {
+        "title": "HA NA-ENYERE MMADỤ AKA ITO",
+        "body": "Ọgbọ nke abụọ nke ịzụ ndị na-eso ụzọ amalite."
+      },
+      "multiply": {
+        "title": "NDỊ NA-ESO ỤZỌ NA-AMỤBA",
+        "body": "Mmetụta ọgbọ na-agbasawanye."
+      },
+      "nations": {
+        "title": "MBA NIILE",
+        "body": "Ọhụụ ahụ: ụwa jupụtara n'ọmụma nke ebube Onyenwe anyị."
+      }
+    },
+    "ctaPeerGuide": "Ndị nduzi",
+    "ctaForest": "Ọhịa nke Ọgbọ"
+  },
+  "TreeJourney": {
+    "eyebrow": "Osisi Dị Ndụ",
+    "heading": "Njem, ọ bụghị ọkwa",
+    "body": "Osisi Dị Ndụ na-eme ka a hụ otú onye so na ya si eto n'ịbụ onye na-eso ụzọ — ihe ịrịba ama nke isonye ya, mmụta ya, itinye ihe n'ọrụ ya na ije ozi ya. Ọ bụghị egwuregwu, ọ bụghị ndepụta ọkwa, ọ bụghịkwa ihe e ji atụ uru mmadụ ọ bụla.",
+    "ariaLabel": "Ọkwa uto nke Osisi Dị Ndụ P2P",
+    "dimensionsEyebrow": "A na-ahụ uto n'akụkụ anọ",
+    "dimensions": {
+      "participation": "Isonye",
+      "learning": "Mmụta",
+      "application": "Itinye n'ọrụ",
+      "service": "Ije ozi"
+    },
+    "learnMore": "Otú uto si apụta",
+    "stages": {
+      "seed": {
+        "title": "MKPỤRỤ NA-EHI ỤRA",
+        "body": "Njem ahụ amalite. A kụrụ ihe."
+      },
+      "sprout": {
+        "title": "ỌPỤPỤ",
+        "body": "Ihe ịrịba ama mbụ nke uto — isonye na mmụta amalitela."
+      },
+      "young": {
+        "title": "OSISI NA-ETO ETO",
+        "body": "Mkpọrọgwụ na-amị emi site na mmụta, na uto a na-amalite ịhụ n'omume."
+      },
+      "fruitful": {
+        "title": "OSISI NA-AMỊ MKPỤRỤ",
+        "body": "Mmụta a tinyere n'ọrụ na ndụ ma kerịta n'ije ozi — mkpụrụ ndị ọzọ nwere ike ịhụ."
+      },
+      "forestBuilder": {
+        "title": "ONYE NA-EWU ỌHỊA",
+        "body": "Inyere ndị ọzọ aka ito, ha onwe ha na-enyere ndị ọzọ aka — ịzụ ndị na-eso ụzọ na-amụba."
+      },
+      "forestNations": {
+        "title": "ỌHỊA NKE MBA NIILE",
+        "body": "Ọhụụ nke Habakọk 2:14 — mbara ọhụụ, ọ bụghị nkwupụta banyere ebe o ruru ugbu a."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Onye ọ bụla kwere ekwe nwere onyinye",
+    "heading": "Igwe Ahụ Kraịst",
+    "intro": "Ahụ Kraịst nwere ọtụtụ akụkụ, ndị kwere ekwe nwekwara onyinye dị iche iche. Ihe ị na-amụta nwere ike ịkpụzi otú ị si eje ozi, ma ihe ọmụma, ahụmahụ na nkà Chineke nyere gị nwere ike ime ka onye ọzọ sie ike. Ịbụ onye na-eso ụzọ na-aghọ ije ozi — ije ozi bụkwa nlekọta kwesịrị ntụkwasị obi, ọ bụghị ọkwa.",
+    "exampleEyebrow": "Ihe atụ — Nlereanya",
+    "exampleHeading": "Onyinye gị nwere ike ijere mmadụ ozi",
+    "discoverGifts": "Chọpụta ọhụụ banyere onyinye",
+    "categories": {
+      "care": {
+        "title": "NLEKỌTA NA ỌDỊMMA",
+        "examples": "Sayensị uche, ọgwụgwọ, ndụmọdụ, nkwado ahụike uche, nlekọta mmekọrịta mmadụ",
+        "outcome": "OTU ỌGWỤGWỌ NA AGBAMUME"
+      },
+      "practical": {
+        "title": "ENYEMAKA BARA URU",
+        "examples": "Ịnabata ọbịa, njem, ntụgharị asụsụ, nhazi, enyemaka kwa ụbọchị nye ndị nọ ná mkpa",
+        "outcome": "IME KA NDỊ ỌZỌ SIE IKE"
+      },
+      "tech": {
+        "title": "TEKNỤZỤ NA DIJITAL",
+        "examples": "Mmemme kọmputa, imepụta UI/UX, nchekwa saịbụ, imepụta weebụ na ngwa ekwentị",
+        "outcome": "IMEPỤTA NGWA NA NGWA ỌRỤ"
+      },
+      "leadership": {
+        "title": "NDU NA NHAZI",
+        "examples": "Nchịkwa, njikwa ọrụ, ego, ọrụ kwa ụbọchị, atụmatụ",
+        "outcome": "NHAZI NA MGBASAWANYE"
+      },
+      "creative": {
+        "title": "NKÀ NA MGBASA OZI",
+        "examples": "Egwu, foto, ide ihe, imepụta ihe, vidiyo, ịkọ akụkọ",
+        "outcome": "ỌDỊNAYA NA ỊKỌ AKỤKỌ"
+      },
+      "education": {
+        "title": "AGỤMAKWỤKWỌ",
+        "examples": "Nkuzi, nkuzi asụsụ, nkuzi agụmakwụkwọ, imepụta usoro ọmụmụ",
+        "outcome": "MMỤTA NA ỌZỤZỤ"
+      },
+      "ministry": {
+        "title": "ONYINYE NKE OZI",
+        "examples": "Izisa ozi ọma, ekpere na arịrịọ, ofufe, ịzụ ndị na-eso ụzọ, nkuzi Baịbụl",
+        "outcome": "ỊMỤBA N'IME MMỤỌ"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "ONYE ỌGWỤGWỌ + ONYE NA-ESO ỤZỌ",
+        "tags": [
+          "Ndụmọdụ",
+          "Ịbụ onye na-eso ụzọ"
+        ],
+        "body": "Na-edu otu agbamume dabere n'Akwụkwọ Nsọ maka ndị na-agafe oge siri ike. Nlekọta ọkachamara na nkwado mmụọ nwere ike ịdị ọnụ — otu anaghị anọchi anya nke ọzọ."
+      },
+      "programmer": {
+        "title": "ONYE MMEMME KỌMPUTA + ONYE OZI ALA ỌZỌ",
+        "tags": [
+          "Mmemme kọmputa",
+          "Izisa ozi ọma"
+        ],
+        "body": "Na-enyere aka iwu ngwa dijital, na-eduzi ndị na-emepụta ngwa, ma na-akwado izisa ozi ọma n'ịntanetị."
+      },
+      "administrator": {
+        "title": "ONYE NCHỊKWA + ONYE NDỤMỌDỤ",
+        "tags": [
+          "Ọrụ kwa ụbọchị",
+          "Ndu"
+        ],
+        "body": "Na-enyere aka ịhazi otu ndị na-eso ụzọ, ịhazi ndị ọrụ, na ịkwado atụmatụ ekpere."
+      },
+      "artist": {
+        "title": "ONYE NKÀ + ONYE NDU OFUFE",
+        "tags": [
+          "Imepụta ihe",
+          "Ofufe"
+        ],
+        "body": "Na-emepụta ihe ngosi anya, na-akwado ndị otu ofufe, ma na-enye ihe e ji azụ ndị na-eso ụzọ."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Ọhụụ banyere otú ndị kwere ekwe si eje ozi",
+    "heading": "Onyinye gị nwere ike igbo mkpa",
+    "intro": "Ahụ Kraịst na-esi ike karịa mgbe ndị mmadụ na-ajụghị naanị «Gịnị ka m nwere ike ịnata?» kama na-ajụkwa «Gịnị ka m nwere ike inye?»",
+    "lookingForHelp": "Na-achọ enyemaka",
+    "offeringGift": "Na-enye onyinye gị",
+    "queries": {
+      "programmers": "Chọta ndị Kraịst na-eme mmemme kọmputa nọ m nso",
+      "translator": "Achọrọ onye ntụgharị asụsụ maka ọdịnaya ndị na-eso ụzọ",
+      "accountability": "Chọta onye ibe ị ga-aza ajụjụ n'ekpere",
+      "worship": "Na-achọ onye nwere ahụmahụ n'ofufe",
+      "website": "Achọrọ enyemaka maka weebụsaịtị ozi",
+      "english": "Na-achọ onye nwere ike ịkụzi Bekee"
+    },
+    "offers": {
+      "counseling": "Na-enye ndụmọdụ n'efu nye ndị kwere ọhụrụ",
+      "websiteDesign": "Nwere ike inye aka n'imepụta weebụsaịtị ozi",
+      "mentoring": "Na-eduzi ndị ọkachamara na-eto eto",
+      "translation": "Dị njikere inye aka ịtụgharị ihe e ji azụ ndị na-eso ụzọ",
+      "programming": "Dị njikere ịkụzi mmemme kọmputa",
+      "worshipMusic": "Nwere ike inye aka n'ofufe na egwu"
+    },
+    "disclaimer": "Ndị a bụ ihe atụ na-egosi ọhụụ ahụ, ọ bụghị ndepụta na-arụ ọrụ. P2P abụghị ahịa azụmahịa, ikpo okwu ndị ọrụ nkeonwe, ma ọ bụ ndepụta ọrụ a na-akwụ ụgwọ — isi ya bụ ije ozi, nlekọta na ịkwado ndị ọzọ. Ọrụ ọ bụla maka ịchọpụta onyinye ga-achọ nchekwa, nzuzo na nlekọta kwekọrọ n'ihe a na-enye."
+  },
+  "Ecosystem": {
+    "eyebrow": "Ebe a na-ebi ndụ onye na-eso ụzọ",
+    "heading": "Ezinụlọ. Ụka. Obodo.",
+    "intro": "Ịbụ onye na-eso ụzọ dabere na mmekọrịta. P2P na-akwado ya ebe ndị mmadụ nọlarị — n'ụlọ, n'ụka obodo, na n'obodo ndị ha na-ejere ozi.",
+    "explore": "Nyochaa",
+    "items": {
+      "family": {
+        "title": "EZINỤLỌ",
+        "body": "Okirikiri Ezinụlọ — ịgbakọ, ịmụta, ikpe ekpere na ito ọnụ n'ụlọ."
+      },
+      "church": {
+        "title": "ỤKA",
+        "body": "P2P na-ejere ụka obodo na obodo ndị na-eso ụzọ ya ozi. Ọ naghị anọchi anya ya."
+      },
+      "study": {
+        "title": "KA ANYỊ MỤỌ ỌNỤ",
+        "body": "Mmụta a na-ekerịta nke na-akwado ọkwa ọ bụla nke njem mmụta."
+      },
+      "prayer": {
+        "title": "EKPERE",
+        "body": "Ekpere a kpara n'ime ndụ onye na-eso ụzọ kwa ụbọchị — ezigbo ndị mmadụ, ezigbo ekpere, enweghị ndepụta ọkwa."
+      },
+      "missions": {
+        "title": "OZI ALA ỌZỌ",
+        "body": "Hụ ubi ahụ. Nụrụ akụkọ ahụ. Kpee ekpere maka ndị ọrụ."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Ịmụta akụkọ nke ndị Chineke na Nzukọ Ya."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Obodo zuru ụwa ọnụ",
+    "headingLine1": "Otu Ahụ.",
+    "headingLine2": "Ọtụtụ Ndị.",
+    "headingLine3": "Otu Onyenwe anyị.",
+    "journeyEyebrow": "Njem gị dịka onye na-eso ụzọ",
+    "journeySteps": {
+      "discover": "CHỌPỤTA",
+      "learn": "MỤTA",
+      "grow": "TOO",
+      "walkWithOthers": "SO NDỊ ỌZỌ JEE IJE",
+      "helpSomeone": "NYERE MMADỤ AKA",
+      "serve": "JEE OZI",
+      "disciple": "ZỤỌ NDỊ NA-ESO ỤZỌ",
+      "multiply": "MỤBA",
+      "nations": "MBA NIILE"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Mụta akụkọ nke ndị Chineke",
+    "body": "Site n'akụkọ ihe mere eme n'ime Baịbụl na ndụ Jizọs ruo na Nzukọ mbụ, Ndị Nna Nzukọ, akụkọ Ndị Kraịst na mgbasa nke ozi ọma — a kọrọ ya nke ọma, ka a ghọta ya, ọ bụghị naanị ilegharị ya anya.",
+    "readStory": "Gụọ akụkọ ahụ",
+    "exploreAll": "Nyochaa Kingdom Stories"
+  },
+  "FinalCTA": {
+    "headingLine1": "Onye ọ bụla na-amụta ihe n'aka mmadụ.",
+    "headingLine2": "Onye ọ bụla na-enyere mmadụ aka ito.",
+    "question": "Onye ka ị ga-enyere aka ito?",
+    "ctaExperience": "Nwalee P2P",
+    "ctaExplore": "Mara ọhụụ ahụ",
+    "freeNote": "N'efu maka mmadụ n'otu n'otu, ezinụlọ, ụka, ụlọ akwụkwọ, otu dị iche iche, obodo na ụlọ ọrụ ndị ọzọ."
+  },
+  "LearningJourney": {
+    "eyebrow": "Akwụkwọ Nsọ na mmụta",
+    "heading": "Gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ. Na-amụta ọnụ.",
+    "body": "Mmụta n'ime P2P abụghị otu kọs ma ọ bụ ọbá akwụkwọ ọdịnaya. Ọ na-ejikọta ịgụ Baịbụl, ịzụ ndị na-eso ụzọ ahaziri ahazi, akụkọ Nzukọ na ịmụ ọnụ — na-arụtụ aka mgbe niile n'Akwụkwọ Nsọ n'onwe ya.",
+    "items": {
+      "bible": {
+        "title": "Baịbụl",
+        "body": "Baịbụl bụ akụkụ bụ isi nke ngwa ahụ, dị iche na mmụta — ịgụ Akwụkwọ Nsọ kwa ụbọchị, ọmụmụ a na-eduzi, na ọmụmụ miri emi maka nghọta ka mma."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Mmụta ahaziri ahazi nke ịbụ onye na-eso ụzọ, na-amalite na Core Foundations — ugbu a nkuzi 188 e bipụtara n'ime kọs atọ, a na-agụ site ná mmalite njem ahụ — ma na-aga n'ihu karịa ya."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Ịmụta akụkọ nke ndị Chineke — site n'akụkọ ihe mere eme n'ime Baịbụl na ndụ Jizọs ruo na Nzukọ mbụ, akụkọ Ndị Kraịst na mgbasa nke ozi ọma."
+      },
+      "studyTogether": {
+        "title": "Ka anyị mụọ ọnụ",
+        "body": "Ịmụta n'akụkụ ndị ọzọ, ka e kerịta nghọta, nwalee ya ma tinye ya n'ọrụ — ọ bụghị naanị iripịa ya naanị gị."
+      }
+    },
+    "ctaLearning": "Nyochaa Kingdom School",
+    "ctaBible": "Baịbụl na ọmụmụ miri emi"
+  },
+  "AppExperience": {
+    "eyebrow": "Ghọta ya ebe a. Nweta ya n'ime ngwa ahụ.",
+    "heading": "Ebe a na-ebi P2P",
+    "body": "Weebụsaịtị a na-akọwa P2P. Ọ bụ n'ime ngwa ekwentị ka ndị mmadụ na-esonye n'ezie — n'Akwụkwọ Nsọ, mmụta, mmekọrịta, ekpere, ezinụlọ na ụka. Ndị a bụ akụkụ ya bụ isi:",
+    "areas": {
+      "home": {
+        "title": "Ụlọ",
+        "body": "Ebe mmalite nke gị — gaa n'ihu na njem gị dịka onye na-eso ụzọ, hụ ihe dị mkpa ugbu a, ma ruo akụkụ ndị dị mkpa nke P2P."
+      },
+      "learning": {
+        "title": "Mmụta",
+        "body": "Akụkụ mmụta bụ isi: Kingdom School, Kingdom Stories, Ebe Mmụta, ịmụ ọnụ, na ahụmahụ mmụta ndị ọzọ a na-eduzi."
+      },
+      "bible": {
+        "title": "Baịbụl",
+        "body": "Akwụkwọ Nsọ nwere ebe nke ya, dị iche na mmụta — ịgụ Baịbụl kwa ụbọchị na ọmụmụ a na-eduzi, gụnyere ọmụmụ miri emi."
+      },
+      "messages": {
+        "title": "Ozi",
+        "body": "Mkparịta ụka nzuzo na mmekọrịta ndị na-eso ụzọ — ya na P2P Mail, igbe ozi gọọmentị nke P2P, n'ebe nke ya."
+      },
+      "profile": {
+        "title": "Profaịlụ m",
+        "body": "Njem gị n'otu ebe, gụnyere Osisi Dị Ndụ gị na ihe ndị dị mkpa na-egosi otú ị na-esi eto."
+      },
+      "more": {
+        "title": "Ndị ọzọ",
+        "body": "Akụkụ ndị ọzọ, gụnyere Ekpere na Chọpụta."
+      }
+    },
+    "cta": "Nwalee P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Ahụghị peeji ahụ",
+    "eyebrow": "404",
+    "heading": "Ahụghị peeji a.",
+    "body": "Ikekwe e bugharịrị peeji ahụ. Ị nwere ike ịlaghachi n'ụlọ ma ọ bụ hụ otú P2P si arụ ọrụ.",
+    "home": "Laghachi n'ụlọ",
+    "howItWorks": "Otú P2P si arụ ọrụ"
+  },
+  "ErrorPage": {
+    "eyebrow": "Ihe adịghị mma mere",
+    "heading": "Enweghị ike ibuli peeji a.",
+    "retry": "Nwaa ọzọ",
+    "home": "Laghachi n'ụlọ"
+  },
+  "Films": {
+    "metaTitle": "Ihe nkiri banyere P2P",
+    "metaDescription": "Ihe nkiri dị mkpụmkpụ iri na otu na-akọwa P2P Global — ọhụụ, ndị nduzi, ụka, ezinụlọ, Baịbụl, mmụta na ndụ na-esi na ya apụta.",
+    "heroEyebrow": "Banyere P2P",
+    "heroTitle": "Mara ọhụụ, ebumnuche na ahụmahụ nke P2P Global.",
+    "heroSubtitle": "Ihe nkiri iri na otu — site na «The Habakkuk 2:14 Movement» ruo n'otú mmụta si aghọ ndụ.",
+    "featuredEyebrow": "Ihe nkiri pụrụ iche",
+    "groupEyebrow": "Akụkụ {n}",
+    "groups": {
+      "vision": "Ọhụụ anyị",
+      "together": "Ito ọnụ",
+      "living": "Ịmụta na ibi ndụ"
+    },
+    "playLabel": "Kpọọ {title}",
+    "close": "Mechie",
+    "filmLabel": "Ihe nkiri",
+    "watch": "Lee · {duration}",
+    "languageNote": "Jiri bọtịnụ asụsụ dị na ihe ọkpụkpọ ahụ họrọ olu na ndepụta okwu. Asụsụ ndị ọzọ ga-apụta mgbe e nyochachara ma bipụta ha.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Dịka mmiri si ekpuchi oké osimiri",
+    "homeBody": "Bido na ihe nkiri na-ewebata mmegharị ahụ — mkpa mmụọ, òkù ịmara na ibi ndụ dịka Okwu Chineke si dị, ibu ọrụ nke inyefe ya ndị ọzọ, na ọhụụ nke ụwa jupụtara n'ebube Ya. Ihe nkiri iri ndị ọzọ dị mkpụmkpụ na-akọwa akụkụ ọ bụla nke P2P.",
+    "homeCta": "Lee ihe nkiri iri na otu niile",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Mmegharị P2P — ọhụụ ya, ntọala ya n'ime Baịbụl, na ozi ịzụ ndị na-eso ụzọ ya n'ụwa niile."
+      },
+      "02": {
+        "title": "Ọhụụ nke P2P Global",
+        "description": "Ihe mere P2P ji dị: ọhụụ na ozi ya, na ihe mere o ji dị mkpa ka onye ọ bụla mụta ihe n'aka mmadụ ma nyere mmadụ aka ito."
+      },
+      "03": {
+        "title": "Nnọọ na P2P",
+        "description": "Nnabata na P2P na ahụmahụ bụ isi nke netwọk ahụ."
+      },
+      "04": {
+        "title": "Onye bụ onye nduzi?",
+        "description": "Iso mmadụ eje ije site n'otu onye gaa n'onye ọzọ: mmekọrịta dị n'etiti onye nduzi na onye na-amụ ihe, na otú mmekọrịta ndị na-eso ụzọ si arụ ọrụ."
+      },
+      "05": {
+        "title": "Ụka na-azụ ndị na-eso ụzọ",
+        "description": "Otú P2P si akwado ụka na obodo ndị na-eso ụzọ ha."
+      },
+      "06": {
+        "title": "Baịbụl na ọmụmụ miri emi",
+        "description": "Ahụmahụ Baịbụl n'ime P2P, na ọmụmụ miri emi maka nghọta ka mma."
+      },
+      "07": {
+        "title": "Ịmụta ihe na P2P",
+        "description": "Otú mmụta si arụ ọrụ n'ime P2P."
+      },
+      "08": {
+        "title": "Ịbụ onye na-eso ụzọ na-amalite n'ụlọ",
+        "description": "Ịzụ ndị na-eso ụzọ n'ezinụlọ na Okirikiri Ezinụlọ."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Ahụmahụ akụkọ Baịbụl nke Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Mmụta Baịbụl ahaziri ahazi nke na-ewu ntọala siri ike."
+      },
+      "11": {
+        "title": "Site na mmụta ruo na ndụ",
+        "description": "Otú mmụta si eduga n'itinye ihe n'ọrụ, mmekọrịta gbanwere agbanwe na ije ozi."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Lee ihe nkiri ahụ",
+    "learnHeading": "Ihe ị ga-amụta n'ihe nkiri a",
+    "01": {
+      "learn": [
+        "Mkpa mmụọ, na òkù ịmara na ibi ndụ dịka Okwu Chineke si dị.",
+        "Ibu ọrụ anyị nke inyefe ya ndị ọzọ — site na mmekọrịta na site n'ọgbọ ruo n'ọgbọ.",
+        "Ọhụụ nke ụwa jupụtara n'ọmụma nke ebube Onyenwe anyị."
+      ],
+      "action": "Lee ihe nkiri niile"
+    },
+    "02": {
+      "learn": [
+        "Ihe mere P2P ji dị.",
+        "Ọhụụ ya (Habakọk 2:14) na ozi ya (2 Timoti 2:2).",
+        "Ihe mere o ji dị mkpa ka onye ọ bụla mụta ihe n'aka mmadụ ma nyere mmadụ aka ito."
+      ],
+      "action": "Hụ otú P2P si arụ ọrụ"
+    },
+    "03": {
+      "learn": [
+        "Ihe P2P bụ, na nnabata ọ na-enye.",
+        "Ahụmahụ bụ isi nke netwọk ahụ.",
+        "Ebe njem gị na-amalite."
+      ],
+      "action": "Nwalee P2P"
+    },
+    "04": {
+      "learn": [
+        "Onye bụ onye nduzi, na ihe mere iso mmadụ eje ije ji dị.",
+        "Mmekọrịta dị n'etiti onye nduzi na onye na-amụ ihe, na otú o si akwado ịbụ onye na-eso ụzọ.",
+        "Na onye nduzi anaghị anọchi anya Kraịst, Akwụkwọ Nsọ, Mmụọ Nsọ ma ọ bụ ụka obodo."
+      ],
+      "action": "Hụ otú ịzụ ndị na-eso ụzọ si amụba"
+    },
+    "05": {
+      "learn": [
+        "Otú P2P si akwado ọrụ ịzụ ndị na-eso ụzọ nke ụka.",
+        "Otú obodo ụka si amụta ma too ọnụ.",
+        "Otú P2P si ejere ụka obodo ozi kama ịnọchi anya ya."
+      ],
+      "action": "Mee ka ụka gị mara P2P"
+    },
+    "06": {
+      "learn": [
+        "Ahụmahụ Baịbụl n'ime P2P.",
+        "Ihe ọmụmụ miri emi bụ, na otú o si dị iche n'ịgụ Baịbụl kwa ụbọchị.",
+        "Ihe mere Akwụkwọ Nsọ ji nọ n'etiti ihe niile n'ime P2P."
+      ],
+      "action": "Hụ otú mmụta si arụ ọrụ"
+    },
+    "07": {
+      "learn": [
+        "Otú mmụta si arụ ọrụ n'ime P2P.",
+        "Na ịmụta pụtara ịghọta, isonye, ịbụ onye a nyochara na itinye n'ọrụ — ọ bụghị naanị ilele.",
+        "Otú ihe ị na-amụta si akwado gị inyere onye ọzọ aka ito."
+      ],
+      "action": "Nyochaa Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Otú ezinụlọ si amụta ọnụ ma na-amụ Akwụkwọ Nsọ.",
+        "Otú ezinụlọ si ekpe ekpere ọnụ ma na-agbamume onwe ha.",
+        "Otú Okirikiri Ezinụlọ si enyere ezinụlọ aka ito ọnụ."
+      ],
+      "action": "Nwalee P2P dịka ezinụlọ"
+    },
+    "09": {
+      "learn": [
+        "Ahụmahụ akụkọ Baịbụl nke Kingdom Stories.",
+        "Otú akụkọ si enyere aka ịghọta Akwụkwọ Nsọ na akụkọ ihe mere eme nke ndị Chineke.",
+        "Otú isiakwụkwọ ọ bụla si eduga n'ntụgharị uche na itinye n'ọrụ."
+      ],
+      "action": "Banye n'otu akụkọ"
+    },
+    "10": {
+      "learn": [
+        "Ebumnuche nke mmụta Baịbụl ahaziri ahazi.",
+        "Otú Core Foundations si ewu ntọala siri ike.",
+        "Otú mmụta si aga n'ihu karịa ntọala."
+      ],
+      "action": "Hụ otú mmụta si arụ ọrụ"
+    },
+    "11": {
+      "learn": [
+        "Otú mmụta si eduga n'itinye ihe n'ọrụ.",
+        "Otú o si akpụzi ndụ kwa ụbọchị, mmekọrịta na mkpebi.",
+        "Otú mmụta si aghọ ije ozi nye ndị ọzọ."
+      ],
+      "action": "Nyochaa onyinye na ije ozi"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Banyere P2P",
+    "languagesLabel": "Olu na ndepụta okwu",
+    "voice": "Olu",
+    "subtitles": "Ndepụta okwu",
+    "off": "Gbanyụọ",
+    "original": "nke mbụ",
+    "man": "nwoke",
+    "woman": "nwanyị",
+    "done": "Emechaala",
+    "speedTitle": "Ọsọ ọkpụkpọ",
+    "speedLabel": "Ọsọ ọkpụkpọ {speed}x",
+    "normal": "Nkịtị",
+    "speedUnavailable": "Ọsọ a adịghị na ngwaọrụ a.",
+    "play": "Kpọọ",
+    "pause": "Kwụsịtụ",
+    "position": "Ọnọdụ ọkpụkpọ",
+    "subtitlesOn": "Gbanye ndepụta okwu",
+    "subtitlesOff": "Gbanyụọ ndepụta okwu",
+    "fullscreen": "Ihuenyo zuru oke",
+    "exitFullscreen": "Pụọ n'ihuenyo zuru oke",
+    "close": "Mechie",
+    "thanks": "Daalụ maka ilele",
+    "watchAgain": "Lee ọzọ",
+    "error": "Enweghị ike ịkpọ vidiyo ahụ. Lelee njikọ gị ma nwaa ọzọ. Echekwala ọnọdụ gị.",
+    "retry": "Nwaa ọzọ",
+    "englishOnly": "Ihe nkiri a dị n'asụsụ Bekee. Asụsụ ndị ọzọ ga-apụta ebe a ozugbo e bipụtara ha.",
+    "audioMissing": "Olu n'asụsụ {lang} adịbeghị — olu mbụ ya na ndepụta okwu n'asụsụ {lang}.",
+    "allMissing": "Vidiyo a adịbeghị n'asụsụ {lang} — olu mbụ ya na ndepụta okwu Bekee."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Ọhịa nke Ọgbọ",
+    "metaDescription": "Otú ịzụ ndị na-eso ụzọ si amụba site n'ọgbọ nke mmekọrịta — ụkpụrụ nke 2 Timoti 2:2.",
+    "heroEyebrow": "Ọhịa nke Ọgbọ",
+    "heroTitle": "Ịzụ ndị na-eso ụzọ site n'ọgbọ ruo n'ọgbọ.",
+    "heroSubtitle": "Otu onye na-enyere onye ọzọ aka ito — onye ahụ na-enyekwara onye ọzọ aka.",
+    "prose1Eyebrow": "Ihe ọ na-anọchi anya ya",
+    "prose1Heading": "Ọhịa nke mmekọrịta",
+    "prose1Body": "Osisi Dị Ndụ na-egosi uto nke otu onye so na ya. Ọhịa nke Ọgbọ na-anọchi anya mmekọrịta dị n'etiti ndị so na ya na ịmụba nke ịzụ ndị na-eso ụzọ site n'ọgbọ ruo n'ọgbọ — ndị nyeere mmadụ aka ito, na ndị ha onwe ha na-enyere aka.",
+    "layersEyebrow": "Ụkpụrụ nke Ọgbọ",
+    "layersHeading": "2 Timoti 2:2, otu ọgbọ n'otu oge",
+    "prose2Eyebrow": "Eserese nke eziokwu",
+    "prose2Heading": "Mmekọrịta, ọ bụghị bọọdụ akara",
+    "prose2Body": "Ọhịa nke Ọgbọ abụghị maapụ nke ndị mmadụ ma ọ bụ mba e ruru, ọ bụghịkwa ihe e ji atụ mkpa mmadụ ọ bụla. Ọ na-anọchi anya ezi mmekọrịta nke ịzụ ndị na-eso ụzọ. P2P agaghị ekwu na o ruru ebe ma ọ bụ nweta ihe a na-enyochabeghị."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Otu onye na-amụta",
+      "detail": "Mmadụ na-anata ihe e kerịtara ya — Akwụkwọ Nsọ, nghọta na agbamume."
+    },
+    "grows": {
+      "label": "Otu onye na-eto",
+      "detail": "Mmụta ahụ na-agbanye mkpọrọgwụ ma a na-etinye ya n'ọrụ na ndụ na n'ije ozi."
+    },
+    "helps": {
+      "label": "Otu onye na-enyere onye ọzọ aka ito",
+      "detail": "Onye toro eto na-eso onye ọzọ eje ije."
+    },
+    "continues": {
+      "label": "Onye ahụ na-enyere onye ọzọ aka ito",
+      "detail": "Ụkpụrụ ahụ na-aga n'ihu, ọgbọ ọzọ nke ịzụ ndị na-eso ụzọ amalite."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Mkpụrụ na Òkù",
+    "metaDescription": "Ndekọ owuwe ihe ubi nke gị na otú ị ga-esi kpọọ ndị ọzọ òkù na Kingdom School.",
+    "heroEyebrow": "Mkpụrụ na Òkù",
+    "heroTitle": "Mkpụrụ ọka wit nke dara n'ala.",
+    "heroSubtitle": "Ndekọ nke gị banyere ndị ị kpọrọ òkù — na mkpụrụ na-esote ya.",
+    "prose1Eyebrow": "Ihe Mkpụrụ bụ",
+    "prose1Heading": "Ọ bụghị akara. Ọ bụ akaebe.",
+    "prose1Body1": "Onye ọ bụla sonyere na P2P Global site na njikọ òkù nke gị na-agbakwunye otu Mkpụrụ na profaịlụ gị. O dabere na Jọn 12:24 — mkpụrụ ọka wit nke dara n'ala nwụọ na-amị ọtụtụ mkpụrụ. Mkpụrụ abụghị ọnụọgụ n'ọkwa ndepụta ma ọ bụ ego ị na-emefu. Ọ bụ ndekọ dị jụụ, na-adịgide adịgide, nke ndị i kpọbatara n'ime njem ahụ.",
+    "prose1Body2": "Njikọ òkù nke gị dị na profaịlụ gị. Kesaa ya mmadụ, ma ọ bụrụ na ọ sonye, nke ahụ bụ otu Mkpụrụ — ncheta pere mpe, doro anya, nke otu onye ọzọ na-eje ije n'ụzọ a ugbu a."
+  },
+  "ProfilePage": {
+    "metaTitle": "Profaịlụ m",
+    "metaDescription": "Profaịlụ m na-achịkọta njem onye so na ya n'ịbụ onye na-eso ụzọ — gụnyere Osisi Dị Ndụ ya, ọkwa uto ya na ihe ndị dị mkpa o ruru.",
+    "heroEyebrow": "Profaịlụ m",
+    "heroTitle": "Njem gị, n'otu ebe.",
+    "heroSubtitle": "Ilele uto gị nke onwe gị — ọ bụghị ngosi n'ihu ọha.",
+    "prose1Eyebrow": "Ihe ọ bụ",
+    "prose1Heading": "Ndekọ uto nke onwe gị",
+    "prose1Body": "Profaịlụ m bụ otu n'ime akụkụ ndị bụ isi nke ngwa ahụ. Ọ na-achịkọta njem gị dịka onye na-eso ụzọ, gụnyere Osisi Dị Ndụ gị na ihe ndị dị mkpa na-egosi otú ị na-esi eto — ihe i mezuru, na ihe na-eche gị n'ihu.",
+    "featuresEyebrow": "Na profaịlụ gị",
+    "featuresHeading": "Ihe Profaịlụ m na-achịkọta"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Osisi Dị Ndụ gị",
+      "body": "Ihe ngosi anya nke uto gị n'ịbụ onye na-eso ụzọ na ihe akaebe dị n'azụ ya."
+    },
+    "stage": {
+      "title": "Ọkwa uto gị",
+      "body": "Ebe ị nọ na njem ahụ, site na Mkpụrụ Na-ehi Ụra gaa n'ihu — na ihe kpatara ya."
+    },
+    "milestones": {
+      "title": "Ihe ndị dị mkpa i ruru",
+      "body": "Ihe i mezuru, ihe fọdụrụ, na otú isonye, mmụta, itinye n'ọrụ na ije ozi si enye aka."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Ekpere",
+    "metaDescription": "Ekpere onye mmehie, ọbá ekpere, ngwa ịhazi nkwupụta, na akwụkwọ ndekọ ekpere n'ime P2P Global.",
+    "heroEyebrow": "Ekpere",
+    "heroTitle": "Ekpere, e wubatara n'ime ngwa ahụ, ọ bụghị nke a kpachiri n'elu.",
+    "heroSubtitle": "Ekpere dịka akụkụ nke ịbụ onye na-eso ụzọ kwa ụbọchị — dị nso, ọ bụghị nke e zoro ezo.",
+    "prose1Eyebrow": "Ihe mere o ji dị ebe a",
+    "prose1Heading": "Ekpere na-aghọ isonye",
+    "prose1Body": "Ịbụ onye na-eso ụzọ na-enweghị ekpere bụ naanị ihe ọmụma. N'ime ngwa ahụ, a na-ahụ Ekpere n'okpuru «Ndị ọzọ» — dị nso n'akụkụ ihe ndị ọzọ niile, dịka akụkụ nke ịbụ onye na-eso ụzọ kwa ụbọchị.",
+    "toolsEyebrow": "Ngwa ekpere",
+    "toolsHeading": "Ụzọ anọ e si ekpe ekpere"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Ekpere Onye Mmehie",
+      "body": "Ihuenyo dị nsọ — a na-enweta ya mgbe niile. Ekpere nraranye nye onye ọ bụla chọrọ ịmalite na Jizọs ma ọ bụ ịrara ndụ ya nye Ya ọzọ. Mgbe ị kpere ya — ị nwere ike ịgwa onye nduzi gị ozugbo."
+    },
+    "library": {
+      "title": "Ọbá Ekpere",
+      "body": "Ụdị anọ — Amara na Ebere, Ihu ọma, Ọgwụgwọ, na Nkwupụta na Nkwuputa okwu. Ekpere dabere n'Akwụkwọ Nsọ, dị mgbe ọ bụla."
+    },
+    "confessionBuilder": {
+      "title": "Ngwa Ịhazi Nkwupụta",
+      "body": "Hazie nkwupụta okwukwe gị kwa ụbọchị. Họrọ amaokwu. Hazie ha. Tọọ ozi ncheta ụtụtụ. Teta n'okwu okwukwe nke gị."
+    },
+    "journal": {
+      "title": "Akwụkwọ Ndekọ Ekpere",
+      "body": "Dee ekpere gị. Kara ha dịka ndị a zara. Ekpere gị a zara na-aghọ ndekọ akaebe nke gị — ihe akaebe nke ikwesị ntụkwasị obi Chineke na ndụ gị."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Ndị nduzi",
+    "metaDescription": "Onye nduzi bụ, otú mmekọrịta ya si arụ ọrụ, na otú onye ọ bụla so na ya ga-esi nwee ike iduzi onye ọzọ.",
+    "heroEyebrow": "Ndị nduzi",
+    "heroTitle": "Mmadụ na-eso gị eje ije.",
+    "heroSubtitle": "Onye kwere ekwe ibe gị na-ekerịta ihe ọ mụtara — ma na-enyere gị aka inwe ike inyere onye ọzọ aka.",
+    "prose1Eyebrow": "Onye bụ onye nduzi",
+    "prose1Heading": "Onye ibe, na-eso gị eje ije",
+    "prose1Body": "Pọl kụziri Timoti ihe. Timoti ga-enyefe ihe ọ natara n'aka ndị kwesịrị ntụkwasị obi, bụ́ ndị ga-akụzikwara ndị ọzọ. Agbụ ahụ dabere na mmekọrịta, ọ bụghị na nzukọ — P2P dị ka e wee mee ka otu ụkpụrụ ahụ dị irè taa.",
+    "whatTheyDoEyebrow": "Ihe ha na-eme",
+    "whatTheyDoHeading": "Ihe onye nduzi na-eme",
+    "relationshipEyebrow": "Otú mmekọrịta ahụ si arụ ọrụ",
+    "relationshipHeading": "Doro anya, na-adịgide",
+    "churchEyebrow": "N'akụkụ ụka",
+    "churchHeading": "Ọ bụghị ihe nnọchi anya ndu ndị ọzụzụ atụrụ",
+    "churchBody": "Mmekọrịta onye nduzi na-akwado ụka obodo. Ọ naghị anọchi anya ndị ụkọchukwu, ndị ọzụzụ atụrụ ma ọ bụ ndu ụka kwesịrị ekwesị, ọ naghịkwa anọchi anya nlekọta ọgbakọ obodo na-enye.",
+    "becomingEyebrow": "Ịghọ onye nduzi",
+    "becomingHeading": "Ihe ị natara, ị na-enyefe ya"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Onye nduzi bụ onye ibe so na ya nke na-eso onye ọzọ eje ije na njem ya dịka onye na-eso ụzọ. Ọ bụghị onye ụkọchukwu, ọ bụghịkwa onye nwere ikike n'isi gị — onye ibe na-ekerịta ihe ọ mụtara.",
+    "whatTheyDo": [
+      "Na-eso onye ọzọ so na ya eje ije",
+      "Na-ekerịta ihe ọ mụtara",
+      "Na-enyere onye nke ọzọ aka ịghọta na itinye Akwụkwọ Nsọ n'ọrụ",
+      "Na-agba ume ka mmụta na uto gaa n'ihu",
+      "Na-enyere onye so na ya aka inwe ike iduzi onye ọzọ"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Otu onye nduzi na-arụ ọrụ",
+        "body": "Onye ọ bụla so na ya nwere otu onye nduzi na-arụ ọrụ n'otu oge, ka mmekọrịta ahụ doo anya."
+      },
+      "multiple": {
+        "title": "Onye nduzi nwere ike iso ọtụtụ mmadụ",
+        "body": "Onye nduzi nwere ike ịkwado karịa otu onye so na ya."
+      },
+      "many": {
+        "title": "Ndị ọzọ na-enyekwa aka",
+        "body": "Ndị ọzọ — gụnyere ndị ụkọchukwu na ndị ọzụzụ atụrụ — nwekwara ike inye aka n'uto onye so na ya, ebe mmekọrịta onye nduzi bụ isi ka doro anya."
+      },
+      "lasting": {
+        "title": "A naghị ewepụ uto mgbe ọ bụla",
+        "body": "Ịgbanwe onye nduzi anaghị ewepụ uto onye so na ya. Uto ya na ndekọ onyinye ya na-adịgide."
+      }
+    },
+    "becomingAGuide": "Ebumnuche nke mmekọrịta onye nduzi ọ bụla bụ ka onye so na ya nwee ike iduzi onye ọzọ. Otu onye na-amụta. Otu onye na-eto. Otu onye na-enyere onye ọzọ aka ito. Onye ahụ na-enyere onye ọzọ aka ito. Nke a bụ ụkpụrụ nke 2 Timoti 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Ozi na P2P Mail",
+    "metaDescription": "Mkparịta ụka nzuzo, otu nzuzo, nkwurịta okwu nke ezinụlọ na ụka, oku, na igbe ozi gọọmentị P2P Mail.",
+    "heroEyebrow": "Ozi",
+    "heroTitle": "Nkwurịta okwu nke na-ejere ịbụ onye na-eso ụzọ ozi.",
+    "heroSubtitle": "Mkparịta ụka nzuzo na mmekọrịta — e wuru ya maka iso ibe eje ije, ọ bụghị maka mgbasa ozi ọha.",
+    "featuresEyebrow": "Ụzọ e si ejikọ",
+    "featuresHeading": "Ozi, otu na oku",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Igbe ozi gọọmentị nke P2P",
+    "mailBody1": "P2P Mail bụ ebe nkwurịta okwu gọọmentị dị n'ime Ozi. Ọ bụ ebe a na-anata ozi gọọmentị sitere na P2P — e kewapụrụ ya na mkparịta ụka nke gị.",
+    "mailBody2": "P2P Mail abụghị akaụntụ email nkịtị, ọ bụghịkwa ihe nnọchi anya ọrụ email ndị ọzọ.",
+    "crisisBody": "P2P bụ netwọk ịzụ ndị na-eso ụzọ n'etiti ndị ibe, ọ bụghị ọrụ mberede. Onye ọ bụla nọ n'ihe egwu ma ọ bụ nsogbu ozugbo kwesịrị ịkpọtụrụ ndị ọrụ mberede obodo ma ọ bụ ọkachamara nwere ikike ozugbo."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Ozi n'otu n'otu",
+      "body": "Mkparịta ụka nzuzo na ndị gị na ha na-eje ije, gụnyere onye nduzi gị."
+    },
+    "groups": {
+      "title": "Otu nzuzo",
+      "body": "Otu bụ nzuzo dịka ọ dị — naanị ndị a gbakwunyere ma ọ bụ kpọọ òkù, ndị e nyere ikike, nwere ike ịbanye."
+    },
+    "familyChurch": {
+      "title": "Ezinụlọ na Ụka",
+      "body": "Nkwurịta okwu maka Okirikiri Ezinụlọ gị na obodo ụka gị."
+    },
+    "studyTogether": {
+      "title": "Ka anyị mụọ ọnụ",
+      "body": "Mkparịta ụka jikọtara n'ihe unu na-amụ ọnụ."
+    },
+    "audio": {
+      "title": "Oku olu",
+      "body": "Gwa ndị gị na ha na-eje ije okwu."
+    },
+    "video": {
+      "title": "Oku vidiyo",
+      "body": "Hụọ onwe unu ihu na ihu, n'ebe ọ bụla unu nọ."
+    },
+    "group": {
+      "title": "Oku otu",
+      "body": "Oku ya na ọtụtụ mmadụ, ebe ọ dị."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School bụ agụmakwụkwọ Alaeze ahaziri ahazi nke P2P, na-amalite na Core Foundations — karịa nkuzi 180, ma ha ka na-abawanye.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Ntọala Baịbụl siri ike.",
+    "heroSubtitle": "Agụmakwụkwọ Alaeze ahaziri ahazi — nkuzi, nyocha na ọzụzụ miri emi, n'efu ma n'ọsọ nke gị.",
+    "prose1Eyebrow": "Ebe mmụta",
+    "prose1Heading": "Ọtụtụ ụzọ isi mụta. Otu ntụzi aka.",
+    "prose1Body": "Mmụta n'ime P2P abụghị naanị otu kọs ma ọ bụ otu ụdị ọdịnaya. Akụkụ Mmụta nke ngwa ahụ na-achịkọta ọtụtụ ahụmahụ. Baịbụl anọghị n'ime ha — ọ bụ ahụmahụ bụ isi nwere ebe nke ya n'akụkụ Mmụta. Ihe niile na-atụ aka n'otu ebumnuche: ịghọta Akwụkwọ Nsọ na ibi ndụ ya.",
+    "experiencesEyebrow": "N'ime Mmụta",
+    "experiencesHeading": "Otú ahụmahụ mmụta si jikọta",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Mmụta ahaziri ahazi nke ịbụ onye na-eso ụzọ. Ọ na-amalite na Core Foundations ma gaa n'ihu na mmụta ndị ọzọ nke Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Ịmụta akụkọ nke ndị Chineke — akụkọ ihe mere eme n'ime Baịbụl, Jizọs Kraịst, Nzukọ mbụ, akụkọ Ndị Kraịst na mgbasa nke ozi ọma."
+      },
+      "learningCentre": {
+        "title": "Ebe Mmụta",
+        "body": "Ebe a na-ahazi mmụta gị, ka ị hụ ihe ị ga-eme ọzọ na ihe na-eche nyocha."
+      },
+      "studyTogether": {
+        "title": "Ka anyị mụọ ọnụ",
+        "body": "Ịmụ ihe n'akụkụ ndị ọzọ, ya na ahụmahụ mmụta ndị ọzọ a na-akwado."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Karịa nkuzi 180, ma ha ka na-abawanye.",
+    "foundationsBody1": "Core Foundations bụ usoro ọmụmụ bụ isi nke ịbụ onye na-eso ụzọ na Kingdom School. O nwere karịa nkuzi 180 n'ime kọs atọ, ma ha ka na-abawanye. A na-esochi ya site ná mmalite njem uto nke onye so na ya.",
+    "foundationsBody2": "Core Foundations bụ ntọala, ọ bụghị njedebe. Ndị mmadụ na-aga n'ihu ịmụta karịa ya — site na mmụta ndị ọzọ nke Kingdom School, ịgụ na ịmụ Baịbụl, Kingdom Stories, atụmatụ mmụta na ahụmahụ mmụta ndị ọzọ.",
+    "coursesLabel": "Kọs atọ",
+    "courses": {
+      "gospel": "Ozi Ọma & Nzọpụta",
+      "foundation": "Ntọala Ndị Kraịst",
+      "orientation": "Mmeghe Peer-to-Peer"
+    },
+    "lessonsCount": "Nkuzi {count}",
+    "totalLabel": "Nkuzi niile",
+    "workflowEyebrow": "Ebe Mmụta",
+    "workflowHeading": "Usoro doro anya, ahaziri ahazi",
+    "workflowBody": "Ebe Mmụta na-ahazi mmụta gburugburu ọnọdụ anọ dị mfe:",
+    "workflow": {
+      "todo": {
+        "title": "Ihe a ga-eme",
+        "body": "Mmụta dị njikere ka ị rụọ ya."
+      },
+      "submitted": {
+        "title": "E zigara",
+        "body": "Ọrụ i mezuru ma nyefee."
+      },
+      "feedback": {
+        "title": "Nzaghachi",
+        "body": "Nzaghachi na-enyere gị aka ịghọta na ito n'ihu."
+      },
+      "waiting": {
+        "title": "Na-eche nyocha",
+        "body": "Ihe e zigara ka na-eche ka e nyochaa ha."
+      }
+    },
+    "evalEyebrow": "Nyocha",
+    "evalHeading": "Otú mmụta si agụ",
+    "evalPoints": [
+      "Onye so na ya na-emezu mmụta ahụ na nyocha ya.",
+      "Ndị ibe ruru eru na-enyocha nyocha ndị ahụ.",
+      "A ga-akwado ajụjụ nyocha n'onwe ha tupu a gụọ mmụta ahụ dịka nke e nyochara.",
+      "Nyocha dabere n'otu ihe mmụta ahụ.",
+      "Ndị mezuru ma gafee otu ihe mmụta nwere ike iru eru inyocha otu ihe ahụ.",
+      "Iziga mgbalị abụghị mmezu, a naghịkwa egosi mgbalị dara ada dịka uto.",
+      "AI abụghị onye nyocha. Ọ bụ ndị mmadụ na-enyere ndị mmadụ aka ito."
+    ],
+    "continueEyebrow": "Nọgide na-enyocha",
+    "totalValue": "Karịa 180, ma ha ka na-abawanye",
+    "introEyebrow": "Ihe Kingdom School bụ",
+    "introHeading": "Agụmakwụkwọ Alaeze ahaziri ahazi",
+    "introBody": "Kingdom School bụ akụkụ ahaziri ahazi nke mmụta n'ime P2P: nkuzi e hazịrị n'ime kọs, nke ọ bụla nwere nyocha ya, na-ewu ntọala Baịbụl siri ike. Ọ na-amalite na Core Foundations ma gaa n'ihu na mmụta ndị ọzọ nke Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Osisi Dị Ndụ",
+    "metaDescription": "Otú e si egosi uto n'ime P2P — isonye, mmụta, itinye n'ọrụ na ije ozi — na ọkwa site na Mkpụrụ Na-ehi Ụra ruo Ọhịa nke Mba Niile.",
+    "heroEyebrow": "Osisi Dị Ndụ",
+    "heroTitle": "Uto, nke ihe akaebe gosiri.",
+    "heroSubtitle": "Eserese nke uto n'ịbụ onye na-eso ụzọ — ọ bụghị ọkwa, egwuregwu, ma ọ bụ ndepụta ọkwa.",
+    "prose1Eyebrow": "Ihe Osisi Dị Ndụ bụ",
+    "prose1Heading": "Ihe ngosi anya nke ezi njem",
+    "prose1Body1": "Osisi Dị Ndụ na-egosi uto onye so na ya n'ịbụ onye na-eso ụzọ na ihe akaebe nke isonye ya, mmụta ya, itinye ihe n'ọrụ ya na ije ozi ya.",
+    "prose1Body2": "Ọ bụghị akara ọkwa, egwuregwu, ndepụta ọkwa n'ime mmụọ, ma ọ bụ ihe e ji atụ uru mmadụ. Uto n'ime mmụọ abụghị asọmpi. Osisi ahụ na-enyere onye so na ya aka ịhụ ebe ọ nọ, ihe nyere aka, na ihe na-eche ya n'ihu.",
+    "dimensionsEyebrow": "Matriks Uto",
+    "dimensionsHeading": "Akụkụ anọ nke uto",
+    "dimensionsBody": "Uto dabere n'ihe akaebe — ọ bụghị naanị ime ihe, ọ bụghịkwa mgbe ọ bụla na mgbalị dara ada.",
+    "dimensions": {
+      "participation": {
+        "title": "Isonye",
+        "body": "Isonye nwere isi na njem ịbụ onye na-eso ụzọ na na mmekọrịta ndị na-eso ụzọ."
+      },
+      "learning": {
+        "title": "Mmụta",
+        "body": "Mmụta e mezuru ma gafee nyocha a kwadoro. Core Foundations nwere ugbu a nkuzi 188 e bipụtara n'ime kọs atọ, ahụmahụ mmụta ndị ọzọ a nabatara na-enyekwa aka na njem mmụta ka ukwuu."
+      },
+      "application": {
+        "title": "Itinye n'ọrụ",
+        "body": "Omume bara uru dị iche iche, e nyochara, na-egosi na a na-etinye mmụta n'ọrụ. Itinye n'ọrụ na-agbakọ — a naghị ebelata ya na nkeji e mefuru, fọm e zigara ma ọ bụ ọnụọgụ ihe e mere."
+      },
+      "service": {
+        "title": "Ije ozi",
+        "body": "Onyinye a kwadoro, nwere isi. A naghị agụ onyinye e mere ugboro abụọ ma ọ bụ nke na-enweghị isi dịka ije ozi dị iche nwere isi."
+      }
+    },
+    "stagesEyebrow": "Ọkwa uto",
+    "stagesHeading": "Ọkwa isii nke uto onye so na ya",
+    "stageOf": "Ọkwa {n} n'ime 6",
+    "milestonesEyebrow": "Ihe ndị dị mkpa i ruru",
+    "milestonesHeading": "Ọganihu ị nwere ike ịghọta",
+    "milestonesBody": "Kama otu akara, a na-akọwa ọganihu onye so na ya site n'ihe ndị dị mkpa o ruru:",
+    "milestones": [
+      "Ihe e mezularị.",
+      "Ihe akaebe nyere aka n'ọkwa dị ugbu a.",
+      "Ihe fọdụrụ a ga-emezu.",
+      "Ihe ndị dị mkpa achọrọ iji gaa n'ihu.",
+      "Otú isonye, mmụta, itinye n'ọrụ na ije ozi si enye aka."
+    ],
+    "milestonesNote": "A na-akọwara ndị so na ya ihe ndị a chọrọ n'ime ngwa ahụ. A naghị ebipụta oke dị n'ime ebe a.",
+    "treeEyebrow": "Otú osisi ahụ si eto",
+    "treeHeading": "Ndụ okike nke osisi apụl",
+    "treeBody": "Osisi Dị Ndụ dabere n'ezi uto nke osisi apụl — site na mkpụrụ na-epupụta ruo n'osisi tozuru etozu.",
+    "relationEyebrow": "Usoro abụọ jikọrọ ọnụ",
+    "relationHeading": "Uto osisi ahụ na uto onye so na ya abụghị otu ihe",
+    "relationBody1": "Uto a na-ahụ anya nke osisi apụl na matriks uto nke onye so na ya jikọrọ ọnụ, mana ha abụghị otu usoro. Ọkwa okike nke osisi na-akọwa otú eserese ahụ si eto. Ọkwa onye so na ya — site na Mkpụrụ Na-ehi Ụra ruo Ọhịa nke Mba Niile — na-akọwa uto n'ịbụ onye na-eso ụzọ dabere n'ihe akaebe.",
+    "relationBody2": "Ọkwa okike abụghị nkwalite, ọkwa onye so na ya abụghịkwa nkọwa osisi. Osisi ahụ na-enyere aka ime ka a hụ uto; ọ bụ ihe akaebe na-akọwa ya."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "MKPỤRỤ NA-EHI ỤRA",
+      "headline": "Njem ahụ amalite.",
+      "body": "A kụrụ ihe. Onye so na ya amalitela njem ịbụ onye na-eso ụzọ, ihe akaebe nke uto ka na-abịa."
+    },
+    "sprout": {
+      "title": "ỌPỤPỤ",
+      "headline": "Uto amalitela.",
+      "body": "A na-ahụ ihe akaebe mbụ nke uto — isonye na njem ahụ, na mmụta malitere igbanye mkpọrọgwụ."
+    },
+    "youngTree": {
+      "title": "OSISI NA-ETO ETO",
+      "headline": "Mkpọrọgwụ na-amị emi.",
+      "body": "Mmụta na-ewulite ma a na-etinye ya n'ọrụ. Uto na-adị n'otu n'akụkụ karịa otu."
+    },
+    "fruitfulTree": {
+      "title": "OSISI NA-AMỊ MKPỤRỤ",
+      "headline": "Na-amị mkpụrụ.",
+      "body": "A na-etinye mmụta n'ọrụ na ndụ kwa ụbọchị ma kerịta ya n'ije ozi nwere isi. A na-ahụ mkpụrụ nke ịbụ onye na-eso ụzọ — ọ bụghị naanị maka onye so na ya, kama site na ya."
+    },
+    "forestBuilder": {
+      "title": "ONYE NA-EWU ỌHỊA",
+      "headline": "Inyere ndị ọzọ aka ito.",
+      "body": "Onye so na ya na-enyere ndị ọzọ aka ito, ịzụ ndị na-eso ụzọ amalite ịmụba site na mmekọrịta — ụkpụrụ nke 2 Timoti 2:2."
+    },
+    "forestOfNations": {
+      "title": "ỌHỊA NKE MBA NIILE",
+      "headline": "Ọhụụ nke Habakọk 2:14.",
+      "body": "Ihe a na-atụ anya n'ọkwa ọhụụ: ịzụ ndị na-eso ụzọ na-amụba site n'ọgbọ ruo n'ọgbọ na mba niile ruo mgbe ụwa jupụtara n'ọmụma nke ebube Onyenwe anyị. Ọ bụghị nkwupụta na P2P eruola mba niile."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Ịmalite",
+    "metaDescription": "Otú njem P2P si amalite — isonye, iso onye nduzi eje ije, na ịmalite Core Foundations.",
+    "heroEyebrow": "Ịmalite",
+    "heroTitle": "Otú njem ahụ si amalite.",
+    "heroSubtitle": "Enweghị oge njedebe. Enweghị nrụgide. Eserese doro anya nke ihe na-ebu ụzọ eme.",
+    "proseEyebrow": "Ihe na-esote",
+    "proseHeading": "Ọ bụ gị ga-ejide usoro ahụ",
+    "proseBody": "Site ebe a, usoro ahụ dị mfe: Akwụkwọ Nsọ, mmụta, itinye n'ọrụ na ije ozi, otu nzọụkwụ n'otu oge, n'akụkụ onye nduzi gị — ruo mgbe ị dị njikere inyere onye ọzọ aka ito."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories bụ ahụmahụ mmụta: akụkọ ihe mere eme n'ime Baịbụl, Jizọs Kraịst, Nzukọ mbụ, Ndị Nna Nzukọ, akụkọ Ndị Kraịst na mgbasa nke ozi ọma.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Ịmụta akụkọ nke ndị Chineke",
+    "heroSubtitle": "Akwụkwọ Nsọ, akụkọ ihe mere eme n'ime Baịbụl, Jizọs Kraịst, Nzukọ mbụ, na akụkọ Nzukọ na-aga n'ihu.",
+    "introEyebrow": "Ahụmahụ mmụta",
+    "introHeading": "Karịa ụda na vidiyo na-akpali akpali",
+    "introBody1": "Kingdom Stories bụ akụkụ nke Mmụta n'ime P2P. Ọ na-enyere ndị mmadụ aka ịghọta Akwụkwọ Nsọ, akụkọ ihe mere eme n'ime Baịbụl, Jizọs Kraịst, Nzukọ mbụ, akụkọ Ndị Kraịst na akụkọ Nzukọ na-aga n'ihu.",
+    "introBody2": "Nghọta dị mkpa karịa ilegharị anya. Iru otu ụdị ma ọ bụ imeghe otu akụkọ n'onwe ya egosighị mmụta — ihe dị mkpa bụ ihe a ghọtara ma buru banye na ndụ.",
+    "areasEyebrow": "Ntụzi ọdịnaya",
+    "areasHeading": "Akụkụ isii nke akụkọ ahụ",
+    "areas": {
+      "biblicalHistory": "Akụkọ ihe mere eme n'ime Baịbụl",
+      "jesusChrist": "Jizọs Kraịst",
+      "earlyChurch": "Nzukọ mbụ na Ndịozi",
+      "churchFathers": "Ndị Kraịst mbụ na Ndị Nna Nzukọ",
+      "globalChurch": "Akụkọ Ndị Kraịst na Nzukọ zuru ụwa ọnụ",
+      "missions": "Ozi ala ọzọ na mgbasa nke ozi ọma"
+    },
+    "moreEyebrow": "Ihe ọzọ ị ga-agụ",
+    "moreHeading": "Ihe ndị ọzọ sitere n'akụkọ Nzukọ",
+    "readStory": "Gụọ akụkọ ahụ",
+    "prose1Eyebrow": "Okwu banyere izi ezi",
+    "prose1Heading": "Akụkọ, a kọrọ nke ọma",
+    "prose1Body1": "Nke a bụ ọbá akwụkwọ na-eto eto, ọ bụghị ebe ọnụọgụ akpụrụ akpụ ma ọ bụ nkwupụta a na-enyochabeghị. Ebe a na-ekerịta akụkọ, anyị na-achọ ịkọ ya n'ụzọ ziri ezi ma nye ya ọnọdụ kwesịrị ekwesị — akụkọ Ndị Kraịst kwesịrị otu eziokwu anyị ga-achọ ka e jiri kọọ nke anyị.",
+    "prose1Body2": "Nchịkọta ọ bụla ebe a bụ mmalite, ọ bụghị okwu ikpeazụ banyere isiokwu ya. Mmụta miri emi banyere akụkụ ọ bụla na-eme na Kingdom Stories n'ime ngwa ahụ."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Laghachi na Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Nzuzo",
+    "metaDescription": "Iwu nzuzo P2P.",
+    "eyebrow": "Iwu",
+    "heading": "Iwu Nzuzo",
+    "body": "A ga-ebipụta iwu nzuzo zuru ezu ebe a tupu P2P anakọta data onwe onye ọ bụla site na weebụsaịtị a. Ọ dịghị ihe ọ bụla na saịtị a na-echekwa ozi onwe onye karịa ihe ihe nchọgharị gị na-edebe n'ime ya."
+  },
+  "TermsPage": {
+    "metaTitle": "Usoro",
+    "metaDescription": "Usoro iji P2P.",
+    "eyebrow": "Iwu",
+    "heading": "Usoro Iji Ya",
+    "body": "A ga-ebipụta usoro iji ya zuru ezu ebe a ka ọrụ P2P na-amalite. Weebụsaịtị a bụ saịtị ozi na-akọwa P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Sonye na P2P",
+      "body": "Budata ngwa ahụ ma mepụta akaụntụ gị. Njem gị na-amalite n'Ụlọ — ebe mmalite nke gị n'ime P2P."
+    },
+    "peerGuide": {
+      "title": "So onye nduzi jee ije",
+      "body": "Ịbụ onye na-eso ụzọ n'ime P2P dabere na mmekọrịta. Onye nduzi na-eso gị eje ije ka ị na-amụta — otu onye nduzi na-arụ ọrụ n'otu oge."
+    },
+    "foundations": {
+      "title": "Malite Core Foundations",
+      "body": "A na-esochi Core Foundations site ná mmalite njem uto gị. Mụta n'ọsọ nke gị, mezue nkuzi ọ bụla na nyocha ya, ma tinye ihe ị mụtara n'ọrụ."
+    },
+    "rhythm": {
+      "title": "Nọgide na-eto — ma nyere onye ọzọ aka",
+      "body": "Gụọ Akwụkwọ Nsọ, nọgide na-amụta, jee ozi ebe ị nwere ike. Ka oge na-aga, ị ga-enwe ike iso onye ọzọ eje ije."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Nwalee P2P",
+    "metaDescription": "Otú ị ga-esi nweta P2P Global n'ime ngwa ahụ — ihe dị ugbu a, na otú njem ahụ si amalite.",
+    "eyebrow": "Nwalee {name}",
+    "heading": "Onye ka ị ga-enyere aka ito?",
+    "androidComingSoon": "Android — Ọ na-abịa n'oge na-adịghị anya",
+    "iosComingSoon": "iOS na-abịakwa n'oge na-adịghị anya",
+    "storeNote": "Ndepụta Play Store adịbeghị — anyị ga-ahọrọ ikwu eziokwu karịa ijikọ gị n'ebe na-adịghị adị.",
+    "beforeEyebrow": "Tupu ị malite",
+    "beforeHeading": "Otú njem ahụ si amalite",
+    "understandMore": "Ị chọrọ ịghọtakwu ihe tupu?",
+    "forChurches": "Maka Ụka",
+    "freeNote": "N'efu maka mmadụ n'otu n'otu, ezinụlọ, ụka, ụlọ akwụkwọ, otu dị iche iche, obodo na ụlọ ọrụ ndị ọzọ."
+  },
+  "FaqPage": {
+    "metaTitle": "Ajụjụ a na-ajụkarị",
+    "metaDescription": "Azịza nye ajụjụ a na-ajụkarị banyere P2P — ihe ọ bụ, ihe ọ na-abụghị, na otú o si metụta ụka gị.",
+    "heroEyebrow": "Ajụjụ a na-ajụkarị",
+    "heroTitle": "Ajụjụ ndị a na-ajụkarị"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Mmeri Alaeze",
+    "metaDescription": "Lee ihe Chineke mere — ebe ndị kwere ekwe na-ekerịta akụkọ ọrụ Ya na ndụ ha.",
+    "heroEyebrow": "Mmeri Alaeze",
+    "heroTitle": "Lee Ihe Chineke Mere",
+    "heroSubtitle": "Ebe obodo ahụ na-ekerịta ihe Ọ na-eme — n'okwu, foto na vidiyo.",
+    "prose1Eyebrow": "Ebube onye",
+    "prose1Heading": "P2P abụghị isi akụkọ ahụ",
+    "prose1Body": "Mgbe mmadụ kerịtara mmeri Alaeze, isi ihe abụghị mgbe ọ bụla uto ma ọ bụ mgbasa P2P. Akụkọ ahụ na-atụ aka mgbe niile na Jizọs — ihe O mere na ndụ, n'ezinụlọ, ma ọ bụ n'obodo.",
+    "shapeEyebrow": "Ọdịdị nke mmeri",
+    "shapeHeading": "Ihe a na-ekerịta ebe a",
+    "shapeBody": "Ndị a bụ ụdị akụkọ peeji a ga-enwe — ụdị, ọ bụghị nkwupụta. A ka ebipụtabeghị mmeri ọ bụla.",
+    "categories": {
+      "prayer": {
+        "title": "EKPERE A ZARA",
+        "outcome": "Chineke na-arụ ọrụ na mkpa a kpọrọ aha."
+      },
+      "life": {
+        "title": "NDỤ GBANWERE",
+        "outcome": "Mmadụ ịmara Jizọs, ma ọ bụ ito n'ime Ya."
+      },
+      "family": {
+        "title": "EZINỤLỌ E WEGHACHIRI",
+        "outcome": "Mmekọrịta e weghachiri, ọgwụgwọ, olileanya ọhụrụ n'ụlọ."
+      },
+      "group": {
+        "title": "OTU E HIWERE",
+        "outcome": "Ndị kwere ekwe na-ahụ onwe ha ma malite ito ọnụ."
+      },
+      "church": {
+        "title": "ỤKA E MERE KA O SIE IKE",
+        "outcome": "Ọgbakọ obodo a gbara ume ma ọ bụ kwadoo."
+      },
+      "sent": {
+        "title": "ONYE E ZIPỤRỤ",
+        "outcome": "Onye kwere ekwe na-abanye n'ije ozi ma ọ bụ ozi ala ọzọ."
+      }
+    },
+    "howEyebrow": "Otú ọ ga-esi arụ ọrụ",
+    "howHeading": "Usoro dị mfe, nke eziokwu",
+    "steps": {
+      "share": {
+        "title": "Kerịta",
+        "body": "Onye kwere ekwe na-ekerịta ihe Chineke mere — n'okwu, foto, ma ọ bụ obere vidiyo."
+      },
+      "reviewed": {
+        "title": "E nyochara",
+        "body": "E kerịtara n'eziokwu, ya na ọnọdụ ya, tupu e bipụta ya — enweghị ikwubiga okwu ókè, enweghị ihe akpụrụ akpụ."
+      },
+      "pointsToHim": {
+        "title": "Na-atụ aka na Ya",
+        "body": "E bipụtara n'ụzọ na-enye Jizọs otuto, ọ bụghị P2P ma ọ bụ onye na-ekerịta ya."
+      }
+    },
+    "prose2Eyebrow": "Eziokwu bụ ụzọ mbụ",
+    "prose2Heading": "Enweghị akụkọ akpụrụ akpụ",
+    "prose2Body": "Peeji a ga-enwe ezi akaebe sitere n'ezi ndị mmadụ ka obodo ahụ na-eto. Ruo mgbe ahụ, anyị agaghị akpụ akụkọ, ọnụọgụ, ma ọ bụ mmekọ naanị ka peeji a yie ka o juru karịa otú ọ dị."
+  },
+  "MissionsPage": {
+    "metaTitle": "Ozi ala ọzọ",
+    "metaDescription": "Hụ ubi ahụ. Nụrụ akụkọ ahụ. Kpee ekpere maka ndị ọrụ. Mụta site n'ọrụ ahụ. Gaa ebe Chineke zitere gị.",
+    "heroEyebrow": "Ozi ala ọzọ",
+    "heroTitle": "Hụ Ozi Ahụ. Nụrụ Akụkọ Ahụ.",
+    "heroSubtitle": "Kpee ekpere maka ndị ọrụ. Mụta site n'ọrụ ahụ. Gaa ebe Chineke zitere gị.",
+    "prose1Eyebrow": "Ọ bụghị P2P ga-ekpebi ya",
+    "prose1Heading": "P2P anaghị ekpebi òkù gị",
+    "prose1Body": "Ọrụ ozi ala ọzọ bụ nke Chineke, a na-arụ ya site n'ụka obodo na ndị Ọ na-ezipụ. Ọrụ P2P bụ naanị inyere ndị kwere ekwe aka ịhụ ubi ahụ, ịmụta nke ọma, ikpe ekpere n'ụzọ doro anya, na ijikọ n'ihe Ọ na-eme — ọ bụghị mgbe ọ bụla ikpebiri mmadụ òkù ya.",
+    "prose2Eyebrow": "Nkwadebe dị mkpa",
+    "prose2Heading": "Ikwesị ntụkwasị obi, ọ bụghị naanị ọsọ ọsọ",
+    "prose2Body": "Inwe obi maka ozi ala ọzọ n'onwe ya ezughị — ndị ọrụ na-adịgide bụ ndị kwadoro onwe ha nke ọma: n'Akwụkwọ Nsọ, n'agwa, n'ịdị umeala n'obi n'etiti omenala dị iche iche, na n'ezi ịza ajụjụ nye ụka na-ezipụ ha. Ụzọ ịzụ ndị na-eso ụzọ nke P2P dị n'akụkụ iji wuo ntọala ahụ tupu onye ọ bụla aga.",
+    "closingBody": "Kpee ekpere maka ndị ọrụ. Nye dịka i nwere ike. Gaa ebe Ọ zitere gị.",
+    "closingCta": "Bido na ịbụ onye na-eso ụzọ",
+    "journey": {
+      "field": {
+        "title": "UBI",
+        "body": "Hụ ebe Chineke na-arụ ọrụ n'ụwa niile."
+      },
+      "story": {
+        "title": "AKỤKỌ",
+        "body": "Nụrụ otú Ọ na-arụ ọrụ, a kọrọ n'eziokwu, na-enweghị ikwubiga okwu ókè."
+      },
+      "scripture": {
+        "title": "AKWỤKWỌ NSỌ",
+        "body": "Dabere ozi ala ọzọ ọ bụla n'Okwu ahụ, ọ bụghị naanị n'ọsọ ọsọ."
+      },
+      "prayer": {
+        "title": "EKPERE",
+        "body": "Kpee ekpere n'ụzọ doro anya maka ndị ọrụ, ọ bụghị naanị maka mkpa ahụ."
+      },
+      "learning": {
+        "title": "MMỤTA",
+        "body": "Mụta ihe ozi ala ọzọ kwesịrị ntụkwasị obi n'etiti omenala dị iche iche chọrọ n'ezie."
+      },
+      "response": {
+        "title": "NZAGHACHI",
+        "body": "Zaghachi dịka Chineke na-edu gị — n'ekpere, n'inye onyinye, ma ọ bụ n'ịga."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Maka Ụka",
+    "metaDescription": "Otú P2P si akwado ụka na obodo ndị na-eso ụzọ ha — n'efu maka ụka ọ bụla.",
+    "heroEyebrow": "Maka Ụka",
+    "heroTitle": "Ijere ụka obodo ozi.",
+    "heroSubtitle": "P2P na-akwado ụka na obodo ndị na-eso ụzọ ha. Ọ naghị anọchi anya ha mgbe ọ bụla.",
+    "prose1Eyebrow": "Nkwa bụ isi",
+    "prose1Heading": "N'efu maka ụka ọ bụla.",
+    "prose1Body1": "P2P bụ n'efu maka ụka — na maka mmadụ n'otu n'otu, ezinụlọ, ụka, ụlọ akwụkwọ, otu dị iche iche, obodo na ụlọ ọrụ ndị ọzọ. Enweghị ndebanye aha a na-akwụ ụgwọ, enweghị ọkwa a na-akwụ ụgwọ, enweghị ọrụ e zoro n'azụ ụgwọ. Obere ma ọ bụ nnukwu, ụka ụlọ ma ọ bụ ọgbakọ guzosiri ike, a na-anabata ụka ọ bụla.",
+    "prose1Body2": "P2P dị maka ijere ụka obodo ozi, ọ bụghị ire ya ihe.",
+    "prose2Eyebrow": "Ajụjụ kachasị mkpa",
+    "prose2Heading": "Anyị na-azụ ndị na-eso ụzọ n'ezie?",
+    "prose2Body1": "Onye ụkọchukwu ọ bụla maara ajụjụ a. A pụrụ ịgụ ndị bịara. Ịbụ onye na-eso ụzọ siri ike ịhụ: ma Okwu ahụ na-akpụzi ndị mmadụ, ma ndị kwere ọhụrụ na-eso mmadụ eje ije, ma a na-akwado onye ọ bụla inyere onye ọzọ aka ito.",
+    "prose2Body2": "P2P na-enyere ụka aka ịzụlite mmekọrịta ndị na-eso ụzọ n'obodo ya niile — ndị mmadụ na-enyere ndị mmadụ aka ito, n'okpuru nlekọta ndu ụka ahụ n'onwe ya.",
+    "experienceEyebrow": "Ahụmahụ ụka",
+    "experienceHeading": "Ihe ahụmahụ ụka na-achịkọta",
+    "features": {
+      "people": {
+        "title": "Ndị mmadụ na mmekọrịta",
+        "body": "Obodo ụka, na mmekọrịta ndị na-eso ụzọ dị n'ime ya."
+      },
+      "shepherds": {
+        "title": "Onye ọzụzụ atụrụ na onye inyeaka ọzụzụ atụrụ",
+        "body": "Ọrụ na-egosipụta ndu ụka ahụ n'onwe ya na nlekọta o nwere maka ndị ya."
+      },
+      "learning": {
+        "title": "Mmụta na usoro ọmụmụ",
+        "body": "Mmụta a na-ekerịta maka obodo ụka, gụnyere Kingdom School."
+      },
+      "bible": {
+        "title": "Baịbụl na ahụmahụ ọmụmụ",
+        "body": "Ịgụ Akwụkwọ Nsọ na ọmụmụ Baịbụl maka obodo niile."
+      },
+      "prayer": {
+        "title": "Ekpere",
+        "body": "Ikpe ekpere maka ibe na ya na ibe."
+      },
+      "communication": {
+        "title": "Nkwurịta okwu na oku",
+        "body": "Ozi na oku maka obodo ụka."
+      },
+      "media": {
+        "title": "Mgbasa ozi",
+        "body": "Ihe mgbasa ozi a na-ekerịta n'ime obodo ụka."
+      },
+      "assignments": {
+        "title": "Ọrụ na ntụgharị uche",
+        "body": "Ọrụ mmụta, na ohere maka ntụgharị uche nke onwe."
+      },
+      "custom": {
+        "title": "Mmụta pụrụ iche nke ụka",
+        "body": "Ọdịnaya mmụta ahaziri maka ọnọdụ ụka ahụ n'onwe ya."
+      }
+    },
+    "noteBody": "Peeji a na-akọwa ahụmahụ ụka a na-atụ anya ya. A na-akọwa ngwa ndu na ikike kpọmkwem n'ime ngwa ahụ ka ha na-adị.",
+    "privacyEyebrow": "Nzuzo",
+    "privacyHeading": "Ntụgharị uche nzuzo na-anọgide na nzuzo.",
+    "privacyBody1": "Ntụgharị uche nzuzo na-anọgide na nzuzo dịka ọ dị. P2P anaghị enye ndị ndu ụka ohere ịhụ ọdịnaya nke ntụgharị uche nzuzo mmadụ.",
+    "privacyBody2": "Otu bụ nzuzo dịka ọ dị — naanị ndị a gbakwunyere ma ọ bụ kpọọ òkù, ndị e nyere ikike, nwere ike ịbanye.",
+    "ctaEyebrow": "Malite",
+    "ctaHeading": "Weta P2P n'ụka gị.",
+    "ctaBody": "Bido site n'ịghọta otú P2P si arụ ọrụ, wee nwalee ya n'ime ngwa ahụ. Ọ bụ n'efu maka ụka ọ bụla.",
+    "ctaButton": "Nwalee P2P",
+    "ctaSecondary": "Otú P2P si arụ ọrụ",
+    "heroImageAlt": "Ụlọ elu ụka n'ihu mbara igwe doro anya"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Ezinụlọ",
+    "metaDescription": "Okirikiri Ezinụlọ na-akwado ịbụ onye na-eso ụzọ ọnụ na mmekọrịta n'ime ezinụlọ — ịgbakọ, ịmụta, ekpere na ito ọnụ.",
+    "heroEyebrow": "Ezinụlọ",
+    "heroTitle": "Ịbụ Onye Na-eso Ụzọ Na-amalite Ebe Anyị Bi",
+    "heroSubtitle": "Tupu ọ mee n'otu ma ọ bụ n'usoro ọmụmụ, ịbụ onye na-eso ụzọ na-eme na tebụl kichin.",
+    "prose1Eyebrow": "Klas mbụ",
+    "prose1Heading": "Ezinụlọ dịka ebe mbụ a na-azụ ndị na-eso ụzọ",
+    "prose1Body": "Diuterọnọmi 6 na-etinye ibu ọrụ nke inyefe okwukwe n'ụlọ — ikwu okwu banyere Okwu Chineke «mgbe ị nọ ọdụ n'ụlọ gị, mgbe ị na-eje ije n'ụzọ, mgbe ị dina ala, na mgbe ị bilitere». P2P anaghị achọ ịnọchi anya nke ahụ. Ọ na-akwado ya, site n'Okirikiri Ezinụlọ: ebe a na-ekerịta maka ịbụ onye na-eso ụzọ na mmekọrịta n'ime ezinụlọ.",
+    "prose2Eyebrow": "Ọ bụghị ngwa ọzọ a ga-elekọta",
+    "prose2Heading": "Usoro, ọ bụghị iwu",
+    "prose2Body": "Ọ dịghị nke a bu n'obi ịgbakwunye nrụgide n'ụlọ ndị juruworị. Ebumnuche bụ obere usoro a pụrụ imeghachi — nkeji ole na ole, ugboro ole na ole n'izu — ọ bụghị ọrụ ọzọ na-asọ mpi maka oge ezinụlọ.",
+    "rows": {
+      "gather": {
+        "title": "GBAKỌỌ",
+        "body": "Malite nzukọ, ma ọ bụ sonye n'otu — ụzọ dị mfe ezinụlọ ga-esi gbakọọ gburugburu Akwụkwọ Nsọ, na tebụl, n'ụgbọala ma ọ bụ tupu ụra."
+      },
+      "learn": {
+        "title": "GAA N'IHU NA MMỤTA",
+        "body": "Gaa n'ihu na mmụta ọnụ ebe unu kwụsịrị, ka uto n'ụlọ nwee nnọgide."
+      },
+      "pray": {
+        "title": "KPEE EKPERE ỌNỤ",
+        "body": "Ekpere ezinụlọ — ịkpọ aha ihe siri ike, na ikele Chineke maka ihe dị mma."
+      },
+      "connect": {
+        "title": "NỌGIDE NA-EJIKỌ",
+        "body": "Mkparịta ụka ezinụlọ na ndị nọ n'Okirikiri Ezinụlọ gị, ka mmekọrịta nọgide dị nso n'izu niile."
+      },
+      "remember": {
+        "title": "CHETA NJEM AHỤ",
+        "body": "Akụkọ na ihe ndị pụtara ìhè — ilegharị anya n'ihe Chineke mere n'ezinụlọ gị."
+      }
+    },
+    "circleEyebrow": "Okirikiri Ezinụlọ",
+    "circleHeading": "Ebe a na-ekerịta maka ezinụlọ niile",
+    "circleItems": [
+      "Sonye na nzukọ",
+      "Gaa n'ihu na mmụta",
+      "Malite nzukọ",
+      "Mkparịta ụka ezinụlọ",
+      "Mmụta",
+      "Ekpere",
+      "Ndị mmadụ",
+      "Akụkọ na ihe ndị pụtara ìhè"
+    ],
+    "heroImageAlt": "Ezinụlọ nọ ọdụ nso nso n'ụlọ"
+  },
+  "GiftsPage": {
+    "metaTitle": "Onyinye & Ije Ozi",
+    "metaDescription": "Igwe Ahụ Kraịst: otú onyinye ọrụ, nkà na ozi si nwee ike ijere Alaeze ozi.",
+    "heroEyebrow": "Onyinye & Ije Ozi",
+    "heroTitle": "Onye Ọ Bụla Kwere Ekwe Nwere Onyinye",
+    "heroSubtitle": "Ịbụ onye na-eso ụzọ abụghị naanị ịnata. Ọ bụkwa ịmụta inye ihe Chineke tinyere n'ime gị.",
+    "prose1Eyebrow": "Ahụ Kraịst",
+    "prose1Heading": "Karịa nkuzi Baịbụl",
+    "prose1Body1": "Onye kwere ekwe abụghị naanị nwa akwụkwọ nke Akwụkwọ Nsọ. Ọ bụ onye ọgwụgwọ, onye na-emepụta ngwa, onye nchịkwa, onye nkà, onye nkuzi, onye ndu ofufe — onye nwere ezi nkà na ezi onyinye nwere ike ime ka Alaeze sie ike, ọ bụghị naanị ọrụ nke ya.",
+    "prose1Body2": "Ihe ị na-amụta nwere ike ịkpụzi otú ị si eje ozi. Ihe Chineke tinyere n'ime gị nwere ike ime ka onye ọzọ sie ike.",
+    "prose2Eyebrow": "Oke",
+    "prose2Heading": "Ije ozi, ọ bụghị ọkwa",
+    "prose2Body": "E mere nke a n'ụma ka ọ ghara ịbụ ebe maka mmetụta, ndepụta ọkwa, ma ọ bụ baajị «onye kachasị enye onyinye». Naanị okwu dị mkpa ebe a bụ <strong>ije ozi</strong>. Ebe nlekọta metụtara ihe dị nro — ndụmọdụ, ahụike uche, isiokwu ahụike — ntozu ọkachamara na oke kwesịrị ekwesị dị mkpa mgbe niile; agbamume n'ime mmụọ abụghị ihe nnọchi anya ọgwụgwọ ọkachamara, ha abụọ nwekwara ike ịdị ọnụ.",
+    "heroImageAlt": "Ndị ọrụ afọ ofufo na-akwakọba igbe ihe enyemaka ọnụ"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Ịbụ onye na-eso ụzọ",
+    "metaDescription": "Ụkpụrụ ịzụ ndị na-eso ụzọ nke P2P: mmụta n'etiti ndị ibe, uto, nduzi na ịmụba, gbanyere mkpọrọgwụ na 2 Timoti 2:2.",
+    "heroEyebrow": "Ịbụ onye na-eso ụzọ",
+    "heroTitle": "Onye Ọ Bụla Na-amụta Ihe N'aka Mmadụ",
+    "heroSubtitle": "Onye ọ bụla na-enyere mmadụ aka ito. Nke ahụ bụ ụkpụrụ P2P niile.",
+    "prose1Eyebrow": "Ụkpụrụ Baịbụl",
+    "prose1Heading": "Ụkpụrụ ahụ si na Baịbụl",
+    "prose1Body1": "Pọl kụziri Timoti ihe. A kpọrọ Timoti ka o nyefee ihe ọ natara n'aka ndị kwesịrị ntụkwasị obi, bụ́ ndị ga-akụzikwara ndị ọzọ. Nke ahụ abụghị usoro ọkwa nke nchịkwa — ọ bụ agbụ mmekọrịta nke ikwesị ntụkwasị obi Akwụkwọ Nsọ na-atụ anya na ọ ga-aga n'ihu, site n'ọgbọ ruo n'ọgbọ.",
+    "prose1Body2": "P2P dị iji mee ka ụkpụrụ ahụ dị irè: Akwụkwọ Nsọ, ekpere, na obodo ahaziri gburugburu ezi mmekọrịta, ọ bụghị iripịa ọdịnaya n'enweghị isonye.",
+    "prose2Eyebrow": "Nduzi, ọ bụghị ọkwa",
+    "prose2Heading": "Onye nduzi, ọ bụghị onye ụkọchukwu",
+    "prose2Body": "N'ime P2P, «onye nduzi» bụ onye na-eso gị eje ije — ọ bụghị onye nwere aha ọkwa guzo n'isi gị, ọ bụghịkwa ihe nnọchi anya onye ụkọchukwu gị. Iduzi mmadụ bụ naanị ikerịta ihe a kụziiri gị, n'ime mmekọrịta. <strong>Onye ọ bụla toro eto nwere ike inyere onye ọzọ aka ito.</strong>",
+    "beginJourney": "Malite njem ahụ",
+    "heroImageAlt": "Aka dị n'elu Baịbụl meghere emeghe ka ndị mmadụ na-amụ Akwụkwọ Nsọ ọnụ"
+  },
+  "AboutPage": {
+    "metaTitle": "Banyere anyị",
+    "metaDescription": "Ihe mere P2P ji dị, ntọala nkà mmụta okpukpe ya, na mmekọrịta ya na Akwụkwọ Nsọ na ụka obodo.",
+    "heroEyebrow": "Banyere anyị",
+    "heroTitle": "Ihe Mere P2P Ji Dị",
+    "heroSubtitle": "Ọ bụghị ikpo okwu ka ukwuu. Ngwa kwesịrị ntụkwasị obi maka ụkpụrụ ochie.",
+    "prose1Eyebrow": "Ntọala nkà mmụta okpukpe",
+    "prose1Heading": "Jizọs Kraịst nọ n'etiti",
+    "prose1Body": "P2P abụghị dike nke akụkọ nke ya. Ọ naghị anọchi anya Jizọs Kraịst, Akwụkwọ Nsọ, Mmụọ Nsọ, ụka obodo, ma ọ bụ ndị ụkọchukwu na ndu ụka kwesịrị ekwesị. Ọ dị dịka otu ngwa n'ime ọtụtụ nke Chineke nwere ike iji nyere ndị kwere ekwe aka ịmụta, ito, iso ndị ọzọ eje ije, ije ozi na ịmụba.",
+    "prose2Eyebrow": "Echiche banyere ịbụ onye na-eso ụzọ",
+    "prose2Heading": "N'etiti ndị ibe, ọ bụghị site n'elu gaa n'ala",
+    "prose2Body": "Aha ahụ abụghị ihe mberede. P2P na-ewere na uto n'ime mmụọ dabere na mmekọrịta ma bụrụ nke ibe na ibe — onye ọ bụla na-amụta ihe n'aka mmadụ, onye ọ bụla, n'agbanyeghị otú ọ dị ọhụrụ n'okwukwe, nwere ihe ọ ga-enye onye ọzọ. Onye nduzi bụ onye ibe gafere ntakịrị n'ihu, ọ bụghị onye nwere ikike dị anya.",
+    "prose3Eyebrow": "Mmekọrịta ya na Akwụkwọ Nsọ",
+    "prose3Heading": "Okwu ahụ nwere okwu ikpeazụ",
+    "prose3Body": "Atụmatụ ọmụmụ ọ bụla, ntụziaka ọ bụla, na ọdịnaya ọ bụla n'ime P2P bu n'obi ịlaghachi mmadụ na Baịbụl n'onwe ya, ọ bụghị ịnọchi anya ya. Ebe ihe ọ bụla ebe a yiri ka ọ na-agbakwunye ma ọ bụ na-emegide ihe Akwụkwọ Nsọ kwuru, Akwụkwọ Nsọ na-emeri — P2P bụ ngwa e ji abanye n'ederede ahụ, ọ bụghị mgbe ọ bụla ikike nnọchi anya n'elu ya.",
+    "prose4Eyebrow": "Mmekọrịta ya na Ụka",
+    "prose4Heading": "Ngwa na-akwado, ọ bụghị ihe nnọchi anya",
+    "prose4Body": "P2P na-ewere na onye kwere ekwe ọ bụla na-eji ya so n'otu ụka obodo, ma ọ bụ na a na-eduga ya n'ịbụ onye otu — ya na ndu ya, sakramentị ya na ịza ajụjụ ya. Ọ dịghị ihe ọ bụla ebe a e mere ka ọ bụrụ naanị obodo mmụọ mmadụ nwere. Hụ otú nke a si arụ ọrụ na peeji <churches>Ụka</churches> na <families>Ezinụlọ</families>.",
+    "prose5Eyebrow": "Ilele n'ihu",
+    "prose5Heading": "Ọhụụ ka na-emepe",
+    "prose5Body": "Ụfọdụ n'ime ihe a kọwara na saịtị a bụ ntụzi aka a na-atụ anya maka P2P, ọ bụghị nkwupụta na akụkụ ọ bụla dịlarị. Ka P2P na-eto, a ga-emelite saịtị a iji gosi ihe dị adị, ma kpọọ aha doro anya ihe ka na-abịa.",
+    "prose6Eyebrow": "Ndị mmadụ, ọ bụghị igwe",
+    "prose6Heading": "Ndị mmadụ na-enyere ndị mmadụ aka ito",
+    "prose6Body": "P2P anaghị egosi AI dịka onye nkuzi, onye ndụmọdụ, onye ọzụzụ atụrụ ma ọ bụ onye na-enyocha mmụọ. Teknụzụ na-ejere mmekọrịta ozi; ọ naghị anọchi anya ha."
+  },
+  "VisionPage": {
+    "metaTitle": "Ọhụụ",
+    "metaDescription": "N'ihi na ụwa ga-ejupụta n'ọmụma nke ebube Onyenwe anyị, dịka mmiri si ekpuchi oké osimiri. Ọhụụ dị n'azụ P2P.",
+    "heroEyebrow": "Ọhụụ",
+    "heroTitle": "Ụwa Jupụtara n'Ebube Ya",
+    "heroSubtitle": "Habakọk 2:14 abụghị okwu ọnụ maka P2P — ọ bụ mbara ihe niile ebe a na-atụ anya ya.",
+    "prose1Eyebrow": "Ebe nke a na-amalite",
+    "prose1Heading": "Ọhụụ karịrị ikpo okwu",
+    "prose1Body1": "N'ikpeazụ, P2P abụghị banyere iwu ikpo okwu ka ukwuu, ọtụtụ ndị ọrụ, ma ọ bụ ngwaahịa na-adọrọ mmasị karịa. Ọ bụ banyere isonye — n'ụzọ dị nta, nkịtị, kwesịrị ntụkwasị obi — na mgbasa nke ọmụma ebube Onyenwe anyị n'obodo ọ bụla na mba ọ bụla.",
+    "prose1Body2": "Nke ahụ pụtara na ihe e ji atụ ihe ịga nke ọma abụghị mgbe ọ bụla netwọk ahụ n'onwe ya. Ọ bụ ma ndị mmadụ na-amara Jizọs Kraịst nke ọma karịa n'ezie, ma na-enyere onye ọzọ aka ime otu ihe ahụ.",
+    "prose2Eyebrow": "Jizọs nọ n'etiti",
+    "prose2Heading": "Ọ bụghị ọrụ anyị. Ọ bụ ọrụ Ya.",
+    "prose2Body": "P2P bụ ngwa — nchịkọta ngwa ọrụ na mmekọrịta na-enyere ndị kwere ekwe aka ịmụta, ito, iso ndị ọzọ eje ije, ije ozi, ịzụ ndị na-eso ụzọ, na ịmụba. Ọ bụghị ihe nnọchi anya Jizọs, Akwụkwọ Nsọ, Mmụọ Nsọ, ma ọ bụ ụka obodo. Ebe ọhụụ a gara nke ọma, otuto ahụ bụ nke Ya, ọ bụghị nke ikpo okwu.",
+    "heroImageAlt": "Anyanwụ na-awa n'elu oké osimiri dị jụụ"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Otú O Si Arụ Ọrụ",
+    "metaDescription": "Otú P2P Global si arụ ọrụ — ịzụ ndị na-eso ụzọ n'etiti ndị ibe, mmụta, Baịbụl, Osisi Dị Ndụ, ndị nduzi, ezinụlọ, ụka na ngwa P2P.",
+    "heroEyebrow": "Otú O Si Arụ Ọrụ",
+    "heroTitle": "Otú P2P Si Arụ Ọrụ",
+    "heroSubtitle": "Site na nzọụkwụ mbụ gị ruo n'inyere onye ọzọ aka ito.",
+    "proseEyebrow": "Ghọta, wee nwalee",
+    "proseHeading": "Weebụsaịtị a na-akọwa. Ọ bụ n'ime ngwa ahụ ka ị na-esonye.",
+    "proseBody": "A na-akọwa akụkụ ọ bụla nke P2P ebe a n'asụsụ dị mfe, ka mgbe ị meghere ngwa ahụ ị ghọtalarị ihe ị na-abanye n'ime ya. Gụọ ihe metụtara gị — ma ọ bụ gụọ ihe niile.",
+    "topicsEyebrow": "Nyochaa akụkụ ọ bụla",
+    "topicsHeading": "Otú akụkụ ndị ahụ si dakọ"
+  },
+  "BiblePage": {
+    "metaTitle": "Baịbụl & Ọmụmụ Miri Emi",
+    "metaDescription": "Ịgụ Baịbụl bụ akụkụ bụ isi nke P2P, nwere ebe nke ya n'ime ngwa ahụ — Ọmụmụ Miri Emi na-enye ahụmahụ pụrụ iche maka ịmụkwu Akwụkwọ Nsọ.",
+    "heroEyebrow": "Baịbụl",
+    "heroTitle": "Okwu ahụ nọ n'etiti.",
+    "heroSubtitle": "Ịgụ Baịbụl bụ akụkụ bụ isi nke P2P — ya mere o nwere ebe nke ya n'ime ngwa ahụ, ọ bụghị nke e zoro n'ime Mmụta.",
+    "prose1Eyebrow": "Ihe mere o ji guzo naanị ya",
+    "prose1Heading": "Akwụkwọ Nsọ abụghị otu ọrụ n'ime ọtụtụ",
+    "prose1Body": "Akụkụ ọ bụla nke P2P bu n'obi ịlaghachi ndị mmadụ na Baịbụl n'onwe ya. Ọ bụ ya mere Baịbụl ji bụrụ ebe bụ isi n'ime ngwa ahụ, dị iche n'akụkụ Mmụta n'ozuzu.",
+    "featuresEyebrow": "Ịgụ Akwụkwọ Nsọ",
+    "featuresHeading": "Ihe e ji hazie ahụmahụ Baịbụl",
+    "features": {
+      "text": {
+        "title": "Ederede Baịbụl",
+        "body": "Gụọ Akwụkwọ Nsọ n'onwe ya, isiakwụkwọ n'isiakwụkwọ."
+      },
+      "audio": {
+        "title": "Baịbụl n'ụda",
+        "body": "Ige Akwụkwọ Nsọ ntị, ebe etinyere ndekọ ụda nwere ikike."
+      },
+      "translations": {
+        "title": "Ịhọrọ nsụgharị",
+        "body": "Ịhọrọ nsụgharị Baịbụl, n'ime ndị ngwa ahụ nwere ikike inye."
+      },
+      "navigation": {
+        "title": "Ịgagharị n'isiakwụkwọ na amaokwu",
+        "body": "Gaa ozugbo n'akụkụ ị na-achọ."
+      },
+      "search": {
+        "title": "Ọchụchọ Akwụkwọ Nsọ",
+        "body": "Chọta akụkụ ndị dị n'Akwụkwọ Nsọ niile."
+      },
+      "compare": {
+        "title": "Iji nsụgharị atụnyere ibe ha",
+        "body": "Ịgụ akụkụ n'ime karịa otu nsụgharị dị."
+      },
+      "highlight": {
+        "title": "Ime ka ọ pụta ìhè",
+        "body": "Mee ka Akwụkwọ Nsọ ị họọrọ pụta ìhè."
+      },
+      "deeper": {
+        "title": "Ọmụmụ miri emi karịa",
+        "body": "Ụzọ site n'ịgụ ruo n'ịmụ ederede ahụ nke ọma."
+      }
+    },
+    "deepEyebrow": "Ọmụmụ Miri Emi",
+    "deepHeading": "Ebe pụrụ iche maka ịbanye n'ime ya miri emi",
+    "deepBody1": "Ọmụmụ Miri Emi bụ ahụmahụ dị iche n'ime Ọmụmụ Baịbụl. Ọ dị iche n'ịgụ Baịbụl nkịtị — maka oge ị chọrọ ibelata ọsọ ma mụọ akụkụ nke ọma.",
+    "deepBody2": "Ọmụmụ Miri Emi anaghị anọchi anya ịgụ Baịbụl nkịtị. Ịgụ Akwụkwọ Nsọ mgbe niile, n'ụzọ dị mfe na n'ekpere, ka bụ obi nke njem ahụ.",
+    "availabilityNote": "Nsụgharị Baịbụl, ụdị na ndekọ ụda kpọmkwem na-apụta n'ime ngwa ahụ naanị ebe etinyere ha ma ikike ha kwere. Weebụsaịtị a anaghị edepụta ụdị kpọmkwem."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Mkpụrụ na-epupụta",
+      "body": "Mkpụrụ ahụ na-aṅụ mmiri ma kwụsị ihi ụra."
+    },
+    "rootTip": {
+      "title": "Ọnụ mkpọrọgwụ na-arụ ọrụ",
+      "body": "Ọnụ mkpọrọgwụ mbụ na-akwanye n'ime ala."
+    },
+    "youngRoots": {
+      "title": "Mkpọrọgwụ na-eto eto",
+      "body": "Mkpọrọgwụ dị nro na-amalite ịmịkọrọ mmiri na nri."
+    },
+    "rootDevelopment": {
+      "title": "Uto mkpọrọgwụ",
+      "body": "Mkpọrọgwụ na-agbasa ma jide osisi ahụ ike."
+    },
+    "shootEmergence": {
+      "title": "Ọpụpụ alaka",
+      "body": "Alaka akwụkwọ ndụ na-awapụta n'elu ala gakwuru ìhè."
+    },
+    "leafDevelopment": {
+      "title": "Uto akwụkwọ",
+      "body": "Akwụkwọ mbụ n'ezie na-emepe ma malite inye osisi ahụ nri."
+    },
+    "branchDevelopment": {
+      "title": "Uto alaka",
+      "body": "Alaka na-agbatị ma kpụọ ọdịdị osisi ahụ."
+    },
+    "blossom": {
+      "title": "Ifuru",
+      "body": "Osisi ahụ na-amị ifuru."
+    },
+    "fruitDevelopment": {
+      "title": "Uto mkpụrụ",
+      "body": "Ifuru e mere ka ọ mịa mkpụrụ na-aza aghọ apụl na-eto eto."
+    },
+    "matureTree": {
+      "title": "Osisi tozuru etozu",
+      "body": "Osisi tozuru etozu na-amị mkpụrụ site n'oge ruo n'oge, na-ebu mkpụrụ maka ihe na-esote."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Ka anyị mụọ ọnụ",
+    "metaDescription": "Ka anyị mụọ ọnụ bụ ahụmahụ mmụta a na-ekerịta nke na-akwado Kingdom School, Ọmụmụ Baịbụl, Kingdom Stories na njem mmụta ka ukwuu.",
+    "heroEyebrow": "Ka anyị mụọ ọnụ",
+    "heroTitle": "Mmụta ka mma mgbe a na-ekerịta ya.",
+    "heroSubtitle": "Ahụmahụ mmụta a na-ekerịta nke nwere ike ịkwado akụkụ ọ bụla nke njem mmụta.",
+    "prose1Eyebrow": "Ihe ọ bụ",
+    "prose1Heading": "Mmụta a na-ekerịta, ọ bụghị ọdịnaya naanị gị",
+    "prose1Body1": "Ka anyị mụọ ọnụ na-enye ndị mmadụ ohere ịmụ ihe n'akụkụ ibe ha — ịgụ, ịkparịta, ịjụ ajụjụ na itinye ihe ha mụtara n'ọrụ ọnụ. Ọ nwere ike ịkwado akụkụ mmụta dị iche iche n'ime P2P: Kingdom School, Ọmụmụ Baịbụl, Kingdom Stories na ndị ọzọ.",
+    "prose1Body2": "Ka anyị mụọ ọnụ nwere nkwurịta okwu nke ya n'ime P2P, ka mkparịta ụka nọgide jikọrọ n'ihe a na-amụ.",
+    "supportsEyebrow": "Ebe ọ na-enyere aka",
+    "supportsHeading": "Otu ụzọ mmụta, ọtụtụ akụkụ",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ịrụ mmụta Kingdom School ọnụ."
+      },
+      "bible": {
+        "title": "Ọmụmụ Baịbụl",
+        "body": "Ịmụ otu akụkụ Akwụkwọ Nsọ ọnụ."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Ịmụta akụkọ Nzukọ ọnụ."
+      },
+      "community": {
+        "title": "Ezinụlọ na ụka",
+        "body": "Ịmụ ihe ọnụ dịka ezinụlọ ma ọ bụ obodo ụka."
+      }
+    },
+    "privateEyebrow": "Nzuzo dịka ọ dị",
+    "privateHeading": "A na-ekerịta ya, mana ọ bụghị n'ihu ọha",
+    "privateBody": "Otu bụ nzuzo dịka ọ dị — naanị ndị a gbakwunyere ma ọ bụ kpọọ òkù, ndị e nyere ikike, nwere ike ịbanye. Ịmụ ihe ọnụ anaghị agbanwe otú e si enyocha mmụta onye ọ bụla — a ka na-enyocha ihe mmụta ọ bụla n'onwe ya."
+  },
+  "LearningPage": {
+    "metaTitle": "Mmụta",
+    "metaDescription": "Otú ndị mmadụ si amụta, ghọta, sonye ma too site na P2P — ahụmahụ mmụta, Ebe Mmụta na otú e si enyocha mmụta.",
+    "heroEyebrow": "Mmụta",
+    "heroTitle": "Mmụta na-eduga n'uto.",
+    "heroSubtitle": "Nghọta, isonye, nyocha na itinye n'ọrụ — n'efu, n'ọsọ nke gị, gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ ma kerịta ya na ndị ọzọ."
+  },
+  "Faq": {
+    "eyebrow": "Ajụjụ",
+    "heading": "Ajụjụ A Na-ajụkarị",
+    "items": {
+      "whatIsP2p": {
+        "q": "Gịnị bụ P2P?",
+        "a": "P2P Global — Peer to Peer Global Discipleship Network — na-akwado ndị kwere ekwe ka ha too n'ime Kraịst. Onye ọ bụla na-amụta ihe n'aka mmadụ, onye ọ bụla na-enyekwara mmadụ aka ito. Ọ gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ, Jizọs nọ n'etiti ya, ọ bụkwa maka ebube Ya."
+      },
+      "whoBuilt": {
+        "q": "Onye wuru P2P?",
+        "a": "Amen Kingdom Tech Ministry na-akwado P2P Global Discipleship Network — ozi teknụzụ na-emepụta ma na-ewu weebụsaịtị, ngwa na usoro dijital maka ụka, otu dị iche iche na azụmahịa."
+      },
+      "whatIsAmen": {
+        "q": "Gịnị bụ Amen Kingdom Tech Ministry?",
+        "a": "Ozi teknụzụ nwere ebumnuche, nke a hiwere site na nrubeisi nye òkù Chineke n'oge dijital, dị iji nọchite anya Ya n'ikwesị ntụkwasị obi n'ugwu mmetụta dị iche iche n'ụwa teknụzụ. Aha AMEN na-egosi nkwekọrịta n'ihe Chineke na-eme site n'usoro ọ na-ewu — Mmụọ Nsọ na-edu ya karịa naanị ihe dị n'ejiji, e wukwara ya n'ịdị mma, izi ezi na iguzosi ike n'eziokwu."
+      },
+      "commercial": {
+        "q": "P2P ọ bụ ngwaahịa azụmahịa Amen Kingdom Tech wuru?",
+        "a": "Mba. P2P bụ ngosipụta ozi nke otu òkù ahụ, ọ bụghị azụmahịa — ọ bụ ya mere ọrụ ọ bụla ji bụrụ n'efu."
+      },
+      "replaceChurch": {
+        "q": "P2P ọ na-anọchi anya ụka obodo m?",
+        "a": "Mba. E wuru P2P iji mee ka ụka obodo sie ike, ọ bụghị iji soro ya asọ mpi. Ọ naghị anọchi anya ndị ụkọchukwu ma ọ bụ ndu ụka kwesịrị ekwesị. Ịbụ onye otu, nlekọta ndị ọzụzụ atụrụ na sakramentị na-anọgide ebe ha kwesịrị — n'ọgbakọ gị."
+      },
+      "therapyReplacement": {
+        "q": "P2P ọ bụ ihe nnọchi anya ọgwụgwọ ma ọ bụ ndụmọdụ ọkachamara?",
+        "a": "Mba. Ebe P2P metụtara nlekọta na ọdịmma, ọ bụ agbamume ndị ibe n'akụkụ enyemaka ọkachamara, ọ bụghị mgbe ọ bụla ihe nnọchi anya ya. Onye ọ bụla nọ na nsogbu kwesịrị ịkpọtụrụ ọkachamara nwere ikike ma ọ bụ ndị ọrụ mberede obodo."
+      },
+      "giftsMarketplace": {
+        "q": "Netwọk Onyinye & Ije Ozi ọ bụ ahịa ebe m na-akwụ ụgwọ maka enyemaka?",
+        "a": "Mba. Ọ bụ ọhụụ banyere otú ndị kwere ekwe ga-esi jiri onyinye ha jeere ibe ha ozi — ọ bụghị ahịa azụmahịa, ikpo okwu ndị ọrụ nkeonwe ma ọ bụ ndepụta ọrụ a na-akwụ ụgwọ. Ọrụ ọ bụla maka ịchọpụta onyinye ga-achọ nchekwa, nzuzo na nlekọta kwekọrọ n'ihe a na-enye."
+      },
+      "whoCanJoin": {
+        "q": "Onye nwere ike isonye na P2P?",
+        "a": "Onye ọ bụla chọrọ ito dịka onye na-eso ụzọ Jizọs ma nyere onye ọzọ aka ime otu ihe ahụ — ndị kwere ọhụrụ na ndị kweworo ogologo oge. Onye nduzi bụ naanị onye gafere ntakịrị n'ihu n'ụzọ ahụ, ọ bụghị onye nwere ikike dị anya."
+      },
+      "cost": {
+        "q": "Ọ dị ụgwọ a na-akwụ iji sonye?",
+        "a": "Mba — P2P bụ n'efu maka mmadụ n'otu n'otu, ezinụlọ, ụka, ụlọ akwụkwọ, otu dị iche iche, obodo na ụlọ ọrụ ndị ọzọ. Enweghị ndebanye aha a na-akwụ ụgwọ, enweghị ịbụ onye otu pụrụ iche a na-akwụ ụgwọ, enweghịkwa ihe e zoro n'azụ ụgwọ. Nke a abụghị ụzọ azụmahịa; ọ bụ ozi, a na-arụ ya n'ịchụso ọhụụ Chineke na ụwa ga-ejupụta n'ọmụma nke ebube Onyenwe anyị, dịka mmiri si ekpuchi oké osimiri (Habakọk 2:14)."
+      },
+      "whyFree": {
+        "q": "Gịnị mere ihe niile ji bụrụ n'efu?",
+        "a": "N'ihi na P2P dị iji jeere ọhụụ ahụ ozi, ọ bụghị iji nweta ego site na ya. Ịnara ụgwọ maka ịbụ onye na-eso ụzọ, ekpere, ma ọ bụ ngwa e ji enyere mmadụ aka ito ga-emegide kpọmkwem ihe e wuru netwọk a ime."
+      },
+      "churchFree": {
+        "q": "Ụka m nwekwara ike iji P2P n'efu?",
+        "a": "Ee. Ụka, ụlọ akwụkwọ, otu dị iche iche, ezinụlọ na mmadụ n'otu n'otu niile na-eji otu netwọk n'efu — enweghị ọkwa a na-akwụ ụgwọ, enweghị atụmatụ pụrụ iche, enweghịkwa ihe e zoro n'azụ ụgwọ."
+      },
+      "websiteVsApp": {
+        "q": "Kedu ka weebụsaịtị a si dị iche na ngwa P2P?",
+        "a": "Weebụsaịtị a na-enyere gị aka ịghọta P2P — ihe ọ bụ, ihe mere o ji dị na otú o si arụ ọrụ. Ngwa ekwentị bụ ebe ị na-enweta ya: Akwụkwọ Nsọ, mmụta, mmekọrịta, ekpere, ezinụlọ na ụka. Ebe ihe a kọwara ebe a bụ ntụzi aka karịa ọrụ dị ugbu a, saịtị ahụ na-ekwu ya."
+      },
+      "peerGuide": {
+        "q": "Gịnị bụ onye nduzi?",
+        "a": "Onye nduzi bụ onye kwere ekwe ibe gị na-eso gị eje ije — na-ekerịta ihe ọ mụtara, na-enyere gị aka ịghọta na itinye Akwụkwọ Nsọ n'ọrụ, ma na-agba gị ume ka ị nọgide na-eto ruo mgbe ị ga-enwe ike iduzi onye ọzọ. Onye nduzi anaghị anọchi anya onye ụkọchukwu gị ma ọ bụ ụka obodo gị."
+      },
+      "livingTree": {
+        "q": "Gịnị bụ Osisi Dị Ndụ?",
+        "a": "Osisi Dị Ndụ na-egosi uto gị n'ịbụ onye na-eso ụzọ na ihe akaebe dị n'azụ ya — isonye gị, mmụta gị, itinye ihe n'ọrụ gị na ije ozi gị. Ọ bụghị akara ọkwa, egwuregwu, ndepụta ọkwa n'ime mmụọ, ma ọ bụ ihe e ji atụ uru gị."
+      },
+      "growthStages": {
+        "q": "Gịnị bụ ọkwa uto ndị ahụ?",
+        "a": "Mkpụrụ Na-ehi Ụra, Ọpụpụ, Osisi Na-eto Eto, Osisi Na-amị Mkpụrụ, Onye Na-ewu Ọhịa na Ọhịa nke Mba Niile. Onye so na ya na-agafe ha ka ihe akaebe nke isonye, mmụta, itinye n'ọrụ na ije ozi na-abawanye — ọ bụghị site n'oge e mefuru ma ọ bụ mgbalị e mere. Ọhịa nke Mba Niile bụ ihe a na-atụ anya n'ọkwa ọhụụ, ọ bụghị nkwupụta na P2P eruola mba niile."
+      },
+      "grain": {
+        "q": "Gịnị bụ Mkpụrụ?",
+        "a": "Mkpụrụ bụ ndekọ owuwe ihe ubi gị. Onye ọ bụla sonyere na P2P Global site na njikọ òkù nke gị na-agbakwunye otu Mkpụrụ na profaịlụ gị. O dabere na Jọn 12:24 — mkpụrụ ọka wit nke dara n'ala nwụọ na-amị ọtụtụ mkpụrụ."
+      },
+      "kingdomSchool": {
+        "q": "Gịnị bụ Kingdom School?",
+        "a": "Kingdom School bụ mmụta ahaziri ahazi nke ịbụ onye na-eso ụzọ na P2P. Ọ na-amalite na Core Foundations, nke nwere ugbu a nkuzi 188 e bipụtara n'ime kọs atọ — Ozi Ọma & Nzọpụta (nkuzi 84), Ntọala Ndị Kraịst (nkuzi 98) na Mmeghe Peer-to-Peer (nkuzi 6) — a na-esochi site ná mmalite njem uto nke onye so na ya, mmụta na-agakwa n'ihu karịa ya, n'akụkụ ọmụmụ Baịbụl, Kingdom Stories na ahụmahụ mmụta ndị ọzọ."
+      },
+      "languages": {
+        "q": "N'asụsụ ndị ole ka P2P dị?",
+        "a": "A pụrụ ilele weebụsaịtị a n'ọtụtụ asụsụ, a ka na-emechakwa nsụgharị — ebe a ka asụgharịbeghị peeji, a na-egosi ya n'asụsụ Bekee. Ebumnuche bụ ka ndị mmadụ nwee ike ịmụta n'asụsụ ha kacha aghọta."
+      },
+      "generationalForest": {
+        "q": "Gịnị bụ Ọhịa nke Ọgbọ?",
+        "a": "Ọhịa nke Ọgbọ na-anọchi anya mmekọrịta ndị na-eso ụzọ na otú ha si amụba site n'ọgbọ ruo n'ọgbọ — ndị nyeere mmadụ aka ito, na ndị ha onwe ha na-enyere aka. Ọ bụ eserese nke mmekọrịta, ọ bụghị maapụ nke ndị mmadụ ma ọ bụ mba e ruru."
+      },
+      "isAiTeacher": {
+        "q": "AI ọ na-akụzi ma ọ bụ na-enyocha ndị mmadụ na P2P?",
+        "a": "Mba. P2P anaghị egosi AI dịka onye nkuzi, onye ndụmọdụ, onye ọzụzụ atụrụ ma ọ bụ onye na-enyocha mmụọ. Ụkpụrụ ahụ bụ ndị mmadụ na-enyere ndị mmadụ aka ito — site n'Akwụkwọ Nsọ, mmụta, mmekọrịta, itinye n'ọrụ na ije ozi."
+      },
+      "peerGuideChange": {
+        "q": "Gịnị na-eme ma ọ bụrụ na onye nduzi m agbanwee?",
+        "a": "Onye ọ bụla so na ya nwere otu onye nduzi na-arụ ọrụ n'otu oge maka mmekọrịta nduzi bụ isi, n'agbanyeghị na onye nduzi nwere ike iso ọtụtụ mmadụ eje ije. Ndị ọzọ, ndị ụkọchukwu na ndị ọzụzụ atụrụ nwekwara ike inye aka n'uto gị. Ịgbanwe onye nduzi anaghị ewepụ uto gị."
+      },
+      "evaluation": {
+        "q": "Kedu ka e si enyocha mmụta?",
+        "a": "Onye so na ya na-emezu mmụta ahụ na nyocha ya, nke ndị ibe ruru eru na-enyocha. A ga-akwado ajụjụ nyocha n'onwe ha tupu a gụọ mmụta ahụ dịka nke e nyochara, nyocha ahụ metụtakwara kpọmkwem ihe mmụta ahụ. Ndị mezuru ma gafee otu ihe mmụta nwere ike iru eru inyocha otu ihe ahụ. Iziga mgbalị abụghị mmezu, a naghị egosi mgbalị dara ada dịka uto, AI abụghịkwa onye nyocha."
+      },
+      "bibleDeepStudy": {
+        "q": "Baịbụl ọ bụ akụkụ nke Mmụta?",
+        "a": "Mba — Baịbụl bụ ahụmahụ bụ isi nwere ebe nke ya n'ime ngwa ahụ, dị iche na Mmụta, n'ihi na Akwụkwọ Nsọ dị n'etiti ihe niile n'ime P2P. Ọ gụnyere ịgụ Akwụkwọ Nsọ nkịtị na ọmụmụ Baịbụl a na-akwado. Ọmụmụ Miri Emi bụ ahụmahụ dị iche n'ime Ọmụmụ Baịbụl maka ịga n'ihu karịa; ọ naghị anọchi anya ịgụ Baịbụl nkịtị."
+      },
+      "p2pMail": {
+        "q": "Gịnị bụ P2P Mail?",
+        "a": "P2P Mail bụ igbe ozi gọọmentị nke P2P — akụkụ nke ya n'ime Ozi, e kewapụrụ ya na mkparịta ụka nke gị. Ọ bụghị akaụntụ email nkịtị, ọ naghịkwa anọchi anya ọrụ email ndị ọzọ."
+      },
+      "privacy": {
+        "q": "Ndị ndu ụka ha nwere ike ịhụ ntụgharị uche nzuzo m?",
+        "a": "Mba. Ntụgharị uche nzuzo na-anọgide na nzuzo dịka ọ dị. Otu bụ nzuzo dịka ọ dị — naanị ndị a gbakwunyere ma ọ bụ kpọọ òkù, ndị e nyere ikike, nwere ike ịbanye."
+      }
+    }
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "AKỤKỌ IHE MERE EME N'IME BAỊBỤL",
+      "body": "Akụkọ Akwụkwọ Nsọ na-akọ — okike, ndị nna ochie, Izrel, ndị eze, ndị amụma na ndọta n'agha.",
+      "article": [
+        "Baịbụl na-akọ otu akụkọ na-emepe emepe. Ọ na-amalite na Chineke ịkpụ eluigwe na ụwa, na mmadụ e kere n'onyinyo Ya, wee tụgharịa ngwa ngwa n'eziokwu nke mmehie na ihe ọ na-ebute. Site na Jenesis 12 gaa n'ihu, akụkọ ahụ na-elekwasị anya n'otu nwoke, Ebreham, onye Chineke kwere nkwa na site n'ụmụ ya ka a ga-agọzi ezinụlọ niile nke ụwa.",
+        "Nkwa ahụ na-agafe n'akụkọ ụmụ Ebreham: Aịzik, Jekọb na Josef; ohu Izrel n'Ijipt na Ọpụpụ n'okpuru Mozis; ọgbụgba ndụ e nyere n'ugwu Saịnaị; ịbanye na Kenan; na oge ndị ikpe. Ọchịchị eze Izrel sochiri n'okpuru Sọl, Devid na Solomọn, Chineke kwekwara Devid nkwa alaeze ga-adịgide.",
+        "Mgbe Solomọn gachara, alaeze ahụ kewara abụọ. Ndị amụma kpọrọ Izrel na Juda ka ha laghachi n'ikwesị ntụkwasị obi ma dọọ ha aka ná ntị banyere ikpe; alaeze ugwu dabara n'aka Asiria, emesịa Jerusalem dabara n'aka Babilọn. Ma otu ndị amụma ahụ kwuru banyere mweghachi na Eze na-abịa, mgbe ndọta n'agha gachara, ndị fọdụrụ laghachiri iwughachi. Agba Ochie na-ejedebe ka na-eche ka nkwa ahụ mezuo."
+      ]
+    },
+    "jesus-christ": {
+      "title": "JIZỌS KRAỊST",
+      "body": "Onye Jizọs bụ, ihe O kụziri na ihe O mere, ọnwụ Ya na mbilite n'ọnwụ Ya — etiti akụkọ ahụ niile.",
+      "article": [
+        "Oziọma anọ — Matiu, Mak, Luk na Jọn — na-akọ akụkọ Jizọs onye Nazaret, onye a mụrụ na Betlehem ma zụlite na Galili. Ha na-egosi Ya dịka mmezu nke nkwa e kwere Ebreham na Devid: Mesaịa ahụ, Ọkpara Chineke.",
+        "Jizọs kwusara na alaeze Chineke abịarukwala nso. Ọ kpọrọ ndị na-eso ụzọ ka ha soro Ya, kụzie ihe n'ikike, gwọọ ndị ọrịa ma nabata ndị mmehie — O tinyekwara ọtụtụ n'ime ozi Ya n'ịzụ obere otu nke iri na abụọ, ụkpụrụ ịzụ ndị na-eso ụzọ kpụziri ihe niile sochiri ya.",
+        "Oziọma na-enye izu ikpeazụ Ya nlebara anya kacha ogologo: ịbanye Ya na Jerusalem, njide Ya, na ịkpọgide Ya n'obe n'okpuru gọvanọ Rom bụ Pọntiọs Paịlet. N'ụbọchị nke atọ, ka ha na-agba akaebe, O si n'ọnwụ bilie ma pụtara ndị na-eso Ya, nye ha ọrụ ime mba niile ka ha bụrụ ndị na-eso ụzọ (Matiu 28:19–20). Okwukwe Ndị Kraịst guzoro n'akaebe ahụ: Jizọs Kraịst a kpọgidere n'obe, onye bilitere n'ọnwụ, onye bụ Onyenwe anyị."
+      ]
+    },
+    "early-church": {
+      "title": "NZUKỌ MBỤ & NDỊOZI",
+      "body": "Pentikọst, ndịozi, na mgbasa ozi ọma e dere n'Ọrụ Ndịozi na akwụkwọ ozi nke Agba Ọhụrụ.",
+      "article": [
+        "Akwụkwọ Ọrụ Ndịozi na-amalite ebe Oziọma kwụsịrị. Mgbe Jizọs rịgochara n'eluigwe, a wụsara Mmụọ Nsọ n'elu ndị na-eso Ya na Pentikọst na Jerusalem; Pita kwusara ozi, ihe dị ka puku mmadụ atọ ka e mere baptizim (Ọrụ 2). Ndị kwere ekwe mbụ nyefere onwe ha n'ozizi ndịozi, n'ọha, n'ịnyawa achịcha na n'ekpere.",
+        "Mkpagbu chụsasịrị ndị kwere ekwe gafee Jerusalem, ozi ọma ahụ ruru Sameria, otu onyeisi ọrụ Etiopia, na ezinụlọ onyeisi agha Rom bụ Kọnịlọs. Ntụgharị nke Sọl onye Tasọs — onyeozi Pọl — butere njem ozi ala ọzọ gafee Eshia Minọ na Gris, a kụkwara ụka n'obodo dịka Antiọk, Filipaị, Kọrint na Efesọs.",
+        "E degaara ọtụtụ n'ime ụka ndị a na-eto eto akwụkwọ ozi Agba Ọhụrụ — na-akụzi ozizi ziri ezi, na-agbazi njehie ma na-agba ume ibi ndụ kwesịrị ntụkwasị obi. Ntụziaka Pọl nyere Timoti, ka o nyefee ihe ọ nụrụ n'aka ndị kwesịrị ntụkwasị obi ga-akụzikwara ndị ọzọ (2 Timoti 2:2), na-egosi ụkpụrụ mmekọrịta na ọgbọ dị n'obi P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "NDỊ KRAỊST MBỤ & NDỊ NNA NZUKỌ",
+      "body": "Ọgbọ ndị sochiri ndịozi, ndị chebere okwukwe, kọwaa ya nke ọma ma nyefee ya.",
+      "article": [
+        "A na-akpọkarị ọgbọ ndị sochiri ndịozi Ndị Nna Nzukọ mbụ. Ụfọdụ — dịka Klement onye Rom, Ignatiọs onye Antiọk na Polikap onye Smana — dere akwụkwọ ozi n'ihe dị ka mmalite narị afọ nke abụọ nke a ka na-agụ taa, na-agba ụka ume ka ha nọgide n'otu ma kwesị ntụkwasị obi n'oge nrụgide.",
+        "Na narị afọ nke abụọ na nke atọ, ndị dere ihe dịka Jọstin onye nwụrụ n'ihi okwukwe, Irenịọs onye Lyọn na Tatụlịan kọwara ma gbachitere okwukwe ahụ megide nghọtahie na ozizi ụgha. Irenịọs kachasị kwusie ike n'ịga n'ihu nke ozizi ndịozi, nke e nyefere site n'ụka.",
+        "Mgbe e mere ka okpukpe Ndị Kraịst bụrụ nke iwu kwadoro n'Alaeze Ukwu Rom ná mmalite narị afọ nke anọ, Nzukọ zukọrọ na kansụl iji kwupụta nkwupụta okwukwe ha n'ụzọ doro anya. Kansụl Naịsia n'afọ 325 kwadoro na Ọkpara ahụ bụ Chineke n'ụzọ zuru oke — nkwupụta Atanasiọs gbachitere n'ọnụ ahịa dị ukwuu nye onwe ya. A na-amụ banyere ndị a ọ bụghị n'ihi na ha enweghị ntụpọ, kama n'ihi na ha ji ikwesị ntụkwasị obi nyefee ihe ha natara."
+      ]
+    },
+    "christian-history": {
+      "title": "AKỤKỌ NDỊ KRAỊST",
+      "body": "Ogologo akụkọ Nzukọ, site na nkwupụta okwukwe mbụ ruo taa.",
+      "article": [
+        "Akụkọ Nzukọ na-amalite na narị afọ mbụ site n'obere otu ndị na-eso ụzọ na Jerusalem, akwụkwọ Ọrụ Ndịozi na-akọkwa otú ozi ọma si gbasaa ngwa ngwa n'okporo ụzọ azụmahịa Rom site na njem ozi ala ọzọ Pọl na ndị ọzọ, ruo n'ọtụtụ ụwa Mediterenịa n'ime iri afọ ole na ole.",
+        "Oge mkpagbu Rom kpụziri narị afọ mbụ, ya na ọrụ na-aga n'ihu nke ịkọwa nkwenkwe bụ isi nke Ndị Kraịst. Kansụl dịka Naịsia (325) na Kalsedọn (451) mepụtara nkwupụta okwukwe a ka na-akpọ n'ụka n'ụwa niile taa, na-akwado nkwupụta Nzukọ banyere onye Jizọs bụ.",
+        "Na narị afọ ndị sochiri ya, obodo ndị mọnk chebere mmụta na Akwụkwọ Nsọ n'oge etiti, Nzukọ Ọwụwa Anyanwụ na nke Ọdịda Anyanwụ kewara n'ụzọ gọọmentị n'afọ 1054, Mgbanwe nke narị afọ nke 16 — nke ihe Martin Luther mere n'afọ 1517 megide Nzukọ na Wittenberg kpalitere — weghachiri òkù ịlaghachi n'Akwụkwọ Nsọ dịka ikike ikpeazụ nke Nzukọ. Site n'ebe ahụ, ozi ọma ahụ nọgidere na-agbasa site na mmegharị ozi ala ọzọ nke narị afọ ndị sochiri ya — ebe ụdị na-esote na-ebido."
+      ]
+    },
+    "revival": {
+      "title": "NTỤTE",
+      "body": "Oge Chineke rụrụ ọrụ n'ụzọ pụrụ iche, nke ọtụtụ mmadụ hụrụ.",
+      "article": [
+        "Akụkọ Nzukọ gụnyere oge na-alọghachi mgbe nkwenye ọhụrụ na ekpere gbasaara n'obodo niile ngwa ngwa karịa otú onye ọ bụla nwere ike ịhazi. Ntụte Ukwu Mbụ gbasaara Britain na mpaghara America na afọ 1730–40 n'okpuru ndị nkwusa dịka George Whitefield na Jonathan Edwards, Ntụte Ukwu nke Abụọ sochiri ya ná mmalite afọ 1800.",
+        "Ntụte Wales nke afọ 1904–05, nke e jikọtara na otu onye nkwusa na-eto eto aha ya bụ Evan Roberts, hụrụ ọtụtụ ntụgharị na ekpere ọha n'ofe Wales nke akwụkwọ akụkọ nke oge ahụ kọrọ. N'oge na-adịghị anya, Ntụte Azusa Street malitere na Los Angeles n'afọ 1906 n'okpuru William J. Seymour, nzukọ ndị ọkọ akụkọ ihe mere eme na-ewerekarị dịka mmalite nke mmegharị Pentikọstal ụwa niile nke oge a.",
+        "Ntụte dịka Ntụte Ọwụwa Anyanwụ Afrịka site n'afọ 1930 gaa n'ihu kpụgharịrị ụka mpaghara niile gburugburu nkwupụta mmehie, ime udo na ịzụ ndị na-eso ụzọ ọhụrụ. Ihe oge ndị a kerịtara abụghị usoro — ọ bụ ndị kwere ekwe nkịtị na-azaghachi mmetụta pụrụ iche na Chineke nọ nso, n'ụzọ dịgidere karịa oge ahụ n'onwe ya."
+      ]
+    },
+    "global-church": {
+      "title": "NZUKỌ ZURU ỤWA ỌNỤ",
+      "body": "Otú ndị kwere ekwe n'omenala na ala dị iche iche si ebi otu okwukwe ahụ.",
+      "article": [
+        "Otu n'ime mgbanwe kachasị mkpa n'akụkọ Nzukọ nke oge a bụ nke ọdịdị ala: ndị nchọcha na-eso okpukpe Ndị Kraịst n'ụwa niile — gụnyere Center for the Study of Global Christianity na Pew Research Center — edekọla ruo ọtụtụ iri afọ otú etiti Nzukọ siri si Europe na North America gaa Afrịka, Eshia na Latin America, ebe uto kachasị ọsọ mere na narị afọ gara aga.",
+        "Nke ahụ pụtara na onye Kraịst «nkịtị» taa yikarịghị ịbụ onye Europe ma ọ bụ onye North America karịa n'oge ọ bụla kemgbe Nzukọ mbụ, ọ ga-abụkarị onye na-efe ofufe n'asụsụ, ụdị na ọnọdụ omenala dị nnọọ iche kpụrụ karịa nke zipụrụ ndị ozi ala ọzọ mbụ nke oge a.",
+        "Ihe jikọrọ Nzukọ a zuru ụwa ọnụ, nwere omenala dị iche iche, abụghị ịdị otu — ọ bụ nkwupụta a na-ekerịta banyere Jizọs Kraịst, e gosipụtara n'asụsụ, egwu na ụdị nzukọ dị nnọọ iche iche. Ụkpụrụ peer-to-peer nke P2P n'onwe ya na-egosi otu nkwenye ahụ: okwukwe na-aga site na mmekọrịta, ọ bụghị site n'otu omenala ịbụ nwe ya."
+      ]
+    },
+    "missions": {
+      "title": "OZI ALA ỌZỌ",
+      "body": "Ndị e zipụrụ iburu ozi ọma gafee omenala na oke ala.",
+      "article": [
+        "Ozi ala ọzọ Ndị Kraịst malitere n'Agba Ọhụrụ n'onwe ya, mana a na-ejikọkarị mmegharị ozi ala ọzọ nke oge a na William Carey, onye England na-arụ akpụkpọ ụkwụ ghọrọ onye ozi ala ọzọ, onye akwụkwọ nta o dere n'afọ 1792 na ọrụ o mere n'India mgbe e mesịrị nyere aka ịmalite ọtụtụ otu ozi ala ọzọ Protestant ndị zipụrụ ndị ọrụ n'ụwa niile na narị afọ nke 19.",
+        "Ndị dịka Hudson Taylor, onye hiwere China Inland Mission n'afọ 1865 ma bụrụ onye mbụ ka ndị ozi ala ọzọ yiri uwe na omenala obodo kama ịmanye omenala Ọdịda Anyanwụ, kpụziri otú ọgbọ ndị sochiri si chee banyere ịgafe omenala na ozi ọma n'ụzọ nkwanye ugwu kama dịka ndọtị nke ike ọchịchị ndị ọbịa.",
+        "Taa, otu n'ime ihe doro anya n'ozi ala ọzọ ụwa niile bụ ntụgharị ya: ụka na Afrịka, Eshia na Latin America — ọtụtụ n'ime ha ndị ozi ala ọzọ nke narị afọ nke 19 na nke 20 kụrụ — na-ezipụ ọtụtụ ndị ozi ala ọzọ nke ha n'ụwa niile ugbu a, gụnyere ịlaghachi n'Ọdịda Anyanwụ bụ ebe Ndị Kraịst nọ kemgbe. Ozi ala ọzọ aghọọla ihe Nzukọ zuru ụwa ọnụ na-eme ọnụ, n'akụkụ ọ bụla."
+      ]
+    },
+    "people": {
+      "title": "NDỊ MMADỤ",
+      "body": "Ndị okwukwe ha kpụziri Nzukọ sochiri ha.",
+      "article": [
+        "Ndị mmadụ kpọmkwem na-ebuga akụkọ Nzukọ n'ihu, ndị a ka na-amụ ndụ ha taa. Ọgọstin onye Hippo (354–430) kpụziri nkà mmụta okpukpe Ọdịda Anyanwụ ruo ihe karịrị otu puku afọ mgbe ntụgharị ya na ihe o dere banyere amara, mmehie na ọdịdị Nzukọ. Atanasiọs nọrọ ọtụtụ ndụ ya na-agbachitere nghọta Naịsia banyere Kraịst megide mmegide siri ike, n'ezi ọnụ ahịa nye onwe ya.",
+        "Fransis onye Asisi na narị afọ nke 13 gosipụtara ịdị mfe na nlekọta ndị ogbenye n'ụzọ ka na-akpụzi otú Ndị Kraịst si chee banyere ihe onwunwe na okike. Mgbanwe ahụ mepụtara Martin Luther na emesịa John Calvin, ebe ntụte Wesley nke narị afọ nke 18 n'okpuru John na Charles Wesley hapụrụ ọ bụghị naanị abụ a ka na-abụ taa, kama ụkpụrụ zuru oke nke ịzụ ndị na-eso ụzọ n'obere otu dabere n'ịza ajụjụ nye ibe.",
+        "Ndị ozi ala ọzọ dịka Hudson Taylor na Amy Carmichael, onye nọrọ ọtụtụ iri afọ na-ejere ụmụaka na-enweghị nchebe ozi n'India, na-echetara anyị na a na-atụkarị ikwesị ntụkwasị obi n'ọtụtụ iri afọ nke ọrụ na-adịghị ebube, ọ bụghị n'otu oge dị egwu. Ọ dịghị onye n'ime ha na-enweghị ntụpọ — mana ndụ ha bụ akụkụ nke ihe nketa onye kwere ekwe ọ bụla taa natara."
+      ]
+    },
+    "movements": {
+      "title": "MMEGHARỊ",
+      "body": "Oge ịzụ ndị na-eso ụzọ mụbara ngwa ngwa karịa otú onye ọ bụla tụrụ anya ya.",
+      "article": [
+        "N'akụkụ ndị mmadụ n'otu n'otu, akụkọ Nzukọ gụnyere mmegharị niile e wuru gburugburu otu ụzọ ịzụ ndị na-eso ụzọ. Ndụ ndị mọnk mbụ, nke Iwu Benedikt onye Nursia hazịrị na narị afọ nke 6, mepụtara obodo ahaziri gburugburu ekpere, ọrụ na Akwụkwọ Nsọ a na-ekerịta, ndị chebere okwukwe ahụ n'oge narị afọ na-adịghị jụụ.",
+        "Mmegharị Methodist nke narị afọ nke 18 n'okpuru John Wesley hazịrị ndị tụgharịrị n'obere «nzukọ klas» nke ihe dị ka mmadụ iri na abụọ na-ezukọ kwa izu maka ịza ajụjụ nye ibe na agbamume n'okwukwe — usoro ndị ọkọ akụkọ ihe mere eme na-ekwu na ọ kwadoro uto ọsọ ọsọ nke Methodist, nke ụkpụrụ ịzụ ndị na-eso ụzọ n'etiti ndị ibe na-adabere na ya kpọmkwem taa.",
+        "N'oge na-adịbeghị anya, mmegharị ụka ụlọ nke kwadoro Nzukọ China n'ime ọtụtụ iri afọ nke mmachi, na mgbasa ụwa niile nke ozi ụlọ akwụkwọ na ụkpụrụ ịzụ ndị na-eso ụzọ n'obere otu ma ọ bụ ụka cell, niile kerịtara otu eriri: okwukwe na-amụba ngwa ngwa ọ bụghị naanị site n'ụlọ ọrụ, kama site na ndị kwere ekwe nkịtị na-etinye onwe ha n'ụma n'ime mmadụ ole na ole."
+      ]
+    },
+    "persecution": {
+      "title": "MKPAGBU & NTACHI OBI",
+      "body": "Ọnụ ahịa ụfọdụ ndị kwere ekwe na-ebu, na okwukwe na-akwado ha.",
+      "article": [
+        "Mkpagbu bụ akụkụ nke akụkọ Nzukọ kemgbe ụbọchị ya mbụ — akwụkwọ Ọrụ Ndịozi na-akọ banyere ịtụ Stivin nkume, onye a na-ewerekarị dịka onye mbụ nwụrụ n'ihi okwukwe Ndị Kraịst, ndị eze ukwu Rom gụnyere Nero na emesịa Diọkleshian mere mkpagbu ahaziri ahazi na narị afọ atọ mbụ tupu e mee ka okpukpe Ndị Kraịst bụrụ nke iwu kwadoro n'alaeze ukwu ahụ.",
+        "Nna Nzukọ mbụ bụ Tatụlịan dere na «ọbara ndị nwụrụ n'ihi okwukwe bụ mkpụrụ Nzukọ» — ụkpụrụ ndị ọkọ akụkọ ihe mere eme hụrụ ka ọ na-emeghachi kemgbe: mkpagbu na-adakọkarị na uto kama imenyụ Nzukọ ọ na-alụso ọgụ.",
+        "Mkpagbu Ndị Kraịst ka na-aga n'ihu n'akụkụ ụfọdụ nke ụwa taa, otu dịka Open Doors na Voice of the Martyrs na-edekọ ọnọdụ ndị a n'ụzọ zuru ezu maka onye ọ bụla chọrọ ịghọta ma ọ bụ ikpe ekpere kpọmkwem. Anyị agaghị etinye ọnụọgụ ma ọ bụ nkwupụta kpọmkwem ebe a anyị na-enyochabeghị — mana anyị na-elekwasị anya n'eziokwu ahụ, ọ na-akpụzikwa otú P2P si chee banyere ikpe ekpere maka Nzukọ a na-akpagbu dịka akụkụ nke ịbụ onye na-eso ụzọ nkịtị, ọ bụghị ihe dị iche."
+      ]
+    },
+    "christianity-today": {
+      "title": "OKPUKPE NDỊ KRAỊST TAA",
+      "body": "Ihe Chineke na-eme na Nzukọ ugbu a, a kọrọ n'eziokwu.",
+      "article": [
+        "Okpukpe Ndị Kraịst ka bụ okpukpe kachasị ukwuu n'ụwa n'ọnụọgụ ndị na-eso ya, ma — dịka ụdị Nzukọ Zuru Ụwa Ọnụ dị n'elu metụrụ aka — mpaghara ya kachasị eto ọsọ ọsọ taa dị n'Ebe Ndịda Ụwa kama n'Ọdịda Anyanwụ bụ ebe Ndị Kraịst nọ kemgbe, nke na-ahụ mmepe ịhapụ okpukpe n'ọtụtụ ebe n'agbanyeghị na mbata ndị mmadụ na mmegharị nzọlite na-ewetakwa mgbanwe nke ha.",
+        "Ngwa dijital agbanweela otú ọtụtụ ndị kwere ekwe si abanye n'Akwụkwọ Nsọ, nkuzi na obodo, n'ụzọ dị mma na n'ụzọ na-adịghị mma — otu teknụzụ ahụ na-enye onye kwere ekwe nọ n'otu mba ohere ịmụ ihe n'akụkụ onye nduzi nọ na mba ọzọ nwekwara ike ime ka okwukwe yie ihe a na-eripịa naanị kama ibi ya n'obodo. Esemokwu ahụ bụ akụkụ nke ihe mere P2P ji dị: iji teknụzụ jeere ezi mmekọrịta ozi, ọ bụghị dịka ihe nnọchi anya ha.",
+        "Ọ dịghị nke a bụ akụkọ mechiri emechi. N'agbanyeghị ihe ọzọ bụ eziokwu banyere oge a n'akụkọ Nzukọ, ịbụ onye na-eso ụzọ nkịtị — otu onye na-enyere onye ọzọ aka iso Jizọs — ka dị nnọọ otú ọ dị, ma dị mkpa nnọọ otú ọ dị na narị afọ mbụ."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "N'ime Kingdom Stories",
+    "topic": "Isiokwu {n}",
+    "chapterCount": "Isiakwụkwọ {count}",
+    "readIntroduction": "Gụọ Mmeghe",
+    "readChapterOne": "Gụọ Isiakwụkwọ 1",
+    "body": "Nke a bụ ezi Kingdom Story sitere na ngwa P2P Global, ya na eserese mbụ ya na olu onye na-akọ ya. Gụọ ma gee Mmeghe na Isiakwụkwọ 1 ntị ebe a — akụkọ ahụ fọdụrụ na-aga n'ihu n'ime ngwa ahụ.",
+    "heroAlt": "Ìhè ọlaedo na-awapụta n'ígwé ojii gbara ọchịchịrị n'elu oké osimiri",
+    "coverAlt": "Ogige nwere ugwu, oké osimiri, anụmanụ na mmadụ abụọ — ihu akwụkwọ nke «Creation: The Beginning of Everything»",
+    "overviewAlt": "Anyanwụ na-awa n'elu oké osimiri gbara ọchịchịrị n'okpuru mbara igwe jupụtara n'ígwé ojii",
+    "imageCredit": "Foto: {credit}",
+    "contents": "Ọdịnaya",
+    "introduction": "Mmeghe",
+    "chapterLabel": "Isiakwụkwọ {n}",
+    "onWebsite": "Gụọ ma gee ntị ebe a",
+    "continueInApp": "Gaa n'ihu n'ime ngwa ahụ",
+    "readerLabel": "Onye ọgụgụ akụkọ",
+    "listenIntroduction": "Gee mmeghe ahụ ntị",
+    "listenChapter": "Gee isiakwụkwọ a ntị",
+    "centralTheme": "Isiokwu bụ isi",
+    "primaryScripture": "Akwụkwọ Nsọ bụ isi",
+    "reflection": "Ntụgharị uche",
+    "lessons": "Ihe mmụta n'isiakwụkwọ a",
+    "reflectionQuestions": "Ajụjụ ntụgharị uche",
+    "reflectionPrivate": "N'ime ngwa ahụ, ntụgharị uche gị bụ nzuzo — naanị gị nwere ike ịhụ ha.",
+    "comprehensiveCheck": "Nyocha zuru ezu",
+    "comprehensiveCheckNote": "N'ime ngwa ahụ, onye ibe gụchara isiakwụkwọ a na-agụ azịza gị ma zaghachi — nzaghachi si n'aka ndị ibe, ọ bụghị AI.",
+    "upNext": "Na-esote · Isiakwụkwọ {n}",
+    "continuesNote": "{remaining, plural, one {Isiakwụkwọ fọdụrụ na-aga n'ihu} other {Isiakwụkwọ # fọdụrụ na-aga n'ihu}} n'ime ngwa P2P Global, ebe ị nwere ike ịgụ, ige ntị, ịtụgharị uche ma mụọ ọnụ.",
+    "lockedNote": "Isiakwụkwọ a na-aga n'ihu n'ime ngwa P2P Global, ebe ị nwere ike ịgụ ya, ige ya ntị, ma tụgharịa uche na ya.",
+    "backToChapterOne": "Laghachi n'Isiakwụkwọ 1",
+    "moreEyebrow": "Kingdom Stories ndị ọzọ",
+    "moreHeading": "Gaa n'ihu na akụkọ ndị ọzọ n'ime ngwa ahụ",
+    "inAppBadge": "N'ime ngwa ahụ",
+    "closing": "Chọpụta akụkọ ahụ. Nyochaa eziokwu ahụ. Gaa n'ihu na njem gị n'ime ngwa P2P Global.",
+    "cta": "Nweta Kingdom Stories n'ime ngwa ahụ"
+  }
+}

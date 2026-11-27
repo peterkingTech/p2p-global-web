@@ -7,14 +7,21 @@
     "fullName": "Peer to Peer Global Discipleship Network",
     "centerLine1": "不是我們的工作，而是祂的工作。",
     "centerLine2": "不是我們的榮耀，而是祂的榮耀。",
-    "centerLine3": "耶穌基督居於中心。"
+    "centerLine3": "耶穌基督居於中心。",
+    "tagline": "每個人都向某人學習，也幫助某人成長。",
+    "positioning": "裝備信徒在基督裡成長。每個人都向某人學習。每個人都幫助某人成長。扎根於聖經。以耶穌為中心。為了祂的榮耀。"
   },
   "Nav": {
     "vision": "異象",
     "howItWorks": "運作方式",
     "experienceP2p": "體驗 P2P",
     "openMenu": "開啟選單",
-    "closeMenu": "關閉選單"
+    "closeMenu": "關閉選單",
+    "learning": "學習",
+    "stories": "Kingdom Stories",
+    "explore": "探索 P2P",
+    "primary": "主要導覽",
+    "skipToContent": "跳到主要內容"
   },
   "Footer": {
     "vision": "異象",
@@ -29,35 +36,99 @@
     "privacy": "隱私政策",
     "terms": "使用條款",
     "contact": "聯絡我們",
-    "poweredBy": "由 Amen Kingdom Tech Ministry 提供支援"
+    "poweredBy": "由 Amen Kingdom Tech Ministry 提供支援",
+    "groupUnderstand": "認識 P2P",
+    "groupLearn": "學習與成長",
+    "groupCommunity": "群體",
+    "groupAbout": "關於",
+    "kingdomSchool": "Kingdom School",
+    "bible": "聖經與深度研讀",
+    "livingTree": "生命樹",
+    "peerGuide": "同伴嚮導",
+    "gifts": "恩賜與服事",
+    "messaging": "訊息與 P2P Mail",
+    "about": "關於 P2P",
+    "join": "體驗 P2P",
+    "freeNote": "個人、家庭、教會、學校、機構、社區以及其他團體與組織皆可免費使用。",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "頁尾",
+    "films": "關於 P2P 的影片",
+    "learning": "學習"
   },
   "Hero": {
     "ctaExperience": "體驗 P2P",
-    "understandVsExperience": "這個網站幫助你理解 P2P，而應用程式是你真正體驗它的地方。",
-    "discoverJourney": "發現旅程 ↓"
+    "understandLine1": "這個網站幫助你理解 P2P。",
+    "understandLine2": "應用程式是你真正體驗它的地方。",
+    "discoverJourney": "發現旅程 ↓",
+    "titleLine1": "每個人都向某人學習。",
+    "titleLine2": "每個人都幫助某人成長。",
+    "tagline1": "裝備信徒在基督裡成長。",
+    "tagline2": "扎根於聖經。以耶穌為中心。為了祂的榮耀。",
+    "description": "P2P Global 是一個人與人之間的門徒訓練網絡——人們透過聖經、學習、關係、實踐和服事，幫助他人成長。",
+    "ctaVision": "探索異象",
+    "imageAlt": "一群人圍坐成一圈，一起翻開聖經研讀"
   },
   "HeroVideo": {
     "ariaLabel": "許多雙手一起捧著一本聖經"
   },
   "ExploreFurther": {
-    "eyebrow": "深入了解"
+    "eyebrow": "深入了解",
+    "heading": "在體驗之前，先認識每一部分。",
+    "body": "P2P 的每一部分都在各自的頁面上說明。現在就讀你關心的內容，或之後再回來——真正的體驗在應用程式中。"
   },
   "HowItWorksTopics": {
     "gettingStarted": {
-      "title": "開始使用"
+      "title": "開始使用",
+      "description": "旅程如何開始——從註冊到與同伴嚮導同行。"
     },
     "generationalForest": {
-      "title": "世代森林"
+      "title": "世代森林",
+      "description": "門徒訓練如何透過一代代的關係倍增。"
     },
     "prayer": {
-      "title": "禱告"
+      "title": "禱告",
+      "description": "融入日常門徒生活的禱告，可在應用程式的「更多」中找到。"
     },
     "grain": {
-      "title": "穀粒與邀請"
+      "title": "穀粒與邀請",
+      "description": "邀請他人加入旅程——是見證，而不是積分。"
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "系統的天國裝備，從 Core Foundations 開始（超過 180 課，並持續增加）。"
+    },
+    "bible": {
+      "title": "聖經與深度研讀",
+      "description": "日常讀經、帶領式查經，以及幫助更深理解的深度研讀。"
+    },
+    "livingTree": {
+      "title": "生命樹",
+      "description": "成長如何顯明：參與、學習、實踐與服事。"
+    },
+    "peerGuide": {
+      "title": "同伴嚮導",
+      "description": "陪伴某人——並成為能夠帶領另一個人的人。"
+    },
+    "studyTogether": {
+      "title": "一起學習",
+      "description": "一種共同的學習體驗，支持每個學習領域。"
+    },
+    "messaging": {
+      "title": "訊息與 P2P Mail",
+      "description": "私人對話、私人群組、通話，以及官方收件匣 P2P Mail。"
+    },
+    "profile": {
+      "title": "我的個人檔案",
+      "description": "你的旅程匯集一處——你的生命樹、成長階段和里程碑。"
+    },
+    "learning": {
+      "title": "學習",
+      "description": "人們如何學習、理解、參與和成長——學習中心、一起學習與測驗。"
     }
   },
   "JesusCenter": {
-    "heading": "耶穌基督居於中心。"
+    "heading": "耶穌基督居於中心。",
+    "body": "P2P 不是這個故事的主角。它是一個工具，幫助信徒學習、成長、與他人同行、服事並倍增。它不取代耶穌基督、聖經、聖靈、地方教會，也不取代神賜給祂教會的牧者和領袖。"
   },
   "Scripture": {
     "vision": {
@@ -68,7 +139,8 @@
     "mission": {
       "eyebrow": "使命",
       "reference": "提摩太後書 2:2",
-      "text": "你在許多見證人面前聽見我所教訓的，也要交託那忠心能教導別人的人。"
+      "text": "你在許多見證人面前聽見我所教訓的，也要交託那忠心能教導別人的人。",
+      "footer": "每個人都向某人學習，也幫助某人成長。這就是 P2P 的門徒訓練模式。"
     },
     "gifts": {
       "reference": "彼得前書 4:10",
@@ -111,13 +183,16 @@
     "eyebrow": "門徒如何倍增",
     "steps": {
       "learn": {
-        "title": "我在學習"
+        "title": "我在學習",
+        "body": "從同伴嚮導那裡領受——聖經、交談和學習。"
       },
       "grow": {
-        "title": "我在成長"
+        "title": "我在成長",
+        "body": "根扎得更深。教導被理解和實踐。信心漸漸成熟。"
       },
       "helpSomeone": {
-        "title": "我幫助別人成長"
+        "title": "我幫助別人成長",
+        "body": "與某人同行，分享我所受的教導——在關係中，而非在階級中。"
       },
       "theyHelp": {
         "title": "他們幫助別人成長",
@@ -126,28 +201,56 @@
       "multiply": {
         "title": "門徒倍增",
         "body": "世代影響力擴大。"
+      },
+      "nations": {
+        "title": "萬國",
+        "body": "異象：認識耶和華榮耀的知識充滿遍地。"
       }
-    }
+    },
+    "heading": "一個人幫助另一個人成長",
+    "body": "一個人學習。一個人成長。一個人幫助另一個人成長。那人又幫助別人成長。這就是提摩太後書 2:2 的世代模式。",
+    "ctaPeerGuide": "同伴嚮導",
+    "ctaForest": "世代之林"
   },
   "TreeJourney": {
     "heading": "是旅程，不是地位",
     "stages": {
       "sprout": {
-        "title": "萌芽"
+        "title": "萌芽",
+        "body": "最初的成長跡象——參與和學習已經開始。"
       },
       "young": {
-        "title": "幼樹"
+        "title": "幼樹",
+        "body": "根藉著學習扎得更深，成長在實踐中變得可見。"
       },
       "fruitful": {
-        "title": "結果的樹"
+        "title": "結果的樹",
+        "body": "所學在生活中實踐，並在服事中分享——別人能看見的果子。"
       },
       "forestBuilder": {
-        "title": "森林建造者"
+        "title": "森林建造者",
+        "body": "幫助他人成長，他們又幫助別人——門徒訓練不斷倍增。"
       },
       "forestNations": {
-        "title": "萬國之森"
+        "title": "萬國之森",
+        "body": "哈巴谷書 2:14 的異象——是異象的地平線，而不是對目前涵蓋範圍的宣稱。"
+      },
+      "seed": {
+        "title": "沉睡的種子",
+        "body": "旅程開始了。有東西已被種下。"
       }
-    }
+    },
+    "eyebrow": "生命樹",
+    "body": "生命樹讓參與者在門徒訓練中的成長變得可見——顯示其參與、學習、實踐和服事的跡象。它不是遊戲、不是排名，也不是衡量任何人價值的標準。",
+    "ariaLabel": "P2P 生命樹的成長階段",
+    "dimensionsEyebrow": "成長展現在四個面向",
+    "dimensions": {
+      "participation": "參與",
+      "learning": "學習",
+      "application": "實踐",
+      "service": "服事"
+    },
+    "learnMore": "成長如何顯明"
   },
   "BodyOfChristEngine": {
     "eyebrow": "每位信徒都有恩賜",
@@ -185,6 +288,11 @@
         "title": "事工恩賜",
         "examples": "傳福音、禱告與代禱、敬拜、門訓、聖經教導",
         "outcome": "屬靈倍增"
+      },
+      "practical": {
+        "title": "實際幫助",
+        "examples": "接待、交通、翻譯、組織，以及對有需要之人的日常幫助",
+        "outcome": "堅固他人"
       }
     },
     "examples": {
@@ -220,7 +328,8 @@
         ],
         "body": "創作視覺資源，支援敬拜團體，並為門訓材料作出貢獻。"
       }
-    }
+    },
+    "intro": "基督的身體有許多肢體，信徒有不同的恩賜。你所學的能塑造你服事的方式，神賜給你的知識、經驗和技能能堅固別人。門徒訓練成為服事——而服事是忠心的管家職分，不是地位。"
   },
   "KingdomServiceNetwork": {
     "eyebrow": "關於信徒如何服事的異象",
@@ -243,25 +352,40 @@
       "translation": "可協助翻譯門訓材料",
       "programming": "可以教授程式設計",
       "worshipMusic": "可以幫助敬拜與音樂"
-    }
+    },
+    "disclaimer": "這些是說明異象的例子，而不是正在運作的名錄。P2P 不是商業市集、不是自由接案平台，也不是付費服務名錄——它的核心是服事、管家職分和扶持他人。任何發現恩賜的功能，都需要與所提供內容相稱的保護、隱私和管理。"
   },
   "Ecosystem": {
     "explore": "探索",
     "items": {
       "prayer": {
-        "title": "禱告"
+        "title": "禱告",
+        "body": "融入日常門徒生活的禱告——真實的人，真實的禱告，沒有排名。"
       },
       "family": {
-        "title": "家庭"
+        "title": "家庭",
+        "body": "家庭圈——在家中一起聚集、學習、禱告和成長。"
       },
       "church": {
-        "title": "教會"
+        "title": "教會",
+        "body": "P2P 服事地方教會及其門徒群體，而不是取代它。"
       },
       "missions": {
         "title": "宣教",
         "body": "看見工場，聆聽故事，為工人禱告。"
+      },
+      "study": {
+        "title": "一起學習",
+        "body": "共同學習，支持學習旅程的每個階段。"
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "認識神子民和祂教會的故事。"
       }
-    }
+    },
+    "eyebrow": "門徒訓練在哪裡活出來",
+    "heading": "家庭。教會。社區。",
+    "intro": "門徒訓練是關係性的。P2P 在人們已經歸屬的地方支持它——在家中、在地方教會，以及在他們所服事的社區中。"
   },
   "GlobalCommunity": {
     "eyebrow": "全球社群",
@@ -282,7 +406,11 @@
     }
   },
   "KingdomStoriesPreview": {
-    "readStory": "閱讀故事"
+    "readStory": "閱讀故事",
+    "eyebrow": "Kingdom Stories",
+    "heading": "認識神子民的故事",
+    "body": "從聖經歷史和耶穌的生平，到早期教會、教父、基督教歷史以及福音的傳播——用心講述，為了讓人理解，而不只是瀏覽。",
+    "exploreAll": "探索 Kingdom Stories"
   },
   "Faq": {
     "eyebrow": "問題",
@@ -351,6 +479,301 @@
   "FinalCTA": {
     "headingLine1": "每個人都在向某人學習。",
     "question": "你會幫助誰成長？",
-    "ctaExperience": "體驗 P2P"
+    "ctaExperience": "體驗 P2P",
+    "headingLine2": "每個人都幫助某人成長。",
+    "ctaExplore": "探索異象",
+    "freeNote": "個人、家庭、教會、學校、機構、社區以及其他團體與組織皆可免費使用。"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global 是一個人與人之間的門徒訓練網絡，裝備信徒在基督裡成長。每個人都向某人學習。每個人都幫助某人成長。扎根於聖經。以耶穌為中心。為了祂的榮耀。",
+    "shortDescription": "每個人都向某人學習，也幫助某人成長。"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "人與人之間",
+    "heading": "從一個人傳給另一個人的門徒訓練",
+    "subheading": "不是一個教導人的平台，而是人幫助人成長——透過聖經、關係、實踐和服事。",
+    "learnMore": "了解運作方式",
+    "steps": {
+      "learn": {
+        "title": "向某人學習",
+        "body": "每位參與者都與一位同伴嚮導同行——一位主內的弟兄或姊妹，分享自己所學，幫助你明白並實踐聖經。"
+      },
+      "grow": {
+        "title": "在基督裡成長",
+        "body": "成長扎根於聖經，並在生活中顯明：所學的被理解、被實踐，並活在服事中。"
+      },
+      "guide": {
+        "title": "幫助某人成長",
+        "body": "你所領受的，你再傳下去。隨著時間推移，每位參與者都能陪伴另一個人——照著提摩太後書 2:2 的模式。"
+      }
+    },
+    "notEyebrow": "P2P 不能取代的",
+    "notItems": [
+      "P2P 不取代耶穌基督、聖經、聖靈、地方教會，也不取代教會中合法的牧者和領袖。",
+      "P2P 不把人工智慧當作老師、導師、牧者或屬靈評估者。是人幫助人成長。"
+    ]
+  },
+  "LearningJourney": {
+    "eyebrow": "聖經與學習",
+    "heading": "扎根於聖經。一起學習。",
+    "body": "在 P2P 中學習，不是一門單獨的課程，也不是一個內容庫。它把讀經、系統的門徒訓練、教會歷史和共同學習結合在一起——始終指向聖經本身。",
+    "items": {
+      "bible": {
+        "title": "聖經",
+        "body": "聖經是應用程式中的主要區域，與學習分開——日常讀經、帶領式查經，以及幫助更深理解的深度研讀。"
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "系統的門徒訓練學習，從 Core Foundations 開始——目前在三門課程中已發布 188 課，從旅程一開始就學習——並繼續向前。"
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "認識神子民的故事——從聖經歷史和耶穌的生平，到早期教會、基督教歷史以及福音的傳播。"
+      },
+      "studyTogether": {
+        "title": "一起學習",
+        "body": "與他人一起學習，讓理解得以分享、檢驗和實踐——而不只是獨自吸收。"
+      }
+    },
+    "ctaLearning": "探索 Kingdom School",
+    "ctaBible": "聖經與深度研讀"
+  },
+  "AppExperience": {
+    "eyebrow": "在這裡認識。在應用程式中體驗。",
+    "heading": "P2P 在哪裡活出來",
+    "body": "本網站介紹 P2P。人們真正參與是在手機應用程式中——在聖經、學習、關係、禱告、家庭和教會中。以下是它的主要區域：",
+    "areas": {
+      "home": {
+        "title": "首頁",
+        "body": "個人的起點——繼續你的門徒旅程，看看現在什麼最重要，並進入 P2P 的重要部分。"
+      },
+      "learning": {
+        "title": "學習",
+        "body": "核心學習區：Kingdom School、Kingdom Stories、學習中心、一起學習，以及其他帶領式學習體驗。"
+      },
+      "bible": {
+        "title": "聖經",
+        "body": "聖經有自己的位置，與學習分開——日常讀經和帶領式查經，包括深度研讀。"
+      },
+      "messages": {
+        "title": "訊息",
+        "body": "私人對話和門徒關係——P2P 的官方收件匣 P2P Mail 也在其獨立空間中。"
+      },
+      "profile": {
+        "title": "我的個人檔案",
+        "body": "你的旅程匯集一處，包括你的生命樹，以及顯示你如何成長的里程碑。"
+      },
+      "more": {
+        "title": "更多",
+        "body": "其他區域，包括禱告和探索。"
+      }
+    },
+    "cta": "體驗 P2P"
+  },
+  "NotFound": {
+    "metaTitle": "找不到頁面",
+    "eyebrow": "404",
+    "heading": "找不到此頁面。",
+    "body": "此頁面可能已被移動。你可以返回首頁，或了解 P2P 如何運作。",
+    "home": "返回首頁",
+    "howItWorks": "P2P 如何運作"
+  },
+  "ErrorPage": {
+    "eyebrow": "發生了一些問題",
+    "heading": "無法載入此頁面。",
+    "retry": "重試",
+    "home": "返回首頁"
+  },
+  "Films": {
+    "metaTitle": "關於 P2P 的影片",
+    "metaDescription": "十一部短片介紹 P2P Global——異象、同伴嚮導、教會、家庭、聖經、學習，以及由此而來的生活。",
+    "heroEyebrow": "關於 P2P",
+    "heroTitle": "認識 P2P Global 的異象、宗旨和體驗。",
+    "heroSubtitle": "十一部影片——從《The Habakkuk 2:14 Movement》到學習如何成為生活。",
+    "featuredEyebrow": "精選影片",
+    "groupEyebrow": "第 {n} 部分",
+    "groups": {
+      "vision": "我們的異象",
+      "together": "一同成長",
+      "living": "學習與生活"
+    },
+    "playLabel": "播放 {title}",
+    "close": "關閉",
+    "filmLabel": "影片",
+    "watch": "觀看 · {duration}",
+    "languageNote": "使用播放器中的語言按鈕選擇配音和字幕。更多語言將在審核和發布後出現。",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "好像水充滿洋海",
+    "homeBody": "從介紹這場運動的影片開始——屬靈的需要、認識並活出神話語的呼召、把它傳下去的責任，以及遍地充滿祂榮耀的異象。另外十部短片說明 P2P 的每個部分。",
+    "homeCta": "觀看全部十一部影片",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "P2P 運動——它的異象、聖經根基，以及全球門徒訓練使命。"
+      },
+      "02": {
+        "title": "P2P Global 的異象",
+        "description": "P2P 為何存在：它的異象和使命，以及為什麼每個人向某人學習、幫助某人成長是重要的。"
+      },
+      "03": {
+        "title": "歡迎來到 P2P",
+        "description": "歡迎來到 P2P，以及這個網絡的基本體驗。"
+      },
+      "04": {
+        "title": "什麼是同伴嚮導？",
+        "description": "人與人之間的陪伴：嚮導與學習者之間的關係，以及門徒關係如何運作。"
+      },
+      "05": {
+        "title": "使人作門徒的教會",
+        "description": "P2P 如何支持教會及其門徒群體。"
+      },
+      "06": {
+        "title": "聖經與深度研讀",
+        "description": "P2P 中的聖經體驗，以及幫助更深理解的深度研讀。"
+      },
+      "07": {
+        "title": "與 P2P 一起學習",
+        "description": "P2P 中的學習如何運作。"
+      },
+      "08": {
+        "title": "門徒訓練從家開始",
+        "description": "家庭中的門徒訓練與家庭圈。"
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Kingdom Stories 的聖經故事體驗。"
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "建立堅固根基的系統聖經學習。"
+      },
+      "11": {
+        "title": "從學習到生活",
+        "description": "學習如何帶來實踐、改變的關係和服事。"
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "觀看影片",
+    "learnHeading": "你將在這部影片中學到什麼",
+    "01": {
+      "learn": [
+        "屬靈的需要，以及認識並活出神話語的呼召。",
+        "我們把它傳下去的責任——透過關係，代代相傳。",
+        "認識耶和華榮耀的知識充滿遍地的異象。"
+      ],
+      "action": "查看全部影片"
+    },
+    "02": {
+      "learn": [
+        "P2P 為何存在。",
+        "它的異象（哈巴谷書 2:14）和使命（提摩太後書 2:2）。",
+        "為什麼每個人向某人學習、幫助某人成長是重要的。"
+      ],
+      "action": "了解 P2P 如何運作"
+    },
+    "03": {
+      "learn": [
+        "P2P 是什麼，以及它帶來的歡迎。",
+        "這個網絡的基本體驗。",
+        "你的旅程從哪裡開始。"
+      ],
+      "action": "體驗 P2P"
+    },
+    "04": {
+      "learn": [
+        "什麼是同伴嚮導，以及為什麼需要人與人之間的陪伴。",
+        "嚮導與學習者之間的關係，以及它如何支持門徒訓練。",
+        "同伴嚮導絕不取代基督、聖經、聖靈或地方教會。"
+      ],
+      "action": "看門徒訓練如何倍增"
+    },
+    "05": {
+      "learn": [
+        "P2P 如何支持教會的門徒訓練工作。",
+        "教會群體如何一起學習和成長。",
+        "P2P 如何服事地方教會，而不是取代它。"
+      ],
+      "action": "向你的教會介紹 P2P"
+    },
+    "06": {
+      "learn": [
+        "P2P 中的聖經體驗。",
+        "什麼是深度研讀，以及它與日常讀經有何不同。",
+        "為什麼聖經在 P2P 中居於一切的中心。"
+      ],
+      "action": "了解學習如何運作"
+    },
+    "07": {
+      "learn": [
+        "P2P 中的學習如何運作。",
+        "學習意味著理解、參與、接受評估和實踐——而不只是觀看。",
+        "你所學的如何預備你去幫助別人成長。"
+      ],
+      "action": "探索 Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "家庭如何一起學習和研讀聖經。",
+        "家庭如何一起禱告並彼此鼓勵。",
+        "家庭圈如何幫助一個家庭一起成長。"
+      ],
+      "action": "全家一起體驗 P2P"
+    },
+    "09": {
+      "learn": [
+        "Kingdom Stories 的聖經故事體驗。",
+        "故事如何幫助理解聖經和神子民的歷史。",
+        "每一章如何引向反思和實踐。"
+      ],
+      "action": "進入一個故事"
+    },
+    "10": {
+      "learn": [
+        "系統聖經學習的目的。",
+        "Core Foundations 如何建立堅固的根基。",
+        "學習如何在根基之上繼續。"
+      ],
+      "action": "了解學習如何運作"
+    },
+    "11": {
+      "learn": [
+        "學習如何帶來實踐。",
+        "它如何塑造日常生活、關係和決定。",
+        "學習如何成為對他人的服事。"
+      ],
+      "action": "探索恩賜與服事"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "關於 P2P",
+    "languagesLabel": "音訊與字幕",
+    "voice": "配音",
+    "subtitles": "字幕",
+    "off": "關閉",
+    "original": "原音",
+    "man": "男聲",
+    "woman": "女聲",
+    "done": "完成",
+    "speedTitle": "播放速度",
+    "speedLabel": "播放速度 {speed}x",
+    "normal": "正常",
+    "speedUnavailable": "此裝置不支援該速度。",
+    "play": "播放",
+    "pause": "暫停",
+    "position": "播放位置",
+    "subtitlesOn": "開啟字幕",
+    "subtitlesOff": "關閉字幕",
+    "fullscreen": "全螢幕",
+    "exitFullscreen": "離開全螢幕",
+    "close": "關閉",
+    "thanks": "感謝觀看",
+    "watchAgain": "再看一次",
+    "error": "無法播放影片。請檢查網路連線後重試。你的播放位置已儲存。",
+    "retry": "重試",
+    "englishOnly": "這部影片為英語。其他語言發布後將顯示在這裡。",
+    "audioMissing": "{lang}配音暫不提供——原音搭配{lang}字幕。",
+    "allMissing": "此影片暫無{lang}版本——原音搭配英文字幕。"
   }
 }

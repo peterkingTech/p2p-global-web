@@ -31,6 +31,7 @@ export const exploreLinks = [
   { key: "gifts", href: "/gifts" },
   { key: "missions", href: "/missions" },
   { key: "about", href: "/about" },
+  { key: "films", href: "/films" },
 ] as const;
 
 export const footerGroups = [
@@ -47,6 +48,7 @@ export const footerGroups = [
   {
     key: "groupLearn",
     links: [
+      { key: "learning", href: "/how-it-works/learning" },
       { key: "kingdomSchool", href: "/how-it-works/kingdom-school" },
       { key: "bible", href: "/how-it-works/bible" },
       { key: "kingdomStories", href: "/kingdom-stories" },
@@ -67,6 +69,7 @@ export const footerGroups = [
     key: "groupAbout",
     links: [
       { key: "about", href: "/about" },
+      { key: "films", href: "/films" },
       { key: "faq", href: "/faq" },
       { key: "join", href: "/join" },
     ],
@@ -150,6 +153,7 @@ export const appAreaKeys = ["home", "learning", "bible", "messages", "profile", 
 
 export const howItWorksTopics = [
   { key: "gettingStarted", href: "/how-it-works/getting-started", icon: "🌰" },
+  { key: "learning", href: "/how-it-works/learning", icon: "🌱" },
   { key: "kingdomSchool", href: "/how-it-works/kingdom-school", icon: "📖" },
   { key: "bible", href: "/how-it-works/bible", icon: "📜" },
   { key: "livingTree", href: "/how-it-works/living-tree", icon: "🌳" },

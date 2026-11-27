@@ -38,7 +38,7 @@
     "vision": "Vision",
     "howItWorks": "How It Works",
     "discipleship": "Discipleship",
-    "kingdomSchool": "Kingdom School & Learning",
+    "kingdomSchool": "Kingdom School",
     "bible": "Bible & Deep Study",
     "livingTree": "The Living Tree",
     "peerGuide": "Peer Guides",
@@ -58,7 +58,9 @@
     "freeNote": "Free for individuals, families, churches, schools, organizations, communities, and other groups and institutions.",
     "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
     "poweredBy": "Powered by Amen Kingdom Tech Ministry",
-    "navLabel": "Footer"
+    "navLabel": "Footer",
+    "films": "About P2P Films",
+    "learning": "Learning"
   },
   "Hero": {
     "eyebrowSuffix": "Peer to Peer Global Discipleship Network",
@@ -69,9 +71,10 @@
     "description": "P2P Global is a peer-to-peer discipleship network — people helping people grow through Scripture, learning, relationships, application and service.",
     "ctaExperience": "Experience P2P",
     "ctaVision": "Explore the Vision",
-    "understandVsExperience": "This website helps you understand P2P. The app is where you experience it.",
+    "understandLine1": "This website helps you understand P2P.",
+    "understandLine2": "The app is where you experience it.",
     "discoverJourney": "Discover the Journey ↓",
-    "imageAlt": "A small group of adults sitting together at home in conversation"
+    "imageAlt": "People sitting in a circle, studying open Bibles together"
   },
   "HeroVideo": {
     "ariaLabel": "Many hands together holding up one Bible"
@@ -112,8 +115,8 @@
       "description": "How the journey begins — from joining to walking with a peer guide."
     },
     "kingdomSchool": {
-      "title": "Kingdom School & Learning",
-      "description": "Core Foundations (more than 180 lessons, and growing), Kingdom Stories, the Learning Centre, Study Together, and evaluation."
+      "title": "Kingdom School",
+      "description": "Structured Kingdom education, beginning with Core Foundations (more than 180 lessons, and growing)."
     },
     "bible": {
       "title": "Bible & Deep Study",
@@ -150,6 +153,10 @@
     "grain": {
       "title": "Grain and Invitations",
       "description": "Inviting others into the journey — a testimony, not a score."
+    },
+    "learning": {
+      "title": "Learning",
+      "description": "How people learn, understand, participate and grow — the Learning Centre, Study Together and evaluation."
     }
   },
   "JesusCenter": {
@@ -855,11 +862,11 @@
     }
   },
   "KingdomSchoolPage": {
-    "metaTitle": "Kingdom School & Learning",
-    "metaDescription": "How learning works in P2P: Kingdom School and Core Foundations (more than 180 lessons, and growing), Kingdom Stories, the Learning Centre and Study Together.",
-    "heroEyebrow": "Kingdom School & Learning",
-    "heroTitle": "Learning that leads to growth.",
-    "heroSubtitle": "Free, at your own pace, rooted in Scripture — and shared with others.",
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School is P2P's structured Kingdom education, beginning with Core Foundations — more than 180 lessons, and growing.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "A strong biblical foundation.",
+    "heroSubtitle": "Structured Kingdom education — lessons, assessment and deeper training, free and at your own pace.",
     "prose1Eyebrow": "The Learning Environment",
     "prose1Heading": "Many ways to learn. One direction.",
     "prose1Body": "Learning in P2P is not limited to one course or one kind of content. The Learning area of the app brings several experiences together. The Bible is not one of them — it is a primary experience with its own place beside Learning. Everything points to the same goal: understanding Scripture and living it out.",
@@ -928,7 +935,10 @@
       "AI is not the evaluator. People help people grow."
     ],
     "continueEyebrow": "Keep Exploring",
-    "totalValue": "More than 180, and growing"
+    "totalValue": "More than 180, and growing",
+    "introEyebrow": "What Kingdom School Is",
+    "introHeading": "Structured Kingdom education",
+    "introBody": "Kingdom School is the structured part of learning in P2P: lessons arranged in courses, each with an assessment, that build a strong biblical foundation. It begins with Core Foundations and continues with further Kingdom School learning."
   },
   "LivingTreePage": {
     "metaTitle": "The Living Tree",
@@ -1638,5 +1648,203 @@
     "inAppBadge": "In the app",
     "closing": "Discover the story. Explore the truth. Continue your journey in the P2P Global app.",
     "cta": "Experience Kingdom Stories in the App"
+  },
+  "Films": {
+    "metaTitle": "About P2P Films",
+    "metaDescription": "Eleven short films introducing P2P Global — the vision, peer guides, churches, families, the Bible, learning, and living it out.",
+    "heroEyebrow": "About P2P",
+    "heroTitle": "Discover the vision, purpose and experiences of P2P Global.",
+    "heroSubtitle": "Eleven films — from The Habakkuk 2:14 Movement to how learning becomes living.",
+    "featuredEyebrow": "Featured film",
+    "groupEyebrow": "Part {n}",
+    "groups": {
+      "vision": "Our Vision",
+      "together": "Growing Together",
+      "living": "Learning and Living"
+    },
+    "playLabel": "Play {title}",
+    "close": "Close",
+    "filmLabel": "Film",
+    "watch": "Watch · {duration}",
+    "languageNote": "Choose a voice and subtitles with the language button in the player. More languages appear as each one is reviewed and published.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "As the waters cover the sea",
+    "homeBody": "Start with the film that introduces the movement — the spiritual need, the call to know and live God's Word, the responsibility to share it, and the vision of the earth filled with His glory. Ten more short films explain each part of P2P.",
+    "homeCta": "Watch all eleven films",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "The P2P movement — its vision, its biblical foundation and its global discipleship mission."
+      },
+      "02": {
+        "title": "The P2P Global Vision",
+        "description": "Why P2P exists: its vision and mission, and why it matters that everyone is learning from someone and helping someone grow."
+      },
+      "03": {
+        "title": "Welcome to P2P",
+        "description": "A welcome to P2P and the basic experience of the network."
+      },
+      "04": {
+        "title": "What Is a Peer Guide?",
+        "description": "Peer guidance: the relationship between a guide and a learner, and how discipleship relationships work."
+      },
+      "05": {
+        "title": "A Church That Makes Disciples",
+        "description": "How P2P supports churches and their discipleship communities."
+      },
+      "06": {
+        "title": "The Bible and Deep Study",
+        "description": "The Bible experience in P2P, and Deep Study for going further."
+      },
+      "07": {
+        "title": "Learning in P2P",
+        "description": "How learning works throughout P2P."
+      },
+      "08": {
+        "title": "Discipleship Begins at Home",
+        "description": "Family discipleship and the Family Circle."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "The biblical storytelling experience of Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Structured biblical learning, building a strong foundation."
+      },
+      "11": {
+        "title": "From Learning to Living",
+        "description": "How learning leads to practical application, transformed relationships and service."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Watch the film",
+    "learnHeading": "What you'll learn in this film",
+    "01": {
+      "learn": [
+        "The spiritual need, and the call to know and live God's Word.",
+        "Our responsibility to share it — through relationships and across generations.",
+        "The vision of the earth filled with the knowledge of the glory of the Lord."
+      ],
+      "action": "Watch all the films"
+    },
+    "02": {
+      "learn": [
+        "Why P2P exists.",
+        "Its vision (Habakkuk 2:14) and its mission (2 Timothy 2:2).",
+        "Why it matters that everyone is learning from someone and helping someone grow."
+      ],
+      "action": "Discover how P2P works"
+    },
+    "03": {
+      "learn": [
+        "What P2P is, and the welcome it offers.",
+        "The basic experience of the network.",
+        "Where your journey begins."
+      ],
+      "action": "Experience P2P"
+    },
+    "04": {
+      "learn": [
+        "What a peer guide is, and why peer guidance exists.",
+        "The relationship between a guide and a learner, and how it supports discipleship.",
+        "That a peer guide never replaces Christ, Scripture, the Holy Spirit or the local church."
+      ],
+      "action": "See how discipleship multiplies"
+    },
+    "05": {
+      "learn": [
+        "How P2P supports a church's discipleship work.",
+        "How a church community learns and grows together.",
+        "How P2P serves the local church rather than replacing it."
+      ],
+      "action": "Bring P2P to your church"
+    },
+    "06": {
+      "learn": [
+        "The Bible experience in P2P.",
+        "What Deep Study is, and how it differs from ordinary Bible reading.",
+        "Why Scripture is at the center of everything in P2P."
+      ],
+      "action": "See how learning works"
+    },
+    "07": {
+      "learn": [
+        "How learning works throughout P2P.",
+        "That learning means understanding, participation, assessment and application — not only watching.",
+        "How what you learn prepares you to help someone else grow."
+      ],
+      "action": "Explore Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "How families learn together and study Scripture.",
+        "How families pray together and encourage one another.",
+        "How the Family Circle helps a family grow together."
+      ],
+      "action": "Experience P2P as a family"
+    },
+    "09": {
+      "learn": [
+        "The biblical storytelling experience of Kingdom Stories.",
+        "How the stories help you understand Scripture and the story of God's people.",
+        "How each chapter leads to reflection and application."
+      ],
+      "action": "Step into a story"
+    },
+    "10": {
+      "learn": [
+        "The purpose of structured biblical learning.",
+        "How Core Foundations builds a strong foundation.",
+        "How learning continues beyond the foundations."
+      ],
+      "action": "See how learning works"
+    },
+    "11": {
+      "learn": [
+        "How learning leads to practical application.",
+        "How it shapes everyday life, relationships and decisions.",
+        "How learning becomes service to others."
+      ],
+      "action": "Discover gifts and service"
+    }
+  },
+  "LearningPage": {
+    "metaTitle": "Learning",
+    "metaDescription": "How people learn, understand, participate and grow through P2P — the learning experiences, the Learning Centre and how learning is evaluated.",
+    "heroEyebrow": "Learning",
+    "heroTitle": "Learning that leads to growth.",
+    "heroSubtitle": "Understanding, participation, assessment and application — free, at your own pace, rooted in Scripture and shared with others."
+  },
+  "FilmPlayer": {
+    "kicker": "About P2P",
+    "languagesLabel": "Audio and subtitles",
+    "voice": "Voice",
+    "subtitles": "Subtitles",
+    "off": "Off",
+    "original": "original",
+    "man": "man",
+    "woman": "woman",
+    "done": "Done",
+    "speedTitle": "Playback speed",
+    "speedLabel": "Playback speed {speed}x",
+    "normal": "Normal",
+    "speedUnavailable": "This speed is not available on this device.",
+    "play": "Play",
+    "pause": "Pause",
+    "position": "Playback position",
+    "subtitlesOn": "Turn subtitles on",
+    "subtitlesOff": "Turn subtitles off",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen",
+    "close": "Close",
+    "thanks": "Thank you for watching",
+    "watchAgain": "Watch again",
+    "error": "The video could not be played. Check your connection and try again. Your place is saved.",
+    "retry": "Try again",
+    "englishOnly": "This film is in English. Other languages will appear here as soon as they are published.",
+    "audioMissing": "Voice-over in {lang} is not available yet — original audio with {lang} subtitles.",
+    "allMissing": "This video is not yet available in {lang} — original English audio and subtitles."
   }
 }

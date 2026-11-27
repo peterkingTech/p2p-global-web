@@ -7,6 +7,7 @@ import CinematicMedia from "@/components/media/CinematicMedia";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { pageMetadata } from "@/lib/seo";
 import { growthStageKeys, growthStageMeta, growthDimensionKeys, treeBiologyKeys } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 const stagePhotos: Record<(typeof growthStageKeys)[number], string> = {
   seed: "treeSeed",
@@ -31,6 +32,8 @@ export default async function LivingTreePage() {
   return (
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} />
+
+      <TopicFilm id="11" actionHref="/gifts" />
 
       <Prose eyebrow={t("prose1Eyebrow")} heading={t("prose1Heading")}>
         <p>{t("prose1Body1")}</p>

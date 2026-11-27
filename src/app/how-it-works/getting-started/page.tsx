@@ -5,6 +5,7 @@ import Prose from "@/components/sections/Prose";
 import Reveal from "@/components/motion/Reveal";
 import { pageMetadata } from "@/lib/seo";
 import { gettingStartedStepKeys, gettingStartedStepNumbers } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("GettingStartedPage");
@@ -18,6 +19,8 @@ export default async function GettingStartedPage() {
   return (
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} />
+
+      <TopicFilm id="03" actionHref="/join" />
 
       <section className="bg-paper py-24 text-ink">
         <div className="mx-auto max-w-2xl px-6">

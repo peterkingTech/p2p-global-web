@@ -4,6 +4,7 @@ import Reveal from "@/components/motion/Reveal";
 import MediaCard from "@/components/sections/MediaCard";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { treeJourneyKeys, treeJourneyIcons, growthDimensionKeys } from "@/content/copy";
+import FilmCard from "@/components/films/FilmCard";
 
 const mediaKeys: Record<(typeof treeJourneyKeys)[number], string> = {
   seed: "treeSeed",
@@ -59,6 +60,12 @@ export default async function TreeJourney() {
           ))}
         </div>
       </Reveal>
+
+      <div className="mx-auto mt-14 max-w-5xl px-6">
+        <Reveal>
+          <FilmCard id="11" variant="inline" tone="light" />
+        </Reveal>
+      </div>
 
       <Reveal className="mt-12 text-center">
         <Link

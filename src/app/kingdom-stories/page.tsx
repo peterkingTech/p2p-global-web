@@ -9,6 +9,7 @@ import Reveal from "@/components/motion/Reveal";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { pageMetadata } from "@/lib/seo";
 import { kingdomStoryCategories, kingdomStoryAreas, kingdomStoryFurtherReading } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("KingdomStoriesPage");
@@ -24,10 +25,13 @@ export default async function KingdomStoriesPage() {
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} />
 
+      <TopicFilm id="09" actionHref="#preview" />
+
       <Prose eyebrow={t("introEyebrow")} heading={t("introHeading")}>
         <p>{t("introBody1")}</p>
         <p>{t("introBody2")}</p>
       </Prose>
+
 
       <KingdomStoriesExperience />
 

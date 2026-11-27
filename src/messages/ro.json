@@ -7,14 +7,21 @@
     "fullName": "Peer to Peer Global Discipleship Network",
     "centerLine1": "Nu lucrarea noastră. Lucrarea Lui.",
     "centerLine2": "Nu slava noastră. Slava Lui.",
-    "centerLine3": "Isus Hristos în centru."
+    "centerLine3": "Isus Hristos în centru.",
+    "tagline": "Fiecare învață de la cineva și ajută pe cineva să crească.",
+    "positioning": "Îi echipăm pe credincioși să crească în Hristos. Fiecare învață de la cineva. Fiecare ajută pe cineva să crească. Înrădăcinați în Scriptură. Cu Isus în centru. Pentru slava Lui."
   },
   "Nav": {
     "vision": "Viziune",
     "howItWorks": "Cum funcționează",
     "experienceP2p": "Experimentează P2P",
     "openMenu": "Deschide meniul",
-    "closeMenu": "Închide meniul"
+    "closeMenu": "Închide meniul",
+    "learning": "Învățare",
+    "stories": "Kingdom Stories",
+    "explore": "Descoperă P2P",
+    "primary": "Navigare principală",
+    "skipToContent": "Salt la conținut"
   },
   "Footer": {
     "vision": "Viziune",
@@ -29,35 +36,99 @@
     "privacy": "Confidențialitate",
     "terms": "Termeni",
     "contact": "Contact",
-    "poweredBy": "Susținut de Amen Kingdom Tech Ministry"
+    "poweredBy": "Susținut de Amen Kingdom Tech Ministry",
+    "groupUnderstand": "Înțelege P2P",
+    "groupLearn": "Învață și crește",
+    "groupCommunity": "Comunitate",
+    "groupAbout": "Despre",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Biblia și studiul aprofundat",
+    "livingTree": "Pomul Viu",
+    "peerGuide": "Ghizi",
+    "gifts": "Daruri și slujire",
+    "messaging": "Mesaje și P2P Mail",
+    "about": "Despre P2P",
+    "join": "Trăiește P2P",
+    "freeNote": "Gratuit pentru persoane, familii, biserici, școli, organizații, comunități și alte grupuri și instituții.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Subsol",
+    "films": "Filme despre P2P",
+    "learning": "Învățare"
   },
   "Hero": {
     "ctaExperience": "Experimentează P2P",
-    "understandVsExperience": "Acest site te ajută să înțelegi P2P. Aplicația este locul unde o experimentezi.",
-    "discoverJourney": "Descoperă călătoria ↓"
+    "understandLine1": "Acest site te ajută să înțelegi P2P.",
+    "understandLine2": "Aplicația este locul unde o experimentezi.",
+    "discoverJourney": "Descoperă călătoria ↓",
+    "titleLine1": "Fiecare învață de la cineva.",
+    "titleLine2": "Fiecare ajută pe cineva să crească.",
+    "tagline1": "Îi echipăm pe credincioși să crească în Hristos.",
+    "tagline2": "Înrădăcinați în Scriptură. Cu Isus în centru. Pentru slava Lui.",
+    "description": "P2P Global este o rețea de ucenicie de la om la om — oameni care îi ajută pe alții să crească prin Scriptură, învățare, relații, aplicare și slujire.",
+    "ctaVision": "Descoperă viziunea",
+    "imageAlt": "Oameni așezați în cerc studiază împreună Biblii deschise"
   },
   "HeroVideo": {
     "ariaLabel": "Multe mâini împreună ținând o Biblie"
   },
   "ExploreFurther": {
-    "eyebrow": "Aprofundează"
+    "eyebrow": "Aprofundează",
+    "heading": "Înțelege fiecare parte înainte s-o trăiești.",
+    "body": "Fiecare parte a P2P este explicată pe pagina ei. Citește ce contează pentru tine acum sau revino mai târziu — în aplicație o trăiești."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
-      "title": "Primii pași"
+      "title": "Primii pași",
+      "description": "Cum începe drumul — de la înscriere până la mersul alături de un ghid."
     },
     "generationalForest": {
-      "title": "Pădurea Generațională"
+      "title": "Pădurea Generațională",
+      "description": "Cum se înmulțește ucenicia de-a lungul generațiilor de relații."
     },
     "prayer": {
-      "title": "Rugăciune"
+      "title": "Rugăciune",
+      "description": "Rugăciunea împletită cu ucenicia de zi cu zi, disponibilă în aplicație la „Mai mult”."
     },
     "grain": {
-      "title": "Grâu și Invitații"
+      "title": "Grâu și Invitații",
+      "description": "Să-i inviți pe alții pe acest drum — o mărturie, nu un punctaj."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Formare structurată în Împărăție, începând cu Core Foundations (peste 180 de lecții, și tot mai multe)."
+    },
+    "bible": {
+      "title": "Biblia și studiul aprofundat",
+      "description": "Citirea obișnuită a Scripturii, studiul biblic ghidat și studiul aprofundat pentru o înțelegere mai profundă."
+    },
+    "livingTree": {
+      "title": "Pomul Viu",
+      "description": "Cum se vede creșterea: participare, învățare, aplicare și slujire."
+    },
+    "peerGuide": {
+      "title": "Ghizi",
+      "description": "Să însoțești pe cineva — și să devii capabil să ghidezi pe altcineva."
+    },
+    "studyTogether": {
+      "title": "Studiem împreună",
+      "description": "O experiență comună de învățare care sprijină fiecare domeniu de învățare."
+    },
+    "messaging": {
+      "title": "Mesaje și P2P Mail",
+      "description": "Conversații private, grupuri private, apeluri și căsuța oficială P2P Mail."
+    },
+    "profile": {
+      "title": "Profilul meu",
+      "description": "Drumul tău într-un singur loc — Pomul tău Viu, etapa de creștere și reperele tale."
+    },
+    "learning": {
+      "title": "Învățare",
+      "description": "Cum învață, înțeleg, participă și cresc oamenii — Centrul de învățare, studiul împreună și evaluarea."
     }
   },
   "JesusCenter": {
-    "heading": "Isus Hristos în centru."
+    "heading": "Isus Hristos în centru.",
+    "body": "P2P nu este eroul acestei povești. Este un instrument care îi ajută pe credincioși să învețe, să crească, să meargă alături de alții, să slujească și să se înmulțească. Nu Îl înlocuiește pe Isus Hristos, Scriptura, Duhul Sfânt, biserica locală sau pe păstorii și liderii pe care Dumnezeu i-a dat Bisericii Sale."
   },
   "Scripture": {
     "vision": {
@@ -68,7 +139,8 @@
     "mission": {
       "eyebrow": "Misiune",
       "reference": "2 Timotei 2:2",
-      "text": "Și ce ai auzit de la mine, în fața multor martori, încredințează la oameni de încredere, care să fie în stare să învețe și pe alții."
+      "text": "Și ce ai auzit de la mine, în fața multor martori, încredințează la oameni de încredere, care să fie în stare să învețe și pe alții.",
+      "footer": "Fiecare învață de la cineva și ajută pe cineva să crească. Acesta este modelul de ucenicie al P2P."
     },
     "gifts": {
       "reference": "1 Petru 4:10",
@@ -111,13 +183,16 @@
     "eyebrow": "Cum se multiplică ucenicii",
     "steps": {
       "learn": {
-        "title": "EU ÎNVĂȚ"
+        "title": "EU ÎNVĂȚ",
+        "body": "Să primești de la un ghid — Scriptură, conversație și învățare."
       },
       "grow": {
-        "title": "EU CRESC"
+        "title": "EU CRESC",
+        "body": "Rădăcinile se adâncesc. Învățătura este înțeleasă și aplicată. Credința se maturizează."
       },
       "helpSomeone": {
-        "title": "AJUT PE CINEVA SĂ CREASCĂ"
+        "title": "AJUT PE CINEVA SĂ CREASCĂ",
+        "body": "Să mergi alături de cineva și să împărtășești ce te-au învățat alții — în relație, nu în ierarhie."
       },
       "theyHelp": {
         "title": "EI AJUTĂ PE CINEVA SĂ CREASCĂ",
@@ -126,28 +201,56 @@
       "multiply": {
         "title": "UCENICII SE MULTIPLICĂ",
         "body": "Impactul generațional se extinde."
+      },
+      "nations": {
+        "title": "NAȚIUNILE",
+        "body": "Viziunea: pământul plin de cunoștința slavei Domnului."
       }
-    }
+    },
+    "heading": "O persoană ajută pe alta să crească",
+    "body": "O persoană învață. O persoană crește. O persoană ajută pe alta să crească. Aceea, la rândul ei, ajută pe altcineva să crească. Acesta este modelul generațional din 2 Timotei 2:2.",
+    "ctaPeerGuide": "Ghizi",
+    "ctaForest": "Pădurea generațiilor"
   },
   "TreeJourney": {
     "heading": "O Călătorie, Nu un Statut",
     "stages": {
       "sprout": {
-        "title": "LĂSTAR"
+        "title": "LĂSTAR",
+        "body": "Primele semne de creștere — participarea și învățarea au început."
       },
       "young": {
-        "title": "COPAC TÂNĂR"
+        "title": "COPAC TÂNĂR",
+        "body": "Rădăcini care se adâncesc prin învățare și o creștere care devine vizibilă în practică."
       },
       "fruitful": {
-        "title": "COPAC RODITOR"
+        "title": "COPAC RODITOR",
+        "body": "Învățătură aplicată în viață și împărtășită în slujire — rod pe care alții îl pot vedea."
       },
       "forestBuilder": {
-        "title": "CONSTRUCTOR DE PĂDURE"
+        "title": "CONSTRUCTOR DE PĂDURE",
+        "body": "Să-i ajuți pe alții să crească, iar ei, la rândul lor, să-i ajute pe alții — ucenicia se înmulțește."
       },
       "forestNations": {
-        "title": "PĂDUREA NAȚIUNILOR"
+        "title": "PĂDUREA NAȚIUNILOR",
+        "body": "Viziunea din Habacuc 2:14 — un orizont al viziunii, nu o afirmație despre extinderea actuală."
+      },
+      "seed": {
+        "title": "SĂMÂNȚĂ ADORMITĂ",
+        "body": "Drumul începe. Ceva a fost sădit."
       }
-    }
+    },
+    "eyebrow": "Pomul Viu",
+    "body": "Pomul Viu face vizibilă dezvoltarea unui participant în ucenicie — semnele participării, învățării, aplicării și slujirii sale. Nu este un joc, un clasament sau o măsură a valorii cuiva.",
+    "ariaLabel": "Etapele de creștere ale Pomului Viu P2P",
+    "dimensionsEyebrow": "Creșterea se vede în patru dimensiuni",
+    "dimensions": {
+      "participation": "Participare",
+      "learning": "Învățare",
+      "application": "Aplicare",
+      "service": "Slujire"
+    },
+    "learnMore": "Cum se vede creșterea"
   },
   "BodyOfChristEngine": {
     "eyebrow": "Fiecare Credincios Are Daruri",
@@ -185,6 +288,11 @@
         "title": "DARURI DE SLUJIRE",
         "examples": "Evanghelizare, rugăciune și mijlocire, închinare, ucenicie, învățătură biblică",
         "outcome": "MULTIPLICARE SPIRITUALĂ"
+      },
+      "practical": {
+        "title": "AJUTOR PRACTIC",
+        "examples": "Ospitalitate, transport, traducere, organizare, ajutor zilnic pentru cei în nevoie",
+        "outcome": "ÎI ÎNTĂREȘTE PE ALȚII"
       }
     },
     "examples": {
@@ -220,7 +328,8 @@
         ],
         "body": "Creează resurse vizuale, sprijină comunități de închinare și contribuie la materiale de ucenicie."
       }
-    }
+    },
+    "intro": "Trupul lui Hristos are multe mădulare, iar credincioșii au daruri diferite. Ce înveți poate modela felul în care slujești, iar cunoștințele, experiența și abilitățile pe care ți le-a dat Dumnezeu pot întări pe altcineva. Ucenicia devine slujire — iar slujirea este ispravnicie credincioasă, nu statut."
   },
   "KingdomServiceNetwork": {
     "eyebrow": "O Viziune Asupra Modului în Care Slujesc Credincioșii",
@@ -243,25 +352,40 @@
       "translation": "Disponibil pentru a ajuta la traducerea materialelor de ucenicie",
       "programming": "Disponibil pentru a preda programare",
       "worshipMusic": "Pot ajuta cu închinarea și muzica"
-    }
+    },
+    "disclaimer": "Acestea sunt exemple care ilustrează viziunea, nu un catalog activ. P2P nu este o piață comercială, o platformă de freelancing sau un catalog de servicii plătite — în centrul lui sunt slujirea, ispravnicia și sprijinirea celorlalți. Orice funcție de descoperire a darurilor ar necesita protecție, confidențialitate și moderare potrivite cu ceea ce se oferă."
   },
   "Ecosystem": {
     "explore": "Explorează",
     "items": {
       "prayer": {
-        "title": "RUGĂCIUNE"
+        "title": "RUGĂCIUNE",
+        "body": "Rugăciunea împletită cu ucenicia zilnică — oameni reali, rugăciuni reale, fără clasamente."
       },
       "family": {
-        "title": "FAMILIE"
+        "title": "FAMILIE",
+        "body": "Cercul Familiei — să vă adunați, să învățați, să vă rugați și să creșteți împreună acasă."
       },
       "church": {
-        "title": "BISERICĂ"
+        "title": "BISERICĂ",
+        "body": "P2P slujește bisericii locale și comunității ei de ucenicie. Nu o înlocuiește."
       },
       "missions": {
         "title": "MISIUNI",
         "body": "Vezi câmpul. Ascultă povestea. Roagă-te pentru lucrători."
+      },
+      "study": {
+        "title": "STUDIEM ÎMPREUNĂ",
+        "body": "Învățare comună care sprijină fiecare etapă a drumului de învățare."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Să cunoști povestea poporului lui Dumnezeu și a Bisericii Sale."
       }
-    }
+    },
+    "eyebrow": "Unde se trăiește ucenicia",
+    "heading": "Familii. Biserici. Comunități.",
+    "intro": "Ucenicia ține de relații. P2P o sprijină acolo unde oamenii aparțin deja — acasă, în biserica locală și în comunitățile pe care le slujesc."
   },
   "GlobalCommunity": {
     "eyebrow": "Comunitate Globală",
@@ -282,7 +406,11 @@
     }
   },
   "KingdomStoriesPreview": {
-    "readStory": "Citește povestea"
+    "readStory": "Citește povestea",
+    "eyebrow": "Kingdom Stories",
+    "heading": "Cunoaște povestea poporului lui Dumnezeu",
+    "body": "De la istoria biblică și viața lui Isus până la Biserica primară, Părinții Bisericii, istoria creștină și răspândirea Evangheliei — povestită cu grijă, ca să fie înțeleasă, nu doar răsfoită.",
+    "exploreAll": "Descoperă Kingdom Stories"
   },
   "Faq": {
     "eyebrow": "Întrebări",
@@ -351,6 +479,301 @@
   "FinalCTA": {
     "headingLine1": "Fiecare învață de la cineva.",
     "question": "Pe cine vei ajuta să crească?",
-    "ctaExperience": "Experimentează P2P"
+    "ctaExperience": "Experimentează P2P",
+    "headingLine2": "Fiecare ajută pe cineva să crească.",
+    "ctaExplore": "Descoperă viziunea",
+    "freeNote": "Gratuit pentru persoane, familii, biserici, școli, organizații, comunități și alte grupuri și instituții."
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global este o rețea de ucenicie de la om la om care îi echipează pe credincioși să crească în Hristos. Fiecare învață de la cineva. Fiecare ajută pe cineva să crească. Înrădăcinați în Scriptură. Cu Isus în centru. Pentru slava Lui.",
+    "shortDescription": "Fiecare învață de la cineva și ajută pe cineva să crească."
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "De la om la om",
+    "heading": "Ucenicie care trece de la o persoană la alta",
+    "subheading": "Nu o platformă care îi învață pe oameni, ci oameni care îi ajută pe alții să crească — prin Scriptură, relații, aplicare și slujire.",
+    "learnMore": "Vezi cum funcționează",
+    "steps": {
+      "learn": {
+        "title": "Învață de la cineva",
+        "body": "Fiecare participant merge alături de un ghid — un frate sau o soră în credință care împărtășește ce a învățat și ajută la înțelegerea și aplicarea Scripturii."
+      },
+      "grow": {
+        "title": "Crește în Hristos",
+        "body": "Creșterea este înrădăcinată în Scriptură și se vede în viață: învățătură înțeleasă, aplicată și trăită în slujire."
+      },
+      "guide": {
+        "title": "Ajută pe cineva să crească",
+        "body": "Ce ai primit, transmiți mai departe. Cu timpul, fiecare participant devine capabil să însoțească pe altcineva — după modelul din 2 Timotei 2:2."
+      }
+    },
+    "notEyebrow": "Ce nu înlocuiește P2P",
+    "notItems": [
+      "P2P nu Îl înlocuiește pe Isus Hristos, Scriptura, Duhul Sfânt, biserica locală sau pe păstorii și liderii legitimi ai bisericii.",
+      "P2P nu prezintă IA ca profesor, mentor, păstor sau evaluator spiritual. Oamenii sunt cei care îi ajută pe oameni să crească."
+    ]
+  },
+  "LearningJourney": {
+    "eyebrow": "Scriptură și învățare",
+    "heading": "Înrădăcinați în Scriptură. Învățând împreună.",
+    "body": "Învățarea în P2P nu este un singur curs sau o bibliotecă de conținut. Ea aduce împreună citirea Bibliei, ucenicia structurată, istoria Bisericii și studiul în comun — arătând mereu spre Scriptura însăși.",
+    "items": {
+      "bible": {
+        "title": "Biblia",
+        "body": "Biblia este o zonă principală a aplicației, separată de învățare — citirea obișnuită a Scripturii, studiu biblic ghidat și studiu aprofundat pentru o înțelegere mai profundă."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Învățare structurată în ucenicie, începând cu Core Foundations — în prezent 188 de lecții publicate în trei cursuri, parcurse chiar de la începutul drumului — și mergând mai departe."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Să cunoști povestea poporului lui Dumnezeu — de la istoria biblică și viața lui Isus până la Biserica primară, istoria creștină și răspândirea Evangheliei."
+      },
+      "studyTogether": {
+        "title": "Studiem împreună",
+        "body": "Să înveți alături de alții, ca înțelegerea să fie împărtășită, verificată și aplicată — nu doar consumată de unul singur."
+      }
+    },
+    "ctaLearning": "Descoperă Kingdom School",
+    "ctaBible": "Biblia și studiul aprofundat"
+  },
+  "AppExperience": {
+    "eyebrow": "Înțelege aici. Trăiește în aplicație.",
+    "heading": "Unde se trăiește P2P",
+    "body": "Acest site explică P2P. În aplicația mobilă oamenii participă cu adevărat — la Scriptură, învățare, relații, rugăciune, în familie și în biserică. Acestea sunt zonele ei principale:",
+    "areas": {
+      "home": {
+        "title": "Acasă",
+        "body": "Un punct de pornire personal — continuă-ți drumul de ucenicie, vezi ce contează acum și ajungi la părțile importante ale P2P."
+      },
+      "learning": {
+        "title": "Învățare",
+        "body": "Zona centrală de învățare: Kingdom School, Kingdom Stories, Centrul de învățare, studiul împreună și alte experiențe de învățare ghidate."
+      },
+      "bible": {
+        "title": "Biblia",
+        "body": "Scriptura are locul ei, separat de învățare — citirea obișnuită a Bibliei și studiu biblic ghidat, inclusiv studiul aprofundat."
+      },
+      "messages": {
+        "title": "Mesaje",
+        "body": "Conversații private și relații de ucenicie — cu P2P Mail, căsuța oficială a P2P, în spațiul ei propriu."
+      },
+      "profile": {
+        "title": "Profilul meu",
+        "body": "Drumul tău într-un singur loc, inclusiv Pomul tău Viu și reperele care arată cum crești."
+      },
+      "more": {
+        "title": "Mai mult",
+        "body": "Zone suplimentare, inclusiv Rugăciune și Descoperă."
+      }
+    },
+    "cta": "Trăiește P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Pagina nu a fost găsită",
+    "eyebrow": "404",
+    "heading": "Această pagină nu a fost găsită.",
+    "body": "Este posibil ca pagina să fi fost mutată. Poți reveni la pagina principală sau poți vedea cum funcționează P2P.",
+    "home": "Înapoi la pagina principală",
+    "howItWorks": "Cum funcționează P2P"
+  },
+  "ErrorPage": {
+    "eyebrow": "Ceva n-a mers bine",
+    "heading": "Această pagină nu s-a putut încărca.",
+    "retry": "Încearcă din nou",
+    "home": "Înapoi la pagina principală"
+  },
+  "Films": {
+    "metaTitle": "Filme despre P2P",
+    "metaDescription": "Unsprezece filme scurte care prezintă P2P Global — viziunea, ghizii, bisericile, familiile, Biblia, învățarea și viața care izvorăște din ea.",
+    "heroEyebrow": "Despre P2P",
+    "heroTitle": "Descoperă viziunea, scopul și experiențele P2P Global.",
+    "heroSubtitle": "Unsprezece filme — de la „The Habakkuk 2:14 Movement” până la felul în care învățarea devine viață.",
+    "featuredEyebrow": "Film principal",
+    "groupEyebrow": "Partea {n}",
+    "groups": {
+      "vision": "Viziunea noastră",
+      "together": "Creștem împreună",
+      "living": "Învățăm și trăim"
+    },
+    "playLabel": "Redă {title}",
+    "close": "Închide",
+    "filmLabel": "Film",
+    "watch": "Vizionează · {duration}",
+    "languageNote": "Alege o voce și subtitrări cu butonul de limbă din player. Vor apărea mai multe limbi pe măsură ce sunt verificate și publicate.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Cum acoperă apele fundul mării",
+    "homeBody": "Începe cu filmul care prezintă mișcarea — nevoia spirituală, chemarea de a cunoaște și de a trăi Cuvântul lui Dumnezeu, responsabilitatea de a-l transmite și viziunea unui pământ plin de slava Lui. Alte zece filme scurte explică fiecare parte a P2P.",
+    "homeCta": "Vezi toate cele unsprezece filme",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Mișcarea P2P — viziunea ei, temelia biblică și misiunea globală de ucenicie."
+      },
+      "02": {
+        "title": "Viziunea P2P Global",
+        "description": "De ce există P2P: viziunea și misiunea lui, și de ce contează ca fiecare să învețe de la cineva și să ajute pe cineva să crească."
+      },
+      "03": {
+        "title": "Bine ai venit în P2P",
+        "description": "Un bun venit în P2P și experiența de bază a rețelei."
+      },
+      "04": {
+        "title": "Ce este un ghid?",
+        "description": "Însoțirea de la om la om: relația dintre ghid și ucenic și felul în care funcționează relațiile de ucenicie."
+      },
+      "05": {
+        "title": "O biserică ce face ucenici",
+        "description": "Cum sprijină P2P bisericile și comunitățile lor de ucenicie."
+      },
+      "06": {
+        "title": "Biblia și studiul aprofundat",
+        "description": "Experiența Bibliei în P2P și studiul aprofundat pentru o înțelegere mai profundă."
+      },
+      "07": {
+        "title": "Învățând cu P2P",
+        "description": "Cum funcționează învățarea în P2P."
+      },
+      "08": {
+        "title": "Ucenicia începe acasă",
+        "description": "Ucenicia în familie și Cercul Familiei."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Experiența poveștilor biblice din Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Învățare biblică structurată care construiește o temelie solidă."
+      },
+      "11": {
+        "title": "De la învățare la viață",
+        "description": "Cum duce învățarea la aplicare, relații transformate și slujire."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Vizionează filmul",
+    "learnHeading": "Ce vei învăța din acest film",
+    "01": {
+      "learn": [
+        "Nevoia spirituală și chemarea de a cunoaște și de a trăi Cuvântul lui Dumnezeu.",
+        "Responsabilitatea noastră de a-l transmite — prin relații și de-a lungul generațiilor.",
+        "Viziunea unui pământ plin de cunoștința slavei Domnului."
+      ],
+      "action": "Vezi toate filmele"
+    },
+    "02": {
+      "learn": [
+        "De ce există P2P.",
+        "Viziunea lui (Habacuc 2:14) și misiunea lui (2 Timotei 2:2).",
+        "De ce contează ca fiecare să învețe de la cineva și să ajute pe cineva să crească."
+      ],
+      "action": "Vezi cum funcționează P2P"
+    },
+    "03": {
+      "learn": [
+        "Ce este P2P și primirea pe care o oferă.",
+        "Experiența de bază a rețelei.",
+        "Unde începe drumul tău."
+      ],
+      "action": "Trăiește P2P"
+    },
+    "04": {
+      "learn": [
+        "Ce este un ghid și de ce există însoțirea de la om la om.",
+        "Relația dintre ghid și ucenic și felul în care sprijină ucenicia.",
+        "Că un ghid nu Îl înlocuiește niciodată pe Hristos, Scriptura, Duhul Sfânt sau biserica locală."
+      ],
+      "action": "Vezi cum se înmulțește ucenicia"
+    },
+    "05": {
+      "learn": [
+        "Cum sprijină P2P lucrarea de ucenicie a unei biserici.",
+        "Cum învață și crește împreună o comunitate de biserică.",
+        "Cum slujește P2P bisericii locale în loc s-o înlocuiască."
+      ],
+      "action": "Prezintă P2P bisericii tale"
+    },
+    "06": {
+      "learn": [
+        "Experiența Bibliei în P2P.",
+        "Ce este studiul aprofundat și cum diferă de citirea obișnuită a Bibliei.",
+        "De ce Scriptura este în centrul a tot ce face P2P."
+      ],
+      "action": "Vezi cum funcționează învățarea"
+    },
+    "07": {
+      "learn": [
+        "Cum funcționează învățarea în P2P.",
+        "Că a învăța înseamnă a înțelege, a participa, a fi evaluat și a aplica — nu doar a privi.",
+        "Cum ceea ce înveți te pregătește să ajuți pe altcineva să crească."
+      ],
+      "action": "Descoperă Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Cum învață familiile împreună și studiază Scriptura.",
+        "Cum se roagă familiile împreună și se încurajează unii pe alții.",
+        "Cum ajută Cercul Familiei o familie să crească împreună."
+      ],
+      "action": "Trăiește P2P în familie"
+    },
+    "09": {
+      "learn": [
+        "Experiența poveștilor biblice din Kingdom Stories.",
+        "Cum ajută poveștile la înțelegerea Scripturii și a istoriei poporului lui Dumnezeu.",
+        "Cum fiecare capitol duce la reflecție și aplicare."
+      ],
+      "action": "Intră într-o poveste"
+    },
+    "10": {
+      "learn": [
+        "Scopul învățării biblice structurate.",
+        "Cum construiește Core Foundations o temelie solidă.",
+        "Cum continuă învățarea dincolo de fundamente."
+      ],
+      "action": "Vezi cum funcționează învățarea"
+    },
+    "11": {
+      "learn": [
+        "Cum duce învățarea la aplicare.",
+        "Cum modelează viața de zi cu zi, relațiile și deciziile.",
+        "Cum devine învățarea slujire pentru alții."
+      ],
+      "action": "Descoperă darurile și slujirea"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Despre P2P",
+    "languagesLabel": "Audio și subtitrări",
+    "voice": "Voce",
+    "subtitles": "Subtitrări",
+    "off": "Dezactivate",
+    "original": "original",
+    "man": "bărbat",
+    "woman": "femeie",
+    "done": "Gata",
+    "speedTitle": "Viteza de redare",
+    "speedLabel": "Viteza de redare {speed}x",
+    "normal": "Normală",
+    "speedUnavailable": "Această viteză nu este disponibilă pe acest dispozitiv.",
+    "play": "Redă",
+    "pause": "Pauză",
+    "position": "Poziția de redare",
+    "subtitlesOn": "Activează subtitrările",
+    "subtitlesOff": "Dezactivează subtitrările",
+    "fullscreen": "Ecran complet",
+    "exitFullscreen": "Ieși din ecran complet",
+    "close": "Închide",
+    "thanks": "Mulțumim că ai urmărit",
+    "watchAgain": "Vizionează din nou",
+    "error": "Videoclipul nu a putut fi redat. Verifică-ți conexiunea și încearcă din nou. Poziția ta a fost salvată.",
+    "retry": "Încearcă din nou",
+    "englishOnly": "Acest film este în engleză. Alte limbi vor apărea aici când vor fi publicate.",
+    "audioMissing": "Vocea în {lang} nu este încă disponibilă — audio original cu subtitrări în {lang}.",
+    "allMissing": "Acest videoclip nu este încă disponibil în {lang} — audio original și subtitrări în engleză."
   }
 }

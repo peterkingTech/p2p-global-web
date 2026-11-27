@@ -3,17 +3,21 @@ import { getTranslations } from "next-intl/server";
 import Reveal from "@/components/motion/Reveal";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { appAreaKeys } from "@/content/copy";
+import FilmCard from "@/components/films/FilmCard";
+import type { FilmId } from "@/content/films";
 
 type Props = {
   tone?: "light" | "dark";
   showCta?: boolean;
+  /** Film shown with the section (the homepage passes Welcome to P2P). */
+  filmId?: FilmId;
 };
 
 /**
  * Explains the app's main experiences. Deliberately a numbered editorial
  * list, not a tab bar — the website describes the app, it doesn't mimic it.
  */
-export default async function AppExperience({ tone = "light", showCta = true }: Props) {
+export default async function AppExperience({ tone = "light", showCta = true, filmId }: Props) {
   const t = await getTranslations("AppExperience");
   const isDark = tone === "dark";
 
@@ -34,6 +38,11 @@ export default async function AppExperience({ tone = "light", showCta = true }: 
               >
                 {t("cta")} <NextArrow />
               </Link>
+            )}
+            {filmId && (
+              <div className="mt-10">
+                <FilmCard id={filmId} variant="poster" tone={tone === "dark" ? "dark" : "light"} />
+              </div>
             )}
           </Reveal>
 

@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import Reveal from "@/components/motion/Reveal";
-import CinematicMedia from "@/components/media/CinematicMedia";
+import FilmCard from "@/components/films/FilmCard";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { ecosystem } from "@/content/copy";
 
-const featured = { family: "familyLearning", church: "churchGathered" } as const;
+/** Family and Church each show their own film (08, 05) instead of a photograph. */
+const featured = { family: "08", church: "05" } as const;
 
 /**
  * Where discipleship happens. Family and Church get photographs — they are
@@ -28,16 +29,11 @@ export default async function EcosystemStrip() {
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {big.map((item, i) => (
             <Reveal key={item.key} delay={i * 0.08}>
-              <Link href={item.href} className="group relative block aspect-[4/5] overflow-hidden rounded-2xl sm:aspect-[5/4]">
-                <CinematicMedia mediaKey={featured[item.key as keyof typeof featured]} grain={false} vignette={false} />
-                <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" aria-hidden="true" />
-                <div className="absolute inset-x-0 bottom-0 p-7 sm:p-9">
-                  <h3 className="type-card">{t(`items.${item.key}.title`)}</h3>
-                  <p className="mt-2 max-w-sm leading-relaxed text-paper/80">{t(`items.${item.key}.body`)}</p>
-                  <span className="type-eyebrow mt-5 inline-block text-sage transition-colors group-hover:text-paper">
-                    {t("explore")} <NextArrow />
-                  </span>
-                </div>
+              <FilmCard id={featured[item.key as keyof typeof featured]} variant="poster" tone="dark" />
+              <h3 className="type-card mt-6">{t(`items.${item.key}.title`)}</h3>
+              <p className="mt-2 max-w-md leading-relaxed text-paper/80">{t(`items.${item.key}.body`)}</p>
+              <Link href={item.href} className="type-eyebrow mt-5 inline-block text-sage transition-colors hover:text-paper">
+                {t("explore")} <NextArrow />
               </Link>
             </Reveal>
           ))}

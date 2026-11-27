@@ -7,14 +7,21 @@
     "fullName": "Peer to Peer Global Discipleship Network",
     "centerLine1": "Bizim işimiz değil. O'nun işi.",
     "centerLine2": "Bizim yüceliğimiz değil. O'nun yüceliği.",
-    "centerLine3": "Merkezde İsa Mesih."
+    "centerLine3": "Merkezde İsa Mesih.",
+    "tagline": "Herkes birinden öğrenir ve birinin büyümesine yardım eder.",
+    "positioning": "İmanlıları Mesih'te büyümeye donatıyoruz. Herkes birinden öğrenir. Herkes birinin büyümesine yardım eder. Kutsal Yazılar'a köklenmiş. İsa merkezli. O'nun yüceliği için."
   },
   "Nav": {
     "vision": "Vizyon",
     "howItWorks": "Nasıl çalışır",
     "experienceP2p": "P2P'yi deneyimle",
     "openMenu": "Menüyü aç",
-    "closeMenu": "Menüyü kapat"
+    "closeMenu": "Menüyü kapat",
+    "learning": "Öğrenme",
+    "stories": "Kingdom Stories",
+    "explore": "P2P'yi keşfet",
+    "primary": "Ana gezinme",
+    "skipToContent": "İçeriğe geç"
   },
   "Footer": {
     "vision": "Vizyon",
@@ -29,35 +36,99 @@
     "privacy": "Gizlilik",
     "terms": "Koşullar",
     "contact": "İletişim",
-    "poweredBy": "Amen Kingdom Tech Ministry tarafından desteklenmektedir"
+    "poweredBy": "Amen Kingdom Tech Ministry tarafından desteklenmektedir",
+    "groupUnderstand": "P2P'yi anlamak",
+    "groupLearn": "Öğren ve büyü",
+    "groupCommunity": "Topluluk",
+    "groupAbout": "Hakkında",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Kutsal Kitap ve derin çalışma",
+    "livingTree": "Yaşayan Ağaç",
+    "peerGuide": "Rehberler",
+    "gifts": "Armağanlar ve hizmet",
+    "messaging": "Mesajlar ve P2P Mail",
+    "about": "P2P hakkında",
+    "join": "P2P'yi deneyimle",
+    "freeNote": "Bireyler, aileler, kiliseler, okullar, kuruluşlar, topluluklar ve diğer gruplar ile kurumlar için ücretsiz.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Alt bilgi",
+    "films": "P2P hakkında filmler",
+    "learning": "Öğrenme"
   },
   "Hero": {
     "ctaExperience": "P2P'yi deneyimle",
-    "understandVsExperience": "Bu web sitesi P2P'yi anlamana yardımcı olur. Uygulama ise onu gerçekten deneyimlediğin yerdir.",
-    "discoverJourney": "Yolculuğu keşfet ↓"
+    "understandLine1": "Bu web sitesi P2P'yi anlamana yardımcı olur.",
+    "understandLine2": "Uygulama ise onu gerçekten deneyimlediğin yerdir.",
+    "discoverJourney": "Yolculuğu keşfet ↓",
+    "titleLine1": "Herkes birinden öğrenir.",
+    "titleLine2": "Herkes birinin büyümesine yardım eder.",
+    "tagline1": "İmanlıları Mesih'te büyümeye donatıyoruz.",
+    "tagline2": "Kutsal Yazılar'a köklenmiş. İsa merkezli. O'nun yüceliği için.",
+    "description": "P2P Global, kişiden kişiye bir öğrencilik ağıdır — insanlar Kutsal Yazılar, öğrenme, ilişkiler, uygulama ve hizmet yoluyla başkalarının büyümesine yardım eder.",
+    "ctaVision": "Vizyonu keşfet",
+    "imageAlt": "Bir çember halinde oturan insanlar açık Kutsal Kitaplarla birlikte çalışıyor"
   },
   "HeroVideo": {
     "ariaLabel": "Birçok elin birlikte bir İncil tuttuğu görüntü"
   },
   "ExploreFurther": {
-    "eyebrow": "Daha derine in"
+    "eyebrow": "Daha derine in",
+    "heading": "Her bölümü yaşamadan önce anla.",
+    "body": "P2P'nin her bölümü kendi sayfasında açıklanır. Şu an senin için önemli olanı oku ya da sonra geri dön — bunu uygulamada yaşarsın."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
-      "title": "Başlarken"
+      "title": "Başlarken",
+      "description": "Yolculuk nasıl başlar — kayıttan bir rehberle yürümeye kadar."
     },
     "generationalForest": {
-      "title": "Nesiller Ormanı"
+      "title": "Nesiller Ormanı",
+      "description": "Öğrenciliğin ilişki kuşakları boyunca nasıl çoğaldığı."
     },
     "prayer": {
-      "title": "Dua"
+      "title": "Dua",
+      "description": "Günlük öğrenciliğe örülmüş dua; uygulamada “Daha fazla” bölümünde."
     },
     "grain": {
-      "title": "Tahıl ve Davetler"
+      "title": "Tahıl ve Davetler",
+      "description": "Başkalarını yolculuğa davet etmek — bir puan değil, bir tanıklık."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Core Foundations ile başlayan yapılandırılmış Krallık eğitimi (180'den fazla ders ve artmaya devam ediyor)."
+    },
+    "bible": {
+      "title": "Kutsal Kitap ve derin çalışma",
+      "description": "Kutsal Yazılar'ın olağan okunması, rehberli Kutsal Kitap çalışması ve daha derin anlayış için derin çalışma."
+    },
+    "livingTree": {
+      "title": "Yaşayan Ağaç",
+      "description": "Büyüme nasıl görünür: katılım, öğrenme, uygulama ve hizmet."
+    },
+    "peerGuide": {
+      "title": "Rehberler",
+      "description": "Birine eşlik etmek — ve bir başkasına rehberlik edebilecek hale gelmek."
+    },
+    "studyTogether": {
+      "title": "Birlikte çalışalım",
+      "description": "Her öğrenme alanını destekleyen ortak bir öğrenme deneyimi."
+    },
+    "messaging": {
+      "title": "Mesajlar ve P2P Mail",
+      "description": "Özel sohbetler, özel gruplar, aramalar ve resmi gelen kutusu P2P Mail."
+    },
+    "profile": {
+      "title": "Profilim",
+      "description": "Yolculuğun tek bir yerde — Yaşayan Ağacın, büyüme aşaman ve kilometre taşların."
+    },
+    "learning": {
+      "title": "Öğrenme",
+      "description": "İnsanların nasıl öğrendiği, anladığı, katıldığı ve büyüdüğü — Öğrenme Merkezi, birlikte çalışma ve değerlendirme."
     }
   },
   "JesusCenter": {
-    "heading": "Merkezde İsa Mesih."
+    "heading": "Merkezde İsa Mesih.",
+    "body": "Bu hikâyenin kahramanı P2P değildir. P2P, imanlıların öğrenmesine, büyümesine, başkalarıyla yürümesine, hizmet etmesine ve çoğalmasına yardım eden bir araçtır. İsa Mesih'in, Kutsal Yazılar'ın, Kutsal Ruh'un, yerel kilisenin ya da Tanrı'nın Kilisesi'ne verdiği çobanların ve önderlerin yerini tutmaz."
   },
   "Scripture": {
     "vision": {
@@ -68,7 +139,8 @@
     "mission": {
       "eyebrow": "Misyon",
       "reference": "2. Timoteos 2:2",
-      "text": "Birçok tanık önünde benden işittiklerini, başkalarına da öğretmeye yeterli olacak güvenilir kişilere emanet et."
+      "text": "Birçok tanık önünde benden işittiklerini, başkalarına da öğretmeye yeterli olacak güvenilir kişilere emanet et.",
+      "footer": "Herkes birinden öğrenir ve birinin büyümesine yardım eder. P2P'nin öğrencilik örneği budur."
     },
     "gifts": {
       "reference": "1. Petrus 4:10",
@@ -111,13 +183,16 @@
     "eyebrow": "Öğrenciler nasıl çoğalır",
     "steps": {
       "learn": {
-        "title": "ÖĞRENİYORUM"
+        "title": "ÖĞRENİYORUM",
+        "body": "Bir rehberden almak — Kutsal Yazılar, sohbet ve öğrenme."
       },
       "grow": {
-        "title": "BÜYÜYORUM"
+        "title": "BÜYÜYORUM",
+        "body": "Kökler derinleşir. Öğreti anlaşılır ve uygulanır. İman olgunlaşır."
       },
       "helpSomeone": {
-        "title": "BİRİNİN BÜYÜMESİNE YARDIM EDİYORUM"
+        "title": "BİRİNİN BÜYÜMESİNE YARDIM EDİYORUM",
+        "body": "Birinin yanında yürümek ve bana öğretileni paylaşmak — hiyerarşide değil, ilişki içinde."
       },
       "theyHelp": {
         "title": "ONLAR BİRİNİN BÜYÜMESİNE YARDIM EDİYOR",
@@ -126,28 +201,56 @@
       "multiply": {
         "title": "ÖĞRENCİLER ÇOĞALIR",
         "body": "Nesiller arası etki genişler."
+      },
+      "nations": {
+        "title": "ULUSLAR",
+        "body": "Vizyon: Rab'bin yüceliğinin bilgisiyle dolu bir yeryüzü."
       }
-    }
+    },
+    "heading": "Bir kişi bir başkasının büyümesine yardım eder",
+    "body": "Bir kişi öğrenir. Bir kişi büyür. Bir kişi bir başkasının büyümesine yardım eder. O kişi de sırası gelince bir başkasının büyümesine yardım eder. 2. Timoteos 2:2'deki kuşaklar örneği budur.",
+    "ctaPeerGuide": "Rehberler",
+    "ctaForest": "Kuşaklar Ormanı"
   },
   "TreeJourney": {
     "heading": "Bir Yolculuk, Bir Statü Değil",
     "stages": {
       "sprout": {
-        "title": "FİLİZ"
+        "title": "FİLİZ",
+        "body": "İlk büyüme işaretleri — katılım ve öğrenme başladı."
       },
       "young": {
-        "title": "GENÇ AĞAÇ"
+        "title": "GENÇ AĞAÇ",
+        "body": "Öğrenmeyle derinleşen kökler ve uygulamada görünür hale gelen büyüme."
       },
       "fruitful": {
-        "title": "VERİMLİ AĞAÇ"
+        "title": "VERİMLİ AĞAÇ",
+        "body": "Yaşamda uygulanan ve hizmette paylaşılan öğrenme — başkalarının görebildiği meyve."
       },
       "forestBuilder": {
-        "title": "ORMAN KURUCUSU"
+        "title": "ORMAN KURUCUSU",
+        "body": "Başkalarının büyümesine yardım etmek; onlar da sırayla başkalarına yardım eder — öğrencilik çoğalır."
       },
       "forestNations": {
-        "title": "ULUSLAR ORMANI"
+        "title": "ULUSLAR ORMANI",
+        "body": "Habakkuk 2:14 vizyonu — bugünkü erişim hakkında bir iddia değil, bir vizyon ufku."
+      },
+      "seed": {
+        "title": "UYUYAN TOHUM",
+        "body": "Yolculuk başlar. Bir şey ekildi."
       }
-    }
+    },
+    "eyebrow": "Yaşayan Ağaç",
+    "body": "Yaşayan Ağaç, bir katılımcının öğrencilikteki gelişimini görünür kılar — katılımının, öğrenmesinin, uygulamasının ve hizmetinin işaretlerini. Bir oyun, bir sıralama ya da kimsenin değerinin ölçüsü değildir.",
+    "ariaLabel": "P2P Yaşayan Ağacının büyüme aşamaları",
+    "dimensionsEyebrow": "Büyüme dört boyutta görülür",
+    "dimensions": {
+      "participation": "Katılım",
+      "learning": "Öğrenme",
+      "application": "Uygulama",
+      "service": "Hizmet"
+    },
+    "learnMore": "Büyüme nasıl görünür"
   },
   "BodyOfChristEngine": {
     "eyebrow": "Her İnanlının Armağanları Vardır",
@@ -185,6 +288,11 @@
         "title": "HİZMET ARMAĞANLARI",
         "examples": "Müjdeleme, dua ve şefaat, tapınma, öğrencilik, Kutsal Kitap öğretimi",
         "outcome": "RUHSAL ÇOĞALMA"
+      },
+      "practical": {
+        "title": "PRATİK YARDIM",
+        "examples": "Konukseverlik, ulaşım, çeviri, organizasyon, ihtiyacı olanlara günlük yardım",
+        "outcome": "BAŞKALARINI GÜÇLENDİRMEK"
       }
     },
     "examples": {
@@ -220,7 +328,8 @@
         ],
         "body": "Görsel kaynaklar oluşturur, tapınma topluluklarını destekler ve öğrencilik materyallerine katkıda bulunur."
       }
-    }
+    },
+    "intro": "Mesih'in bedeninin birçok üyesi vardır ve imanlıların farklı armağanları vardır. Öğrendiklerin nasıl hizmet ettiğini şekillendirebilir; Tanrı'nın sana verdiği bilgi, deneyim ve beceriler bir başkasını güçlendirebilir. Öğrencilik hizmete dönüşür — ve hizmet bir statü değil, sadık kâhyalıktır."
   },
   "KingdomServiceNetwork": {
     "eyebrow": "İnanlıların Nasıl Hizmet Ettiğine Dair Bir Vizyon",
@@ -243,25 +352,40 @@
       "translation": "Öğrencilik materyallerini çevirmeye yardımcı olmak için uygunum",
       "programming": "Programlama öğretmek için uygunum",
       "worshipMusic": "Tapınma ve müzik konusunda yardımcı olabilirim"
-    }
+    },
+    "disclaimer": "Bunlar vizyonu açıklayan örneklerdir, etkin bir rehber değildir. P2P ticari bir pazar yeri, serbest çalışma platformu ya da ücretli hizmet rehberi değildir — merkezinde hizmet, kâhyalık ve başkalarını desteklemek vardır. Armağanları keşfetmeye yönelik her işlev, sunulan şeye uygun koruma, gizlilik ve denetim gerektirir."
   },
   "Ecosystem": {
     "explore": "Keşfet",
     "items": {
       "prayer": {
-        "title": "DUA"
+        "title": "DUA",
+        "body": "Günlük öğrenciliğe örülmüş dua — gerçek insanlar, gerçek dualar, sıralama yok."
       },
       "family": {
-        "title": "AİLE"
+        "title": "AİLE",
+        "body": "Aile Çemberi — evde birlikte toplanmak, öğrenmek, dua etmek ve büyümek."
       },
       "church": {
-        "title": "KİLİSE"
+        "title": "KİLİSE",
+        "body": "P2P yerel kiliseye ve onun öğrencilik topluluğuna hizmet eder. Onun yerini tutmaz."
       },
       "missions": {
         "title": "MİSYONLAR",
         "body": "Alanı gör. Hikayeyi dinle. İşçiler için dua et."
+      },
+      "study": {
+        "title": "BİRLİKTE ÇALIŞALIM",
+        "body": "Öğrenme yolculuğunun her aşamasını destekleyen ortak öğrenme."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Tanrı'nın halkının ve Kilisesi'nin hikâyesini öğrenmek."
       }
-    }
+    },
+    "eyebrow": "Öğrenciliğin yaşandığı yer",
+    "heading": "Aileler. Kiliseler. Topluluklar.",
+    "intro": "Öğrencilik ilişkiseldir. P2P onu, insanların zaten ait olduğu yerlerde destekler — evde, yerel kilisede ve hizmet ettikleri topluluklarda."
   },
   "GlobalCommunity": {
     "eyebrow": "Küresel Topluluk",
@@ -282,7 +406,11 @@
     }
   },
   "KingdomStoriesPreview": {
-    "readStory": "Hikayeyi oku"
+    "readStory": "Hikayeyi oku",
+    "eyebrow": "Kingdom Stories",
+    "heading": "Tanrı'nın halkının hikâyesini öğren",
+    "body": "Kutsal Kitap tarihinden ve İsa'nın yaşamından ilk Kilise'ye, Kilise Babaları'na, Hristiyan tarihine ve Müjde'nin yayılışına kadar — göz gezdirmek için değil, anlamak için özenle anlatılmış.",
+    "exploreAll": "Kingdom Stories'i keşfet"
   },
   "Faq": {
     "eyebrow": "Sorular",
@@ -351,6 +479,301 @@
   "FinalCTA": {
     "headingLine1": "Herkes birinden öğreniyor.",
     "question": "Kimin büyümesine yardım edeceksin?",
-    "ctaExperience": "P2P'yi deneyimle"
+    "ctaExperience": "P2P'yi deneyimle",
+    "headingLine2": "Herkes birinin büyümesine yardım eder.",
+    "ctaExplore": "Vizyonu keşfet",
+    "freeNote": "Bireyler, aileler, kiliseler, okullar, kuruluşlar, topluluklar ve diğer gruplar ile kurumlar için ücretsiz."
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global, imanlıları Mesih'te büyümeye donatan, kişiden kişiye bir öğrencilik ağıdır. Herkes birinden öğrenir. Herkes birinin büyümesine yardım eder. Kutsal Yazılar'a köklenmiş. İsa merkezli. O'nun yüceliği için.",
+    "shortDescription": "Herkes birinden öğrenir ve birinin büyümesine yardım eder."
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Kişiden kişiye",
+    "heading": "Kişiden kişiye aktarılan öğrencilik",
+    "subheading": "İnsanlara öğreten bir platform değil; Kutsal Yazılar, ilişkiler, uygulama ve hizmet yoluyla başkalarının büyümesine yardım eden insanlar.",
+    "learnMore": "Nasıl işlediğini gör",
+    "steps": {
+      "learn": {
+        "title": "Birinden öğren",
+        "body": "Her katılımcı bir rehberle birlikte yürür — öğrendiklerini paylaşan ve Kutsal Yazılar'ı anlamaya ve uygulamaya yardım eden imanda bir kardeş."
+      },
+      "grow": {
+        "title": "Mesih'te büyü",
+        "body": "Büyüme Kutsal Yazılar'a köklenmiştir ve yaşamda görülür: anlaşılan, uygulanan ve hizmette yaşanan öğrenme."
+      },
+      "guide": {
+        "title": "Birinin büyümesine yardım et",
+        "body": "Aldığını başkasına aktarırsın. Zamanla her katılımcı bir başkasına eşlik edebilecek hale gelir — 2. Timoteos 2:2'deki örneğe göre."
+      }
+    },
+    "notEyebrow": "P2P'nin yerini tutmadığı şeyler",
+    "notItems": [
+      "P2P; İsa Mesih'in, Kutsal Yazılar'ın, Kutsal Ruh'un, yerel kilisenin ya da kilisenin meşru çobanlarının ve önderlerinin yerini tutmaz.",
+      "P2P yapay zekâyı öğretmen, akıl hocası, çoban ya da ruhsal değerlendirici olarak sunmaz. İnsanların büyümesine insanlar yardım eder."
+    ]
+  },
+  "LearningJourney": {
+    "eyebrow": "Kutsal Yazılar ve öğrenme",
+    "heading": "Kutsal Yazılar'a köklenmiş. Birlikte öğreniyoruz.",
+    "body": "P2P'de öğrenme tek bir kurs ya da bir içerik kütüphanesi değildir. Kutsal Kitap okumayı, yapılandırılmış öğrenciliği, Kilise tarihini ve ortak çalışmayı bir araya getirir — her zaman Kutsal Yazılar'ın kendisine işaret ederek.",
+    "items": {
+      "bible": {
+        "title": "Kutsal Kitap",
+        "body": "Kutsal Kitap, uygulamanın öğrenmeden ayrı ana bölümlerinden biridir — Kutsal Yazılar'ın olağan okunması, rehberli Kutsal Kitap çalışması ve daha derin anlayış için derin çalışma."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Core Foundations ile başlayan yapılandırılmış öğrencilik eğitimi — şu anda üç kursta yayımlanmış 188 ders, yolculuğun en başından itibaren izlenir — ve ötesine devam eder."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Tanrı'nın halkının hikâyesini öğrenmek — Kutsal Kitap tarihinden ve İsa'nın yaşamından ilk Kilise'ye, Hristiyan tarihine ve Müjde'nin yayılışına kadar."
+      },
+      "studyTogether": {
+        "title": "Birlikte çalışalım",
+        "body": "Başkalarıyla birlikte öğrenmek; böylece anlayış yalnızca tek başına tüketilmez, paylaşılır, sınanır ve uygulanır."
+      }
+    },
+    "ctaLearning": "Kingdom School'u keşfet",
+    "ctaBible": "Kutsal Kitap ve derin çalışma"
+  },
+  "AppExperience": {
+    "eyebrow": "Burada anla. Uygulamada yaşa.",
+    "heading": "P2P'nin yaşandığı yer",
+    "body": "Bu web sitesi P2P'yi açıklar. İnsanlar asıl olarak mobil uygulamada katılır — Kutsal Yazılar'a, öğrenmeye, ilişkilere, duaya, aileye ve kiliseye. Başlıca bölümleri şunlardır:",
+    "areas": {
+      "home": {
+        "title": "Ana sayfa",
+        "body": "Kişisel bir başlangıç noktası — öğrencilik yolculuğuna devam et, şu an neyin önemli olduğunu gör ve P2P'nin önemli bölümlerine ulaş."
+      },
+      "learning": {
+        "title": "Öğrenme",
+        "body": "Ana öğrenme alanı: Kingdom School, Kingdom Stories, Öğrenme Merkezi, birlikte çalışma ve diğer rehberli öğrenme deneyimleri."
+      },
+      "bible": {
+        "title": "Kutsal Kitap",
+        "body": "Kutsal Yazılar'ın öğrenmeden ayrı kendi yeri vardır — olağan Kutsal Kitap okuma ve derin çalışma dahil rehberli Kutsal Kitap çalışması."
+      },
+      "messages": {
+        "title": "Mesajlar",
+        "body": "Özel sohbetler ve öğrencilik ilişkileri — P2P'nin resmi gelen kutusu P2P Mail ile birlikte, kendi alanında."
+      },
+      "profile": {
+        "title": "Profilim",
+        "body": "Yolculuğun tek bir yerde; Yaşayan Ağacın ve nasıl büyüdüğünü gösteren kilometre taşları dahil."
+      },
+      "more": {
+        "title": "Daha fazla",
+        "body": "Dua ve Keşfet dahil ek bölümler."
+      }
+    },
+    "cta": "P2P'yi deneyimle"
+  },
+  "NotFound": {
+    "metaTitle": "Sayfa bulunamadı",
+    "eyebrow": "404",
+    "heading": "Bu sayfa bulunamadı.",
+    "body": "Sayfa taşınmış olabilir. Ana sayfaya dönebilir ya da P2P'nin nasıl işlediğini görebilirsin.",
+    "home": "Ana sayfaya dön",
+    "howItWorks": "P2P nasıl işler"
+  },
+  "ErrorPage": {
+    "eyebrow": "Bir şeyler ters gitti",
+    "heading": "Bu sayfa yüklenemedi.",
+    "retry": "Tekrar dene",
+    "home": "Ana sayfaya dön"
+  },
+  "Films": {
+    "metaTitle": "P2P hakkında filmler",
+    "metaDescription": "P2P Global'i tanıtan on bir kısa film — vizyon, rehberler, kiliseler, aileler, Kutsal Kitap, öğrenme ve ondan doğan yaşam.",
+    "heroEyebrow": "P2P hakkında",
+    "heroTitle": "P2P Global'in vizyonunu, amacını ve deneyimlerini keşfet.",
+    "heroSubtitle": "On bir film — “The Habakkuk 2:14 Movement”tan öğrenmenin nasıl yaşama dönüştüğüne kadar.",
+    "featuredEyebrow": "Öne çıkan film",
+    "groupEyebrow": "Bölüm {n}",
+    "groups": {
+      "vision": "Vizyonumuz",
+      "together": "Birlikte büyümek",
+      "living": "Öğrenmek ve yaşamak"
+    },
+    "playLabel": "Oynat: {title}",
+    "close": "Kapat",
+    "filmLabel": "Film",
+    "watch": "İzle · {duration}",
+    "languageNote": "Oynatıcıdaki dil düğmesiyle bir ses ve altyazı seç. Diğer diller gözden geçirilip yayımlandıkça görünecek.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Sular denizi nasıl kaplıyorsa",
+    "homeBody": "Hareketi tanıtan filmle başla — ruhsal ihtiyaç, Tanrı'nın Sözü'nü bilme ve yaşama çağrısı, onu aktarma sorumluluğu ve O'nun yüceliğiyle dolu bir yeryüzü vizyonu. On kısa film daha P2P'nin her bölümünü açıklar.",
+    "homeCta": "On bir filmin hepsini izle",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "P2P hareketi — vizyonu, Kutsal Kitap temeli ve dünya çapındaki öğrencilik misyonu."
+      },
+      "02": {
+        "title": "P2P Global'in vizyonu",
+        "description": "P2P neden var: vizyonu ve misyonu, ve herkesin birinden öğrenmesinin ve birinin büyümesine yardım etmesinin neden önemli olduğu."
+      },
+      "03": {
+        "title": "P2P'ye hoş geldin",
+        "description": "P2P'ye bir hoş geldin ve ağın temel deneyimi."
+      },
+      "04": {
+        "title": "Rehber nedir?",
+        "description": "Kişiden kişiye eşlik: rehber ile öğrenen arasındaki ilişki ve öğrencilik ilişkilerinin nasıl işlediği."
+      },
+      "05": {
+        "title": "Öğrenci yetiştiren bir kilise",
+        "description": "P2P'nin kiliseleri ve öğrencilik topluluklarını nasıl desteklediği."
+      },
+      "06": {
+        "title": "Kutsal Kitap ve derin çalışma",
+        "description": "P2P'de Kutsal Kitap deneyimi ve daha derin anlayış için derin çalışma."
+      },
+      "07": {
+        "title": "P2P ile öğrenmek",
+        "description": "P2P'de öğrenmenin nasıl işlediği."
+      },
+      "08": {
+        "title": "Öğrencilik evde başlar",
+        "description": "Ailede öğrencilik ve Aile Çemberi."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Kingdom Stories'in Kutsal Kitap hikâyeleri deneyimi."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Sağlam bir temel kuran yapılandırılmış Kutsal Kitap eğitimi."
+      },
+      "11": {
+        "title": "Öğrenmeden yaşama",
+        "description": "Öğrenmenin uygulamaya, dönüşmüş ilişkilere ve hizmete nasıl yol açtığı."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Filmi izle",
+    "learnHeading": "Bu filmde neler öğreneceksin",
+    "01": {
+      "learn": [
+        "Ruhsal ihtiyacı ve Tanrı'nın Sözü'nü bilme ve yaşama çağrısını.",
+        "Onu aktarma sorumluluğumuzu — ilişkiler yoluyla ve kuşaklar boyunca.",
+        "Rab'bin yüceliğinin bilgisiyle dolu bir yeryüzü vizyonunu."
+      ],
+      "action": "Tüm filmleri gör"
+    },
+    "02": {
+      "learn": [
+        "P2P'nin neden var olduğunu.",
+        "Vizyonunu (Habakkuk 2:14) ve misyonunu (2. Timoteos 2:2).",
+        "Herkesin birinden öğrenmesinin ve birinin büyümesine yardım etmesinin neden önemli olduğunu."
+      ],
+      "action": "P2P'nin nasıl işlediğini gör"
+    },
+    "03": {
+      "learn": [
+        "P2P'nin ne olduğunu ve sunduğu karşılamayı.",
+        "Ağın temel deneyimini.",
+        "Yolculuğunun nerede başladığını."
+      ],
+      "action": "P2P'yi deneyimle"
+    },
+    "04": {
+      "learn": [
+        "Rehberin ne olduğunu ve kişiden kişiye eşliğin neden var olduğunu.",
+        "Rehber ile öğrenen arasındaki ilişkiyi ve bunun öğrenciliği nasıl desteklediğini.",
+        "Bir rehberin asla Mesih'in, Kutsal Yazılar'ın, Kutsal Ruh'un ya da yerel kilisenin yerini tutmadığını."
+      ],
+      "action": "Öğrenciliğin nasıl çoğaldığını gör"
+    },
+    "05": {
+      "learn": [
+        "P2P'nin bir kilisenin öğrencilik çalışmasını nasıl desteklediğini.",
+        "Bir kilise topluluğunun birlikte nasıl öğrenip büyüdüğünü.",
+        "P2P'nin yerel kilisenin yerini almak yerine ona nasıl hizmet ettiğini."
+      ],
+      "action": "P2P'yi kilisene tanıt"
+    },
+    "06": {
+      "learn": [
+        "P2P'de Kutsal Kitap deneyimini.",
+        "Derin çalışmanın ne olduğunu ve olağan Kutsal Kitap okumadan nasıl ayrıldığını.",
+        "P2P'de Kutsal Yazılar'ın neden her şeyin merkezinde olduğunu."
+      ],
+      "action": "Öğrenmenin nasıl işlediğini gör"
+    },
+    "07": {
+      "learn": [
+        "P2P'de öğrenmenin nasıl işlediğini.",
+        "Öğrenmenin yalnızca izlemek değil; anlamak, katılmak, değerlendirilmek ve uygulamak demek olduğunu.",
+        "Öğrendiklerinin seni bir başkasının büyümesine yardım etmeye nasıl hazırladığını."
+      ],
+      "action": "Kingdom School'u keşfet"
+    },
+    "08": {
+      "learn": [
+        "Ailelerin birlikte nasıl öğrendiğini ve Kutsal Yazılar'ı çalıştığını.",
+        "Ailelerin birlikte nasıl dua ettiğini ve birbirini cesaretlendirdiğini.",
+        "Aile Çemberi'nin bir ailenin birlikte büyümesine nasıl yardım ettiğini."
+      ],
+      "action": "P2P'yi aile olarak deneyimle"
+    },
+    "09": {
+      "learn": [
+        "Kingdom Stories'in Kutsal Kitap hikâyeleri deneyimini.",
+        "Hikâyelerin Kutsal Yazılar'ı ve Tanrı'nın halkının tarihini anlamaya nasıl yardım ettiğini.",
+        "Her bölümün nasıl düşünmeye ve uygulamaya götürdüğünü."
+      ],
+      "action": "Bir hikâyeye gir"
+    },
+    "10": {
+      "learn": [
+        "Yapılandırılmış Kutsal Kitap eğitiminin amacını.",
+        "Core Foundations'ın sağlam bir temeli nasıl kurduğunu.",
+        "Öğrenmenin temellerin ötesinde nasıl sürdüğünü."
+      ],
+      "action": "Öğrenmenin nasıl işlediğini gör"
+    },
+    "11": {
+      "learn": [
+        "Öğrenmenin uygulamaya nasıl yol açtığını.",
+        "Günlük yaşamı, ilişkileri ve kararları nasıl şekillendirdiğini.",
+        "Öğrenmenin başkalarına hizmete nasıl dönüştüğünü."
+      ],
+      "action": "Armağanları ve hizmeti keşfet"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "P2P hakkında",
+    "languagesLabel": "Ses ve altyazılar",
+    "voice": "Ses",
+    "subtitles": "Altyazılar",
+    "off": "Kapalı",
+    "original": "orijinal",
+    "man": "erkek",
+    "woman": "kadın",
+    "done": "Tamam",
+    "speedTitle": "Oynatma hızı",
+    "speedLabel": "Oynatma hızı {speed}x",
+    "normal": "Normal",
+    "speedUnavailable": "Bu hız bu cihazda kullanılamıyor.",
+    "play": "Oynat",
+    "pause": "Duraklat",
+    "position": "Oynatma konumu",
+    "subtitlesOn": "Altyazıları aç",
+    "subtitlesOff": "Altyazıları kapat",
+    "fullscreen": "Tam ekran",
+    "exitFullscreen": "Tam ekrandan çık",
+    "close": "Kapat",
+    "thanks": "İzlediğin için teşekkürler",
+    "watchAgain": "Tekrar izle",
+    "error": "Video oynatılamadı. Bağlantını kontrol edip tekrar dene. Konumun kaydedildi.",
+    "retry": "Tekrar dene",
+    "englishOnly": "Bu film İngilizce. Diğer diller yayımlandığında burada görünecek.",
+    "audioMissing": "{lang} seslendirme henüz mevcut değil — {lang} altyazılı orijinal ses.",
+    "allMissing": "Bu video henüz {lang} dilinde mevcut değil — orijinal ses ve İngilizce altyazılar."
   }
 }

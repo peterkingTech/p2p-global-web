@@ -37,3 +37,12 @@ Supplied by P2P Global for website use; shown with the credit
 | `creation-overview.jpg` | Introduction (story overview) image |
 | `creation-introduction.mp3` | Narration — Introduction (P2P app recording) |
 | `creation-chapter-1.mp3` | Narration — Chapter 1 (P2P app recording) |
+
+## Homepage hero video
+
+| File (`public/media/hero/`) | Source | Creator | Licence |
+| --- | --- | --- | --- |
+| `bible-study-1080.mp4`, `bible-study-720.mp4`, `bible-study-poster.jpg` | "People Having a Bible Study", https://www.pexels.com/video/people-having-a-bible-study-7451826/ | Danik Prihodko | Pexels License (free to use) |
+
+Re-encoded for the web (audio removed for the silent background loop); the
+original download is not stored in the repository.

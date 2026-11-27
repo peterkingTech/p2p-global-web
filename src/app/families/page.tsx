@@ -5,6 +5,7 @@ import Prose from "@/components/sections/Prose";
 import Reveal from "@/components/motion/Reveal";
 import { pageMetadata } from "@/lib/seo";
 import { familyRowKeys, familyRowMeta } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("FamiliesPage");
@@ -19,9 +20,12 @@ export default async function FamiliesPage() {
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} mediaKey="family" imageAlt={t("heroImageAlt")} />
 
+      <TopicFilm id="08" actionHref="/join" />
+
       <Prose eyebrow={t("prose1Eyebrow")} heading={t("prose1Heading")}>
         <p>{t("prose1Body")}</p>
       </Prose>
+
 
       <section className="bg-ink py-24 text-paper">
         <div className="mx-auto max-w-3xl px-6">

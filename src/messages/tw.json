@@ -1,0 +1,713 @@
+{
+  "LanguageSwitcher": {
+    "label": "Kasa"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global yɛ asuafoyɛ nkitahodi a efi onipa baako so kɔ ɔfoforo so, a ɛsiesie agyidifo ma wɔnyin wɔ Kristo mu. Obiara sua fi obi hɔ. Obiara boa obi ma ɔnyin. Ɛgyina Kyerɛwnsɛm so. Yesu ne mfinimfini. Ma N'anuonyam.",
+    "shortDescription": "Obiara sua fi obi hɔ na ɔboa obi ma ɔnyin."
+  },
+  "Brand": {
+    "tagline": "Obiara sua fi obi hɔ na ɔboa obi ma ɔnyin.",
+    "positioning": "Yɛsiesie agyidifo ma wɔnyin wɔ Kristo mu. Obiara sua fi obi hɔ. Obiara boa obi ma ɔnyin. Ɛgyina Kyerɛwnsɛm so. Yesu ne mfinimfini. Ma N'anuonyam.",
+    "centerLine1": "Ɛnyɛ yɛn adwuma. Ɛyɛ N'adwuma.",
+    "centerLine2": "Ɛnyɛ yɛn anuonyam. Ɛyɛ N'anuonyam.",
+    "centerLine3": "Yesu Kristo ne mfinimfini."
+  },
+  "Nav": {
+    "vision": "Anisoadehunu",
+    "howItWorks": "Sɛnea Ɛyɛ Adwuma",
+    "learning": "Adesua",
+    "stories": "Kingdom Stories",
+    "explore": "Hwehwɛ P2P mu",
+    "experienceP2p": "Hu P2P",
+    "openMenu": "Bue menu",
+    "closeMenu": "To menu mu",
+    "primary": "Akwankyerɛ titiriw",
+    "skipToContent": "Kɔ nsɛm no mu"
+  },
+  "Footer": {
+    "groupUnderstand": "Te P2P ase",
+    "groupLearn": "Sua na nyin",
+    "groupCommunity": "Mpɔtam",
+    "groupAbout": "Ɛfa yɛn ho",
+    "vision": "Anisoadehunu",
+    "howItWorks": "Sɛnea Ɛyɛ Adwuma",
+    "discipleship": "Asuafoyɛ",
+    "missions": "Asɛmpatrɛw",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Ahenni Nkonim",
+    "families": "Abusua",
+    "churches": "Asafo",
+    "faq": "Nsɛmmisa a wɔtaa bisa",
+    "privacy": "Kokoam",
+    "terms": "Mmara",
+    "contact": "Fa wo ho bɛn yɛn",
+    "poweredBy": "Amen Kingdom Tech Ministry na ɛboa",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Bible ne adesua a emu dɔ",
+    "livingTree": "Dua a Ɛte Ase",
+    "peerGuide": "Akwankyerɛfo",
+    "gifts": "Akyɛde ne ɔsom",
+    "messaging": "Nkrasɛm ne P2P Mail",
+    "about": "Ɛfa P2P ho",
+    "join": "Hu P2P",
+    "freeNote": "Ɛyɛ kwa ma ankorankoro, abusua, asafo, sukuu, ahyehyɛde, mpɔtam ne akuw ne adwumakuw afoforo.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Kratafa ase",
+    "films": "Sini a ɛfa P2P ho",
+    "learning": "Adesua"
+  },
+  "Hero": {
+    "titleLine1": "Obiara sua fi obi hɔ.",
+    "titleLine2": "Obiara boa obi ma ɔnyin.",
+    "tagline1": "Yɛsiesie agyidifo ma wɔnyin wɔ Kristo mu.",
+    "tagline2": "Ɛgyina Kyerɛwnsɛm so. Yesu ne mfinimfini. Ma N'anuonyam.",
+    "description": "P2P Global yɛ asuafoyɛ nkitahodi a efi onipa baako so kɔ ɔfoforo so — nnipa a wɔboa afoforo ma wɔnyin denam Kyerɛwnsɛm, adesua, abusuabɔ, nneyɛe ne ɔsom so.",
+    "ctaExperience": "Hu P2P",
+    "ctaVision": "Hwehwɛ anisoadehunu no mu",
+    "understandLine1": "Saa wɛbsaet yi boa wo ma wote P2P ase.",
+    "understandLine2": "App no mu na wuhu no.",
+    "discoverJourney": "Hu akwantu no ↓",
+    "imageAlt": "Nnipa a wɔatwa kurukuruwa atena ase resua Bible a abue no bom"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Nsa pii a ɛbom ma Bible baako so"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Efi onipa so kɔ onipa so",
+    "heading": "Asuafoyɛ a efi onipa baako so kɔ ɔfoforo so",
+    "subheading": "Ɛnyɛ adwinnade a ɛkyerɛkyerɛ nnipa, na mmom nnipa a wɔboa afoforo ma wɔnyin — denam Kyerɛwnsɛm, abusuabɔ, nneyɛe ne ɔsom so.",
+    "learnMore": "Hwɛ sɛnea ɛyɛ adwuma",
+    "steps": {
+      "learn": {
+        "title": "Sua fi obi hɔ",
+        "body": "Obiara a ɔka ho ne ɔkwankyerɛfo nantew — onuabarima anaa onuabea wɔ gyidi mu a ɔka nea wasua kyerɛ na ɔboa ma wote Kyerɛwnsɛm ase na wode yɛ adwuma."
+      },
+      "grow": {
+        "title": "Nyin wɔ Kristo mu",
+        "body": "Nkɔso gyina Kyerɛwnsɛm so na wohu no wɔ asetena mu: adesua a wɔte ase, wɔde yɛ adwuma, na wɔde tra ase wɔ ɔsom mu."
+      },
+      "guide": {
+        "title": "Boa obi ma ɔnyin",
+        "body": "Nea woanya no, wode ma ɔfoforo. Bere kɔ so a, obiara a ɔka ho tumi ne ɔfoforo nantew — sɛnea 2 Timoteo 2:2 nhwɛso no te."
+      }
+    },
+    "notEyebrow": "Nea P2P nsi ananmu",
+    "notItems": [
+      "P2P nsi Yesu Kristo, Kyerɛwnsɛm, Honhom Kronkron, kurom asafo, anaa asafo no mu asɔfo ne akannifo a ɛfata ananmu.",
+      "P2P mfa AI nyɛ ɔkyerɛkyerɛfo, ɔfotufo, odwanhwɛfo anaa honhom mu nhwehwɛmufo. Nnipa na wɔboa nnipa ma wɔnyin."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Kɔ mu dɔ",
+    "heading": "Te ɔfa biara ase ansa na woahu no.",
+    "body": "Wɔakyerɛkyerɛ P2P ɔfa biara mu wɔ ne kratafa so. Kenkan nea ɛho hia wo seesei, anaa san bra akyiri yi — app no mu na wuhu no."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Ahyɛase",
+      "description": "Sɛnea akwantu no fi ase — efi din kyerɛw so kosi ɔkwankyerɛfo ka ho nantew so."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Ahenni ntetee a ahyehyɛ yiye, a efi ase wɔ Core Foundations (adesua boro 180, na ɛredɔɔso)."
+    },
+    "bible": {
+      "title": "Bible ne adesua a emu dɔ",
+      "description": "Kyerɛwnsɛm kenkan da biara, Bible adesua a wɔkyerɛ kwan, ne adesua a emu dɔ ma ntease a emu dɔ."
+    },
+    "livingTree": {
+      "title": "Dua a Ɛte Ase",
+      "description": "Sɛnea nkɔso da adi: ɔkɔfa, adesua, nneyɛe ne ɔsom."
+    },
+    "peerGuide": {
+      "title": "Akwankyerɛfo",
+      "description": "Ɔne obi nantew — na wobɛyɛ obi a otumi kyerɛ ɔfoforo kwan."
+    },
+    "studyTogether": {
+      "title": "Momma yɛnsua bom",
+      "description": "Adesua a yɛbom yɛ a ɛboa adesua afa nyinaa."
+    },
+    "generationalForest": {
+      "title": "Awo Ntoatoaso Kwae",
+      "description": "Sɛnea asuafoyɛ dɔɔso denam abusuabɔ awo ntoatoaso so."
+    },
+    "messaging": {
+      "title": "Nkrasɛm ne P2P Mail",
+      "description": "Kokoam nkɔmmɔ, kokoam akuw, frɛ, ne nkrataa adaka a ɛyɛ ɔfiri P2P Mail."
+    },
+    "prayer": {
+      "title": "Mpaebɔ",
+      "description": "Mpaebɔ a wɔanwen agu da biara asuafoyɛ mu, ɛwɔ app no mu wɔ «Nea ɛka ho» ase."
+    },
+    "profile": {
+      "title": "Me profaele",
+      "description": "Wo akwantu wɔ beae baako — wo Dua a Ɛte Ase, wo nkɔso gyinabea ne w'anammɔn titiriw."
+    },
+    "grain": {
+      "title": "Aba ne Nsato",
+      "description": "Ɔfrɛ afoforo ba akwantu no mu — ɛyɛ adansedi, ɛnyɛ nkontaa."
+    },
+    "learning": {
+      "title": "Adesua",
+      "description": "Sɛnea nnipa sua, wɔte ase, wɔka ho na wɔnyin — Adesua Fie, yɛbom sua ne nhwehwɛmu."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Yesu Kristo ne mfinimfini.",
+    "body": "P2P nyɛ saa asɛm yi mu ɔkatakyi. Ɛyɛ adwinnade a ɛboa agyidifo ma wosua, wɔnyin, wɔne afoforo nantew, wɔsom na wɔdɔɔso. Ɛnsi Yesu Kristo, Kyerɛwnsɛm, Honhom Kronkron, kurom asafo, anaa asɔfo ne akannifo a Onyankopɔn de ama N'Asafo no ananmu."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Anisoadehunu",
+      "reference": "Habakuk 2:14",
+      "text": "Na asase bɛyɛ ma Awurade anuonyam ho nimdeɛ, sɛnea nsu kata po so."
+    },
+    "mission": {
+      "eyebrow": "Botae",
+      "reference": "2 Timoteo 2:2",
+      "text": "Na nneɛma a wote fii me hɔ wɔ adansefo bebree anim no, de hyɛ nnipa anokwafo a wobetumi akyerɛkyerɛ afoforo nso nsa.",
+      "footer": "Obiara sua fi obi hɔ na ɔboa obi ma ɔnyin. Eyi ne P2P asuafoyɛ nhwɛso."
+    },
+    "gifts": {
+      "reference": "1 Petro 4:10",
+      "text": "Mo mu biara mfa akyɛde a ɔnyae no nsom afoforo, sɛ Onyankopɔn adom ho ahwɛfo anokwafo."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Mfatoho titiriw",
+    "heading": "Efi Aba So Kosi Aman So",
+    "body": "Onyankopɔn adwuma taa fi ase wɔ akwan a ɛte sɛ nea ɛyɛ ketewa so. Onipa baako. Nkɔmmɔ baako. Kyerɛwsɛm baako. Osetie baako. Afei dɔɔso fi ase."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Aba baako",
+      "title": "ABA BAAKO",
+      "body": "Onipa baako te asɛmpa no."
+    },
+    "tree": {
+      "stage": "Ɛbɛyɛ dua",
+      "title": "ƐBƐYƐ DUA",
+      "body": "Ɛgyina nkyerɛkyerɛ so. Ɛrenyin wɔ gyidi mu. Asuafoyɛ nyɛ nsɛm a wɔboaboa ano kɛkɛ — ntini kɔ fam, suban nyin, gyidi nyin."
+    },
+    "forest": {
+      "stage": "Nnua bɛyɛ kwae",
+      "title": "NNUA BƐYƐ KWAE",
+      "body": "Asuafo dɔɔso fi awo ntoatoaso so kɔ so. Osuani baako boa ɔfoforo, na ɔno nso boa ɔfoforo. Adeyɛ no bɛyɛ awo ntoatoaso de."
+    },
+    "continents": {
+      "stage": "Kwae trɛw kɔ asasepɔn so",
+      "title": "KWAE TRƐW KƆ ASASEPƆN SO",
+      "body": "Nkurow ne aman a agyidifo ahyɛ mu ma. Eyi ne anisoadehunu no — ɛnyɛ asɛm a ɛfa dodow a ɛwɔ hɔ seesei ho."
+    },
+    "glory": {
+      "stage": "N'anuonyam akata asase so",
+      "title": "N'ANUONYAM AKATA ASASE SO",
+      "body": "Sɛnea nsu kata po so. — Habakuk 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Sɛnea asuafo dɔɔso",
+    "heading": "Onipa baako boa ɔfoforo ma ɔnyin",
+    "body": "Onipa baako sua. Onipa baako nyin. Onipa baako boa ɔfoforo ma ɔnyin. Ɔno nso boa ɔfoforo ma ɔnyin. Eyi ne 2 Timoteo 2:2 awo ntoatoaso nhwɛso.",
+    "steps": {
+      "learn": {
+        "title": "MESUA",
+        "body": "Ɔgye fi ɔkwankyerɛfo hɔ — Kyerɛwnsɛm, nkɔmmɔ ne adesua."
+      },
+      "grow": {
+        "title": "MENYIN",
+        "body": "Ntini kɔ fam. Wɔte nkyerɛkyerɛ ase na wɔde yɛ adwuma. Gyidi nyin."
+      },
+      "helpSomeone": {
+        "title": "MEBOA OBI MA ƆNYIN",
+        "body": "Ɔne obi nantew na ɔka nea wɔakyerɛ me no kyerɛ no — wɔ abusuabɔ mu, ɛnyɛ dibea mu."
+      },
+      "theyHelp": {
+        "title": "WƆBOA OBI MA ƆNYIN",
+        "body": "Awo ntoatoaso a ɛto so abien asuafoyɛ fi ase."
+      },
+      "multiply": {
+        "title": "ASUAFO DƆƆSO",
+        "body": "Awo ntoatoaso nkɛntɛnso trɛw."
+      },
+      "nations": {
+        "title": "AMAN",
+        "body": "Anisoadehunu no: asase a Awurade anuonyam ho nimdeɛ ayɛ no ma."
+      }
+    },
+    "ctaPeerGuide": "Akwankyerɛfo",
+    "ctaForest": "Awo Ntoatoaso Kwae"
+  },
+  "TreeJourney": {
+    "eyebrow": "Dua a Ɛte Ase",
+    "heading": "Akwantu, ɛnyɛ dibea",
+    "body": "Dua a Ɛte Ase ma wohu sɛnea obi a ɔka ho nyin wɔ asuafoyɛ mu — n'ɔkɔfa, n'adesua, ne nneyɛe ne n'ɔsom ho nsɛnkyerɛnne. Ɛnyɛ agodi, ɛnyɛ nkyekyɛmu, na ɛnyɛ obiara bo ho susudua.",
+    "ariaLabel": "P2P Dua a Ɛte Ase nkɔso gyinabea",
+    "dimensionsEyebrow": "Nkɔso da adi wɔ afa anan so",
+    "dimensions": {
+      "participation": "Ɔkɔfa",
+      "learning": "Adesua",
+      "application": "Nneyɛe",
+      "service": "Ɔsom"
+    },
+    "learnMore": "Sɛnea nkɔso da adi",
+    "stages": {
+      "seed": {
+        "title": "ABA A ƐDA",
+        "body": "Akwantu no fi ase. Wɔadua biribi."
+      },
+      "sprout": {
+        "title": "AFIFIRE",
+        "body": "Nkɔso nsɛnkyerɛnne a edi kan — ɔkɔfa ne adesua afi ase."
+      },
+      "young": {
+        "title": "DUA KETEWA",
+        "body": "Ntini a ɛkɔ fam denam adesua so, ne nkɔso a ɛrefi ase ada adi wɔ nneyɛe mu."
+      },
+      "fruitful": {
+        "title": "DUA A ƐSO ABA",
+        "body": "Adesua a wɔde yɛ adwuma wɔ asetena mu na wɔka kyerɛ afoforo wɔ ɔsom mu — aba a afoforo tumi hu."
+      },
+      "forestBuilder": {
+        "title": "KWAE SIFO",
+        "body": "Ɔboa afoforo ma wɔnyin, na wɔn nso boa afoforo — asuafoyɛ dɔɔso."
+      },
+      "forestNations": {
+        "title": "AMAN KWAE",
+        "body": "Habakuk 2:14 anisoadehunu — anisoadehunu ahye, ɛnyɛ asɛm a ɛfa baabi a adu seesei ho."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Ogyidini biara wɔ akyɛde",
+    "heading": "Kristo Nipadua Afiri",
+    "intro": "Kristo nipadua wɔ akwaa pii, na agyidifo wɔ akyɛde ahodoɔ. Nea wosua no betumi akyerɛ ɔkwan a wofa so som, na nimdeɛ, osuahu ne nimdeɛ a Onyankopɔn de ama wo no betumi ahyɛ ɔfoforo den. Asuafoyɛ bɛyɛ ɔsom — na ɔsom yɛ ahwɛfo anokwafo adwuma, ɛnyɛ dibea.",
+    "exampleEyebrow": "Mfatoho — Nhwɛso",
+    "exampleHeading": "Wo akyɛde betumi asom obi",
+    "discoverGifts": "Hu anisoadehunu a ɛfa akyɛde ho",
+    "categories": {
+      "care": {
+        "title": "NHWƐSO NE APƆMUDEN",
+        "examples": "Adwene ho nimdeɛ, ayaresa, afotu, adwene apɔmuden mmoa, mpɔtam nhwɛso",
+        "outcome": "AYARESA NE NKURANHYƐ AKUW"
+      },
+      "practical": {
+        "title": "MMOA A ƐYƐ ADWUMA",
+        "examples": "Ahɔhoyɛ, akwantu, nkyerɛase, nhyehyɛe, da biara mmoa ma wɔn a wohia mmoa",
+        "outcome": "ƆHYƐ AFOFORO DEN"
+      },
+      "tech": {
+        "title": "MFIRIDWUMA NE DIGITAL",
+        "examples": "Kɔmputa dwumadi nhyehyɛe, UI/UX adwinni, intanɛt so banbɔ, wɛbsaet ne fon app yɛ",
+        "outcome": "APP NE ADWINNADE YƐ"
+      },
+      "leadership": {
+        "title": "ANIDAN NE ƆSOHWƐ",
+        "examples": "Ɔsohwɛ, dwumadi nhwɛso, sika ho nsɛm, da biara adwuma, nhyehyɛe",
+        "outcome": "NHYEHYƐE NE NTRƐWMU"
+      },
+      "creative": {
+        "title": "ADWINNI NE AMANNEƐBƆ",
+        "examples": "Nnwom, mfonini twa, akyerɛw, adwinni, video, anansesɛm ka",
+        "outcome": "NSƐM NE ANANSESƐM KA"
+      },
+      "education": {
+        "title": "NWOMASUA",
+        "examples": "Nkyerɛkyerɛ, kasa nkyerɛkyerɛ, sukuu mmoa, adesua nhyehyɛe yɛ",
+        "outcome": "ADESUA NE NTETEE"
+      },
+      "ministry": {
+        "title": "ƆSOM AKYƐDE",
+        "examples": "Asɛmpaka, mpaebɔ ne srɛ, ɔsom, asuafoyɛ, Bible nkyerɛkyerɛ",
+        "outcome": "HONHOM MU DƆƆSO"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "AYARESAFO + OSUANI",
+        "tags": [
+          "Afotu",
+          "Asuafoyɛ"
+        ],
+        "body": "Ɔdi nkuranhyɛ kuw a egyina Kyerɛwnsɛm so anim ma wɔn a wɔrefa mmere a ɛyɛ den mu. Abenfo nhwɛso ne honhom mu mmoa betumi ayɛ adwuma abom — baako nsi baako ananmu."
+      },
+      "programmer": {
+        "title": "KƆMPUTA DWUMADI NHYEHYƐFO + ASƐMPATRƐWFO",
+        "tags": [
+          "Kɔmputa dwumadi nhyehyɛe",
+          "Asɛmpaka"
+        ],
+        "body": "Ɔboa ma wɔyɛ digital adwinnade, ɔkyerɛ app yɛfo kwan, na ɔboa asɛmpaka wɔ intanɛt so."
+      },
+      "administrator": {
+        "title": "ƆSOHWƐFO + ƆFOTUFO",
+        "tags": [
+          "Da biara adwuma",
+          "Anidan"
+        ],
+        "body": "Ɔboa ma wɔhyehyɛ asuafo akuw, ɔka adwumayɛkuw bom, na ɔboa mpaebɔ nhyehyɛe."
+      },
+      "artist": {
+        "title": "ADWINNIFO + ƆSOM DIKANFO",
+        "tags": [
+          "Adwinni",
+          "Ɔsom"
+        ],
+        "body": "Ɔyɛ mfonini nneɛma, ɔboa ɔsom akuw, na ɔde asuafoyɛ nneɛma ka ho."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Anisoadehunu a ɛfa sɛnea agyidifo som ho",
+    "heading": "Wo akyɛde betumi ama obi ahiade",
+    "intro": "Kristo Nipadua no yɛ den sen biara bere a nnipa mmisa «Dɛn na mɛtumi anya?» nko, na mmom wɔbisa nso sɛ «Dɛn na mɛtumi de ama?»",
+    "lookingForHelp": "Ɔrehwehwɛ mmoa",
+    "offeringGift": "Ɔde w'akyɛde rema",
+    "queries": {
+      "programmers": "Hwehwɛ Kristofo kɔmputa dwumadi nhyehyɛfo a wɔbɛn me",
+      "translator": "Ɛhia nkyerɛasefo ma asuafoyɛ nsɛm",
+      "accountability": "Hwehwɛ ɔyɔnko a ɔbɛboa wo wɔ mpaebɔ mu",
+      "worship": "Ɔrehwehwɛ obi a ɔwɔ ɔsom mu osuahu",
+      "website": "Ɛhia mmoa wɔ ɔsom wɛbsaet ho",
+      "english": "Ɔrehwehwɛ obi a otumi kyerɛkyerɛ Borɔfo"
+    },
+    "offers": {
+      "counseling": "Mede afotu kwa ma agyidifo foforo",
+      "websiteDesign": "Metumi aboa wɔ ɔsom wɛbsaet adwinni ho",
+      "mentoring": "Mekyerɛ abenfo mmabun kwan",
+      "translation": "Masiesie me ho sɛ mɛboa ma wɔakyerɛ asuafoyɛ nneɛma ase",
+      "programming": "Masiesie me ho sɛ mɛkyerɛkyerɛ kɔmputa dwumadi nhyehyɛe",
+      "worshipMusic": "Metumi aboa wɔ ɔsom ne nnwom mu"
+    },
+    "disclaimer": "Eyinom yɛ nhwɛso a ɛkyerɛ anisoadehunu no, ɛnyɛ din krataa a ɛreyɛ adwuma. P2P nyɛ aguadi gua, ɛnyɛ ankorankoro adwuma beae, na ɛnyɛ ɔsom a wotua ho ka din krataa — ne koma ne ɔsom, ahwɛfo adwuma ne afoforo mmoa. Adwinnade biara a ɛbɛhwehwɛ akyɛde no behia banbɔ, kokoam ne nhwɛso a ɛfata nea wɔde ma no."
+  },
+  "Ecosystem": {
+    "eyebrow": "Baabi a wɔtra asuafoyɛ ase",
+    "heading": "Abusua. Asafo. Mpɔtam.",
+    "intro": "Asuafoyɛ gyina abusuabɔ so. P2P boa no wɔ baabi a nnipa ka ho dedaw — wɔ fie, wɔ kurom asafo mu, ne mpɔtam a wɔsom wɔ hɔ.",
+    "explore": "Hwehwɛ mu",
+    "items": {
+      "family": {
+        "title": "ABUSUA",
+        "body": "Abusua Kurukuruwa — yɛbom hyia, sua, bɔ mpae na nyin wɔ fie."
+      },
+      "church": {
+        "title": "ASAFO",
+        "body": "P2P som kurom asafo ne n'asuafo kuw. Ɛnsi ne ananmu."
+      },
+      "study": {
+        "title": "MOMMA YƐNSUA BOM",
+        "body": "Adesua a yɛbom yɛ a ɛboa adesua akwantu no gyinabea biara."
+      },
+      "prayer": {
+        "title": "MPAEBƆ",
+        "body": "Mpaebɔ a wɔanwen agu da biara asuafoyɛ mu — nnipa ankasa, mpaebɔ ankasa, nkyekyɛmu biara nni hɔ."
+      },
+      "missions": {
+        "title": "ASƐMPATRƐW",
+        "body": "Hwɛ afuw no. Tie asɛm no. Bɔ mpae ma adwumayɛfo no."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Sua Onyankopɔn nkurɔfo ne N'Asafo no ho asɛm."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Wiase nyinaa mpɔtam",
+    "headingLine1": "Nipadua Baako.",
+    "headingLine2": "Nnipa Pii.",
+    "headingLine3": "Awurade Baako.",
+    "journeyEyebrow": "Wo asuafoyɛ akwantu",
+    "journeySteps": {
+      "discover": "HU",
+      "learn": "SUA",
+      "grow": "NYIN",
+      "walkWithOthers": "NE AFOFORO NANTEW",
+      "helpSomeone": "BOA OBI",
+      "serve": "SOM",
+      "disciple": "YƐ ASUAFO",
+      "multiply": "DƆƆSO",
+      "nations": "AMAN"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Sua Onyankopɔn nkurɔfo ho asɛm",
+    "body": "Efi Bible abakɔsɛm ne Yesu asetena so kosi Asafo a edi kan, Asafo Agyanom, Kristofo abakɔsɛm ne asɛmpa no trɛw so — wɔka no yiye, sɛnea ɛbɛyɛ a wobɛte ase, ɛnyɛ sɛ wobɛhwɛ mu kɛkɛ.",
+    "readStory": "Kenkan asɛm no",
+    "exploreAll": "Hwehwɛ Kingdom Stories mu"
+  },
+  "FinalCTA": {
+    "headingLine1": "Obiara sua fi obi hɔ.",
+    "headingLine2": "Obiara boa obi ma ɔnyin.",
+    "question": "Hena na wobɛboa no ma wanyin?",
+    "ctaExperience": "Hu P2P",
+    "ctaExplore": "Hwehwɛ anisoadehunu no mu",
+    "freeNote": "Ɛyɛ kwa ma ankorankoro, abusua, asafo, sukuu, ahyehyɛde, mpɔtam ne akuw ne adwumakuw afoforo."
+  },
+  "LearningJourney": {
+    "eyebrow": "Kyerɛwnsɛm ne adesua",
+    "heading": "Ɛgyina Kyerɛwnsɛm so. Yɛbom resua.",
+    "body": "Adesua wɔ P2P mu nyɛ adesua baako anaa nsɛm akorae. Ɛka Bible kenkan, asuafoyɛ a ahyehyɛ yiye, Asafo abakɔsɛm ne yɛbom adesua bom — na bere nyinaa ɛkyerɛ Kyerɛwnsɛm no ankasa.",
+    "items": {
+      "bible": {
+        "title": "Bible",
+        "body": "Bible yɛ app no fa titiriw, ɛne adesua nyɛ baako — Kyerɛwnsɛm kenkan da biara, adesua a wɔkyerɛ kwan, ne adesua a emu dɔ ma ntease a emu dɔ."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Asuafoyɛ adesua a ahyehyɛ yiye, a efi ase wɔ Core Foundations — seesei adesua 188 a wɔatintim wɔ adesua mmiɛnsa mu, a wɔsua fi akwantu no mfiase — na ɛkɔ so boro saa."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Sua Onyankopɔn nkurɔfo ho asɛm — efi Bible abakɔsɛm ne Yesu asetena so kosi Asafo a edi kan, Kristofo abakɔsɛm ne asɛmpa no trɛw so."
+      },
+      "studyTogether": {
+        "title": "Momma yɛnsua bom",
+        "body": "Wo ne afoforo sua, sɛnea ɛbɛyɛ a wɔbɛkyɛ ntease, wɔasɔ ahwɛ, na wɔde ayɛ adwuma — ɛnyɛ sɛ wo nko bɛgye."
+      }
+    },
+    "ctaLearning": "Hwehwɛ Kingdom School mu",
+    "ctaBible": "Bible ne adesua a emu dɔ"
+  },
+  "AppExperience": {
+    "eyebrow": "Te ase wɔ ha. Hu no wɔ app no mu.",
+    "heading": "Baabi a wɔtra P2P ase",
+    "body": "Saa wɛbsaet yi kyerɛkyerɛ P2P mu. Fon app no mu na nnipa ka ho ankasa — wɔ Kyerɛwnsɛm, adesua, abusuabɔ, mpaebɔ, abusua ne asafo mu. Eyinom ne ne afa titiriw:",
+    "areas": {
+      "home": {
+        "title": "Fie",
+        "body": "Wo ankasa mfiase beae — toa wo asuafoyɛ akwantu so, hwɛ nea ɛho hia seesei, na kɔ P2P afa a ɛho hia mu."
+      },
+      "learning": {
+        "title": "Adesua",
+        "body": "Adesua fa titiriw: Kingdom School, Kingdom Stories, Adesua Fie, yɛbom adesua, ne adesua afoforo a wɔkyerɛ kwan."
+      },
+      "bible": {
+        "title": "Bible",
+        "body": "Kyerɛwnsɛm wɔ ne beae, ɛne adesua nyɛ baako — Bible kenkan da biara ne adesua a wɔkyerɛ kwan, a adesua a emu dɔ ka ho."
+      },
+      "messages": {
+        "title": "Nkrasɛm",
+        "body": "Kokoam nkɔmmɔ ne asuafoyɛ abusuabɔ — ne P2P Mail, P2P nkrataa adaka a ɛyɛ ɔfiri, wɔ ne beae."
+      },
+      "profile": {
+        "title": "Me profaele",
+        "body": "Wo akwantu wɔ beae baako, a wo Dua a Ɛte Ase ne anammɔn titiriw a ɛkyerɛ sɛnea worenyin ka ho."
+      },
+      "more": {
+        "title": "Nea ɛka ho",
+        "body": "Afa afoforo, a Mpaebɔ ne Hu ka ho."
+      }
+    },
+    "cta": "Hu P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Wɔanhu kratafa no",
+    "eyebrow": "404",
+    "heading": "Wɔanhu saa kratafa yi.",
+    "body": "Ebia wɔde kratafa no akɔ baabi foforo. Wobɛtumi asan akɔ fie anaa woahwɛ sɛnea P2P yɛ adwuma.",
+    "home": "San kɔ fie",
+    "howItWorks": "Sɛnea P2P yɛ adwuma"
+  },
+  "ErrorPage": {
+    "eyebrow": "Biribi anyɛ yiye",
+    "heading": "Yɛantumi ammue saa kratafa yi.",
+    "retry": "San sɔ hwɛ",
+    "home": "San kɔ fie"
+  },
+  "Films": {
+    "metaTitle": "Sini a ɛfa P2P ho",
+    "metaDescription": "Sini tiatiaa dubaako a ɛda P2P Global adi — anisoadehunu, akwankyerɛfo, asafo, abusua, Bible, adesua ne asetena a efi mu ba.",
+    "heroEyebrow": "Ɛfa P2P ho",
+    "heroTitle": "Hu P2P Global anisoadehunu, botae ne osuahu.",
+    "heroSubtitle": "Sini dubaako — efi «The Habakkuk 2:14 Movement» so kosi sɛnea adesua bɛyɛ asetena so.",
+    "featuredEyebrow": "Sini titiriw",
+    "groupEyebrow": "Ɔfa {n}",
+    "groups": {
+      "vision": "Yɛn anisoadehunu",
+      "together": "Yɛbom nyin",
+      "living": "Adesua ne asetena"
+    },
+    "playLabel": "Bɔ {title}",
+    "close": "To mu",
+    "filmLabel": "Sini",
+    "watch": "Hwɛ · {duration}",
+    "languageNote": "Fa kasa bɔtɔn a ɛwɔ sinibɔ afiri no so paw nne ne nkyerɛwee. Kasa afoforo bɛda adi bere a wɔahwɛ mu na wɔatintim.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Sɛnea nsu kata po so",
+    "homeBody": "Fi ase wɔ sini a ɛda adwumakuw no adi — honhom mu ahiade, ɔfrɛ a ɛne sɛ yɛnhu Onyankopɔn Asɛm na yɛmfa ntra ase, asodi a ɛne sɛ yɛde bɛma afoforo, ne asase a N'anuonyam ayɛ no ma ho anisoadehunu. Sini tiatiaa du afoforo kyerɛkyerɛ P2P fa biara mu.",
+    "homeCta": "Hwɛ sini dubaako no nyinaa",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "P2P adwumakuw no — n'anisoadehunu, ne Bible fapem, ne n'asuafoyɛ botae wɔ wiase nyinaa."
+      },
+      "02": {
+        "title": "P2P Global anisoadehunu",
+        "description": "Nea enti a P2P wɔ hɔ: n'anisoadehunu ne ne botae, ne nea enti a ɛho hia sɛ obiara sua fi obi hɔ na ɔboa obi ma ɔnyin."
+      },
+      "03": {
+        "title": "Akwaaba wɔ P2P",
+        "description": "Akwaaba wɔ P2P ne nkitahodi no osuahu titiriw."
+      },
+      "04": {
+        "title": "Hena ne ɔkwankyerɛfo?",
+        "description": "Nantew a efi onipa so kɔ onipa so: ɔkwankyerɛfo ne osuani ntam abusuabɔ, ne sɛnea asuafoyɛ abusuabɔ yɛ adwuma."
+      },
+      "05": {
+        "title": "Asafo a ɛyɛ asuafo",
+        "description": "Sɛnea P2P boa asafo ne wɔn asuafo akuw."
+      },
+      "06": {
+        "title": "Bible ne adesua a emu dɔ",
+        "description": "Bible osuahu wɔ P2P mu, ne adesua a emu dɔ ma ntease a emu dɔ."
+      },
+      "07": {
+        "title": "Adesua ne P2P",
+        "description": "Sɛnea adesua yɛ adwuma wɔ P2P mu."
+      },
+      "08": {
+        "title": "Asuafoyɛ fi ase wɔ fie",
+        "description": "Asuafoyɛ wɔ abusua mu ne Abusua Kurukuruwa."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Kingdom Stories Bible nsɛm osuahu."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Bible adesua a ahyehyɛ yiye a ɛto fapem a ɛyɛ den."
+      },
+      "11": {
+        "title": "Efi adesua so kɔ asetena mu",
+        "description": "Sɛnea adesua de kɔ nneyɛe, abusuabɔ a asesa, ne ɔsom mu."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Hwɛ sini no",
+    "learnHeading": "Nea wobɛsua wɔ saa sini yi mu",
+    "01": {
+      "learn": [
+        "Honhom mu ahiade, ne ɔfrɛ a ɛne sɛ yɛnhu Onyankopɔn Asɛm na yɛmfa ntra ase.",
+        "Yɛn asodi a ɛne sɛ yɛde bɛma afoforo — denam abusuabɔ so ne awo ntoatoaso mu.",
+        "Asase a Awurade anuonyam ho nimdeɛ ayɛ no ma ho anisoadehunu."
+      ],
+      "action": "Hwɛ sini no nyinaa"
+    },
+    "02": {
+      "learn": [
+        "Nea enti a P2P wɔ hɔ.",
+        "N'anisoadehunu (Habakuk 2:14) ne ne botae (2 Timoteo 2:2).",
+        "Nea enti a ɛho hia sɛ obiara sua fi obi hɔ na ɔboa obi ma ɔnyin."
+      ],
+      "action": "Hwɛ sɛnea P2P yɛ adwuma"
+    },
+    "03": {
+      "learn": [
+        "Nea P2P yɛ, ne akwaaba a ɛde ma.",
+        "Nkitahodi no osuahu titiriw.",
+        "Baabi a wo akwantu fi ase."
+      ],
+      "action": "Hu P2P"
+    },
+    "04": {
+      "learn": [
+        "Hena ne ɔkwankyerɛfo, ne nea enti a nantew a efi onipa so kɔ onipa so wɔ hɔ.",
+        "Ɔkwankyerɛfo ne osuani ntam abusuabɔ, ne sɛnea ɛboa asuafoyɛ.",
+        "Sɛ ɔkwankyerɛfo nsi Kristo, Kyerɛwnsɛm, Honhom Kronkron anaa kurom asafo ananmu da."
+      ],
+      "action": "Hwɛ sɛnea asuafoyɛ dɔɔso"
+    },
+    "05": {
+      "learn": [
+        "Sɛnea P2P boa asafo bi asuafoyɛ adwuma.",
+        "Sɛnea asafo mpɔtam bom sua na wonyin.",
+        "Sɛnea P2P som kurom asafo sen sɛ ɛbɛsi ne ananmu."
+      ],
+      "action": "Fa P2P kyerɛ w'asafo"
+    },
+    "06": {
+      "learn": [
+        "Bible osuahu wɔ P2P mu.",
+        "Nea adesua a emu dɔ yɛ, ne sɛnea ɛne Bible kenkan da biara nsɛ.",
+        "Nea enti a Kyerɛwnsɛm wɔ biribiara mfinimfini wɔ P2P mu."
+      ],
+      "action": "Hwɛ sɛnea adesua yɛ adwuma"
+    },
+    "07": {
+      "learn": [
+        "Sɛnea adesua yɛ adwuma wɔ P2P mu.",
+        "Sɛ adesua kyerɛ ntease, ɔkɔfa, nhwehwɛmu ne nneyɛe — ɛnyɛ hwɛ kɛkɛ.",
+        "Sɛnea nea wosua no siesie wo ma woboa ɔfoforo ma ɔnyin."
+      ],
+      "action": "Hwehwɛ Kingdom School mu"
+    },
+    "08": {
+      "learn": [
+        "Sɛnea abusua bom sua na wosua Kyerɛwnsɛm.",
+        "Sɛnea abusua bom bɔ mpae na wɔhyɛ wɔn ho wɔn ho nkuran.",
+        "Sɛnea Abusua Kurukuruwa boa abusua ma wɔbom nyin."
+      ],
+      "action": "Hu P2P sɛ abusua"
+    },
+    "09": {
+      "learn": [
+        "Kingdom Stories Bible nsɛm osuahu.",
+        "Sɛnea nsɛm boa ma yɛte Kyerɛwnsɛm ne Onyankopɔn nkurɔfo abakɔsɛm ase.",
+        "Sɛnea ti biara de kɔ adwene mu dwen ne nneyɛe mu."
+      ],
+      "action": "Kɔ asɛm bi mu"
+    },
+    "10": {
+      "learn": [
+        "Bible adesua a ahyehyɛ yiye botae.",
+        "Sɛnea Core Foundations to fapem a ɛyɛ den.",
+        "Sɛnea adesua kɔ so boro fapem no."
+      ],
+      "action": "Hwɛ sɛnea adesua yɛ adwuma"
+    },
+    "11": {
+      "learn": [
+        "Sɛnea adesua de kɔ nneyɛe mu.",
+        "Sɛnea ɛhyehyɛ da biara asetena, abusuabɔ ne gyinaesi.",
+        "Sɛnea adesua bɛyɛ ɔsom ma afoforo."
+      ],
+      "action": "Hwehwɛ akyɛde ne ɔsom mu"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Ɛfa P2P ho",
+    "languagesLabel": "Nne ne nkyerɛwee",
+    "voice": "Nne",
+    "subtitles": "Nkyerɛwee",
+    "off": "Adum",
+    "original": "mfitiase de",
+    "man": "ɔbarima",
+    "woman": "ɔbaa",
+    "done": "Wie",
+    "speedTitle": "Sinibɔ ntɛmpɛ",
+    "speedLabel": "Sinibɔ ntɛmpɛ {speed}x",
+    "normal": "Daa de",
+    "speedUnavailable": "Saa ntɛmpɛ yi nni saa afiri yi so.",
+    "play": "Bɔ",
+    "pause": "Gyina kakra",
+    "position": "Sinibɔ beae",
+    "subtitlesOn": "Sɔ nkyerɛwee",
+    "subtitlesOff": "Dum nkyerɛwee",
+    "fullscreen": "Sikrin nyinaa",
+    "exitFullscreen": "Fi sikrin nyinaa mu",
+    "close": "To mu",
+    "thanks": "Yɛda wo ase sɛ wohwɛe",
+    "watchAgain": "San hwɛ",
+    "error": "Yɛantumi ammɔ video no. Hwɛ wo intanɛt nkitahodi na san sɔ hwɛ. Yɛakora baabi a wodu.",
+    "retry": "San sɔ hwɛ",
+    "englishOnly": "Saa sini yi yɛ Borɔfo. Kasa afoforo bɛda adi wɔ ha bere a wɔatintim.",
+    "audioMissing": "{lang} nne nni hɔ mmom — mfitiase nne ne {lang} nkyerɛwee.",
+    "allMissing": "Saa video yi nni {lang} mu mmom — mfitiase nne ne Borɔfo nkyerɛwee."
+  }
+}

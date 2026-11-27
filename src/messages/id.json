@@ -1,0 +1,713 @@
+{
+  "LanguageSwitcher": {
+    "label": "Bahasa"
+  },
+  "Metadata": {
+    "title": "P2P Global — Peer to Peer Global Discipleship Network",
+    "description": "P2P Global adalah jaringan pemuridan dari orang ke orang yang memperlengkapi orang percaya untuk bertumbuh di dalam Kristus. Setiap orang belajar dari seseorang. Setiap orang menolong seseorang bertumbuh. Berakar dalam Firman. Yesus sebagai pusat. Bagi kemuliaan-Nya.",
+    "shortDescription": "Setiap orang belajar dari seseorang dan menolong seseorang bertumbuh."
+  },
+  "Brand": {
+    "tagline": "Setiap orang belajar dari seseorang dan menolong seseorang bertumbuh.",
+    "positioning": "Memperlengkapi orang percaya untuk bertumbuh di dalam Kristus. Setiap orang belajar dari seseorang. Setiap orang menolong seseorang bertumbuh. Berakar dalam Firman. Yesus sebagai pusat. Bagi kemuliaan-Nya.",
+    "centerLine1": "Bukan karya kami. Karya-Nya.",
+    "centerLine2": "Bukan kemuliaan kami. Kemuliaan-Nya.",
+    "centerLine3": "Yesus Kristus sebagai pusat."
+  },
+  "Nav": {
+    "vision": "Visi",
+    "howItWorks": "Cara Kerjanya",
+    "learning": "Belajar",
+    "stories": "Kingdom Stories",
+    "explore": "Jelajahi P2P",
+    "experienceP2p": "Alami P2P",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "primary": "Navigasi utama",
+    "skipToContent": "Langsung ke konten"
+  },
+  "Footer": {
+    "groupUnderstand": "Memahami P2P",
+    "groupLearn": "Belajar dan bertumbuh",
+    "groupCommunity": "Komunitas",
+    "groupAbout": "Tentang",
+    "vision": "Visi",
+    "howItWorks": "Cara Kerjanya",
+    "discipleship": "Pemuridan",
+    "missions": "Misi",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Kemenangan Kerajaan",
+    "families": "Keluarga",
+    "churches": "Gereja",
+    "faq": "Tanya jawab",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "contact": "Kontak",
+    "poweredBy": "Didukung oleh Amen Kingdom Tech Ministry",
+    "kingdomSchool": "Kingdom School",
+    "bible": "Alkitab dan pendalaman",
+    "livingTree": "Pohon Kehidupan",
+    "peerGuide": "Pendamping",
+    "gifts": "Karunia dan pelayanan",
+    "messaging": "Pesan dan P2P Mail",
+    "about": "Tentang P2P",
+    "join": "Alami P2P",
+    "freeNote": "Gratis bagi perorangan, keluarga, gereja, sekolah, organisasi, komunitas, serta kelompok dan lembaga lainnya.",
+    "copyright": "© {year} P2P Global — Peer to Peer Global Discipleship Network.",
+    "navLabel": "Kaki halaman",
+    "films": "Film tentang P2P",
+    "learning": "Belajar"
+  },
+  "Hero": {
+    "titleLine1": "Setiap orang belajar dari seseorang.",
+    "titleLine2": "Setiap orang menolong seseorang bertumbuh.",
+    "tagline1": "Memperlengkapi orang percaya untuk bertumbuh di dalam Kristus.",
+    "tagline2": "Berakar dalam Firman. Yesus sebagai pusat. Bagi kemuliaan-Nya.",
+    "description": "P2P Global adalah jaringan pemuridan dari orang ke orang — orang-orang yang menolong sesamanya bertumbuh melalui Firman, pembelajaran, relasi, penerapan, dan pelayanan.",
+    "ctaExperience": "Alami P2P",
+    "ctaVision": "Jelajahi visi",
+    "understandLine1": "Situs web ini membantu Anda memahami P2P.",
+    "understandLine2": "Di aplikasilah Anda mengalaminya.",
+    "discoverJourney": "Temukan perjalanannya ↓",
+    "imageAlt": "Orang-orang duduk melingkar dan bersama-sama mempelajari Alkitab yang terbuka"
+  },
+  "HeroVideo": {
+    "ariaLabel": "Banyak tangan bersama-sama mengangkat satu Alkitab"
+  },
+  "HowItActuallyWorks": {
+    "eyebrow": "Dari orang ke orang",
+    "heading": "Pemuridan yang diteruskan dari satu orang ke orang lain",
+    "subheading": "Bukan platform yang mengajar orang, melainkan orang-orang yang menolong sesamanya bertumbuh — melalui Firman, relasi, penerapan, dan pelayanan.",
+    "learnMore": "Lihat cara kerjanya",
+    "steps": {
+      "learn": {
+        "title": "Belajar dari seseorang",
+        "body": "Setiap peserta berjalan bersama seorang pendamping — saudara atau saudari seiman yang membagikan apa yang telah dipelajarinya dan membantu memahami serta menerapkan Firman."
+      },
+      "grow": {
+        "title": "Bertumbuh di dalam Kristus",
+        "body": "Pertumbuhan berakar dalam Firman dan terlihat dalam hidup: pembelajaran yang dipahami, diterapkan, dan dihidupi dalam pelayanan."
+      },
+      "guide": {
+        "title": "Tolong seseorang bertumbuh",
+        "body": "Apa yang telah Anda terima, Anda teruskan. Seiring waktu, setiap peserta menjadi mampu mendampingi orang lain — mengikuti pola 2 Timotius 2:2."
+      }
+    },
+    "notEyebrow": "Yang tidak digantikan oleh P2P",
+    "notItems": [
+      "P2P tidak menggantikan Yesus Kristus, Firman, Roh Kudus, gereja lokal, atau gembala dan pemimpin gereja yang sah.",
+      "P2P tidak menampilkan AI sebagai guru, mentor, gembala, atau penilai rohani. Oranglah yang menolong orang bertumbuh."
+    ]
+  },
+  "ExploreFurther": {
+    "eyebrow": "Lebih dalam",
+    "heading": "Pahami setiap bagian sebelum Anda mengalaminya.",
+    "body": "Setiap bagian P2P dijelaskan di halamannya sendiri. Baca yang penting bagi Anda sekarang, atau kembali nanti — di aplikasilah Anda mengalaminya."
+  },
+  "HowItWorksTopics": {
+    "gettingStarted": {
+      "title": "Memulai",
+      "description": "Bagaimana perjalanan dimulai — dari mendaftar hingga berjalan bersama seorang pendamping."
+    },
+    "kingdomSchool": {
+      "title": "Kingdom School",
+      "description": "Pembinaan Kerajaan yang terstruktur, dimulai dengan Core Foundations (lebih dari 180 pelajaran, dan terus bertambah)."
+    },
+    "bible": {
+      "title": "Alkitab dan pendalaman",
+      "description": "Pembacaan Firman sehari-hari, pendalaman Alkitab terpimpin, dan pendalaman untuk pemahaman yang lebih dalam."
+    },
+    "livingTree": {
+      "title": "Pohon Kehidupan",
+      "description": "Bagaimana pertumbuhan terlihat: partisipasi, pembelajaran, penerapan, dan pelayanan."
+    },
+    "peerGuide": {
+      "title": "Pendamping",
+      "description": "Mendampingi seseorang — dan menjadi mampu membimbing orang lain."
+    },
+    "studyTogether": {
+      "title": "Belajar bersama",
+      "description": "Pengalaman belajar bersama yang mendukung setiap bidang pembelajaran."
+    },
+    "generationalForest": {
+      "title": "Hutan Antargenerasi",
+      "description": "Bagaimana pemuridan berlipat ganda melalui generasi-generasi relasi."
+    },
+    "messaging": {
+      "title": "Pesan dan P2P Mail",
+      "description": "Percakapan pribadi, grup pribadi, panggilan, dan kotak masuk resmi P2P Mail."
+    },
+    "prayer": {
+      "title": "Doa",
+      "description": "Doa yang terjalin dalam pemuridan sehari-hari, tersedia di aplikasi di bawah «Lainnya»."
+    },
+    "profile": {
+      "title": "Profil saya",
+      "description": "Perjalanan Anda di satu tempat — Pohon Kehidupan Anda, tahap pertumbuhan, dan pencapaian Anda."
+    },
+    "grain": {
+      "title": "Benih dan Undangan",
+      "description": "Mengundang orang lain ke dalam perjalanan — sebuah kesaksian, bukan skor."
+    },
+    "learning": {
+      "title": "Belajar",
+      "description": "Bagaimana orang belajar, memahami, berpartisipasi, dan bertumbuh — Pusat Belajar, belajar bersama, dan evaluasi."
+    }
+  },
+  "JesusCenter": {
+    "heading": "Yesus Kristus sebagai pusat.",
+    "body": "P2P bukan tokoh utama kisah ini. P2P adalah alat yang menolong orang percaya belajar, bertumbuh, berjalan bersama orang lain, melayani, dan berlipat ganda. P2P tidak menggantikan Yesus Kristus, Firman, Roh Kudus, gereja lokal, atau gembala dan pemimpin yang Allah berikan kepada Gereja-Nya."
+  },
+  "Scripture": {
+    "vision": {
+      "eyebrow": "Visi",
+      "reference": "Habakuk 2:14",
+      "text": "Sebab bumi akan penuh dengan pengetahuan tentang kemuliaan TUHAN, seperti air yang menutupi dasar laut."
+    },
+    "mission": {
+      "eyebrow": "Misi",
+      "reference": "2 Timotius 2:2",
+      "text": "Apa yang telah engkau dengar dari padaku di depan banyak saksi, percayakanlah itu kepada orang-orang yang dapat dipercayai, yang juga cakap mengajar orang lain.",
+      "footer": "Setiap orang belajar dari seseorang dan menolong seseorang bertumbuh. Inilah pola pemuridan P2P."
+    },
+    "gifts": {
+      "reference": "1 Petrus 4:10",
+      "text": "Layanilah seorang akan yang lain, sesuai dengan karunia yang telah diperoleh tiap-tiap orang sebagai pengurus yang baik dari kasih karunia Allah."
+    }
+  },
+  "SeedToNationsSection": {
+    "eyebrow": "Gambaran utama",
+    "heading": "Dari Benih hingga Bangsa-Bangsa",
+    "body": "Karya Allah sering dimulai dengan cara yang tampak kecil. Satu orang. Satu percakapan. Satu ayat. Satu tindakan ketaatan. Lalu pelipatgandaan dimulai."
+  },
+  "SeedToNations": {
+    "seed": {
+      "stage": "Sebutir benih",
+      "title": "SEBUTIR BENIH",
+      "body": "Satu orang mendengar Injil."
+    },
+    "tree": {
+      "stage": "Menjadi pohon",
+      "title": "MENJADI POHON",
+      "body": "Berakar dalam ajaran. Bertumbuh dalam iman. Pemuridan bukan sekadar mengumpulkan informasi — akar semakin dalam, karakter bertumbuh, iman menjadi dewasa."
+    },
+    "forest": {
+      "stage": "Pohon menjadi hutan",
+      "title": "POHON MENJADI HUTAN",
+      "body": "Murid berlipat ganda dari generasi ke generasi. Satu murid menolong yang lain, yang kemudian menolong orang lain lagi. Prosesnya menjadi antargenerasi."
+    },
+    "continents": {
+      "stage": "Hutan menyebar ke berbagai benua",
+      "title": "HUTAN MENYEBAR KE BERBAGAI BENUA",
+      "body": "Kota dan bangsa yang dipenuhi orang percaya. Inilah visinya — bukan klaim tentang jumlah saat ini."
+    },
+    "glory": {
+      "stage": "Bumi dipenuhi kemuliaan-Nya",
+      "title": "BUMI DIPENUHI KEMULIAAN-NYA",
+      "body": "Seperti air yang menutupi dasar laut. — Habakuk 2:14"
+    }
+  },
+  "DiscipleMultiplication": {
+    "eyebrow": "Bagaimana murid berlipat ganda",
+    "heading": "Satu orang menolong orang lain bertumbuh",
+    "body": "Satu orang belajar. Satu orang bertumbuh. Satu orang menolong orang lain bertumbuh. Orang itu pada gilirannya menolong orang lain lagi bertumbuh. Inilah pola antargenerasi dari 2 Timotius 2:2.",
+    "steps": {
+      "learn": {
+        "title": "SAYA BELAJAR",
+        "body": "Menerima dari seorang pendamping — Firman, percakapan, dan pembelajaran."
+      },
+      "grow": {
+        "title": "SAYA BERTUMBUH",
+        "body": "Akar semakin dalam. Ajaran dipahami dan diterapkan. Iman menjadi dewasa."
+      },
+      "helpSomeone": {
+        "title": "SAYA MENOLONG SESEORANG BERTUMBUH",
+        "body": "Berjalan di samping seseorang dan membagikan apa yang diajarkan kepada saya — dalam relasi, bukan hierarki."
+      },
+      "theyHelp": {
+        "title": "MEREKA MENOLONG SESEORANG BERTUMBUH",
+        "body": "Pemuridan generasi kedua dimulai."
+      },
+      "multiply": {
+        "title": "MURID BERLIPAT GANDA",
+        "body": "Dampak antargenerasi meluas."
+      },
+      "nations": {
+        "title": "BANGSA-BANGSA",
+        "body": "Visinya: bumi yang penuh dengan pengetahuan tentang kemuliaan TUHAN."
+      }
+    },
+    "ctaPeerGuide": "Pendamping",
+    "ctaForest": "Hutan Antargenerasi"
+  },
+  "TreeJourney": {
+    "eyebrow": "Pohon Kehidupan",
+    "heading": "Sebuah perjalanan, bukan status",
+    "body": "Pohon Kehidupan memperlihatkan perkembangan seorang peserta dalam pemuridan — tanda-tanda partisipasi, pembelajaran, penerapan, dan pelayanannya. Ini bukan permainan, bukan peringkat, dan bukan ukuran nilai siapa pun.",
+    "ariaLabel": "Tahap pertumbuhan Pohon Kehidupan P2P",
+    "dimensionsEyebrow": "Pertumbuhan terlihat dalam empat dimensi",
+    "dimensions": {
+      "participation": "Partisipasi",
+      "learning": "Pembelajaran",
+      "application": "Penerapan",
+      "service": "Pelayanan"
+    },
+    "learnMore": "Bagaimana pertumbuhan terlihat",
+    "stages": {
+      "seed": {
+        "title": "BENIH YANG TERTIDUR",
+        "body": "Perjalanan dimulai. Sesuatu telah ditanam."
+      },
+      "sprout": {
+        "title": "TUNAS",
+        "body": "Tanda-tanda pertama pertumbuhan — partisipasi dan pembelajaran telah dimulai."
+      },
+      "young": {
+        "title": "POHON MUDA",
+        "body": "Akar yang semakin dalam melalui pembelajaran, dan pertumbuhan yang mulai terlihat dalam praktik."
+      },
+      "fruitful": {
+        "title": "POHON BERBUAH",
+        "body": "Pembelajaran yang diterapkan dalam hidup dan dibagikan dalam pelayanan — buah yang dapat dilihat orang lain."
+      },
+      "forestBuilder": {
+        "title": "PEMBANGUN HUTAN",
+        "body": "Menolong orang lain bertumbuh, yang pada gilirannya menolong orang lain — pemuridan berlipat ganda."
+      },
+      "forestNations": {
+        "title": "HUTAN BANGSA-BANGSA",
+        "body": "Visi Habakuk 2:14 — cakrawala visi, bukan klaim tentang jangkauan saat ini."
+      }
+    }
+  },
+  "BodyOfChristEngine": {
+    "eyebrow": "Setiap orang percaya memiliki karunia",
+    "heading": "Mesin Tubuh Kristus",
+    "intro": "Tubuh Kristus memiliki banyak anggota, dan orang percaya memiliki karunia yang berbeda-beda. Apa yang Anda pelajari dapat membentuk cara Anda melayani, dan pengetahuan, pengalaman, serta keterampilan yang Allah berikan kepada Anda dapat menguatkan orang lain. Pemuridan menjadi pelayanan — dan pelayanan adalah penatalayanan yang setia, bukan status.",
+    "exampleEyebrow": "Ilustrasi — Contoh",
+    "exampleHeading": "Karunia Anda dapat melayani seseorang",
+    "discoverGifts": "Temukan visi tentang karunia",
+    "categories": {
+      "care": {
+        "title": "PERAWATAN & KESEJAHTERAAN",
+        "examples": "Psikologi, terapi, konseling, dukungan kesehatan mental, pelayanan sosial",
+        "outcome": "KELOMPOK PEMULIHAN & PENGUATAN"
+      },
+      "practical": {
+        "title": "BANTUAN PRAKTIS",
+        "examples": "Keramahtamahan, transportasi, penerjemahan, pengorganisasian, bantuan sehari-hari bagi yang membutuhkan",
+        "outcome": "MENGUATKAN ORANG LAIN"
+      },
+      "tech": {
+        "title": "TEKNOLOGI & DIGITAL",
+        "examples": "Pemrograman, desain UI/UX, keamanan siber, pengembangan web & aplikasi seluler",
+        "outcome": "PENGEMBANGAN APLIKASI & ALAT"
+      },
+      "leadership": {
+        "title": "KEPEMIMPINAN & ADMINISTRASI",
+        "examples": "Administrasi, manajemen proyek, keuangan, operasional, strategi",
+        "outcome": "PENGORGANISASIAN & PENGEMBANGAN"
+      },
+      "creative": {
+        "title": "KREATIF & MEDIA",
+        "examples": "Musik, fotografi, penulisan, desain, video, penceritaan",
+        "outcome": "KONTEN & PENCERITAAN"
+      },
+      "education": {
+        "title": "PENDIDIKAN",
+        "examples": "Mengajar, pelatihan bahasa, bimbingan belajar, pengembangan kurikulum",
+        "outcome": "PEMBELAJARAN & PELATIHAN"
+      },
+      "ministry": {
+        "title": "KARUNIA PELAYANAN",
+        "examples": "Penginjilan, doa & syafaat, penyembahan, pemuridan, pengajaran Alkitab",
+        "outcome": "PELIPATGANDAAN ROHANI"
+      }
+    },
+    "examples": {
+      "therapist": {
+        "title": "TERAPIS + MURID",
+        "tags": [
+          "Konseling",
+          "Pemuridan"
+        ],
+        "body": "Memimpin kelompok penguatan yang berpusat pada Firman bagi orang-orang yang sedang melalui masa sulit. Perawatan profesional dan dukungan rohani dapat berjalan bersama — yang satu tidak menggantikan yang lain."
+      },
+      "programmer": {
+        "title": "PEMROGRAM + MISIONARIS",
+        "tags": [
+          "Pemrograman",
+          "Penginjilan"
+        ],
+        "body": "Membantu membangun alat digital, membimbing para pengembang, dan mendukung penjangkauan digital."
+      },
+      "administrator": {
+        "title": "ADMINISTRATOR + MENTOR",
+        "tags": [
+          "Operasional",
+          "Kepemimpinan"
+        ],
+        "body": "Membantu mengatur kelompok pemuridan, mengoordinasi tim, dan mendukung gerakan doa."
+      },
+      "artist": {
+        "title": "SENIMAN + PEMIMPIN PUJIAN",
+        "tags": [
+          "Desain",
+          "Penyembahan"
+        ],
+        "body": "Membuat materi visual, mendukung komunitas penyembahan, dan menyumbangkan materi pemuridan."
+      }
+    }
+  },
+  "KingdomServiceNetwork": {
+    "eyebrow": "Visi tentang cara orang percaya melayani",
+    "heading": "Karunia Anda dapat memenuhi kebutuhan",
+    "intro": "Tubuh Kristus paling kuat ketika orang tidak hanya bertanya «Apa yang bisa saya terima?» tetapi juga «Apa yang bisa saya berikan?»",
+    "lookingForHelp": "Mencari bantuan",
+    "offeringGift": "Menawarkan karunia Anda",
+    "queries": {
+      "programmers": "Cari pemrogram Kristen di dekat saya",
+      "translator": "Butuh penerjemah untuk materi pemuridan",
+      "accountability": "Cari rekan akuntabilitas untuk doa",
+      "worship": "Mencari seseorang yang berpengalaman dalam penyembahan",
+      "website": "Butuh bantuan untuk situs web pelayanan",
+      "english": "Mencari seseorang yang bisa mengajar bahasa Inggris"
+    },
+    "offers": {
+      "counseling": "Menawarkan konseling gratis bagi orang percaya baru",
+      "websiteDesign": "Bisa membantu desain situs web pelayanan",
+      "mentoring": "Membimbing para profesional muda",
+      "translation": "Siap membantu menerjemahkan materi pemuridan",
+      "programming": "Siap mengajar pemrograman",
+      "worshipMusic": "Bisa membantu dalam penyembahan dan musik"
+    },
+    "disclaimer": "Ini adalah contoh untuk menggambarkan visi, bukan direktori yang aktif. P2P bukan pasar komersial, bukan platform pekerja lepas, dan bukan direktori layanan berbayar — intinya adalah pelayanan, penatalayanan, dan mendukung sesama. Setiap fitur untuk menemukan karunia akan memerlukan perlindungan, privasi, dan moderasi yang sesuai dengan apa yang ditawarkan."
+  },
+  "Ecosystem": {
+    "eyebrow": "Tempat pemuridan dihidupi",
+    "heading": "Keluarga. Gereja. Komunitas.",
+    "intro": "Pemuridan bersifat relasional. P2P mendukungnya di tempat orang-orang sudah berada — di rumah, di gereja lokal, dan di komunitas yang mereka layani.",
+    "explore": "Jelajahi",
+    "items": {
+      "family": {
+        "title": "KELUARGA",
+        "body": "Lingkaran Keluarga — berkumpul, belajar, berdoa, dan bertumbuh bersama di rumah."
+      },
+      "church": {
+        "title": "GEREJA",
+        "body": "P2P melayani gereja lokal dan komunitas pemuridannya. P2P tidak menggantikannya."
+      },
+      "study": {
+        "title": "BELAJAR BERSAMA",
+        "body": "Pembelajaran bersama yang mendukung setiap tahap perjalanan belajar."
+      },
+      "prayer": {
+        "title": "DOA",
+        "body": "Doa yang terjalin dalam pemuridan sehari-hari — orang sungguhan, doa sungguhan, tanpa peringkat."
+      },
+      "missions": {
+        "title": "MISI",
+        "body": "Lihat ladangnya. Dengarkan kisahnya. Doakan para pekerjanya."
+      },
+      "stories": {
+        "title": "KINGDOM STORIES",
+        "body": "Mempelajari kisah umat Allah dan Gereja-Nya."
+      }
+    }
+  },
+  "GlobalCommunity": {
+    "eyebrow": "Komunitas global",
+    "headingLine1": "Satu Tubuh.",
+    "headingLine2": "Banyak Orang.",
+    "headingLine3": "Satu Tuhan.",
+    "journeyEyebrow": "Perjalanan pemuridan Anda",
+    "journeySteps": {
+      "discover": "TEMUKAN",
+      "learn": "BELAJAR",
+      "grow": "BERTUMBUH",
+      "walkWithOthers": "BERJALAN BERSAMA",
+      "helpSomeone": "MENOLONG SESEORANG",
+      "serve": "MELAYANI",
+      "disciple": "MEMURIDKAN",
+      "multiply": "BERLIPAT GANDA",
+      "nations": "BANGSA-BANGSA"
+    }
+  },
+  "KingdomStoriesPreview": {
+    "eyebrow": "Kingdom Stories",
+    "heading": "Pelajari kisah umat Allah",
+    "body": "Dari sejarah Alkitab dan kehidupan Yesus hingga Gereja mula-mula, Bapa-Bapa Gereja, sejarah Kristen, dan penyebaran Injil — diceritakan dengan cermat, untuk dipahami, bukan sekadar dibaca sekilas.",
+    "readStory": "Baca kisahnya",
+    "exploreAll": "Jelajahi Kingdom Stories"
+  },
+  "FinalCTA": {
+    "headingLine1": "Setiap orang belajar dari seseorang.",
+    "headingLine2": "Setiap orang menolong seseorang bertumbuh.",
+    "question": "Siapa yang akan Anda tolong bertumbuh?",
+    "ctaExperience": "Alami P2P",
+    "ctaExplore": "Jelajahi visi",
+    "freeNote": "Gratis bagi perorangan, keluarga, gereja, sekolah, organisasi, komunitas, serta kelompok dan lembaga lainnya."
+  },
+  "LearningJourney": {
+    "eyebrow": "Firman dan pembelajaran",
+    "heading": "Berakar dalam Firman. Belajar bersama.",
+    "body": "Belajar di P2P bukan satu kursus atau perpustakaan konten. Belajar di sini menyatukan pembacaan Alkitab, pemuridan yang terstruktur, sejarah Gereja, dan belajar bersama — selalu mengarah pada Firman itu sendiri.",
+    "items": {
+      "bible": {
+        "title": "Alkitab",
+        "body": "Alkitab adalah bagian utama aplikasi, terpisah dari pembelajaran — pembacaan Firman sehari-hari, pendalaman terpimpin, dan pendalaman untuk pemahaman yang lebih dalam."
+      },
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Pembelajaran pemuridan yang terstruktur, dimulai dengan Core Foundations — saat ini 188 pelajaran yang telah terbit dalam tiga kursus, diikuti sejak awal perjalanan — dan berlanjut lebih jauh."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Mempelajari kisah umat Allah — dari sejarah Alkitab dan kehidupan Yesus hingga Gereja mula-mula, sejarah Kristen, dan penyebaran Injil."
+      },
+      "studyTogether": {
+        "title": "Belajar bersama",
+        "body": "Belajar bersama orang lain, sehingga pemahaman dibagikan, diuji, dan diterapkan — bukan sekadar dikonsumsi sendirian."
+      }
+    },
+    "ctaLearning": "Jelajahi Kingdom School",
+    "ctaBible": "Alkitab dan pendalaman"
+  },
+  "AppExperience": {
+    "eyebrow": "Pahami di sini. Alami di aplikasi.",
+    "heading": "Tempat P2P dihidupi",
+    "body": "Situs web ini menjelaskan P2P. Di aplikasi selulerlah orang-orang benar-benar berpartisipasi — dalam Firman, pembelajaran, relasi, doa, keluarga, dan gereja. Inilah bagian-bagian utamanya:",
+    "areas": {
+      "home": {
+        "title": "Beranda",
+        "body": "Titik awal pribadi — lanjutkan perjalanan pemuridan Anda, lihat apa yang penting sekarang, dan buka bagian-bagian penting P2P."
+      },
+      "learning": {
+        "title": "Belajar",
+        "body": "Area belajar utama: Kingdom School, Kingdom Stories, Pusat Belajar, belajar bersama, dan pengalaman belajar terpimpin lainnya."
+      },
+      "bible": {
+        "title": "Alkitab",
+        "body": "Firman memiliki tempatnya sendiri, terpisah dari pembelajaran — pembacaan Alkitab sehari-hari dan pendalaman terpimpin, termasuk pendalaman."
+      },
+      "messages": {
+        "title": "Pesan",
+        "body": "Percakapan pribadi dan relasi pemuridan — dengan P2P Mail, kotak masuk resmi P2P, di ruangnya sendiri."
+      },
+      "profile": {
+        "title": "Profil saya",
+        "body": "Perjalanan Anda di satu tempat, termasuk Pohon Kehidupan Anda dan pencapaian yang menunjukkan bagaimana Anda bertumbuh."
+      },
+      "more": {
+        "title": "Lainnya",
+        "body": "Bagian tambahan, termasuk Doa dan Jelajah."
+      }
+    },
+    "cta": "Alami P2P"
+  },
+  "NotFound": {
+    "metaTitle": "Halaman tidak ditemukan",
+    "eyebrow": "404",
+    "heading": "Halaman ini tidak ditemukan.",
+    "body": "Halaman ini mungkin telah dipindahkan. Anda dapat kembali ke beranda atau melihat cara kerja P2P.",
+    "home": "Kembali ke beranda",
+    "howItWorks": "Cara kerja P2P"
+  },
+  "ErrorPage": {
+    "eyebrow": "Terjadi kesalahan",
+    "heading": "Halaman ini tidak dapat dimuat.",
+    "retry": "Coba lagi",
+    "home": "Kembali ke beranda"
+  },
+  "Films": {
+    "metaTitle": "Film tentang P2P",
+    "metaDescription": "Sebelas film pendek yang memperkenalkan P2P Global — visi, pendamping, gereja, keluarga, Alkitab, pembelajaran, dan kehidupan yang bertumbuh darinya.",
+    "heroEyebrow": "Tentang P2P",
+    "heroTitle": "Temukan visi, tujuan, dan pengalaman P2P Global.",
+    "heroSubtitle": "Sebelas film — dari «The Habakkuk 2:14 Movement» hingga bagaimana pembelajaran menjadi kehidupan.",
+    "featuredEyebrow": "Film unggulan",
+    "groupEyebrow": "Bagian {n}",
+    "groups": {
+      "vision": "Visi kami",
+      "together": "Bertumbuh bersama",
+      "living": "Belajar dan hidup"
+    },
+    "playLabel": "Putar {title}",
+    "close": "Tutup",
+    "filmLabel": "Film",
+    "watch": "Tonton · {duration}",
+    "languageNote": "Pilih suara dan subtitel dengan tombol bahasa di pemutar. Bahasa lain akan muncul setelah ditinjau dan diterbitkan.",
+    "homeEyebrow": "The Habakkuk 2:14 Movement",
+    "homeHeading": "Seperti air yang menutupi dasar laut",
+    "homeBody": "Mulailah dengan film yang memperkenalkan gerakan ini — kebutuhan rohani, panggilan untuk mengenal dan menghidupi Firman Allah, tanggung jawab untuk meneruskannya, dan visi tentang bumi yang dipenuhi kemuliaan-Nya. Sepuluh film pendek lainnya menjelaskan setiap bagian P2P.",
+    "homeCta": "Tonton kesebelas film",
+    "items": {
+      "01": {
+        "title": "The Habakkuk 2:14 Movement",
+        "description": "Gerakan P2P — visinya, dasar alkitabiahnya, dan misi pemuridannya di seluruh dunia."
+      },
+      "02": {
+        "title": "Visi P2P Global",
+        "description": "Mengapa P2P ada: visi dan misinya, dan mengapa penting bahwa setiap orang belajar dari seseorang dan menolong seseorang bertumbuh."
+      },
+      "03": {
+        "title": "Selamat datang di P2P",
+        "description": "Sambutan di P2P dan pengalaman dasar jaringan ini."
+      },
+      "04": {
+        "title": "Apa itu pendamping?",
+        "description": "Pendampingan dari orang ke orang: relasi antara pendamping dan pembelajar, dan bagaimana relasi pemuridan berjalan."
+      },
+      "05": {
+        "title": "Gereja yang memuridkan",
+        "description": "Bagaimana P2P mendukung gereja dan komunitas pemuridannya."
+      },
+      "06": {
+        "title": "Alkitab dan pendalaman",
+        "description": "Pengalaman Alkitab di P2P, dan pendalaman untuk pemahaman yang lebih dalam."
+      },
+      "07": {
+        "title": "Belajar bersama P2P",
+        "description": "Bagaimana pembelajaran berjalan di P2P."
+      },
+      "08": {
+        "title": "Pemuridan dimulai dari rumah",
+        "description": "Pemuridan dalam keluarga dan Lingkaran Keluarga."
+      },
+      "09": {
+        "title": "Kingdom Stories",
+        "description": "Pengalaman kisah Alkitab dari Kingdom Stories."
+      },
+      "10": {
+        "title": "Kingdom School",
+        "description": "Pembelajaran Alkitab terstruktur yang membangun dasar yang kokoh."
+      },
+      "11": {
+        "title": "Dari belajar menuju kehidupan",
+        "description": "Bagaimana pembelajaran mengarah pada penerapan, relasi yang diubahkan, dan pelayanan."
+      }
+    }
+  },
+  "TopicFilms": {
+    "filmEyebrow": "Tonton filmnya",
+    "learnHeading": "Yang akan Anda pelajari dalam film ini",
+    "01": {
+      "learn": [
+        "Kebutuhan rohani, dan panggilan untuk mengenal dan menghidupi Firman Allah.",
+        "Tanggung jawab kita untuk meneruskannya — melalui relasi dan dari generasi ke generasi.",
+        "Visi tentang bumi yang penuh dengan pengetahuan tentang kemuliaan TUHAN."
+      ],
+      "action": "Lihat semua film"
+    },
+    "02": {
+      "learn": [
+        "Mengapa P2P ada.",
+        "Visinya (Habakuk 2:14) dan misinya (2 Timotius 2:2).",
+        "Mengapa penting bahwa setiap orang belajar dari seseorang dan menolong seseorang bertumbuh."
+      ],
+      "action": "Lihat cara kerja P2P"
+    },
+    "03": {
+      "learn": [
+        "Apa itu P2P, dan sambutan yang ditawarkannya.",
+        "Pengalaman dasar jaringan ini.",
+        "Di mana perjalanan Anda dimulai."
+      ],
+      "action": "Alami P2P"
+    },
+    "04": {
+      "learn": [
+        "Apa itu pendamping, dan mengapa pendampingan dari orang ke orang itu ada.",
+        "Relasi antara pendamping dan pembelajar, dan bagaimana relasi itu mendukung pemuridan.",
+        "Bahwa pendamping tidak pernah menggantikan Kristus, Firman, Roh Kudus, atau gereja lokal."
+      ],
+      "action": "Lihat bagaimana pemuridan berlipat ganda"
+    },
+    "05": {
+      "learn": [
+        "Bagaimana P2P mendukung karya pemuridan sebuah gereja.",
+        "Bagaimana komunitas gereja belajar dan bertumbuh bersama.",
+        "Bagaimana P2P melayani gereja lokal alih-alih menggantikannya."
+      ],
+      "action": "Perkenalkan P2P kepada gereja Anda"
+    },
+    "06": {
+      "learn": [
+        "Pengalaman Alkitab di P2P.",
+        "Apa itu pendalaman, dan apa bedanya dengan pembacaan Alkitab sehari-hari.",
+        "Mengapa Firman menjadi pusat segala sesuatu di P2P."
+      ],
+      "action": "Lihat cara kerja pembelajaran"
+    },
+    "07": {
+      "learn": [
+        "Bagaimana pembelajaran berjalan di P2P.",
+        "Bahwa belajar berarti memahami, berpartisipasi, dievaluasi, dan menerapkan — bukan sekadar menonton.",
+        "Bagaimana apa yang Anda pelajari mempersiapkan Anda untuk menolong orang lain bertumbuh."
+      ],
+      "action": "Jelajahi Kingdom School"
+    },
+    "08": {
+      "learn": [
+        "Bagaimana keluarga belajar bersama dan mempelajari Firman.",
+        "Bagaimana keluarga berdoa bersama dan saling menguatkan.",
+        "Bagaimana Lingkaran Keluarga menolong sebuah keluarga bertumbuh bersama."
+      ],
+      "action": "Alami P2P sebagai keluarga"
+    },
+    "09": {
+      "learn": [
+        "Pengalaman kisah Alkitab dari Kingdom Stories.",
+        "Bagaimana kisah membantu memahami Firman dan sejarah umat Allah.",
+        "Bagaimana setiap pasal mengarah pada perenungan dan penerapan."
+      ],
+      "action": "Masuki sebuah kisah"
+    },
+    "10": {
+      "learn": [
+        "Tujuan pembelajaran Alkitab yang terstruktur.",
+        "Bagaimana Core Foundations membangun dasar yang kokoh.",
+        "Bagaimana pembelajaran berlanjut melampaui dasar-dasarnya."
+      ],
+      "action": "Lihat cara kerja pembelajaran"
+    },
+    "11": {
+      "learn": [
+        "Bagaimana pembelajaran mengarah pada penerapan.",
+        "Bagaimana hal itu membentuk kehidupan sehari-hari, relasi, dan keputusan.",
+        "Bagaimana pembelajaran menjadi pelayanan bagi sesama."
+      ],
+      "action": "Jelajahi karunia dan pelayanan"
+    }
+  },
+  "FilmPlayer": {
+    "kicker": "Tentang P2P",
+    "languagesLabel": "Audio dan subtitel",
+    "voice": "Suara",
+    "subtitles": "Subtitel",
+    "off": "Mati",
+    "original": "asli",
+    "man": "pria",
+    "woman": "wanita",
+    "done": "Selesai",
+    "speedTitle": "Kecepatan putar",
+    "speedLabel": "Kecepatan putar {speed}x",
+    "normal": "Normal",
+    "speedUnavailable": "Kecepatan ini tidak tersedia di perangkat ini.",
+    "play": "Putar",
+    "pause": "Jeda",
+    "position": "Posisi putar",
+    "subtitlesOn": "Nyalakan subtitel",
+    "subtitlesOff": "Matikan subtitel",
+    "fullscreen": "Layar penuh",
+    "exitFullscreen": "Keluar dari layar penuh",
+    "close": "Tutup",
+    "thanks": "Terima kasih telah menonton",
+    "watchAgain": "Tonton lagi",
+    "error": "Video tidak dapat diputar. Periksa koneksi Anda dan coba lagi. Posisi Anda telah disimpan.",
+    "retry": "Coba lagi",
+    "englishOnly": "Film ini berbahasa Inggris. Bahasa lain akan muncul di sini setelah diterbitkan.",
+    "audioMissing": "Sulih suara dalam {lang} belum tersedia — audio asli dengan subtitel {lang}.",
+    "allMissing": "Video ini belum tersedia dalam {lang} — audio asli dan subtitel bahasa Inggris."
+  }
+}

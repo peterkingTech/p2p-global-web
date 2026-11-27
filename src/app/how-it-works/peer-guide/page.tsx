@@ -7,6 +7,7 @@ import Quote from "@/components/sections/Quote";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { pageMetadata } from "@/lib/seo";
 import { peerGuideRelationshipKeys } from "@/content/copy";
+import TopicFilm from "@/components/films/TopicFilm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("PeerGuidePage");
@@ -23,11 +24,14 @@ export default async function PeerGuidePage() {
     <>
       <PageHero eyebrow={t("heroEyebrow")} title={t("heroTitle")} subtitle={t("heroSubtitle")} />
 
+      <TopicFilm id="04" actionHref="/how-it-works/generational-forest" />
+
       <Prose eyebrow={t("prose1Eyebrow")} heading={t("prose1Heading")}>
         <p>{tExplainer("definition")}</p>
         <Quote reference={tScripture("reference")} text={tScripture("text")} />
         <p>{t("prose1Body")}</p>
       </Prose>
+
 
       <section className="bg-ink py-24 text-paper">
         <div className="mx-auto max-w-2xl px-6">
