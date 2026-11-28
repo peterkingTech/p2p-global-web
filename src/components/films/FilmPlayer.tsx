@@ -142,6 +142,30 @@ function enableNativeTrack(video: HTMLVideoElement | null, key: string) {
   for (let i = 0; i < tracks.length; i++) tracks[i].enabled = tracks[i].label === key;
 }
 
+// Full screen, including Safari's prefixed versions (iPad, older Macs). iPhone Safari has neither for a page element.
+type FsDoc = Document & { webkitFullscreenElement?: Element | null; webkitExitFullscreen?: () => Promise<void> | void };
+type FsEl = HTMLElement & { webkitRequestFullscreen?: () => Promise<void> | void };
+const fsElement = () => document.fullscreenElement ?? (document as FsDoc).webkitFullscreenElement ?? null;
+async function fsRequest(el: HTMLElement): Promise<boolean> {
+  const e = el as FsEl;
+  try {
+    if (e.requestFullscreen) await e.requestFullscreen({ navigationUI: "hide" });
+    else if (e.webkitRequestFullscreen) await e.webkitRequestFullscreen();
+    else return false;
+    return !!fsElement() || !!e.webkitRequestFullscreen;
+  } catch {
+    return false;
+  }
+}
+async function fsExit() {
+  const d = document as FsDoc;
+  if (d.exitFullscreen) await d.exitFullscreen();
+  else await d.webkitExitFullscreen?.();
+}
+
+const SELECT =
+  "min-h-10 w-full min-w-0 cursor-pointer rounded-lg border border-white/20 bg-black/40 px-2.5 text-sm text-white outline-none focus-visible:border-[#E9C27A]";
+
 export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId; fallbackTitle: string; onClose: () => void }) {
   const t = useTranslations("FilmPlayer");
   const locale = useLocale();
@@ -170,7 +194,14 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
   const [ended, setEnded] = useState(false);
   const [failed, setFailed] = useState(false);
   const [box, setBox] = useState({ W: 0, H: 0 });
-  const [isFull, setIsFull] = useState(false);
+  // full screen: "native" = the browser's own; "page" = the player turned sideways to fill the screen where a page
+  // cannot go full screen (iPhone Safari). On a phone held upright the picture is turned to landscape either way,
+  // unless the browser could lock the screen to landscape itself (Android).
+  const [full, setFull] = useState<"off" | "native" | "page">("off");
+  const [locked, setLocked] = useState(false);
+  const [portraitPhone, setPortraitPhone] = useState(false);
+  const isFull = full !== "off";
+  const turned = isFull && portraitPhone && !locked;
 
   // English fallback: films not online yet → the website's own copy (English text already in the picture).
   const fallback = mv === null || (mv !== undefined && !mv.media);
@@ -350,26 +381,88 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
     setNow(v.currentTime);
   }, [duration]);
 
-  const toggleFull = useCallback(async () => {
+  const exitFull = useCallback(async () => {
     try {
-      if (document.fullscreenElement) await document.exitFullscreen();
-      else await rootRef.current?.requestFullscreen?.();
+      (screen.orientation as ScreenOrientation & { unlock?: () => void })?.unlock?.();
     } catch {
-      /* not allowed here: the player already fills the window */
+      /* nothing locked */
     }
+    setLocked(false);
+    rotatedIn.current = false;
+    if (fsElement()) await fsExit().catch(() => undefined);
+    setFull("off");
+  }, []);
+  const toggleFull = useCallback(async () => {
+    if (full !== "off") return exitFull();
+    const root = rootRef.current;
+    if (root && (await fsRequest(root))) {
+      setFull("native");
+      try {
+        // phones: show the film in landscape (allowed only while full screen; Android Chrome, not iOS)
+        if (window.matchMedia("(pointer: coarse)").matches) {
+          await (screen.orientation as ScreenOrientation & { lock?: (o: string) => Promise<void> }).lock?.("landscape");
+          setLocked(true);
+        }
+      } catch {
+        /* cannot lock: the picture is turned instead */
+      }
+    } else {
+      setFull("page");
+    }
+  }, [full, exitFull]);
+  useEffect(() => {
+    const on = () => {
+      if (!fsElement()) setFull((f) => (f === "native" ? "off" : f));
+    };
+    document.addEventListener("fullscreenchange", on);
+    document.addEventListener("webkitfullscreenchange", on);
+    return () => {
+      document.removeEventListener("fullscreenchange", on);
+      document.removeEventListener("webkitfullscreenchange", on);
+    };
+  }, []);
+  // phones: turning to landscape makes the film full screen (browsers allow this on a user's rotation, not only on a tap);
+  // turning back upright leaves the full screen that the rotation started
+  const fullRef = useRef(full);
+  useEffect(() => {
+    fullRef.current = full;
+  }, [full]);
+  const rotatedIn = useRef(false);
+  useEffect(() => {
+    if (!window.matchMedia("(pointer: coarse)").matches) return;
+    const landscape = window.matchMedia("(orientation: landscape)");
+    const on = async () => {
+      if (landscape.matches && fullRef.current === "off" && rootRef.current && (await fsRequest(rootRef.current))) {
+        rotatedIn.current = true;
+        setFull("native");
+      } else if (!landscape.matches && rotatedIn.current) {
+        rotatedIn.current = false;
+        if (fsElement()) await fsExit().catch(() => undefined);
+        setFull("off");
+      }
+    };
+    const so = (screen as Screen & { orientation?: ScreenOrientation }).orientation;
+    if (so?.addEventListener) so.addEventListener("change", on);
+    else window.addEventListener("orientationchange", on);
+    return () => {
+      if (so?.removeEventListener) so.removeEventListener("change", on);
+      else window.removeEventListener("orientationchange", on);
+    };
   }, []);
   useEffect(() => {
-    const on = () => setIsFull(!!document.fullscreenElement);
-    document.addEventListener("fullscreenchange", on);
-    return () => document.removeEventListener("fullscreenchange", on);
+    const q = window.matchMedia("(orientation: portrait) and (pointer: coarse)");
+    const on = () => setPortraitPhone(q.matches);
+    on();
+    q.addEventListener("change", on);
+    return () => q.removeEventListener("change", on);
   }, []);
 
   const close = useCallback(() => {
     const v = videoRef.current;
     if (v) store.set(ls(), posKey(id), v.currentTime);
-    if (document.fullscreenElement) void document.exitFullscreen().catch(() => undefined);
+    void exitFull();
     onClose();
-  }, [id, onClose]);
+  }, [id, onClose, exitFull]);
 
   const remember = (patch: Partial<Prefs>) => {
     const p = store.get<Prefs>(ls(), PREF_KEY);
@@ -402,7 +495,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
     if (k === "escape") {
       e.preventDefault();
       if (sheet) setSheet(null);
-      else if (document.fullscreenElement) void document.exitFullscreen();
+      else if (isFull) void exitFull();
       else close();
       return;
     }
@@ -448,7 +541,11 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
       onMouseMove={poke}
       onTouchStart={poke}
       className="fixed inset-0 z-[100] flex flex-col bg-black text-[#F6F1E7] outline-none"
-      style={{ fontFamily: "var(--font-body), Inter, system-ui, sans-serif" }}
+      style={{
+        fontFamily: "var(--font-body), Inter, system-ui, sans-serif",
+        // phone held upright in full screen: lay the player on its side so the film fills the screen
+        ...(turned ? { inset: "auto", top: 0, left: "100%", width: "100dvh", height: "100dvw", transform: "rotate(90deg)", transformOrigin: "top left" } : null),
+      }}
     >
       {/* picture */}
       <div ref={stageRef} className="relative flex flex-1 items-center justify-center overflow-hidden" onClick={() => (sheet ? setSheet(null) : togglePlay())}>
@@ -542,30 +639,13 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
       {/* top bar */}
       <div className={`absolute inset-x-0 top-0 flex items-center gap-3 bg-gradient-to-b from-black/80 to-transparent px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-6 transition-opacity duration-300 sm:px-6 ${controls ? "opacity-100" : "pointer-events-none opacity-0"}`}>
+        {/* divs, not <p>: the site-wide `p { text-wrap: pretty }` would let the title wrap */}
         <div className="min-w-0 flex-1">
-          <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
+          <div className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
             {t("kicker")}
-          </p>
-          <p className="truncate text-base font-medium sm:text-lg">{title}</p>
+          </div>
+          <div className="truncate text-[15px] font-medium sm:text-lg">{title}</div>
         </div>
-        {!fallback && mv && (
-          <button
-            type="button"
-            onClick={() => setSheet(sheet === "lang" ? null : "lang")}
-            aria-label={t("languagesLabel")}
-            aria-haspopup="dialog"
-            aria-expanded={sheet === "lang"}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/25 bg-black/40 px-3 text-sm"
-          >
-            <Flag emoji={filmLanguage(voiceLang).flag} className="h-[13px]!" />
-            <Svg d={I.speaker} className="h-4 w-4" />
-            <span style={{ color: GOLD }}>
-              <Svg d={I.translate} className="h-4 w-4" />
-            </span>
-            {sub === "off" ? <span aria-hidden="true">⊘</span> : <Flag emoji={filmLanguage(sub).flag} className="h-[13px]!" />}
-            <span className="text-xs font-semibold">CC</span>
-          </button>
-        )}
         <button type="button" onClick={() => void toggleFull()} aria-label={isFull ? t("exitFullscreen") : t("fullscreen")} className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-white/10">
           <Svg d={isFull ? I.exitFull : I.full} />
         </button>
@@ -591,7 +671,8 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
       {/* bottom bar */}
       <div className={`absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent px-4 pt-8 pb-[max(0.75rem,env(safe-area-inset-bottom))] transition-opacity duration-300 sm:px-6 ${controls ? "opacity-100" : "pointer-events-none opacity-0"}`}>
-        <div className="flex items-center gap-3">
+        {/* phones: the progress bar gets its own row above the buttons */}
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <button type="button" onClick={togglePlay} aria-label={playing ? t("pause") : t("play")} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-black" style={{ background: GOLD }}>
             <Svg d={playing ? I.pause : I.play} />
           </button>
@@ -604,12 +685,30 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
             onChange={(e) => seek(Number(e.target.value))}
             aria-label={t("position")}
             aria-valuetext={`${fmt(now)} / ${fmt(duration)}`}
-            className="h-11 min-w-0 flex-1 cursor-pointer"
+            className="order-first h-7 w-full min-w-0 basis-full cursor-pointer sm:order-none sm:h-11 sm:flex-1 sm:basis-0"
             style={{ accentColor: GOLD }}
           />
           <span className="shrink-0 text-xs tabular-nums text-white/80">
             {fmt(now)} / {fmt(duration)}
           </span>
+          <span className="flex-1 sm:hidden" aria-hidden="true" />
+          {!fallback && mv && (
+            <button
+              type="button"
+              onClick={() => setSheet(sheet === "lang" ? null : "lang")}
+              aria-label={t("languagesLabel")}
+              aria-haspopup="dialog"
+              aria-expanded={sheet === "lang"}
+              className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border px-2.5 text-xs font-semibold"
+              style={{ borderColor: sheet === "lang" ? GOLD : "rgba(255,255,255,.25)" }}
+            >
+              <Flag emoji={filmLanguage(voiceLang).flag} className="h-[12px]!" />
+              <span className="uppercase">{voiceLang}</span>
+              <svg viewBox="0 0 24 24" className="h-3 w-3 text-white/70" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
+                <path d={sheet === "lang" ? "M6 15l6-6 6 6" : "M6 9l6 6 6-6"} strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </button>
+          )}
           {!fallback && subLangs.length > 0 && (
             <button
               type="button"
@@ -627,98 +726,74 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
             aria-label={t("speedLabel", { speed: speed.toFixed(speed % 1 ? 2 : 1).replace(/0$/, "") })}
             aria-haspopup="dialog"
             aria-expanded={sheet === "speed"}
-            className="flex h-11 shrink-0 items-center rounded-full border px-3 text-xs font-semibold tabular-nums"
-            style={{ borderColor: speed !== 1 ? GOLD : "rgba(255,255,255,.25)", color: speed !== 1 ? GOLD : undefined }}
+            className="flex h-9 shrink-0 items-center rounded-full border px-2.5 text-xs font-semibold tabular-nums"
+            style={{ borderColor: speed !== 1 || sheet === "speed" ? GOLD : "rgba(255,255,255,.25)", color: speed !== 1 ? GOLD : undefined }}
           >
             {`${speed % 1 ? speed : speed.toFixed(1)}x`}
           </button>
         </div>
       </div>
 
-      {/* LANGUAGE sheet */}
+      {/* LANGUAGE menu: a small panel above the controls with two dropdowns */}
       {sheet === "lang" && (
-        <div role="dialog" aria-label={t("languagesLabel")} className="absolute inset-x-0 bottom-0 z-10 max-h-[78%] overflow-y-auto rounded-t-[18px] px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:inset-x-auto sm:end-6 sm:bottom-24 sm:w-[28rem] sm:rounded-[18px]" style={{ background: "#121813" }}>
-          <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
-            {t("voice")}
-          </p>
-          <ul role="radiogroup" aria-label={t("voice")} className="mt-3 space-y-2">
-            {audioLangs.map((l) => {
-              const info = filmLanguage(l.code);
-              // a language without named narrators (the original English) shows one "Original" choice
-              const voices: { key: string; name: string; gender?: "male" | "female" }[] = l.voices.length ? l.voices : [{ key: l.code, name: "" }];
-              return (
-                <li key={l.code} className="rounded-xl px-3 py-2.5" style={{ background: voiceLang === l.code ? "rgba(232,197,122,.10)" : undefined }}>
-                  <p className="flex items-center gap-2 text-sm">
-                    <Flag emoji={info.flag} className="h-[14px]!" />
-                    <span lang={l.code} dir={info.dir}>{info.label}</span>
-                    {l.code === "en" && <span className="text-white/50">· {t("original")}</span>}
-                  </p>
-                  <div className="mt-2 flex flex-wrap gap-2">
-                    {voices.map((vo) => {
-                      const sel = voice === vo.key;
-                      return (
-                        <button
-                          key={vo.key}
-                          type="button"
-                          role="radio"
-                          aria-checked={sel}
-                          onClick={() => chooseVoice(vo.key)}
-                          className="inline-flex min-h-11 items-center gap-2 rounded-full border px-3 text-sm"
-                          style={sel ? { background: GOLD, borderColor: GOLD, color: "#000" } : { borderColor: "rgba(255,255,255,.2)" }}
-                        >
-                          <Svg d={I.person} className="h-4 w-4" />
-                          {vo.name ? `${vo.name} · ` : ""}
-                          {vo.gender === "female" ? t("woman") : vo.gender === "male" ? t("man") : t("original")}
-                        </button>
-                      );
-                    })}
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
+        <div
+          role="dialog"
+          aria-label={t("languagesLabel")}
+          className="absolute end-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-[min(18rem,calc(100%-1.5rem))] rounded-2xl border border-white/10 p-4 shadow-2xl shadow-black/60 sm:end-6"
+          style={{ background: "#121813" }}
+        >
+          <label className="block">
+            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
+              {t("voice")}
+            </span>
+            <span className="mt-1.5 flex items-center gap-2">
+              <Flag emoji={filmLanguage(voiceLang).flag} className="h-[14px]! shrink-0" />
+              <select value={voice} onChange={(e) => chooseVoice(e.target.value)} className={SELECT} style={{ colorScheme: "dark" }}>
+                {audioLangs.map((l) => {
+                  const info = filmLanguage(l.code);
+                  // a language without named narrators (the original English) has one "Original" choice
+                  const voices: { key: string; name: string; gender?: "male" | "female" }[] = l.voices.length ? l.voices : [{ key: l.code, name: "" }];
+                  const who = (vo: (typeof voices)[number]) =>
+                    vo.gender === "female" ? t("woman") : vo.gender === "male" ? t("man") : t("original");
+                  return (
+                    <optgroup key={l.code} label={l.code === "en" ? `${info.label} · ${t("original")}` : info.label}>
+                      {voices.map((vo) => (
+                        <option key={vo.key} value={vo.key}>
+                          {vo.name ? `${info.label} · ${vo.name} (${who(vo)})` : `${info.label} · ${who(vo)}`}
+                        </option>
+                      ))}
+                    </optgroup>
+                  );
+                })}
+              </select>
+            </span>
+          </label>
 
-          <p className="mt-6 text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
-            {t("subtitles")}
-          </p>
-          <ul role="radiogroup" aria-label={t("subtitles")} className="mt-3 space-y-1">
-            {[{ code: "off" }, ...subLangs].map((l) => {
-              const sel = sub === l.code;
-              const info = l.code === "off" ? null : filmLanguage(l.code);
-              return (
-                <li key={l.code}>
-                  <button
-                    type="button"
-                    role="radio"
-                    aria-checked={sel}
-                    onClick={() => chooseSub(l.code)}
-                    className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-start text-sm"
-                    style={{ background: sel ? "rgba(232,197,122,.10)" : undefined }}
-                  >
-                    <span className="flex h-4 w-4 items-center justify-center rounded-full border" style={{ borderColor: sel ? GOLD : "rgba(255,255,255,.4)" }} aria-hidden="true">
-                      {sel && <span className="h-2 w-2 rounded-full" style={{ background: GOLD }} />}
-                    </span>
-                    {info ? (
-                      <>
-                        <Flag emoji={info.flag} className="h-[14px]!" />
-                        <span lang={l.code} dir={info.dir}>{info.label}</span>
-                      </>
-                    ) : (
-                      t("off")
-                    )}
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
+          <label className="mt-4 block">
+            <span className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
+              {t("subtitles")}
+            </span>
+            <span className="mt-1.5 flex items-center gap-2">
+              {sub === "off" ? (
+                <span className="flex h-[14px] w-5 shrink-0 items-center justify-center text-xs text-white/60" aria-hidden="true">⊘</span>
+              ) : (
+                <Flag emoji={filmLanguage(sub).flag} className="h-[14px]! shrink-0" />
+              )}
+              <select value={sub} onChange={(e) => chooseSub(e.target.value)} className={SELECT} style={{ colorScheme: "dark" }}>
+                <option value="off">{t("off")}</option>
+                {subLangs.map((l) => (
+                  <option key={l.code} value={l.code}>
+                    {filmLanguage(l.code).label}
+                  </option>
+                ))}
+              </select>
+            </span>
+          </label>
 
-          <button type="button" onClick={() => setSheet(null)} className="mt-5 min-h-11 w-full rounded-full text-sm font-semibold text-black" style={{ background: GOLD }}>
-            {t("done")}
-          </button>
           {credits.length > 0 && (
-            <div className="mt-4 space-y-1 text-[11px] leading-relaxed text-white/55">
+            <div className="mt-3 space-y-0.5 text-[10px] leading-relaxed text-white/50">
               {credits.map((c) => (
-                <p key={c.name}>{c.credit}</p>
+                <div key={c.name}>{c.credit}</div>
               ))}
             </div>
           )}
@@ -727,11 +802,11 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
       {/* SPEED sheet */}
       {sheet === "speed" && (
-        <div role="dialog" aria-label={t("speedTitle")} className="absolute inset-x-0 bottom-0 z-10 rounded-t-[18px] px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:inset-x-auto sm:end-6 sm:bottom-24 sm:w-72 sm:rounded-[18px]" style={{ background: "#121813" }}>
+        <div role="dialog" aria-label={t("speedTitle")} className="absolute end-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-44 rounded-2xl border border-white/10 p-3 shadow-2xl shadow-black/60 sm:end-6" style={{ background: "#121813" }}>
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
             {t("speedTitle")}
           </p>
-          <ul role="radiogroup" aria-label={t("speedTitle")} className="mt-3 space-y-1">
+          <ul role="radiogroup" aria-label={t("speedTitle")} className="mt-2 space-y-0.5">
             {SPEEDS.map((s) => {
               const sel = s === speed;
               return (
@@ -741,7 +816,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
                     role="radio"
                     aria-checked={sel}
                     onClick={() => chooseSpeed(s)}
-                    className="flex min-h-11 w-full items-center justify-between rounded-xl px-3 text-sm"
+                    className="flex min-h-9 w-full items-center justify-between rounded-lg px-2.5 text-sm"
                     style={{ background: sel ? "rgba(232,197,122,.10)" : undefined, color: sel ? GOLD : undefined }}
                   >
                     <span className="tabular-nums">{`${s % 1 ? s : s.toFixed(1)}x`}</span>
