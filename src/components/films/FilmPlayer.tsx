@@ -14,7 +14,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useLocale, useTranslations } from "next-intl";
 import type HlsType from "hls.js";
-import { loadManifest, loadText, voiceLanguage, type FilmText, type ManifestVideo, type Overlay } from "@/lib/films/api";
+import { loadHls, loadManifest, loadText, voiceLanguage, type FilmText, type ManifestVideo, type Overlay } from "@/lib/films/api";
 import { filmLanguage } from "@/lib/films/languages";
 import Flag from "@/components/ui/Flag";
 import { filmPoster, filmSrc, type FilmId } from "@/content/films";
@@ -216,6 +216,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
   const title = mv && mv.titleLanguage !== "en" ? mv.title : fallbackTitle;
 
   useEffect(() => {
+    void loadHls(); // in parallel with the film list, not after it
     const id0 = window.setTimeout(() => setMounted(true), 0);
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -262,8 +263,9 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
   // 3. Attach the picture: HLS (Safari natively, others via hls.js), or the English fallback file.
   const attach = useCallback(async () => {
+    // the <video> exists only once mounted; a cached film list can arrive before that (second film of a visit)
     const video = videoRef.current;
-    if (!video || mv === undefined) return;
+    if (!mounted || !video || mv === undefined) return;
     setFailed(false);
     hlsRef.current?.destroy();
     hlsRef.current = null;
@@ -274,9 +276,11 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
     // hls.js first: it can switch voices everywhere. Some browsers (e.g. recent Chrome) also claim native HLS but
     // offer no audio-track switching, so native playback is used only where hls.js cannot run (older iPhones),
     // and Safari's native audioTracks handle the voice there.
-    const { default: Hls } = await import("hls.js");
+    const { default: Hls } = await loadHls();
     if (Hls.isSupported()) {
-      const hls = new Hls({ capLevelToPlayerSize: true, startLevel: -1 });
+      // start on the light 540p picture (first 6 s ≈ 0.8 MB) so play begins at once; the ABR then steps up to 1080p
+      // from the next segment instead of re-fetching the opening in 1080p before showing anything
+      const hls = new Hls({ capLevelToPlayerSize: true, startLevel: 0, testBandwidth: false });
       hlsRef.current = hls;
       hls.on(Hls.Events.ERROR, (_e, data) => {
         if (data.fatal) setFailed(true);
@@ -290,7 +294,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
     } else {
       video.src = mv.media.mp4; // no HLS at all: original audio only
     }
-  }, [id, mv]);
+  }, [id, mv, mounted]);
 
   useEffect(() => {
     void attach();
@@ -553,7 +557,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
           <video
             ref={videoRef}
             className="absolute inset-0 h-full w-full bg-black"
-            poster={mv?.media?.thumbnail ?? filmPoster(id)}
+            poster={filmPoster(id)}
             playsInline
             preload="metadata"
             onLoadedMetadata={(e) => {
@@ -739,7 +743,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
         <div
           role="dialog"
           aria-label={t("languagesLabel")}
-          className="absolute end-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-[min(18rem,calc(100%-1.5rem))] rounded-2xl border border-white/10 p-4 shadow-2xl shadow-black/60 sm:end-6"
+          className="absolute end-3 bottom-[calc(6.25rem+env(safe-area-inset-bottom))] sm:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-[min(18rem,calc(100%-1.5rem))] rounded-2xl border border-white/10 p-4 shadow-2xl shadow-black/60 sm:end-6"
           style={{ background: "#121813" }}
         >
           <label className="block">
@@ -802,7 +806,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
       {/* SPEED sheet */}
       {sheet === "speed" && (
-        <div role="dialog" aria-label={t("speedTitle")} className="absolute end-3 bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-44 rounded-2xl border border-white/10 p-3 shadow-2xl shadow-black/60 sm:end-6" style={{ background: "#121813" }}>
+        <div role="dialog" aria-label={t("speedTitle")} className="absolute end-3 bottom-[calc(6.25rem+env(safe-area-inset-bottom))] sm:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-44 rounded-2xl border border-white/10 p-3 shadow-2xl shadow-black/60 sm:end-6" style={{ background: "#121813" }}>
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
             {t("speedTitle")}
           </p>

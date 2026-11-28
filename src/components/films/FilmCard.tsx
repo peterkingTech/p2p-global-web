@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { preconnect } from "react-dom";
 import FilmPlayer from "@/components/films/FilmPlayer";
 import Image from "next/image";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { FILMS_MEDIA_URL, warmFilms } from "@/lib/films/api";
 import { films, filmPoster, type FilmId } from "@/content/films";
 
 type Props = {
@@ -35,6 +37,11 @@ export default function FilmCard({ id, variant = "card", tone = "dark", priority
   const description = t(`items.${id}.description`);
   const dark = tone === "dark";
 
+  const locale = useLocale();
+  // open the connection to the film storage early, and fetch the film list as soon as a card is approached
+  if (FILMS_MEDIA_URL) preconnect(FILMS_MEDIA_URL, { crossOrigin: "anonymous" });
+  const warm = () => warmFilms(locale);
+
   const [playing, setPlaying] = useState(false);
   const open = () => setPlaying(true);
 
@@ -42,6 +49,9 @@ export default function FilmCard({ id, variant = "card", tone = "dark", priority
     <button
       type="button"
       onClick={open}
+      onPointerEnter={warm}
+      onFocus={warm}
+      onTouchStart={warm}
       aria-label={t("playLabel", { title })}
       className="group relative block aspect-video w-full overflow-hidden rounded-2xl bg-forest"
     >
@@ -77,6 +87,9 @@ export default function FilmCard({ id, variant = "card", tone = "dark", priority
         <button
           type="button"
           onClick={open}
+          onPointerEnter={warm}
+          onFocus={warm}
+          onTouchStart={warm}
           aria-label={t("playLabel", { title })}
           className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
             dark ? "border-paper/30 text-paper hover:border-paper hover:bg-paper/10" : "border-ink/25 text-ink hover:border-ink"
@@ -112,6 +125,9 @@ export default function FilmCard({ id, variant = "card", tone = "dark", priority
           <button
             type="button"
             onClick={open}
+            onPointerEnter={warm}
+            onFocus={warm}
+            onTouchStart={warm}
             className="mt-4 inline-flex items-center gap-2 rounded-full bg-emerald-bright px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-emerald"
           >
             <PlayIcon className="h-4 w-4" />

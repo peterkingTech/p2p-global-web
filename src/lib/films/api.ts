@@ -98,3 +98,14 @@ export function loadText(id: string, lang: string): Promise<FilmText | null> {
 
 /** A voice key's language: "de-2" → "de"; "zh-TW" stays "zh-TW". */
 export const voiceLanguage = (key: string) => (key.endsWith("-2") ? key.slice(0, -2) : key);
+
+let hls: Promise<typeof import("hls.js")> | null = null;
+/** The HLS player library, loaded once and shared (started early so it is ready when the picture is). */
+export const loadHls = () => (hls ??= import("hls.js"));
+
+/** Start fetching what a film needs before play is pressed (hover/focus/touch on a film card). */
+export function warmFilms(lang: string) {
+  if (!FILMS_API && !FILMS_MEDIA_URL) return;
+  void loadManifest(lang);
+  void loadHls();
+}
