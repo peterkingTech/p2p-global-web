@@ -1,10 +1,13 @@
-// Client for the P2P Global app's film API (/api/intro-videos) — the same data the app's player uses.
-// Only PUBLISHED languages are returned by the live API, so the website never offers a language that is
-// not ready. For local review, NEXT_PUBLIC_FILMS_API can point at /api/films-review (development only).
+// Film data for the website player: the same data the app's player uses (manifest + per-language text).
+// Live site: a static copy in public/films-data (made by scripts/films/export-film-data.mjs from the app's
+// content bundle), with the media streamed from FILMS_MEDIA_URL. Local review: NEXT_PUBLIC_FILMS_API can
+// point at /api/films-review (development only) or at the app API.
 
-export const FILMS_API = (
-  process.env.NEXT_PUBLIC_FILMS_API || "https://workspaceapi-server-production-6d56.up.railway.app/api/intro-videos"
-).replace(/\/$/, "");
+const FILMS_API = process.env.NEXT_PUBLIC_FILMS_API?.replace(/\/$/, "");
+const FILMS_DATA = "/films-data";
+
+/** Where the films' HLS streams live: the Cloudflare R2 bucket p2p-films (uploaded by scripts/films/upload-to-r2.mjs). */
+export const FILMS_MEDIA_URL = (process.env.NEXT_PUBLIC_FILMS_MEDIA_URL || "https://pub-b1d05389e5c341eca2e19c82a428ac51.r2.dev").replace(/\/$/, "");
 
 export type FilmVoice = { key: string; name: string; gender: "male" | "female" };
 
@@ -74,14 +77,22 @@ async function getJson<T>(url: string): Promise<T | null> {
 
 /** The film list in a language (cached for the visit). Null when the API cannot be reached. */
 export function loadManifest(lang: string): Promise<Manifest | null> {
-  if (!manifests.has(lang)) manifests.set(lang, getJson<Manifest>(`${FILMS_API}/manifest?lang=${encodeURIComponent(lang)}`));
+  if (!manifests.has(lang)) manifests.set(lang, FILMS_API ? getJson<Manifest>(`${FILMS_API}/manifest?lang=${encodeURIComponent(lang)}`) : staticManifest(lang));
   return manifests.get(lang)!;
+}
+
+async function staticManifest(lang: string): Promise<Manifest | null> {
+  const m = (await getJson<Manifest>(`${FILMS_DATA}/manifest/${lang}.json`)) ?? (await getJson<Manifest>(`${FILMS_DATA}/manifest/en.json`));
+  if (!m) return null;
+  if (!FILMS_MEDIA_URL) return { ...m, mediaReady: false, videos: m.videos.map((v) => ({ ...v, media: null })) };
+  const abs = (p: string) => `${FILMS_MEDIA_URL}/${p}`;
+  return { ...m, videos: m.videos.map((v) => ({ ...v, media: v.media && { hls: abs(v.media.hls), mp4: abs(v.media.mp4), thumbnail: abs(v.media.thumbnail) } })) };
 }
 
 /** Timed subtitles and the film's own on-screen text in one language. */
 export function loadText(id: string, lang: string): Promise<FilmText | null> {
   const key = `${id}|${lang}`;
-  if (!texts.has(key)) texts.set(key, getJson<FilmText>(`${FILMS_API}/${id}/text?lang=${encodeURIComponent(lang)}`));
+  if (!texts.has(key)) texts.set(key, getJson<FilmText>(FILMS_API ? `${FILMS_API}/${id}/text?lang=${encodeURIComponent(lang)}` : `${FILMS_DATA}/text/${id}/${lang}.json`));
   return texts.get(key)!;
 }
 

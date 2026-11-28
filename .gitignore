@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+
+# Cloudflare R2 keys for scripts/films/upload-to-r2.sh
+.env.r2
