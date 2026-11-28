@@ -40,5 +40,3 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Film video files (~270 MB): hosted outside git — see src/content/films.ts (NEXT_PUBLIC_FILMS_BASE_URL)
-/public/media/films/*.mp4
