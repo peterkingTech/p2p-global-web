@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import Reveal from "@/components/motion/Reveal";
-import FilmCard from "@/components/films/FilmCard";
+import CinematicMedia from "@/components/media/CinematicMedia";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { ecosystem } from "@/content/copy";
 
 /** Family and Church each show their own film (08, 05) instead of a photograph. */
-const featured = { family: "08", church: "05" } as const;
+// Family and Church get photographs; their films are in the Families and Churches chapters.
+const featured = { family: "familyLearning", church: "churchGathered" } as const;
 
 /**
  * Where discipleship happens. Family and Church get photographs — they are
@@ -29,7 +30,9 @@ export default async function EcosystemStrip() {
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {big.map((item, i) => (
             <Reveal key={item.key} delay={i * 0.08}>
-              <FilmCard id={featured[item.key as keyof typeof featured]} variant="poster" tone="dark" />
+              <div className="relative aspect-video overflow-hidden rounded-2xl">
+                <CinematicMedia mediaKey={featured[item.key as keyof typeof featured]} grain={false} />
+              </div>
               <h3 className="type-card mt-6">{t(`items.${item.key}.title`)}</h3>
               <p className="mt-2 max-w-md leading-relaxed text-paper/80">{t(`items.${item.key}.body`)}</p>
               <Link href={item.href} className="type-eyebrow mt-5 inline-block text-sage transition-colors hover:text-paper">

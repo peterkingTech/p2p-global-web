@@ -15,7 +15,7 @@ export default async function TopicFilm({ id, actionHref }: { id: FilmId; action
   const points = t.raw(`${id}.learn`) as string[];
 
   return (
-    <section className="bg-ink px-6 pt-4 pb-20 text-paper sm:pb-24">
+    <section id={`film-${id}`} className="bg-ink px-6 pt-4 pb-20 text-paper sm:pb-24">
       <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:items-center lg:gap-14">
         <Reveal>
           <FilmCard id={id} variant="poster" priority />

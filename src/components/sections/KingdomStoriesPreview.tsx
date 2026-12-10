@@ -3,7 +3,6 @@ import { getTranslations } from "next-intl/server";
 import Reveal from "@/components/motion/Reveal";
 import Filmstrip from "@/components/sections/Filmstrip";
 import { kingdomStoryCategories } from "@/content/copy";
-import FilmCard from "@/components/films/FilmCard";
 
 /** Editorial preview of Kingdom Stories — real church history and revival accounts, not a generic blog feed. */
 export default async function KingdomStoriesPreview() {
@@ -17,12 +16,6 @@ export default async function KingdomStoriesPreview() {
           <p className="type-eyebrow text-sage">{t("eyebrow")}</p>
           <h2 className="type-section mt-4">{t("heading")}</h2>
           <p className="type-lead mt-6 text-paper/75">{t("body")}</p>
-        </Reveal>
-      </div>
-
-      <div className="mx-auto mt-12 max-w-5xl px-6">
-        <Reveal>
-          <FilmCard id="09" variant="inline" tone="dark" />
         </Reveal>
       </div>
 

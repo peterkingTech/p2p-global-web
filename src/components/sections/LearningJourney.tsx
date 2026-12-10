@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
-import FilmCard from "@/components/films/FilmCard";
 import Reveal from "@/components/motion/Reveal";
 import { NextArrow } from "@/components/ui/DirArrow";
 import { learningJourneyItems } from "@/content/copy";
@@ -22,16 +21,9 @@ export default async function LearningJourney() {
           <p className="type-lead mt-6 text-paper/75">{t("body")}</p>
         </Reveal>
 
-        {/* The Learning film introduces the whole section. */}
-        <Reveal className="mt-12">
-          <FilmCard id="07" variant="inline" tone="dark" />
-        </Reveal>
-
         <div className="mt-16 grid gap-12 lg:grid-cols-2 lg:gap-16">
-          {/* The Bible: its own film in place of a photograph. */}
           <Reveal>
-            <FilmCard id="06" variant="poster" tone="dark" />
-            <h3 className="type-card mt-8">{t(`items.${lead.key}.title`)}</h3>
+            <h3 className="type-card">{t(`items.${lead.key}.title`)}</h3>
             <p className="mt-3 max-w-lg leading-relaxed text-paper/75">{t(`items.${lead.key}.body`)}</p>
             <Link href={lead.href} className="type-eyebrow mt-6 inline-block text-sage transition-colors hover:text-paper">
               {t("ctaBible")} <NextArrow />
@@ -51,11 +43,6 @@ export default async function LearningJourney() {
                       <NextArrow />
                     </span>
                   </Link>
-                  {item.key === "kingdomSchool" && (
-                    <div className="mt-5">
-                      <FilmCard id="10" variant="button" tone="dark" />
-                    </div>
-                  )}
                 </Reveal>
               </li>
             ))}

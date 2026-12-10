@@ -68,7 +68,6 @@ export default async function Home() {
         footer={tMission("footer")}
         reverse
         tone="forest"
-        filmId="04"
       />
       <VisionChapter />
       <AboutChapter />
@@ -109,7 +108,7 @@ export default async function Home() {
       {/* 6 — films, the app, questions, joining */}
       <FilmsChapter />
       <div id="app">
-        <AppExperience filmId="03" />
+        <AppExperience />
       </div>
       <FaqChapter />
       <FinalCTA />

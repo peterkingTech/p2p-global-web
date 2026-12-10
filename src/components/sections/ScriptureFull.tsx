@@ -18,7 +18,7 @@ type Props = {
 /** A Scripture moment: image beside the verse — never text over the image. */
 export default function ScriptureFull({ eyebrow, reference, text, mediaKey, footer, reverse = false, tone = "ink", filmId }: Props) {
   return (
-    <section className={`${tone === "forest" ? "bg-forest" : "bg-ink"} py-24 sm:py-32`}>
+    <section id={filmId ? `film-${filmId}` : undefined} className={`${tone === "forest" ? "bg-forest" : "bg-ink"} py-24 sm:py-32`}>
       <div className={`mx-auto flex max-w-6xl flex-col items-center gap-12 px-6 md:gap-20 ${reverse ? "md:flex-row-reverse" : "md:flex-row"}`}>
         {filmId ? (
           <Reveal className="w-full shrink-0 md:w-[52%]">
