@@ -24,7 +24,11 @@
     "openMenu": "Mở menu",
     "closeMenu": "Đóng menu",
     "primary": "Điều hướng chính",
-    "skipToContent": "Chuyển đến nội dung"
+    "skipToContent": "Chuyển đến nội dung",
+    "discipleship": "Môn đồ hóa",
+    "community": "Cộng đồng",
+    "films": "Phim",
+    "questions": "Câu hỏi"
   },
   "Footer": {
     "groupUnderstand": "Hiểu về P2P",

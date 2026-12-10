@@ -10,68 +10,72 @@ export const brandMeta = {
   name: "P2P",
 } as const;
 
-/** Primary nav: anchors into the single-narrative homepage. Plain <a> tags,
- * so they also work from interior pages. */
+/** Primary nav: the chapters of the one-page site, in reading order. Plain <a> tags, so they also work from the
+ * story and legal pages. */
 export const navItems = [
   { key: "vision", href: "/#vision" },
   { key: "howItWorks", href: "/#how-it-works" },
+  { key: "discipleship", href: "/#discipleship" },
   { key: "learning", href: "/#learning" },
   { key: "stories", href: "/#stories" },
+  { key: "community", href: "/#families" },
+  { key: "films", href: "/#films" },
+  { key: "questions", href: "/#faq" },
 ] as const;
 
 /** Secondary "Explore" list shown in the mobile menu — public-facing pages, never the app's tabs. */
 export const exploreLinks = [
-  { key: "vision", href: "/vision" },
-  { key: "howItWorks", href: "/how-it-works" },
-  { key: "discipleship", href: "/discipleship" },
-  { key: "kingdomSchool", href: "/how-it-works/kingdom-school" },
-  { key: "kingdomStories", href: "/kingdom-stories" },
-  { key: "families", href: "/families" },
-  { key: "churches", href: "/churches" },
-  { key: "gifts", href: "/gifts" },
-  { key: "missions", href: "/missions" },
-  { key: "about", href: "/about" },
-  { key: "films", href: "/films" },
+  { key: "vision", href: "/#vision" },
+  { key: "howItWorks", href: "/#how-it-works" },
+  { key: "discipleship", href: "/#discipleship" },
+  { key: "kingdomSchool", href: "/#kingdom-school" },
+  { key: "kingdomStories", href: "/#stories" },
+  { key: "families", href: "/#families" },
+  { key: "churches", href: "/#churches" },
+  { key: "gifts", href: "/#gifts" },
+  { key: "missions", href: "/#missions" },
+  { key: "about", href: "/#about" },
+  { key: "films", href: "/#films" },
 ] as const;
 
 export const footerGroups = [
   {
     key: "groupUnderstand",
     links: [
-      { key: "vision", href: "/vision" },
-      { key: "howItWorks", href: "/how-it-works" },
-      { key: "discipleship", href: "/discipleship" },
-      { key: "livingTree", href: "/how-it-works/living-tree" },
-      { key: "peerGuide", href: "/how-it-works/peer-guide" },
+      { key: "vision", href: "/#vision" },
+      { key: "howItWorks", href: "/#how-it-works" },
+      { key: "discipleship", href: "/#discipleship" },
+      { key: "livingTree", href: "/#living-tree" },
+      { key: "peerGuide", href: "/#peer-guide" },
     ],
   },
   {
     key: "groupLearn",
     links: [
-      { key: "learning", href: "/how-it-works/learning" },
-      { key: "kingdomSchool", href: "/how-it-works/kingdom-school" },
-      { key: "bible", href: "/how-it-works/bible" },
-      { key: "kingdomStories", href: "/kingdom-stories" },
-      { key: "messaging", href: "/how-it-works/messaging" },
+      { key: "learning", href: "/#learning" },
+      { key: "kingdomSchool", href: "/#kingdom-school" },
+      { key: "bible", href: "/#bible" },
+      { key: "kingdomStories", href: "/#stories" },
+      { key: "messaging", href: "/#messaging" },
     ],
   },
   {
     key: "groupCommunity",
     links: [
-      { key: "families", href: "/families" },
-      { key: "churches", href: "/churches" },
-      { key: "gifts", href: "/gifts" },
-      { key: "missions", href: "/missions" },
-      { key: "kingdomWins", href: "/kingdom-wins" },
+      { key: "families", href: "/#families" },
+      { key: "churches", href: "/#churches" },
+      { key: "gifts", href: "/#gifts" },
+      { key: "missions", href: "/#missions" },
+      { key: "kingdomWins", href: "/#kingdom-wins" },
     ],
   },
   {
     key: "groupAbout",
     links: [
-      { key: "about", href: "/about" },
-      { key: "films", href: "/films" },
-      { key: "faq", href: "/faq" },
-      { key: "join", href: "/join" },
+      { key: "about", href: "/#about" },
+      { key: "films", href: "/#films" },
+      { key: "faq", href: "/#faq" },
+      { key: "join", href: "/#join" },
     ],
   },
 ] as const;
@@ -132,38 +136,38 @@ export const serviceOfferKeys = ["counseling", "websiteDesign", "mentoring", "tr
 
 /** Homepage "Where discipleship happens" strip — family and church first. */
 export const ecosystem = [
-  { key: "family", href: "/families" },
-  { key: "church", href: "/churches" },
-  { key: "study", href: "/how-it-works/study-together" },
-  { key: "prayer", href: "/how-it-works/prayer" },
-  { key: "missions", href: "/missions" },
+  { key: "family", href: "/#families" },
+  { key: "church", href: "/#churches" },
+  { key: "study", href: "/#study-together" },
+  { key: "prayer", href: "/#prayer" },
+  { key: "missions", href: "/#missions" },
   { key: "stories", href: "/#stories" },
 ] as const;
 
 /** Learning & Scripture homepage section. */
 export const learningJourneyItems = [
-  { key: "bible", mediaKey: "study", href: "/how-it-works/bible" },
-  { key: "kingdomSchool", mediaKey: "mission", href: "/how-it-works/kingdom-school" },
+  { key: "bible", mediaKey: "study", href: "/#bible" },
+  { key: "kingdomSchool", mediaKey: "mission", href: "/#kingdom-school" },
   { key: "stories", mediaKey: "stories", href: "/#stories" },
-  { key: "studyTogether", mediaKey: "discipleGrow", href: "/how-it-works/study-together" },
+  { key: "studyTogether", mediaKey: "discipleGrow", href: "/#study-together" },
 ] as const;
 
 /** The app's main experiences, explained (not reproduced as website navigation). */
 export const appAreaKeys = ["home", "learning", "bible", "messages", "profile", "more"] as const;
 
 export const howItWorksTopics = [
-  { key: "gettingStarted", href: "/how-it-works/getting-started", icon: "🌰" },
-  { key: "learning", href: "/how-it-works/learning", icon: "🌱" },
-  { key: "kingdomSchool", href: "/how-it-works/kingdom-school", icon: "📖" },
-  { key: "bible", href: "/how-it-works/bible", icon: "📜" },
-  { key: "livingTree", href: "/how-it-works/living-tree", icon: "🌳" },
-  { key: "peerGuide", href: "/how-it-works/peer-guide", icon: "🤝" },
-  { key: "studyTogether", href: "/how-it-works/study-together", icon: "👥" },
-  { key: "generationalForest", href: "/how-it-works/generational-forest", icon: "🌲" },
-  { key: "messaging", href: "/how-it-works/messaging", icon: "💬" },
-  { key: "prayer", href: "/how-it-works/prayer", icon: "🙏" },
-  { key: "profile", href: "/how-it-works/profile", icon: "👤" },
-  { key: "grain", href: "/how-it-works/grain", icon: "🌾" },
+  { key: "gettingStarted", href: "/#getting-started", icon: "🌰" },
+  { key: "learning", href: "/#learning", icon: "🌱" },
+  { key: "kingdomSchool", href: "/#kingdom-school", icon: "📖" },
+  { key: "bible", href: "/#bible", icon: "📜" },
+  { key: "livingTree", href: "/#living-tree", icon: "🌳" },
+  { key: "peerGuide", href: "/#peer-guide", icon: "🤝" },
+  { key: "studyTogether", href: "/#study-together", icon: "👥" },
+  { key: "generationalForest", href: "/#generational-forest", icon: "🌲" },
+  { key: "messaging", href: "/#messaging", icon: "💬" },
+  { key: "prayer", href: "/#prayer", icon: "🙏" },
+  { key: "profile", href: "/#profile", icon: "👤" },
+  { key: "grain", href: "/#grain", icon: "🌾" },
 ] as const;
 
 export const kingdomStoryCategories = [

@@ -24,7 +24,11 @@
     "openMenu": "Vula imenyu",
     "closeMenu": "Vala imenyu",
     "primary": "Ukuzulazula okuyinhloko",
-    "skipToContent": "Yeqela kokuqukethwe"
+    "skipToContent": "Yeqela kokuqukethwe",
+    "discipleship": "Ubufundi",
+    "community": "Umphakathi",
+    "films": "Amafilimu",
+    "questions": "Imibuzo"
   },
   "Footer": {
     "groupUnderstand": "Qonda i-P2P",

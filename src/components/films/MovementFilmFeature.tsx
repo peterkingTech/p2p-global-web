@@ -19,7 +19,7 @@ export default async function MovementFilmFeature() {
           <h2 className="type-section mt-4">{t("homeHeading")}</h2>
           <p className="type-lead mt-6 text-paper/75">{t("homeBody")}</p>
           <Link
-            href="/films"
+            href="/#films"
             className="mt-10 inline-block rounded-full border border-paper/45 px-7 py-3.5 text-sm tracking-wide text-paper transition-colors hover:border-paper hover:bg-paper/10"
           >
             {t("homeCta")} <NextArrow />

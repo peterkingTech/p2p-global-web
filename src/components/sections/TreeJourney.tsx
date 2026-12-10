@@ -69,7 +69,7 @@ export default async function TreeJourney() {
 
       <Reveal className="mt-12 text-center">
         <Link
-          href="/how-it-works/living-tree"
+          href="/#living-tree"
           className="inline-block rounded-full border border-ink/25 px-8 py-3 text-sm tracking-wide text-ink transition hover:bg-ink hover:text-paper"
         >
           {t("learnMore")} <NextArrow />

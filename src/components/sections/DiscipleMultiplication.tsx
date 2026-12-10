@@ -26,13 +26,13 @@ export default async function DiscipleMultiplication() {
           </figure>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link
-              href="/how-it-works/peer-guide"
+              href="/#peer-guide"
               className="rounded-full bg-emerald-bright px-7 py-3.5 text-center text-sm font-medium tracking-wide text-white transition-colors hover:bg-emerald"
             >
               {t("ctaPeerGuide")} <NextArrow />
             </Link>
             <Link
-              href="/how-it-works/generational-forest"
+              href="/#generational-forest"
               className="rounded-full border border-ink/25 px-7 py-3.5 text-center text-sm tracking-wide text-ink transition hover:border-ink"
             >
               {t("ctaForest")}

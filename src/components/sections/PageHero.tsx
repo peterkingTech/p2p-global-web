@@ -3,6 +3,9 @@ import Reveal from "@/components/motion/Reveal";
 import { getMedia } from "@/content/media";
 
 type Props = {
+  /** Set when the hero opens a chapter of the one-page site: it becomes the chapter's anchor (/#id), uses an h2
+   * (the page's only h1 is the home hero) and is shorter than a page-opening hero. */
+  id?: string;
   eyebrow: string;
   title: string;
   subtitle?: string;
@@ -15,17 +18,19 @@ type Props = {
   imageAlt?: string;
 };
 
-export default function PageHero({ eyebrow, title, subtitle, mediaKey, imageAlt }: Props) {
+export default function PageHero({ id, eyebrow, title, subtitle, mediaKey, imageAlt }: Props) {
   const photo = mediaKey ? getMedia(mediaKey) : undefined;
+  const chapter = !!id;
+  const Heading = chapter ? "h2" : "h1";
 
   if (photo?.photo) {
     return (
-      <section className="relative flex min-h-[88svh] items-end overflow-hidden bg-ink text-paper">
+      <section id={id} className={`relative flex items-end overflow-hidden bg-ink text-paper ${chapter ? "min-h-[70svh]" : "min-h-[88svh]"}`}>
         <Image
           src={photo.photo}
           alt={imageAlt ?? ""}
           fill
-          priority
+          priority={!chapter}
           sizes="100vw"
           className="object-cover"
           style={{ objectPosition: photo.position ?? "50% 50%" }}
@@ -33,7 +38,7 @@ export default function PageHero({ eyebrow, title, subtitle, mediaKey, imageAlt 
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-ink/5" aria-hidden="true" />
         <Reveal className="relative z-10 mx-auto w-full max-w-6xl px-6 pt-32 pb-16 sm:pb-20">
           <p className="type-eyebrow text-sage">{eyebrow}</p>
-          <h1 className="type-title mt-5 max-w-3xl">{title}</h1>
+          <Heading className="type-title mt-5 max-w-3xl">{title}</Heading>
           {subtitle && <p className="type-lead mt-6 max-w-2xl text-paper/85">{subtitle}</p>}
         </Reveal>
       </section>
@@ -43,7 +48,8 @@ export default function PageHero({ eyebrow, title, subtitle, mediaKey, imageAlt 
   // Typography-led hero: a quiet forest field, the headline does the work.
   return (
     <section
-      className="relative overflow-hidden bg-ink px-6 pt-40 pb-20 text-paper sm:pt-48 sm:pb-24"
+      id={id}
+      className={`relative overflow-hidden bg-ink px-6 text-paper ${chapter ? "pt-24 pb-16 sm:pt-28 sm:pb-20" : "pt-40 pb-20 sm:pt-48 sm:pb-24"}`}
       style={{
         backgroundImage:
           "radial-gradient(90% 120% at 100% 0%, rgba(46,122,85,0.22) 0%, rgba(6,19,15,0) 60%), linear-gradient(180deg, #0c261d 0%, #06130f 100%)",
@@ -51,7 +57,7 @@ export default function PageHero({ eyebrow, title, subtitle, mediaKey, imageAlt 
     >
       <Reveal className="mx-auto max-w-6xl">
         <p className="type-eyebrow text-sage">{eyebrow}</p>
-        <h1 className="type-title mt-5 max-w-4xl">{title}</h1>
+        <Heading className="type-title mt-5 max-w-4xl">{title}</Heading>
         {subtitle && <p className="type-lead mt-6 max-w-2xl text-paper/80">{subtitle}</p>}
       </Reveal>
     </section>

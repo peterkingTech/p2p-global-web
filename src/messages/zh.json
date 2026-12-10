@@ -21,7 +21,11 @@
     "stories": "Kingdom Stories",
     "explore": "探索 P2P",
     "primary": "主导航",
-    "skipToContent": "跳到正文"
+    "skipToContent": "跳到正文",
+    "discipleship": "门训",
+    "community": "群体",
+    "films": "影片",
+    "questions": "问题"
   },
   "Footer": {
     "vision": "异象",

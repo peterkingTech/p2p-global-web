@@ -24,7 +24,11 @@
     "openMenu": "Buka menu",
     "closeMenu": "Tutup menu",
     "primary": "Navigasi utama",
-    "skipToContent": "Langsung ke konten"
+    "skipToContent": "Langsung ke konten",
+    "discipleship": "Pemuridan",
+    "community": "Komunitas",
+    "films": "Film",
+    "questions": "Pertanyaan"
   },
   "Footer": {
     "groupUnderstand": "Memahami P2P",

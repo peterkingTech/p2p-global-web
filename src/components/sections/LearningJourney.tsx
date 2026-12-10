@@ -64,7 +64,7 @@ export default async function LearningJourney() {
 
         <Reveal className="mt-16">
           <Link
-            href="/how-it-works/kingdom-school"
+            href="/#kingdom-school"
             className="inline-block rounded-full bg-emerald-bright px-8 py-3.5 text-sm font-medium tracking-wide text-white transition-colors hover:bg-emerald"
           >
             {t("ctaLearning")} <NextArrow />

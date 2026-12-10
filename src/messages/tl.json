@@ -24,7 +24,11 @@
     "openMenu": "Buksan ang menu",
     "closeMenu": "Isara ang menu",
     "primary": "Pangunahing nabigasyon",
-    "skipToContent": "Lumaktaw sa nilalaman"
+    "skipToContent": "Lumaktaw sa nilalaman",
+    "discipleship": "Pagdidisipulo",
+    "community": "Komunidad",
+    "films": "Mga pelikula",
+    "questions": "Mga tanong"
   },
   "Footer": {
     "groupUnderstand": "Unawain ang P2P",

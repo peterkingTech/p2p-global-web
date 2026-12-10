@@ -31,7 +31,7 @@ export default async function AppExperience({ tone = "light", showCta = true, fi
             <p className={`mt-6 text-lg leading-relaxed ${isDark ? "text-paper/70" : "text-ink/70"}`}>{t("body")}</p>
             {showCta && (
               <Link
-                href="/join"
+                href="/#join"
                 className={`mt-10 inline-block rounded-full px-8 py-3.5 text-sm font-medium tracking-wide transition-colors ${
                   "bg-emerald-bright text-white hover:bg-emerald"
                 }`}

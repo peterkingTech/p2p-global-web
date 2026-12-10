@@ -81,7 +81,7 @@ export default async function BodyOfChristEngine({ showLink = true }: { showLink
         {showLink && (
           <Reveal className="mt-16">
             <Link
-              href="/gifts"
+              href="/#gifts"
               className="inline-block rounded-full bg-emerald-bright px-8 py-3.5 text-sm font-medium tracking-wide text-white transition-colors hover:bg-emerald"
             >
               {t("discoverGifts")} <NextArrow />

@@ -24,7 +24,11 @@
     "openMenu": "Fungua menyu",
     "closeMenu": "Funga menyu",
     "primary": "Urambazaji mkuu",
-    "skipToContent": "Ruka hadi maudhui"
+    "skipToContent": "Ruka hadi maudhui",
+    "discipleship": "Uanafunzi",
+    "community": "Jamii",
+    "films": "Filamu",
+    "questions": "Maswali"
   },
   "Footer": {
     "groupUnderstand": "Elewa P2P",

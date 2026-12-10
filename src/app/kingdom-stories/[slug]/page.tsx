@@ -47,7 +47,7 @@ export default async function KingdomStoryPage(props: PageProps<"/kingdom-storie
           </Reveal>
 
           <Reveal delay={0.1} className="mt-14 border-t border-ink/10 pt-8">
-            <Link href="/kingdom-stories" className="text-sm tracking-wide text-emerald underline-offset-4 hover:text-ink hover:underline">
+            <Link href="/#stories" className="text-sm tracking-wide text-emerald underline-offset-4 hover:text-ink hover:underline">
               <BackArrow /> {tPage("backToStories")}
             </Link>
           </Reveal>

@@ -20,7 +20,7 @@ export default async function NotFound() {
             {t("home")}
           </Link>
           <Link
-            href="/how-it-works"
+            href="/#how-it-works"
             className="rounded-full border border-paper/40 px-8 py-3.5 text-sm tracking-wide text-paper hover:border-paper"
           >
             {t("howItWorks")}

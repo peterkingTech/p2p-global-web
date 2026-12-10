@@ -47,7 +47,8 @@ export default function Nav() {
           onClick={() => setOpen(false)}
         >
           <Image src="/brand/logo.png" alt="P2P Global" width={140} height={93} priority className="h-8 w-auto shrink-0" />
-          <TypewriterBrand className="block min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap text-[9px] text-paper sm:text-[10px] xl:flex-initial xl:shrink-0 xl:text-xs" />
+          {/* laptops: the full menu needs the room, so the logo stands alone there; the name returns from 2xl */}
+          <TypewriterBrand className="block min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap text-[9px] text-paper sm:text-[10px] xl:hidden 2xl:block 2xl:flex-initial 2xl:shrink-0 2xl:text-xs" />
         </Link>
 
         {/* Right-hand group: nav links are desktop-only, the flag and the
@@ -64,7 +65,7 @@ export default function Nav() {
               </a>
             ))}
             <Link
-              href="/join"
+              href="/#join"
               className="rounded-full px-5 py-2 text-sm font-medium tracking-wide transition-colors bg-emerald-bright text-white hover:bg-emerald"
             >
               {t("experienceP2p")}
@@ -129,7 +130,7 @@ export default function Nav() {
               </div>
 
               <Link
-                href="/join"
+                href="/#join"
                 onClick={() => setOpen(false)}
                 className="mt-8 rounded-full bg-paper px-5 py-3 text-center text-sm font-medium tracking-wide text-ink"
               >

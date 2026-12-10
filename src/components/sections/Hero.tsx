@@ -98,7 +98,7 @@ export default function Hero() {
             {t("ctaVision")}
           </a>
           <Link
-            href="/join"
+            href="/#join"
             className="rounded-full border border-paper/45 px-8 py-3.5 text-center text-sm tracking-wide text-paper transition-colors hover:border-paper hover:bg-paper/10"
           >
             {t("ctaExperience")}

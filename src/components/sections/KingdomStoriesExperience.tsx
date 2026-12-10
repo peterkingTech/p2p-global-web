@@ -380,7 +380,7 @@ export default function KingdomStoriesExperience() {
         <div className="mt-20 border-t border-paper/10 pt-16 text-center">
           <p className="type-scripture mx-auto max-w-3xl text-2xl text-paper sm:text-3xl">{t("closing")}</p>
           <Link
-            href="/join"
+            href="/#join"
             className="mt-10 inline-block rounded-full bg-emerald-bright px-8 py-4 text-sm font-medium tracking-wide text-white transition-colors hover:bg-emerald"
           >
             {t("cta")} <NextArrow />

@@ -1,37 +1,54 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Hero from "@/components/sections/Hero";
-import HowItActuallyWorks from "@/components/sections/HowItActuallyWorks";
 import LearningJourney from "@/components/sections/LearningJourney";
 import AppExperience from "@/components/sections/AppExperience";
 import JesusCenter from "@/components/sections/JesusCenter";
 import MovementFilmFeature from "@/components/films/MovementFilmFeature";
 import ScriptureFull from "@/components/sections/ScriptureFull";
-import SeedToNations from "@/components/sections/SeedToNations";
-import DiscipleMultiplication from "@/components/sections/DiscipleMultiplication";
-import TreeJourney from "@/components/sections/TreeJourney";
-import BodyOfChristEngine from "@/components/sections/BodyOfChristEngine";
 import EcosystemStrip from "@/components/sections/EcosystemStrip";
 import GlobalCommunity from "@/components/sections/GlobalCommunity";
 import KingdomStoriesPreview from "@/components/sections/KingdomStoriesPreview";
-import Faq from "@/components/sections/Faq";
 import FinalCTA from "@/components/sections/FinalCTA";
+import VisionChapter from "@/components/chapters/Vision";
+import AboutChapter from "@/components/chapters/About";
+import HowItWorksChapter from "@/components/chapters/HowItWorks";
+import GettingStartedChapter from "@/components/chapters/GettingStarted";
+import ProfileChapter from "@/components/chapters/Profile";
+import MessagingChapter from "@/components/chapters/Messaging";
+import PrayerChapter from "@/components/chapters/Prayer";
+import StudyTogetherChapter from "@/components/chapters/StudyTogether";
+import GrainChapter from "@/components/chapters/Grain";
+import DiscipleshipChapter from "@/components/chapters/Discipleship";
+import PeerGuideChapter from "@/components/chapters/PeerGuide";
+import LivingTreeChapter from "@/components/chapters/LivingTree";
+import GenerationalForestChapter from "@/components/chapters/GenerationalForest";
+import LearningChapter from "@/components/chapters/Learning";
+import KingdomSchoolChapter from "@/components/chapters/KingdomSchool";
+import BibleChapter from "@/components/chapters/Bible";
+import KingdomStoriesChapter from "@/components/chapters/KingdomStories";
+import KingdomWinsChapter from "@/components/chapters/KingdomWins";
+import FamiliesChapter from "@/components/chapters/Families";
+import ChurchesChapter from "@/components/chapters/Churches";
+import GiftsChapter from "@/components/chapters/Gifts";
+import MissionsChapter from "@/components/chapters/Missions";
+import FilmsChapter from "@/components/chapters/Films";
+import FaqChapter from "@/components/chapters/Faq";
+import JoinChapter from "@/components/chapters/Join";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
 /**
- * The homepage is one narrative, in this order:
- *  1–3  who P2P is, its vision and mission, Jesus at the center
- *  4    what peer-to-peer discipleship means
- *  5–7  Scripture and learning, Kingdom School, Kingdom Stories
- *  8    the Living Tree and how growth is evidenced
- *  9    peer guides and generational discipleship (2 Timothy 2:2)
- *  10   families and churches
- *  11   gifts and service
- *  12–13 multiplication and the global vision
- *  14   the app, and the invitation to experience P2P
+ * The whole website is this one page. Each former page is a chapter with its own anchor (the old addresses
+ * redirect to it, see next.config.ts); a section that used to appear on several pages appears once.
+ *  1  who P2P is: the movement film, vision and mission, about, Jesus at the center
+ *  2  how it works: getting started, profile, messaging, prayer, study together, the grain
+ *  3  discipleship: peer guides, the living tree, the generational forest
+ *  4  learning: Kingdom School, the Bible, Kingdom Stories, Kingdom Wins
+ *  5  community: families, churches, gifts and service, missions
+ *  6  the films, the app, questions, and the invitation to join
  */
 export default async function Home() {
   const tVision = await getTranslations("Scripture.vision");
@@ -39,17 +56,10 @@ export default async function Home() {
 
   return (
     <>
+      {/* 1 — who P2P is */}
       <Hero />
       <MovementFilmFeature />
-      <div id="vision">
-        <ScriptureFull
-          eyebrow={tVision("eyebrow")}
-          reference={tVision("reference")}
-          text={tVision("text")}
-          mediaKey="vision"
-          filmId="02"
-        />
-      </div>
+      <ScriptureFull eyebrow={tVision("eyebrow")} reference={tVision("reference")} text={tVision("text")} mediaKey="vision" filmId="02" />
       <ScriptureFull
         eyebrow={tMission("eyebrow")}
         reference={tMission("reference")}
@@ -60,29 +70,50 @@ export default async function Home() {
         tone="forest"
         filmId="04"
       />
+      <VisionChapter />
+      <AboutChapter />
       <JesusCenter />
-      <div id="how-it-works">
-        <HowItActuallyWorks />
-      </div>
-      <div id="learning">
-        <LearningJourney />
-      </div>
-      <div id="stories">
-        <KingdomStoriesPreview />
-      </div>
-      <div id="growth">
-        <TreeJourney />
-      </div>
-      <DiscipleMultiplication />
+
+      {/* 2 — how it works */}
+      <HowItWorksChapter />
+      <GettingStartedChapter />
+      <ProfileChapter />
+      <MessagingChapter />
+      <PrayerChapter />
+      <StudyTogetherChapter />
+      <GrainChapter />
+
+      {/* 3 — discipleship */}
+      <DiscipleshipChapter />
+      <PeerGuideChapter />
+      <LivingTreeChapter />
+      <GenerationalForestChapter />
+
+      {/* 4 — learning and stories */}
+      <LearningChapter />
+      <LearningJourney />
+      <KingdomSchoolChapter />
+      <BibleChapter />
+      <KingdomStoriesChapter />
+      <KingdomStoriesPreview />
+      <KingdomWinsChapter />
+
+      {/* 5 — community */}
+      <FamiliesChapter />
+      <ChurchesChapter />
+      <GiftsChapter />
       <EcosystemStrip />
-      <BodyOfChristEngine />
-      <SeedToNations />
+      <MissionsChapter />
       <GlobalCommunity />
+
+      {/* 6 — films, the app, questions, joining */}
+      <FilmsChapter />
       <div id="app">
         <AppExperience filmId="03" />
       </div>
-      <Faq scope="core" tone="dark" />
+      <FaqChapter />
       <FinalCTA />
+      <JoinChapter />
     </>
   );
 }

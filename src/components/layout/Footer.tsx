@@ -52,7 +52,7 @@ export default async function Footer() {
           <Link href="/terms" className="hover:text-paper/80">
             {t("terms")}
           </Link>
-          <Link href="/about" className="hover:text-paper/80">
+          <Link href="/#about" className="hover:text-paper/80">
             {t("contact")}
           </Link>
         </div>

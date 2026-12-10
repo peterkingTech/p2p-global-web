@@ -45,7 +45,7 @@ export default async function HowItActuallyWorks({ showLink = true }: { showLink
         {showLink && (
           <Reveal delay={0.2} className="mt-14 text-center">
             <Link
-              href="/how-it-works"
+              href="/#how-it-works"
               className="inline-block rounded-full border border-ink/25 px-8 py-3 text-sm tracking-wide transition hover:bg-ink hover:text-paper"
             >
               {t("learnMore")} <NextArrow />

@@ -21,7 +21,11 @@
     "stories": "Kingdom Stories",
     "explore": "P2P を知る",
     "primary": "メインナビゲーション",
-    "skipToContent": "本文へスキップ"
+    "skipToContent": "本文へスキップ",
+    "discipleship": "弟子訓練",
+    "community": "コミュニティ",
+    "films": "映像",
+    "questions": "質問"
   },
   "Footer": {
     "vision": "ビジョン",

@@ -24,7 +24,11 @@
     "openMenu": "เปิดเมนู",
     "closeMenu": "ปิดเมนู",
     "primary": "การนำทางหลัก",
-    "skipToContent": "ข้ามไปยังเนื้อหา"
+    "skipToContent": "ข้ามไปยังเนื้อหา",
+    "discipleship": "การสร้างสาวก",
+    "community": "ชุมชน",
+    "films": "ภาพยนตร์",
+    "questions": "คำถาม"
   },
   "Footer": {
     "groupUnderstand": "เข้าใจ P2P",

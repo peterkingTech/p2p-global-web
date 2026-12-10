@@ -25,13 +25,13 @@ export default async function FinalCTA() {
 
           <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
             <Link
-              href="/join"
+              href="/#join"
               className="rounded-full px-8 py-3.5 text-sm font-medium tracking-wide transition-colors bg-emerald-bright text-white hover:bg-emerald"
             >
               {t("ctaExperience")}
             </Link>
             <Link
-              href="/vision"
+              href="/#vision"
               className="rounded-full border border-paper/40 px-8 py-3.5 text-sm tracking-wide text-paper/90 transition-colors hover:border-paper hover:text-paper"
             >
               {t("ctaExplore")}

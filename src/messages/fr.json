@@ -21,7 +21,11 @@
     "stories": "Kingdom Stories",
     "explore": "Découvrir P2P",
     "primary": "Navigation principale",
-    "skipToContent": "Aller au contenu"
+    "skipToContent": "Aller au contenu",
+    "discipleship": "Discipulat",
+    "community": "Communauté",
+    "films": "Films",
+    "questions": "Questions"
   },
   "Footer": {
     "vision": "Vision",

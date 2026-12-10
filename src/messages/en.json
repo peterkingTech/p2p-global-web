@@ -28,7 +28,11 @@
     "closeMenu": "Close menu",
     "explore": "Explore P2P",
     "primary": "Primary",
-    "skipToContent": "Skip to content"
+    "skipToContent": "Skip to content",
+    "discipleship": "Discipleship",
+    "community": "Community",
+    "films": "Films",
+    "questions": "Questions"
   },
   "Footer": {
     "groupUnderstand": "Understand P2P",

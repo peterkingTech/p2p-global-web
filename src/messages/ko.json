@@ -21,7 +21,11 @@
     "stories": "Kingdom Stories",
     "explore": "P2P 알아보기",
     "primary": "주 메뉴",
-    "skipToContent": "본문으로 건너뛰기"
+    "skipToContent": "본문으로 건너뛰기",
+    "discipleship": "제자훈련",
+    "community": "공동체",
+    "films": "영상",
+    "questions": "질문"
   },
   "Footer": {
     "vision": "비전",
