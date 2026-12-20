@@ -642,7 +642,8 @@
     "groups": {
       "vision": "Nossa visão",
       "together": "Crescer juntos",
-      "living": "Aprender e viver"
+      "living": "Aprender e viver",
+      "manual": "Como usar o app"
     },
     "playLabel": "Reproduzir {title}",
     "close": "Fechar",
@@ -697,6 +698,10 @@
       "11": {
         "title": "Do aprendizado à vida",
         "description": "Como o aprendizado leva à aplicação, a relacionamentos transformados e ao serviço."
+      },
+      "12": {
+        "title": "O manual do app P2P Global",
+        "description": "Cada parte do app, passo a passo: dos primeiros passos ao aprendizado, oração, missões e crescimento."
       }
     }
   },
@@ -790,6 +795,14 @@
         "Como o aprendizado se torna serviço aos outros."
       ],
       "action": "Explorar dons e serviço"
+    },
+    "12": {
+      "learn": [
+        "Como criar sua conta e se orientar no app.",
+        "Como aprender, ler e ouvir a Bíblia, orar e manter contato.",
+        "Como compartilhar missões, acompanhar seu crescimento e ficar seguro."
+      ],
+      "action": "Junte-se ao P2P Global"
     }
   },
   "FilmPlayer": {

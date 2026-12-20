@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Khải tượng của chúng tôi",
       "together": "Cùng nhau tăng trưởng",
-      "living": "Học tập và sống"
+      "living": "Học tập và sống",
+      "manual": "Cách dùng ứng dụng"
     },
     "playLabel": "Phát {title}",
     "close": "Đóng",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Từ học tập đến đời sống",
         "description": "Học tập dẫn đến sự áp dụng, những mối quan hệ được biến đổi và sự phục vụ như thế nào."
+      },
+      "12": {
+        "title": "Hướng dẫn sử dụng ứng dụng P2P Global",
+        "description": "Từng phần của ứng dụng, từng bước một: từ những bước đầu tiên đến học tập, cầu nguyện, truyền giáo và tăng trưởng."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Học tập trở thành sự phục vụ người khác như thế nào."
       ],
       "action": "Khám phá ân tứ và phục vụ"
+    },
+    "12": {
+      "learn": [
+        "Cách tạo tài khoản và làm quen với ứng dụng.",
+        "Cách học, đọc và nghe Kinh Thánh, cầu nguyện và giữ liên lạc.",
+        "Cách chia sẻ công tác truyền giáo, theo dõi sự tăng trưởng và giữ an toàn."
+      ],
+      "action": "Tham gia P2P Global"
     }
   },
   "FilmPlayer": {

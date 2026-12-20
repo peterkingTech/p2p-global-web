@@ -600,7 +600,8 @@
     "groups": {
       "vision": "Vizyonumuz",
       "together": "Birlikte büyümek",
-      "living": "Öğrenmek ve yaşamak"
+      "living": "Öğrenmek ve yaşamak",
+      "manual": "Uygulamayı kullanma"
     },
     "playLabel": "Oynat: {title}",
     "close": "Kapat",
@@ -655,6 +656,10 @@
       "11": {
         "title": "Öğrenmeden yaşama",
         "description": "Öğrenmenin uygulamaya, dönüşmüş ilişkilere ve hizmete nasıl yol açtığı."
+      },
+      "12": {
+        "title": "P2P Global Uygulama Kılavuzu",
+        "description": "Uygulamanın her bölümü, adım adım: ilk adımlardan öğrenmeye, duaya, misyona ve büyümeye."
       }
     }
   },
@@ -748,6 +753,14 @@
         "Öğrenmenin başkalarına hizmete nasıl dönüştüğünü."
       ],
       "action": "Armağanları ve hizmeti keşfet"
+    },
+    "12": {
+      "learn": [
+        "Hesabınızı nasıl oluşturacağınız ve uygulamada nasıl yolunuzu bulacağınız.",
+        "Nasıl öğreneceğiniz, Kutsal Kitap'ı nasıl okuyup dinleyeceğiniz, dua edeceğiniz ve iletişimde kalacağınız.",
+        "Misyonu nasıl paylaşacağınız, büyümenizi nasıl izleyeceğiniz ve güvende kalacağınız."
+      ],
+      "action": "P2P Global'e katılın"
     }
   },
   "FilmPlayer": {

@@ -1664,7 +1664,8 @@
     "groups": {
       "vision": "Our Vision",
       "together": "Growing Together",
-      "living": "Learning and Living"
+      "living": "Learning and Living",
+      "manual": "Using the App"
     },
     "playLabel": "Play {title}",
     "close": "Close",
@@ -1719,6 +1720,10 @@
       "11": {
         "title": "From Learning to Living",
         "description": "How learning leads to practical application, transformed relationships and service."
+      },
+      "12": {
+        "title": "The P2P Global App Manual",
+        "description": "Every part of the app, step by step: from your first steps to learning, prayer, missions and growth."
       }
     }
   },
@@ -1812,6 +1817,14 @@
         "How learning becomes service to others."
       ],
       "action": "Discover gifts and service"
+    },
+    "12": {
+      "learn": [
+        "How to create your account and find your way around the app.",
+        "How to learn, read and hear the Bible, pray and stay in touch.",
+        "How to share missions, follow your growth and stay safe."
+      ],
+      "action": "Join P2P Global"
     }
   },
   "LearningPage": {

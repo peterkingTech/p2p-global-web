@@ -34,6 +34,9 @@ export default async function GettingStartedChapter() {
         </div>
       </section>
 
+      {/* The complete App Manual (film 12): every part of the app, step by step. */}
+      <TopicFilm id="12" actionHref="/#join" />
+
       <Prose eyebrow={t("proseEyebrow")} heading={t("proseHeading")} tone="dark">
         <p>{t("proseBody")}</p>
       </Prose>

@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Ìran wa",
       "together": "Dídàgbà papọ̀",
-      "living": "Kíkọ́ àti gbígbé"
+      "living": "Kíkọ́ àti gbígbé",
+      "manual": "Lílo ohun èlò náà"
     },
     "playLabel": "Ṣe {title}",
     "close": "Pa á dé",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Láti ẹ̀kọ́ dé ìgbésí ayé",
         "description": "Bí ẹ̀kọ́ ṣe ń yọrí sí ìmúlò, ìbáṣepọ̀ tí a yí padà àti iṣẹ́ ìsìn."
+      },
+      "12": {
+        "title": "Ìwé Ìtọ́sọ́nà Ohun Èlò P2P Global",
+        "description": "Gbogbo apá ohun èlò náà, ní ìgbésẹ̀ kọ̀ọ̀kan: láti àwọn ìgbésẹ̀ àkọ́kọ́ dé ẹ̀kọ́, àdúrà, iṣẹ́ ìránṣẹ́ àti ìdàgbàsókè."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Bí ẹ̀kọ́ ṣe ń di iṣẹ́ ìsìn fún àwọn mìíràn."
       ],
       "action": "Ṣàwárí ẹ̀bùn àti iṣẹ́ ìsìn"
+    },
+    "12": {
+      "learn": [
+        "Bí o ṣe lè ṣí àkáǹtì rẹ kí o sì mọ ọ̀nà rẹ nínú ohun èlò náà.",
+        "Bí o ṣe lè kẹ́kọ̀ọ́, ka àti gbọ́ Bíbélì, gbàdúrà, kí o sì máa bá àwọn ènìyàn sọ̀rọ̀.",
+        "Bí o ṣe lè pín iṣẹ́ ìránṣẹ́, tẹ̀lé ìdàgbàsókè rẹ, kí o sì wà láìléwu."
+      ],
+      "action": "Darapọ̀ mọ́ P2P Global"
     }
   },
   "FilmPlayer": {

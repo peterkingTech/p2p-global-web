@@ -642,7 +642,8 @@
     "groups": {
       "vision": "Nasza wizja",
       "together": "Wzrastamy razem",
-      "living": "Uczymy się i żyjemy"
+      "living": "Uczymy się i żyjemy",
+      "manual": "Korzystanie z aplikacji"
     },
     "playLabel": "Odtwórz {title}",
     "close": "Zamknij",
@@ -697,6 +698,10 @@
       "11": {
         "title": "Od nauki do życia",
         "description": "Jak nauka prowadzi do stosowania, przemienionych relacji i służby."
+      },
+      "12": {
+        "title": "Podręcznik aplikacji P2P Global",
+        "description": "Każda część aplikacji krok po kroku: od pierwszych kroków po naukę, modlitwę, misje i wzrost."
       }
     }
   },
@@ -790,6 +795,14 @@
         "Jak nauka staje się służbą innym."
       ],
       "action": "Poznaj dary i służbę"
+    },
+    "12": {
+      "learn": [
+        "Jak założyć konto i poruszać się po aplikacji.",
+        "Jak się uczyć, czytać i słuchać Biblii, modlić się i być w kontakcie.",
+        "Jak dzielić się misjami, śledzić swój wzrost i dbać o bezpieczeństwo."
+      ],
+      "action": "Dołącz do P2P Global"
     }
   },
   "FilmPlayer": {

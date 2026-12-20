@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Maono yetu",
       "together": "Kukua pamoja",
-      "living": "Kujifunza na kuishi"
+      "living": "Kujifunza na kuishi",
+      "manual": "Kutumia programu"
     },
     "playLabel": "Cheza {title}",
     "close": "Funga",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Kutoka kujifunza hadi maisha",
         "description": "Jinsi kujifunza kunavyoongoza kwenye utendaji, mahusiano yaliyobadilika na huduma."
+      },
+      "12": {
+        "title": "Mwongozo wa Programu ya P2P Global",
+        "description": "Kila sehemu ya programu, hatua kwa hatua: kuanzia hatua za kwanza hadi kujifunza, maombi, utume na ukuaji."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Jinsi kujifunza kunavyokuwa huduma kwa wengine."
       ],
       "action": "Chunguza karama na huduma"
+    },
+    "12": {
+      "learn": [
+        "Jinsi ya kufungua akaunti yako na kuzunguka ndani ya programu.",
+        "Jinsi ya kujifunza, kusoma na kusikiliza Biblia, kuomba na kuendelea kuwasiliana.",
+        "Jinsi ya kushiriki utume, kufuatilia ukuaji wako na kuwa salama."
+      ],
+      "action": "Jiunge na P2P Global"
     }
   },
   "FilmPlayer": {

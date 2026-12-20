@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Ang aming bisyon",
       "together": "Sama-samang paglago",
-      "living": "Pag-aaral at pamumuhay"
+      "living": "Pag-aaral at pamumuhay",
+      "manual": "Paggamit ng app"
     },
     "playLabel": "I-play ang {title}",
     "close": "Isara",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Mula sa pag-aaral tungo sa buhay",
         "description": "Paano humahantong ang pag-aaral sa pagsasabuhay, binagong ugnayan, at paglilingkod."
+      },
+      "12": {
+        "title": "Ang Manwal ng P2P Global App",
+        "description": "Bawat bahagi ng app, hakbang-hakbang: mula sa unang hakbang hanggang sa pag-aaral, panalangin, misyon at paglago."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Paano nagiging paglilingkod sa iba ang pag-aaral."
       ],
       "action": "Tuklasin ang mga kaloob at paglilingkod"
+    },
+    "12": {
+      "learn": [
+        "Paano gumawa ng account at maglibot sa app.",
+        "Paano mag-aral, magbasa at makinig ng Biblia, manalangin at manatiling konektado.",
+        "Paano magbahagi ng misyon, subaybayan ang iyong paglago at manatiling ligtas."
+      ],
+      "action": "Sumali sa P2P Global"
     }
   },
   "FilmPlayer": {

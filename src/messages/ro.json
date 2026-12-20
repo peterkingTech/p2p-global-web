@@ -600,7 +600,8 @@
     "groups": {
       "vision": "Viziunea noastră",
       "together": "Creștem împreună",
-      "living": "Învățăm și trăim"
+      "living": "Învățăm și trăim",
+      "manual": "Folosirea aplicației"
     },
     "playLabel": "Redă {title}",
     "close": "Închide",
@@ -655,6 +656,10 @@
       "11": {
         "title": "De la învățare la viață",
         "description": "Cum duce învățarea la aplicare, relații transformate și slujire."
+      },
+      "12": {
+        "title": "Manualul aplicației P2P Global",
+        "description": "Fiecare parte a aplicației, pas cu pas: de la primii pași la învățare, rugăciune, misiune și creștere."
       }
     }
   },
@@ -748,6 +753,14 @@
         "Cum devine învățarea slujire pentru alții."
       ],
       "action": "Descoperă darurile și slujirea"
+    },
+    "12": {
+      "learn": [
+        "Cum îți creezi contul și cum te orientezi în aplicație.",
+        "Cum înveți, citești și asculți Biblia, te rogi și păstrezi legătura.",
+        "Cum împărtășești misiunea, îți urmărești creșterea și rămâi în siguranță."
+      ],
+      "action": "Alătură-te P2P Global"
     }
   },
   "FilmPlayer": {

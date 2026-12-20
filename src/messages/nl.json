@@ -600,7 +600,8 @@
     "groups": {
       "vision": "Onze visie",
       "together": "Samen groeien",
-      "living": "Leren en leven"
+      "living": "Leren en leven",
+      "manual": "De app gebruiken"
     },
     "playLabel": "{title} afspelen",
     "close": "Sluiten",
@@ -655,6 +656,10 @@
       "11": {
         "title": "Van leren naar leven",
         "description": "Hoe leren leidt tot toepassing, veranderde relaties en dienst."
+      },
+      "12": {
+        "title": "De P2P Global app-handleiding",
+        "description": "Elk onderdeel van de app, stap voor stap: van je eerste stappen tot leren, gebed, zending en groei."
       }
     }
   },
@@ -748,6 +753,14 @@
         "Hoe leren dienst aan anderen wordt."
       ],
       "action": "Ontdek gaven en dienst"
+    },
+    "12": {
+      "learn": [
+        "Hoe je een account maakt en je weg vindt in de app.",
+        "Hoe je leert, de Bijbel leest en beluistert, bidt en in contact blijft.",
+        "Hoe je zending deelt, je groei volgt en veilig blijft."
+      ],
+      "action": "Word lid van P2P Global"
     }
   },
   "FilmPlayer": {

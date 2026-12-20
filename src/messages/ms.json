@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Visi kami",
       "together": "Bertumbuh bersama",
-      "living": "Belajar dan hidup"
+      "living": "Belajar dan hidup",
+      "manual": "Menggunakan aplikasi"
     },
     "playLabel": "Main {title}",
     "close": "Tutup",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Daripada pembelajaran kepada kehidupan",
         "description": "Bagaimana pembelajaran membawa kepada penerapan, hubungan yang diubah dan pelayanan."
+      },
+      "12": {
+        "title": "Panduan Aplikasi P2P Global",
+        "description": "Setiap bahagian aplikasi, langkah demi langkah: dari langkah pertama hingga pembelajaran, doa, misi dan pertumbuhan."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Bagaimana pembelajaran menjadi pelayanan kepada orang lain."
       ],
       "action": "Terokai karunia dan pelayanan"
+    },
+    "12": {
+      "learn": [
+        "Cara mencipta akaun dan mencari jalan dalam aplikasi.",
+        "Cara belajar, membaca dan mendengar Alkitab, berdoa dan terus berhubung.",
+        "Cara berkongsi misi, mengikuti pertumbuhan anda dan kekal selamat."
+      ],
+      "action": "Sertai P2P Global"
     }
   },
   "FilmPlayer": {

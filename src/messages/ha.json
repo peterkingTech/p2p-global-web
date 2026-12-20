@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Wahayinmu",
       "together": "Girma tare",
-      "living": "Koyo da rayuwa"
+      "living": "Koyo da rayuwa",
+      "manual": "Amfani da manhajar"
     },
     "playLabel": "Kunna {title}",
     "close": "Rufe",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Daga koyo zuwa rayuwa",
         "description": "Yadda koyo ke kaiwa ga aiwatarwa, dangantakar da ta canja, da hidima."
+      },
+      "12": {
+        "title": "Jagoran Manhajar P2P Global",
+        "description": "Kowane ɓangare na manhajar, mataki-mataki: daga matakan farko zuwa koyo, addu'a, aikin bishara da girma."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Yadda koyo ke zama hidima ga wasu."
       ],
       "action": "Bincika baiwa da hidima"
+    },
+    "12": {
+      "learn": [
+        "Yadda za ka buɗe asusunka ka kuma zagaya cikin manhajar.",
+        "Yadda za ka koyo, ka karanta ka kuma saurari Littafi Mai Tsarki, ka yi addu'a, ka ci gaba da hulɗa.",
+        "Yadda za ka raba aikin bishara, ka bi diddigin girmanka, ka kuma kasance lafiya."
+      ],
+      "action": "Shiga P2P Global"
     }
   },
   "FilmPlayer": {

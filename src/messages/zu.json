@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Umbono wethu",
       "together": "Ukukhula ndawonye",
-      "living": "Ukufunda nokuphila"
+      "living": "Ukufunda nokuphila",
+      "manual": "Ukusebenzisa uhlelo"
     },
     "playLabel": "Dlala {title}",
     "close": "Vala",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Kusukela ekufundeni kuya empilweni",
         "description": "Indlela ukufunda okuholela ngayo ekusebenziseni, ebudlelwaneni obuguqukile nasenkonzweni."
+      },
+      "12": {
+        "title": "Incwadi Yokusebenzisa Uhlelo lwe-P2P Global",
+        "description": "Yonke ingxenye yohlelo, isinyathelo ngesinyathelo: kusukela ezinyathelweni zokuqala kuya ekufundeni, emthandazweni, emishini nasekukhuleni."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Indlela ukufunda okuba ngayo yinkonzo kwabanye."
       ],
       "action": "Hlola izipho nenkonzo"
+    },
+    "12": {
+      "learn": [
+        "Indlela yokwakha i-akhawunti yakho nokuzulazula ohlelweni.",
+        "Indlela yokufunda, ukufunda nokulalela iBhayibheli, ukuthandaza nokuhlala uxhumana.",
+        "Indlela yokwabelana ngemishini, ukulandela ukukhula kwakho nokuhlala uphephile."
+      ],
+      "action": "Joyina i-P2P Global"
     }
   },
   "FilmPlayer": {

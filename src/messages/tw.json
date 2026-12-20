@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Yɛn anisoadehunu",
       "together": "Yɛbom nyin",
-      "living": "Adesua ne asetena"
+      "living": "Adesua ne asetena",
+      "manual": "Sɛnea wɔde app no di dwuma"
     },
     "playLabel": "Bɔ {title}",
     "close": "To mu",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Efi adesua so kɔ asetena mu",
         "description": "Sɛnea adesua de kɔ nneyɛe, abusuabɔ a asesa, ne ɔsom mu."
+      },
+      "12": {
+        "title": "P2P Global App Ho Akwankyerɛ Nhoma",
+        "description": "App no fã biara, anammɔn anammɔn: efi anammɔn a edi kan so kosi adesua, mpaebɔ, asɛmpatrɛw ne nkɔso so."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Sɛnea adesua bɛyɛ ɔsom ma afoforo."
       ],
       "action": "Hwehwɛ akyɛde ne ɔsom mu"
+    },
+    "12": {
+      "learn": [
+        "Sɛnea wobɛbue wo akawnt na woahu ɔkwan wɔ app no mu.",
+        "Sɛnea wobɛsua ade, akenkan na woatie Bible, abɔ mpae na woakɔ so adi nkitaho.",
+        "Sɛnea wobɛkyɛ asɛmpatrɛw, ahwɛ wo nkɔso na woatra dwoodwoo mu."
+      ],
+      "action": "Bɛka P2P Global ho"
     }
   },
   "FilmPlayer": {

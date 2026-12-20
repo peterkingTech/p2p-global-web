@@ -534,7 +534,8 @@
     "groups": {
       "vision": "Ọhụụ anyị",
       "together": "Ito ọnụ",
-      "living": "Ịmụta na ibi ndụ"
+      "living": "Ịmụta na ibi ndụ",
+      "manual": "Iji ngwa a"
     },
     "playLabel": "Kpọọ {title}",
     "close": "Mechie",
@@ -589,6 +590,10 @@
       "11": {
         "title": "Site na mmụta ruo na ndụ",
         "description": "Otú mmụta si eduga n'itinye ihe n'ọrụ, mmekọrịta gbanwere agbanwe na ije ozi."
+      },
+      "12": {
+        "title": "Akwụkwọ Ntuziaka Ngwa P2P Global",
+        "description": "Akụkụ ọ bụla nke ngwa a, nzọụkwụ n'otu n'otu: site na nzọụkwụ mbụ ruo n'ịmụ ihe, ekpere, ozi ọma na uto."
       }
     }
   },
@@ -682,6 +687,14 @@
         "Otú mmụta si aghọ ije ozi nye ndị ọzọ."
       ],
       "action": "Nyochaa onyinye na ije ozi"
+    },
+    "12": {
+      "learn": [
+        "Otu esi emepe akaụntụ gị ma mara ụzọ n'ime ngwa a.",
+        "Otu esi amụ ihe, gụọ ma gee Baịbụl ntị, kpee ekpere ma nọgide na-akparịta ụka.",
+        "Otu esi ekerịta ozi ọma, soro uto gị ma nọrọ n'udo."
+      ],
+      "action": "Sonye na P2P Global"
     }
   },
   "FilmPlayer": {
