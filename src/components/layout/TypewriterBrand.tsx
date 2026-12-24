@@ -14,7 +14,7 @@ export default function TypewriterBrand({ className = "" }: { className?: string
   const prefersReducedMotion = useHydratedReducedMotion();
   const [display, setDisplay] = useState("");
   const t = useTranslations("Brand");
-  const fullText = t("fullName");
+  const fullText = t("navName"); // navbar uses the short name (owner 2026-12-24); the footer keeps fullName
 
   useEffect(() => {
     if (prefersReducedMotion) return;
