@@ -1,22 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  /* ─── P2P forest palette (matches the P2P app) ──────────────────
-     Interface surfaces are forest black and green; emerald marks
-     interaction; gold is reserved for Scripture and rare highlights;
-     sage carries secondary text. Photography, illustrations, emoji
-     and flags always keep their natural colours. */
-  --color-ink: #06130f;            /* deep forest black — primary dark surface */
-  --color-forest: #0c261d;         /* deep forest green — alternate dark surface */
-  --color-surface: #123226;        /* raised card on dark */
-  --color-emerald: #1c4935;        /* natural emerald — accents on light, hover */
-  --color-emerald-bright: #2e7a55; /* buttons, focus ring, interactive marks */
+  /* ─── P2P Midnight palette (matches the P2P app's default theme, ──
+     "Midnight", constants/themeCatalog.ts in the app; owner 2026-12-24).
+     Surfaces are cool near-black; blue marks interaction; gold stays
+     reserved for Scripture and rare highlights. Token NAMES are kept
+     from the earlier forest palette so no component had to change:
+     "emerald" is now the Midnight blue, "sage" its grey secondary text.
+     Photography, illustrations, emoji and flags keep their own colours. */
+  --color-ink: #0d0e10;            /* Midnight background — primary dark surface */
+  --color-forest: #141518;         /* Midnight secondary background — alternate dark surface */
+  --color-surface: #1b1d21;        /* raised card on dark */
+  --color-emerald: #1677d2;        /* Midnight accent on light — links, eyebrows, hover */
+  --color-emerald-bright: #1677d2; /* buttons, focus ring (white text stays AA-readable) */
   --color-gold: #d7b86a;           /* Scripture references on dark */
   --color-gold-deep: #85661c;      /* Scripture references on light (AA contrast) */
-  --color-sage: #a5b9aa;           /* secondary text and labels on dark */
-  --color-sage-dark: #5b7465;      /* secondary marks on light */
-  --color-paper: #f5f5f0;          /* soft white — light surface, text on dark */
-  --color-paper-dim: #e6eae3;      /* light borders, hover on light */
+  --color-sage: #b8bdc5;           /* secondary text and labels on dark */
+  --color-sage-dark: #5e6673;      /* secondary marks on light */
+  --color-paper: #f6f7f9;          /* Midnight light background — light surface, text on dark */
+  --color-paper-dim: #e2e5ea;      /* light borders, hover on light */
   --color-white: #ffffff;
 
   --background: var(--color-paper);

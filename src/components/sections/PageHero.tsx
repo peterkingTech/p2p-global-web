@@ -52,7 +52,7 @@ export default function PageHero({ id, eyebrow, title, subtitle, mediaKey, image
       className={`relative overflow-hidden bg-ink px-6 text-paper ${chapter ? "pt-24 pb-16 sm:pt-28 sm:pb-20" : "pt-40 pb-20 sm:pt-48 sm:pb-24"}`}
       style={{
         backgroundImage:
-          "radial-gradient(90% 120% at 100% 0%, rgba(46,122,85,0.22) 0%, rgba(6,19,15,0) 60%), linear-gradient(180deg, #0c261d 0%, #06130f 100%)",
+          "radial-gradient(90% 120% at 100% 0%, rgba(22,139,235,0.16) 0%, rgba(13,14,16,0) 60%), linear-gradient(180deg, #141518 0%, #0d0e10 100%)",
       }}
     >
       <Reveal className="mx-auto max-w-6xl">

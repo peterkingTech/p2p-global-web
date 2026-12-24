@@ -1366,6 +1366,19 @@
     "beginJourney": "Begin the Journey",
     "heroImageAlt": "Hands resting on open Bibles as people study Scripture together"
   },
+  "FounderNote": {
+    "eyebrow": "A welcome from the founder",
+    "heading": "Welcome to P2P Global",
+    "p1": "The future of every generation is shaped by what it learns and who invests in its growth. Throughout history, faith has been passed from one person to another, from one generation to the next. P2P Global is built on this biblical foundation: everyone is learning from someone and helping someone grow.",
+    "p2": "My dream is to see the earth filled with the knowledge of the glory of God. My passion is to see people love God for who He is, not merely for what He does. I believe this begins with truly knowing Him and growing deeper in His Word.",
+    "p3": "P2P Global exists for those who desire deeper wells. Through Scripture-based learning and peer-to-peer discipleship, the app helps believers grow in Christ while equipping them to help others grow.",
+    "p4": "Our vision is to make these resources completely free, ensuring that no one is denied the opportunity to grow because of their financial circumstances. Ultimately, I want to build systems that serve God’s Kingdom and make spiritual growth accessible to every generation.",
+    "p5": "This is more than an app; it is a commitment to raising generations who know God and help others know Him.",
+    "closing": "Welcome to P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Developer & Amen Kingdom Tech Ministry Lead",
+    "photoAlt": "Peter Victor Eze, founder of P2P Global"
+  },
   "AboutPage": {
     "metaTitle": "About",
     "metaDescription": "Why P2P exists, its theological foundation, and its relationship to Scripture and the local church.",

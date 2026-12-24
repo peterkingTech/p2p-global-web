@@ -744,7 +744,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
           role="dialog"
           aria-label={t("languagesLabel")}
           className="absolute end-3 bottom-[calc(6.25rem+env(safe-area-inset-bottom))] sm:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-[min(18rem,calc(100%-1.5rem))] rounded-2xl border border-white/10 p-4 shadow-2xl shadow-black/60 sm:end-6"
-          style={{ background: "#121813" }}
+          style={{ background: "#141518" }}
         >
           <label className="block">
             <span className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
@@ -806,7 +806,7 @@ export default function FilmPlayer({ id, fallbackTitle, onClose }: { id: FilmId;
 
       {/* SPEED sheet */}
       {sheet === "speed" && (
-        <div role="dialog" aria-label={t("speedTitle")} className="absolute end-3 bottom-[calc(6.25rem+env(safe-area-inset-bottom))] sm:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-44 rounded-2xl border border-white/10 p-3 shadow-2xl shadow-black/60 sm:end-6" style={{ background: "#121813" }}>
+        <div role="dialog" aria-label={t("speedTitle")} className="absolute end-3 bottom-[calc(6.25rem+env(safe-area-inset-bottom))] sm:bottom-[calc(4.5rem+env(safe-area-inset-bottom))] z-10 w-44 rounded-2xl border border-white/10 p-3 shadow-2xl shadow-black/60 sm:end-6" style={{ background: "#141518" }}>
           <p className="text-[11px] font-semibold tracking-[0.2em] uppercase" style={{ color: GOLD }}>
             {t("speedTitle")}
           </p>
