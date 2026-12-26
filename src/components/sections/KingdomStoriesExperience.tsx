@@ -354,7 +354,11 @@ export default function KingdomStoriesExperience() {
           <h3 className="type-section mt-3">{t("moreHeading")}</h3>
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             {storiesInApp.map((s) => (
-              <div key={s.key} className="flex flex-col rounded-2xl border border-paper/10 bg-forest p-7">
+              <div key={s.key} className="flex flex-col overflow-hidden rounded-2xl border border-paper/10 bg-forest">
+                <div className="relative aspect-[16/9] bg-ink/40">
+                  <Image src={s.image} alt={s.title} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_30%]" />
+                </div>
+                <div className="flex flex-1 flex-col p-7">
                 <div className="flex items-center justify-between gap-4">
                   <p className="type-eyebrow text-gold">{s.category}</p>
                   <span className="flex items-center gap-1.5 rounded-full border border-paper/15 px-3 py-1 text-xs text-paper/65">
@@ -371,6 +375,8 @@ export default function KingdomStoriesExperience() {
                 <p className="mt-auto pt-6 text-sm text-paper/50">
                   {t("chapterCount", { count: s.chapterCount })} &middot; {s.primaryScripture}
                 </p>
+                <p className="mt-2 text-[11px] text-paper/35">{story.credit}</p>
+                </div>
               </div>
             ))}
           </div>

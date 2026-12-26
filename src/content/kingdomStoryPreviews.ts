@@ -45,6 +45,8 @@ export type KingdomStoryInApp = {
   subtitle: string;
   primaryScripture: string;
   chapterCount: number;
+  /** Cover picture (P2P Global | Creative Studios), the same one the app shows. */
+  image: string;
 };
 
 export const featuredStory: KingdomStoryFeature = {
@@ -156,6 +158,7 @@ export const storiesInApp: KingdomStoryInApp[] = [
     subtitle: "God can remain faithful through betrayal, injustice, long waiting, and unexpected change.",
     primaryScripture: "Genesis 37–50",
     chapterCount: 7,
+    image: "/media/stories/joseph/joseph-cover.jpg",
   },
   {
     key: "jonah",
@@ -165,5 +168,26 @@ export const storiesInApp: KingdomStoryInApp[] = [
       "God’s mercy reaches beyond the people we expect—or believe deserve it. Jonah’s story confronts disobedience, prejudice, repentance, compassion and the difference between knowing God’s message and sharing God’s heart.",
     primaryScripture: "Jonah 1–4",
     chapterCount: 5,
+    image: "/media/stories/jonah/jonah-cover.jpg",
+  },
+  {
+    key: "samson",
+    category: "Biblical History",
+    title: "Samson: The Strong Man Who Learned His Strength Came from God",
+    subtitle:
+      "Set apart for God before he was born, Samson was given extraordinary strength, yet his life was marked by broken vows, revenge and compromise. In his weakness he finally called on God again, and God remembered him.",
+    primaryScripture: "Judges 13–16",
+    chapterCount: 13,
+    image: "/media/stories/samson/samson-cover.jpg",
+  },
+  {
+    key: "ruth",
+    category: "Biblical History",
+    title: "Ruth: Loyalty, Redemption and the Faithfulness of God",
+    subtitle:
+      "God can work through grief, loyalty, kindness, and ordinary acts of faithfulness to accomplish purposes far greater than people can see.",
+    primaryScripture: "Ruth 1–4",
+    chapterCount: 6,
+    image: "/media/stories/ruth/ruth-cover.jpg",
   },
 ];
