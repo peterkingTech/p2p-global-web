@@ -4,10 +4,11 @@ import { useEffect, useState } from "react";
 import { useHydratedReducedMotion } from "@/components/motion/useHydratedReducedMotion";
 import { useTranslations } from "next-intl";
 
-const TYPE_MS = 45;
-const DELETE_MS = 25;
-const HOLD_MS = 1800;
-const RESTART_MS = 500;
+// Slower, calmer typing (owner 2026-12-26), no blinking bar.
+const TYPE_MS = 120;
+const DELETE_MS = 70;
+const HOLD_MS = 3000;
+const RESTART_MS = 900;
 
 /** Continuously typing/deleting cinematic brand line. Static text when reduced motion is preferred. */
 export default function TypewriterBrand({ className = "" }: { className?: string }) {
@@ -52,9 +53,6 @@ export default function TypewriterBrand({ className = "" }: { className?: string
   return (
     <span className={`font-display tracking-[0.08em] whitespace-nowrap ${className}`}>
       {prefersReducedMotion ? fullText : display}
-      {!prefersReducedMotion && (
-        <span className="ml-0.5 inline-block h-[0.9em] w-[2px] align-middle bg-sage motion-safe:animate-pulse" />
-      )}
     </span>
   );
 }

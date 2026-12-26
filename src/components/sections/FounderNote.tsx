@@ -19,13 +19,13 @@ export default async function FounderNote() {
           <h2 className="type-section mt-4">{t("heading")}</h2>
           <div className="mt-6 space-y-5 text-lg leading-relaxed text-ink/75">
             {/* Phone only: photo floated right, text flows around and under it */}
-            <figure className="float-right mb-3 ml-4 w-[46%] md:hidden">
+            <figure className="float-right mb-3 ml-4 w-[54%] md:hidden">
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-ink/5">
-                <Image src={PHOTO} alt={t("photoAlt")} fill sizes="46vw" className="object-cover object-[50%_12%]" />
+                <Image src={PHOTO} alt={t("photoAlt")} fill sizes="54vw" className="object-cover object-[50%_12%]" />
               </div>
               <figcaption className="mt-2 leading-tight">
                 <span className="block font-display text-lg text-ink">{t("name")}</span>
-                <span className="mt-1 block text-[10px] tracking-wide text-ink/55">{t("role")}</span>
+                <span className="mt-1 block whitespace-nowrap text-[clamp(7px,1.95vw,10px)] tracking-normal text-ink/55">{t("role")}</span>
               </figcaption>
             </figure>
             <p className="text-xl text-ink/90">{t("p1")}</p>
@@ -43,7 +43,7 @@ export default async function FounderNote() {
             </div>
             <figcaption className="mt-5">
               <p className="font-display text-2xl text-ink">{t("name")}</p>
-              <p className="mt-1.5 text-xs tracking-wide text-ink/55">{t("role")}</p>
+              <p className="mt-1.5 whitespace-nowrap text-xs tracking-wide text-ink/55">{t("role")}</p>
             </figcaption>
           </figure>
         </Reveal>
