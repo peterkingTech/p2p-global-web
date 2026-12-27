@@ -17,7 +17,7 @@ export default async function FounderNote() {
         <Reveal>
           <p className="type-eyebrow text-emerald">{t("eyebrow")}</p>
           <h2 className="type-section mt-4">{t("heading")}</h2>
-          <div className="mt-6 space-y-5 text-lg leading-relaxed text-ink/75">
+          <div className="mt-6 space-y-5 text-pretty text-lg leading-relaxed text-ink/75">
             {/* Phone only: photo floated right, text flows around and under it */}
             <figure className="float-right mb-3 ml-4 w-[54%] md:hidden">
               <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-ink/5">
@@ -28,7 +28,7 @@ export default async function FounderNote() {
                 <span className="mt-1 block whitespace-nowrap text-[clamp(7px,1.95vw,10px)] tracking-normal text-ink/55">{t("role")}</span>
               </figcaption>
             </figure>
-            <p className="text-xl text-ink/90">{t("p1")}</p>
+            <p className="text-ink/90 md:text-xl">{t("p1")}</p>
             {paragraphs.map((key) => (
               <p key={key}>{t(key)}</p>
             ))}
