@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
 /** Shared social image — two people sharing an open Bible (2000px, Unsplash License). */
-export const defaultOgImage = "/media/photos/hero-two-reading-bible.jpg";
+/** The link-preview picture (WhatsApp, Facebook, iMessage, LinkedIn, X): the P2P logo on the site's forest green,
+ * 1200×630 — the size share apps expect. Text stays off the image: the apps show the title and description beside it. */
+export const defaultOgImage = { url: "/brand/share.png", width: 1200, height: 630, alt: "P2P Global" };
 
 const SITE_NAME = "P2P Global";
 
