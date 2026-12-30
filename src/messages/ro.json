@@ -709,6 +709,10 @@
       "12": {
         "title": "Manualul aplicației P2P Global",
         "description": "Fiecare parte a aplicației, pas cu pas: de la primii pași la învățare, rugăciune, misiune și creștere."
+      },
+      "13": {
+        "title": "Cum fac? Ghiduri rapide P2P Global",
+        "description": "Ghiduri scurte, pas cu pas, pentru principalele lucruri pe care le poți face în P2P Global: contul tău, învățarea, Biblia, rugăciunea, mesajele, grupurile, creșterea și siguranța."
       }
     }
   },
@@ -810,7 +814,17 @@
         "Cum împărtășești misiunea, îți urmărești creșterea și rămâi în siguranță."
       ],
       "action": "Alătură-te P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Creează-ți contul",
+        "Schimbă traducerea Bibliei",
+        "Publică o cerere de rugăciune",
+        "Începe o conversație"
+      ],
+      "action": "Alătură-te P2P Global"
+    },
+    "alsoFull": "Vrei toate detaliile? Urmărește manualul complet al aplicației."
   },
   "FilmPlayer": {
     "kicker": "Despre P2P",

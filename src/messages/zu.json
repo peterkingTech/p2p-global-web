@@ -601,6 +601,10 @@
       "12": {
         "title": "Incwadi yokusebenzisa i-app ye-P2P Global",
         "description": "Yonke ingxenye ye-app, isinyathelo ngesinyathelo: kusukela ezinyathelweni zakho zokuqala kuya ekufundeni, emthandazweni, emishini nasekukhuleni."
+      },
+      "13": {
+        "title": "Ngikwenza kanjani? Iziqondiso ezimfushane ze-P2P Global",
+        "description": "Iziqondiso ezimfushane, isinyathelo ngesinyathelo, zezinto ezinkulu ongazenza ku-P2P Global: i-akhawunti yakho, ukufunda, iBhayibheli, umthandazo, imilayezo, amaqembu, ukukhula nokuphepha."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Indlela yokwabelana ngemishini, ukulandela ukukhula kwakho nokuhlala uphephile."
       ],
       "action": "Joyina i-P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Dala i-akhawunti yakho",
+        "Shintsha inguqulo yeBhayibheli",
+        "Thumela isicelo somthandazo",
+        "Qala ingxoxo"
+      ],
+      "action": "Joyina i-P2P Global"
+    },
+    "alsoFull": "Ufuna yonke imininingwane? Buka incwadi yokuqondisa ephelele yohlelo."
   },
   "FilmPlayer": {
     "kicker": "Mayelana ne-P2P",

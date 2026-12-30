@@ -9,7 +9,7 @@
 
 const base = (process.env.NEXT_PUBLIC_FILMS_BASE_URL || "/media/films").replace(/\/$/, "");
 
-export type FilmId = "01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12";
+export type FilmId = "01" | "02" | "03" | "04" | "05" | "06" | "07" | "08" | "09" | "10" | "11" | "12" | "13";
 
 export type Film = {
   id: FilmId;
@@ -37,7 +37,9 @@ export const films: Record<FilmId, Film> = {
   "10": film("10", "1:07"),
   "11": film("11", "2:05"),
   // 12 = the complete App Manual (2026-12-19): every part of the app, step by step.
-  "12": film("12", "31:42"),
+  "12": film("12", "32:08"),
+  // 13 = the short How-To guides (2026-12-30): 24 one-task guides; the app's welcome film. The full manual stays one tap away.
+  "13": film("13", "13:21"),
 };
 
 export const filmSrc = (id: FilmId) => `${base}/${id}.mp4`;
@@ -48,5 +50,5 @@ export const filmGroups: { key: "vision" | "together" | "living" | "manual"; ids
   { key: "vision", ids: ["01", "02", "03"] },
   { key: "together", ids: ["04", "05", "08"] },
   { key: "living", ids: ["06", "07", "09", "10", "11"] },
-  { key: "manual", ids: ["12"] },
+  { key: "manual", ids: ["13", "12"] },
 ];

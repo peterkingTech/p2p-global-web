@@ -473,3 +473,21 @@ html[data-motion] [data-parallax] {
     color: var(--color-emerald);
   }
 }
+
+/* 2026-12-30 (owner): the app's splash design — rows of "P2P GLOBAL" lettering — in the white sections too: the same
+   design in a pale version (5% ink on white, a seamless transparent tile), so text stays easy to read. */
+section.bg-paper {
+  background-image: url("/brand/lettering-p2p-global-light.webp");
+  background-repeat: repeat-y;
+  background-size: 1800px auto;
+  background-position: center top;
+}
+/* …and along the bottom of the site, faded in above the footer's last lines. */
+.footer-lettering {
+  background-image: url("/brand/lettering-p2p-global-dark.webp");
+  background-repeat: repeat-x;
+  background-size: 1800px auto;
+  background-position: center bottom;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 65%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 65%);
+}

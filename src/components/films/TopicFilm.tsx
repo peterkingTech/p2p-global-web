@@ -9,7 +9,7 @@ import { films, type FilmId } from "@/content/films";
  * A topic page's featured film: the film large, then what visitors will
  * learn from it and one relevant action. Text lives in TopicFilms.<id>.
  */
-export default async function TopicFilm({ id, actionHref }: { id: FilmId; actionHref: string }) {
+export default async function TopicFilm({ id, actionHref, also }: { id: FilmId; actionHref: string; also?: FilmId }) {
   const t = await getTranslations("TopicFilms");
   const tFilms = await getTranslations("Films");
   const points = t.raw(`${id}.learn`) as string[];
@@ -44,6 +44,18 @@ export default async function TopicFilm({ id, actionHref }: { id: FilmId; action
           >
             {t(`${id}.action`)} <NextArrow />
           </Link>
+          {also ? (
+            // 2026-12-30: the short guides lead; the longer film stays one tap away (e.g. the full App Manual).
+            <div className="mt-8 border-t border-paper/15 pt-6">
+              <p className="leading-relaxed text-paper/85">{t("alsoFull")}</p>
+              <p lang="en" dir="ltr" className="mt-1 text-sm text-sage">
+                {tFilms(`items.${also}.title`)} <span aria-hidden="true">&middot;</span> {films[also].duration}
+              </p>
+              <div className="mt-3">
+                <FilmCard id={also} variant="button" />
+              </div>
+            </div>
+          ) : null}
         </Reveal>
       </div>
     </section>

@@ -601,6 +601,10 @@
       "12": {
         "title": "Yadda ake amfani da manhajar P2P Global",
         "description": "Kowane ɓangare na manhajar, mataki-mataki: daga matakan farko zuwa koyo, addu'a, aikin bishara da girma."
+      },
+      "13": {
+        "title": "Yaya zan yi? Gajerun jagorori na P2P Global",
+        "description": "Gajerun jagorori, mataki-mataki, don manyan abubuwan da za ka iya yi a P2P Global: asusunka, koyo, Littafi Mai Tsarki, addu'a, saƙonni, ƙungiyoyi, girma da tsaro."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Yadda za ka ba da labarin aikin bishara, ka bi diddigin girmanka, ka kuma kasance lafiya."
       ],
       "action": "Shiga P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Buɗe asusunka",
+        "Canza fassarar Littafi Mai Tsarki",
+        "Saka roƙon addu'a",
+        "Fara hira"
+      ],
+      "action": "Shiga P2P Global"
+    },
+    "alsoFull": "Kana son kowane bayani? Kalli cikakken littafin jagorar manhajar."
   },
   "FilmPlayer": {
     "kicker": "Game da P2P",

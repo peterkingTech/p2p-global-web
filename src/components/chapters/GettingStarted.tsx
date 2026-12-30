@@ -36,8 +36,8 @@ export default async function GettingStartedChapter() {
         <div className="h-24 lg:h-0" aria-hidden="true" />
       </section>
 
-      {/* The complete App Manual (film 12): every part of the app, step by step. */}
-      <TopicFilm id="12" actionHref="/#join" />
+      {/* The short How-To guides (film 13) lead; the complete App Manual (film 12, 32 min) is the option below it. */}
+      <TopicFilm id="13" actionHref="/#join" also="12" />
 
       <Prose eyebrow={t("proseEyebrow")} heading={t("proseHeading")} tone="dark">
         <p>{t("proseBody")}</p>

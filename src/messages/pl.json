@@ -709,6 +709,10 @@
       "12": {
         "title": "Podręcznik aplikacji P2P Global",
         "description": "Każda część aplikacji krok po kroku: od pierwszych kroków po naukę, modlitwę, misje i wzrost."
+      },
+      "13": {
+        "title": "Jak to zrobić? Krótkie poradniki P2P Global",
+        "description": "Krótkie poradniki krok po kroku do najważniejszych rzeczy w P2P Global: twoje konto, nauka, Biblia, modlitwa, wiadomości, grupy, wzrost i bezpieczeństwo."
       }
     }
   },
@@ -810,7 +814,17 @@
         "Jak dzielić się misjami, śledzić swój wzrost i dbać o bezpieczeństwo."
       ],
       "action": "Dołącz do P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Załóż konto",
+        "Zmień przekład Biblii",
+        "Dodaj prośbę o modlitwę",
+        "Rozpocznij czat"
+      ],
+      "action": "Dołącz do P2P Global"
+    },
+    "alsoFull": "Chcesz wszystkich szczegółów? Obejrzyj pełny podręcznik aplikacji."
   },
   "FilmPlayer": {
     "kicker": "O P2P",

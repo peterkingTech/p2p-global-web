@@ -601,6 +601,10 @@
       "12": {
         "title": "Akwụkwọ Ntuziaka Ngwa P2P Global",
         "description": "Akụkụ ọ bụla nke ngwa a, nzọụkwụ n'otu n'otu: site na nzọụkwụ mbụ ruo n'ịmụ ihe, ekpere, ozi ọma na uto."
+      },
+      "13": {
+        "title": "Kedu ka m ga-esi mee ya? Ntuziaka dị mkpirikpi nke P2P Global",
+        "description": "Ntuziaka dị mkpirikpi, nzọụkwụ na nzọụkwụ, maka isi ihe ị nwere ike ime na P2P Global: akaụntụ gị, ịmụ ihe, Baịbụl, ekpere, ozi, otu, uto na nchekwa."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Otu esi ekerịta ozi ọma, soro uto gị ma nọrọ n'udo."
       ],
       "action": "Sonye na P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Mepee akaụntụ gị",
+        "Gbanwee nsụgharị Baịbụl",
+        "Tinye arịrịọ ekpere",
+        "Malite mkparịta ụka"
+      ],
+      "action": "Sonye na P2P Global"
+    },
+    "alsoFull": "Ị chọrọ nkọwa niile? Lee ntuziaka ngwa ahụ zuru ezu."
   },
   "FilmPlayer": {
     "kicker": "Banyere P2P",

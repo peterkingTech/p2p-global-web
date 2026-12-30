@@ -58,6 +58,18 @@ export default function PageHero({ id, eyebrow, title, subtitle, mediaKey, image
           "radial-gradient(90% 120% at 100% 0%, rgba(22,139,235,0.16) 0%, rgba(13,14,16,0) 60%), linear-gradient(180deg, #141518 0%, #0d0e10 100%)",
       }}
     >
+      {/* 2026-12-30 (owner): the app's splash design — rows of "P2P GLOBAL" lettering — as the background, faded at
+          the edges and blended into the dark field so the headline stays easy to read. */}
+      <div
+        className="lettering-bg pointer-events-none absolute inset-0 bg-cover bg-center"
+        aria-hidden="true"
+        style={{
+          backgroundImage: "url(/brand/lettering-p2p-global.webp)",
+          mixBlendMode: "lighten",
+          WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 18%, #000 55%, transparent 96%)",
+          maskImage: "linear-gradient(180deg, transparent 0%, #000 18%, #000 55%, transparent 96%)",
+        }}
+      />
       {/* the blue glow drifts slowly as the chapter passes */}
       <div className="chapter-glow pointer-events-none absolute -inset-y-24 inset-x-0" data-parallax="0.35" aria-hidden="true" />
       <Reveal className="relative mx-auto max-w-6xl">

@@ -601,6 +601,10 @@
       "12": {
         "title": "Ang Manwal ng P2P Global App",
         "description": "Bawat bahagi ng app, hakbang-hakbang: mula sa unang hakbang hanggang sa pag-aaral, panalangin, misyon at paglago."
+      },
+      "13": {
+        "title": "Paano ko ito gagawin? Maiikling gabay ng P2P Global",
+        "description": "Maiikli at sunud-sunod na gabay sa mga pangunahing magagawa sa P2P Global: ang iyong account, pag-aaral, ang Bibliya, panalangin, mga mensahe, mga grupo, paglago at kaligtasan."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Paano magbahagi ng misyon, subaybayan ang iyong paglago, at manatiling ligtas."
       ],
       "action": "Sumali sa P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Gumawa ng account",
+        "Palitan ang salin ng Bibliya",
+        "Mag-post ng kahilingan sa panalangin",
+        "Magsimula ng chat"
+      ],
+      "action": "Sumali sa P2P Global"
+    },
+    "alsoFull": "Gusto mo ng bawat detalye? Panoorin ang buong manwal ng app."
   },
   "FilmPlayer": {
     "kicker": "Tungkol sa P2P",

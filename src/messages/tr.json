@@ -709,6 +709,10 @@
       "12": {
         "title": "P2P Global Uygulama Kılavuzu",
         "description": "Uygulamanın her bölümü, adım adım: ilk adımlarından öğrenmeye, duaya, misyona ve büyümeye."
+      },
+      "13": {
+        "title": "Nasıl yaparım? P2P Global kısa rehberleri",
+        "description": "P2P Global'de yapabileceğin başlıca şeyler için kısa, adım adım rehberler: hesabın, öğrenme, Kutsal Kitap, dua, mesajlar, gruplar, gelişim ve güvenlik."
       }
     }
   },
@@ -810,7 +814,17 @@
         "Misyon haberlerini nasıl paylaşacağını, büyümeni nasıl izleyeceğini ve güvende nasıl kalacağını."
       ],
       "action": "P2P Global'e katıl"
-    }
+    },
+    "13": {
+      "learn": [
+        "Hesabını oluştur",
+        "Kutsal Kitap çevirisini değiştir",
+        "Dua isteği paylaş",
+        "Sohbet başlat"
+      ],
+      "action": "P2P Global'e katıl"
+    },
+    "alsoFull": "Tüm ayrıntıları mı istiyorsun? Uygulamanın tam kılavuzunu izle."
   },
   "FilmPlayer": {
     "kicker": "P2P hakkında",

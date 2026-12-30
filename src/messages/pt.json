@@ -709,6 +709,10 @@
       "12": {
         "title": "O manual do app P2P Global",
         "description": "Cada parte do app, passo a passo: dos primeiros passos ao aprendizado, oração, missões e crescimento."
+      },
+      "13": {
+        "title": "Como faço? Guias rápidos do P2P Global",
+        "description": "Guias curtos, passo a passo, das principais coisas que você pode fazer no P2P Global: sua conta, aprendizado, a Bíblia, oração, mensagens, grupos, crescimento e segurança."
       }
     }
   },
@@ -810,7 +814,17 @@
         "Como compartilhar missões, acompanhar seu crescimento e ficar seguro."
       ],
       "action": "Junte-se ao P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Criar sua conta",
+        "Mudar a versão da Bíblia",
+        "Publicar um pedido de oração",
+        "Começar uma conversa"
+      ],
+      "action": "Junte-se ao P2P Global"
+    },
+    "alsoFull": "Quer todos os detalhes? Veja o manual completo do app."
   },
   "FilmPlayer": {
     "kicker": "Sobre o P2P",

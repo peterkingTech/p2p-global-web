@@ -601,6 +601,10 @@
       "12": {
         "title": "Panduan Aplikasi P2P Global",
         "description": "Setiap bagian aplikasi, langkah demi langkah: dari langkah pertama hingga belajar, doa, misi, dan pertumbuhan."
+      },
+      "13": {
+        "title": "Bagaimana caranya? Panduan singkat P2P Global",
+        "description": "Panduan singkat langkah demi langkah untuk hal-hal utama di P2P Global: akunmu, belajar, Alkitab, doa, pesan, kelompok, pertumbuhan, dan keamanan."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Cara membagikan misi, mengikuti pertumbuhan Anda, dan tetap aman."
       ],
       "action": "Bergabung dengan P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Buat akunmu",
+        "Ganti terjemahan Alkitab",
+        "Kirim permohonan doa",
+        "Mulai obrolan"
+      ],
+      "action": "Bergabung dengan P2P Global"
+    },
+    "alsoFull": "Ingin semua detailnya? Tonton panduan aplikasi lengkap."
   },
   "FilmPlayer": {
     "kicker": "Tentang P2P",

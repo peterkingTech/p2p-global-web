@@ -8,8 +8,10 @@ export default async function Footer() {
   const tBrand = await getTranslations("Brand");
 
   return (
-    <footer className="border-t border-paper/10 bg-ink px-6 pt-20 pb-12 text-paper">
-      <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,2fr)]">
+    <footer className="relative overflow-hidden border-t border-paper/10 bg-ink px-6 pt-20 pb-40 text-paper">
+      {/* 2026-12-30 (owner): the splash lettering along the bottom of the site */}
+      <div className="footer-lettering pointer-events-none absolute inset-x-0 bottom-0 h-64" aria-hidden="true" />
+      <div className="relative mx-auto grid max-w-7xl gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,2fr)]">
         <div className="max-w-sm">
           <Image src="/brand/logo.png" alt="P2P Global" width={140} height={93} className="h-10 w-auto" />
           <p className="mt-5 text-sm leading-relaxed text-paper/60">{tBrand("fullName")}</p>
@@ -39,7 +41,7 @@ export default async function Footer() {
         </nav>
       </div>
 
-      <div className="mx-auto mt-16 flex max-w-7xl flex-col gap-4 border-t border-paper/10 pt-8 text-xs text-paper/65 sm:flex-row sm:items-center sm:justify-between">
+      <div className="relative mx-auto mt-16 flex max-w-7xl flex-col gap-4 border-t border-paper/10 pt-8 text-xs text-paper/65 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p>{t("copyright", { year: new Date().getFullYear() })}</p>
           <p className="mt-1">{t("poweredBy")}</p>

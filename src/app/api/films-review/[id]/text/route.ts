@@ -3,7 +3,7 @@
 import { reviewEnabled, reviewText } from "@/lib/films/reviewBundle";
 
 const LANG = /^[a-z]{2,3}(-[A-Z]{2})?$/;
-const VIDEO = /^(0[1-9]|1[0-2])$/; // films 01-12 (12 = the App Manual)
+const VIDEO = /^(0[1-9]|1[0-3])$/; // films 01-13 (12 = the App Manual, 13 = the How-To guides)
 
 export async function GET(request: Request, { params }: { params: Promise<{ id: string }> }) {
   if (!reviewEnabled()) return new Response("Not found", { status: 404 });

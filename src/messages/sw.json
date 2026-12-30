@@ -601,6 +601,10 @@
       "12": {
         "title": "Mwongozo wa Programu ya P2P Global",
         "description": "Kila sehemu ya programu, hatua kwa hatua: kuanzia hatua za kwanza hadi kujifunza, maombi, utume na ukuaji."
+      },
+      "13": {
+        "title": "Nifanyeje? Miongozo mifupi ya P2P Global",
+        "description": "Miongozo mifupi, hatua kwa hatua, ya mambo makuu unayoweza kufanya katika P2P Global: akaunti yako, kujifunza, Biblia, maombi, ujumbe, vikundi, ukuaji na usalama."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Jinsi ya kushiriki utume, kufuatilia ukuaji wako na kuwa salama."
       ],
       "action": "Jiunge na P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Fungua akaunti yako",
+        "Badilisha tafsiri ya Biblia",
+        "Weka ombi la maombi",
+        "Anza mazungumzo"
+      ],
+      "action": "Jiunge na P2P Global"
+    },
+    "alsoFull": "Unataka kila undani? Tazama mwongozo kamili wa programu."
   },
   "FilmPlayer": {
     "kicker": "Kuhusu P2P",

@@ -601,6 +601,10 @@
       "12": {
         "title": "Ìwé Ìtọ́sọ́nà Ohun Èlò P2P Global",
         "description": "Gbogbo apá ohun èlò náà, ní ìgbésẹ̀ kọ̀ọ̀kan: láti àwọn ìgbésẹ̀ àkọ́kọ́ dé ẹ̀kọ́, àdúrà, iṣẹ́ ìránṣẹ́ àti ìdàgbàsókè."
+      },
+      "13": {
+        "title": "Báwo ni mo ṣe lè ṣe é? Ìtọ́sọ́nà kúkúrú P2P Global",
+        "description": "Ìtọ́sọ́nà kúkúrú, ìgbésẹ̀ sí ìgbésẹ̀, fún àwọn nǹkan pàtàkì tí o lè ṣe nínú P2P Global: àkáǹtì rẹ, ẹ̀kọ́, Bíbélì, àdúrà, ìfiránṣẹ́, ẹgbẹ́, ìdàgbàsókè àti ààbò."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Bí o ṣe lè pín iṣẹ́ ìránṣẹ́, tẹ̀lé ìdàgbàsókè rẹ, kí o sì wà láìléwu."
       ],
       "action": "Darapọ̀ mọ́ P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Ṣí àkáǹtì rẹ",
+        "Yí ìtumọ̀ Bíbélì padà",
+        "Fi ìbéèrè àdúrà sí i",
+        "Bẹ̀rẹ̀ ìjíròrò"
+      ],
+      "action": "Darapọ̀ mọ́ P2P Global"
+    },
+    "alsoFull": "Ṣé o fẹ́ gbogbo àlàyé? Wo ìwé ìtọ́sọ́nà áàpù náà ní kíkún."
   },
   "FilmPlayer": {
     "kicker": "Nípa P2P",

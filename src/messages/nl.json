@@ -1744,6 +1744,10 @@
       "09": {
         "title": "Kingdom Stories",
         "description": "Bijbelverhalen beleven met Kingdom Stories."
+      },
+      "13": {
+        "title": "Hoe doe ik dat? Korte handleidingen voor P2P Global",
+        "description": "Korte stap-voor-stapuitleg bij de belangrijkste dingen in P2P Global: je account, leren, de Bijbel, gebed, berichten, groepen, groei en veiligheid."
       }
     }
   },
@@ -1845,7 +1849,17 @@
         "Hoe elk hoofdstuk leidt tot bezinning en toepassing."
       ],
       "action": "Stap in een verhaal"
-    }
+    },
+    "13": {
+      "learn": [
+        "Je account aanmaken",
+        "Je Bijbelvertaling wijzigen",
+        "Een gebedsverzoek plaatsen",
+        "Een chat beginnen"
+      ],
+      "action": "Word lid van P2P Global"
+    },
+    "alsoFull": "Alle details? Bekijk de volledige app-handleiding."
   },
   "LearningPage": {
     "metaTitle": "Leren",

@@ -709,6 +709,10 @@
       "12": {
         "title": "Le manuel de l'application P2P Global",
         "description": "Chaque partie de l'application, étape par étape : des premiers pas à l'apprentissage, la prière, la mission et la croissance."
+      },
+      "13": {
+        "title": "Comment faire ? Guides rapides de P2P Global",
+        "description": "De courts guides pas à pas pour les principales choses à faire dans P2P Global : votre compte, l'apprentissage, la Bible, la prière, les messages, les groupes, la croissance et la sécurité."
       }
     }
   },
@@ -810,7 +814,17 @@
         "Comment partager la mission, suivre votre croissance et rester en sécurité."
       ],
       "action": "Rejoindre P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Créer votre compte",
+        "Changer de version de la Bible",
+        "Publier une demande de prière",
+        "Commencer une discussion"
+      ],
+      "action": "Rejoindre P2P Global"
+    },
+    "alsoFull": "Envie de tous les détails ? Regardez le manuel complet de l'application."
   },
   "FilmPlayer": {
     "kicker": "À propos de P2P",

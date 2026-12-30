@@ -601,6 +601,10 @@
       "12": {
         "title": "Hướng dẫn sử dụng ứng dụng P2P Global",
         "description": "Từng phần của ứng dụng, từng bước một: từ những bước đầu tiên đến học tập, cầu nguyện, truyền giáo và tăng trưởng."
+      },
+      "13": {
+        "title": "Làm thế nào? Hướng dẫn nhanh P2P Global",
+        "description": "Các hướng dẫn ngắn, từng bước cho những việc chính trong P2P Global: tài khoản, học tập, Kinh Thánh, cầu nguyện, tin nhắn, nhóm, sự tăng trưởng và an toàn."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Cách chia sẻ về công tác truyền giáo, theo dõi sự tăng trưởng của bạn và giữ an toàn."
       ],
       "action": "Tham gia P2P Global"
-    }
+    },
+    "13": {
+      "learn": [
+        "Tạo tài khoản",
+        "Đổi bản dịch Kinh Thánh",
+        "Đăng lời cầu xin",
+        "Bắt đầu trò chuyện"
+      ],
+      "action": "Tham gia P2P Global"
+    },
+    "alsoFull": "Muốn biết mọi chi tiết? Xem toàn bộ hướng dẫn sử dụng ứng dụng."
   },
   "FilmPlayer": {
     "kicker": "Về P2P",

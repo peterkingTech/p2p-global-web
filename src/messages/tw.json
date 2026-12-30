@@ -601,6 +601,10 @@
       "12": {
         "title": "Sɛnea wɔde P2P Global app no di dwuma",
         "description": "App no fa biara, anammɔn anammɔn: efi w'anammɔn a edi kan so kosi adesua, mpaebɔ, asɛmpatrɛw ne nkɔso so."
+      },
+      "13": {
+        "title": "Mɛyɛ no dɛn? P2P Global akwankyerɛ tiawa",
+        "description": "Akwankyerɛ tiawa, anammɔn biara, ma nneɛma titiriw a wubetumi ayɛ wɔ P2P Global mu: wo akawnt, adesua, Bible, mpaebɔ, nkrasɛm, akuw, nkɔso ne ahobammɔ."
       }
     }
   },
@@ -702,7 +706,17 @@
         "Sɛnea wobɛka asɛmpatrɛw ho nsɛm akyerɛ afoforo, ahwɛ wo nkɔso, na woabɔ wo ho ban."
       ],
       "action": "Bɛka P2P Global ho"
-    }
+    },
+    "13": {
+      "learn": [
+        "Bue wo akawnt",
+        "Sesa Bible nkyerɛase",
+        "De mpaebɔ abisade to hɔ",
+        "Fi nkɔmmɔ ase"
+      ],
+      "action": "Bɛka P2P Global ho"
+    },
+    "alsoFull": "Wopɛ nsɛm nyinaa? Hwɛ app no nhoma a ɛyɛ mũ no."
   },
   "FilmPlayer": {
     "kicker": "Ɛfa P2P ho",
