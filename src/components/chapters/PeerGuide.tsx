@@ -35,7 +35,7 @@ export default async function PeerGuideChapter() {
           </Reveal>
           <ul className="flex flex-col gap-4">
             {whatTheyDo.map((item, i) => (
-              <Reveal key={i} className="flex items-start gap-4 border-b border-paper/10 pb-4 last:border-0">
+              <Reveal as="li" key={i} className="flex items-start gap-4 border-b border-paper/10 pb-4 last:border-0">
                 <span className="mt-1 shrink-0 text-sage" aria-hidden="true">
                   <NextArrow />
                 </span>

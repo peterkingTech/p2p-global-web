@@ -9,7 +9,8 @@
     "centerLine2": "Nicht unsere Ehre. Seine Ehre.",
     "centerLine3": "Jesus Christus im Mittelpunkt.",
     "tagline": "Jeder lernt von jemandem und hilft jemandem zu wachsen.",
-    "positioning": "Gläubige ausrüsten, in Christus zu wachsen. Jeder lernt von jemandem. Jeder hilft jemandem zu wachsen. Verwurzelt in der Schrift. Jesus im Mittelpunkt. Zu seiner Ehre."
+    "positioning": "Gläubige ausrüsten, in Christus zu wachsen. Jeder lernt von jemandem. Jeder hilft jemandem zu wachsen. Verwurzelt in der Schrift. Jesus im Mittelpunkt. Zu seiner Ehre.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Vision",
@@ -25,7 +26,13 @@
     "discipleship": "Jüngerschaft",
     "community": "Gemeinschaft",
     "films": "Filme",
-    "questions": "Fragen"
+    "questions": "Fragen",
+    "exploreShort": "Entdecken",
+    "searchLabel": "P2P durchsuchen und entdecken",
+    "searchPlaceholder": "Kapitel und Kingdom Stories durchsuchen",
+    "noResults": "Keine Treffer. Versuche ein anderes Wort.",
+    "results": "Ergebnisse: {count}",
+    "backToTop": "Nach oben"
   },
   "Footer": {
     "vision": "Vision",
@@ -1860,5 +1867,18 @@
     "inAppBadge": "In der App",
     "closing": "Entdecke die Geschichte. Erforsche die Wahrheit. Setze deinen Weg in der P2P-Global-App fort.",
     "cta": "Kingdom Stories in der App erleben"
+  },
+  "FounderNote": {
+    "eyebrow": "Ein Willkommen vom Entwickler",
+    "heading": "Willkommen bei P2P Global",
+    "p1": "Die Zukunft jeder Generation wird davon geprägt, was sie lernt und wer in ihr Wachstum investiert. Durch die ganze Geschichte hindurch wurde der Glaube von einem Menschen zum anderen weitergegeben, von einer Generation zur nächsten. P2P Global steht auf diesem biblischen Fundament: Jeder lernt von jemandem und hilft jemandem zu wachsen.",
+    "p2": "Mein Traum ist, dass die Erde voll wird von der Erkenntnis der Herrlichkeit Gottes. Meine Leidenschaft ist, dass Menschen Gott lieben für das, wer er ist – nicht nur für das, was er tut. Ich glaube, das beginnt damit, ihn wirklich zu kennen und tiefer in seinem Wort zu wachsen.",
+    "p3": "P2P Global ist für alle da, die nach tieferen Quellen dürsten. Mit Lernen, das in der Schrift gegründet ist, und mit Jüngerschaft von Mensch zu Mensch hilft die App Gläubigen, in Christus zu wachsen, und befähigt sie, anderen beim Wachsen zu helfen.",
+    "p4": "Unsere Vision ist, diese Angebote völlig kostenlos zu machen, damit niemandem die Möglichkeit zu wachsen wegen seiner finanziellen Lage verwehrt bleibt. Letztlich möchte ich Systeme bauen, die Gottes Reich dienen und geistliches Wachstum für jede Generation zugänglich machen.",
+    "p5": "Das ist mehr als eine App – es ist eine Verpflichtung, Generationen heranzuziehen, die Gott kennen und anderen helfen, ihn zu kennen.",
+    "closing": "Willkommen bei P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Entwickler und Leiter von Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, Gründer von P2P Global"
   }
 }

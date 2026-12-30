@@ -39,7 +39,7 @@ export default async function Footer() {
         </nav>
       </div>
 
-      <div className="mx-auto mt-16 flex max-w-7xl flex-col gap-4 border-t border-paper/10 pt-8 text-xs text-paper/45 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mx-auto mt-16 flex max-w-7xl flex-col gap-4 border-t border-paper/10 pt-8 text-xs text-paper/65 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p>{t("copyright", { year: new Date().getFullYear() })}</p>
           <p className="mt-1">{t("poweredBy")}</p>

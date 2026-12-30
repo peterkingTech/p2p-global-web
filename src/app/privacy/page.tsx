@@ -12,7 +12,7 @@ export default async function PrivacyPage() {
   const t = await getTranslations("PrivacyPage");
   return (
     <div className="pt-24">
-      <Prose eyebrow={t("eyebrow")} heading={t("heading")}>
+      <Prose headingAs="h1" eyebrow={t("eyebrow")} heading={t("heading")}>
         <p>{t("body")}</p>
       </Prose>
     </div>

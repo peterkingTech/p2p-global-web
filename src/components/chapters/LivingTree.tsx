@@ -67,7 +67,7 @@ export default async function LivingTreeChapter() {
               <li key={key}>
                 <Reveal className="flex gap-6">
                   <div className="relative h-24 w-20 shrink-0 overflow-hidden rounded-xl sm:h-32 sm:w-28">
-                    <CinematicMedia mediaKey={stagePhotos[key]} grain={false} vignette={false} />
+                    <CinematicMedia mediaKey={stagePhotos[key]} grain={false} vignette={false} sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw" />
                   </div>
                   <div>
                     <p className="mb-2 type-eyebrow text-sage">
@@ -94,7 +94,7 @@ export default async function LivingTreeChapter() {
           </Reveal>
           <ul className="mt-8 space-y-4">
             {milestones.map((m, i) => (
-              <Reveal key={m} delay={i * 0.04} className="flex items-start gap-4">
+              <Reveal as="li" key={m} delay={i * 0.04} className="flex items-start gap-4">
                 <span className="mt-1 shrink-0 text-sage-dark" aria-hidden="true">
                   <NextArrow />
                 </span>

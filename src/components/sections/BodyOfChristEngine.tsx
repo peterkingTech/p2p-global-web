@@ -60,7 +60,7 @@ export default async function BodyOfChristEngine({ showLink = true }: { showLink
             {giftExampleKeys.map((key, i) => (
               <Reveal key={key} delay={i * 0.05} className="flex gap-5">
                 <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-xl sm:h-32 sm:w-32">
-                  <CinematicMedia mediaKey={giftExampleMeta[key].mediaKey} grain={false} vignette={false} />
+                  <CinematicMedia mediaKey={giftExampleMeta[key].mediaKey} grain={false} vignette={false} sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw" />
                 </div>
                 <div>
                   <h4 className="type-eyebrow text-paper">{t(`examples.${key}.title`)}</h4>

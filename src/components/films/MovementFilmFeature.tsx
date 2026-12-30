@@ -14,7 +14,7 @@ export default async function MovementFilmFeature() {
     <section id="film-01" className="bg-forest px-6 py-24 text-paper sm:py-28">
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
         <Reveal>
-          <FilmCard id="01" variant="card" />
+          <FilmCard id="01" variant="card" titleAs="p" />
         </Reveal>
         <Reveal delay={0.1}>
           <p className="type-eyebrow text-sage">{t("homeEyebrow")}</p>

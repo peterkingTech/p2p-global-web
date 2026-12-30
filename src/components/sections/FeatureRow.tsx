@@ -14,8 +14,8 @@ export default function FeatureRow({ icon, title, body, mediaKey, reverse = fals
   return (
     <Reveal>
       <div className={`flex flex-col items-center gap-8 sm:flex-row ${reverse ? "sm:flex-row-reverse" : ""}`}>
-        <div className="relative h-56 w-full shrink-0 overflow-hidden rounded-lg sm:h-72 sm:w-80">
-          <CinematicMedia mediaKey={mediaKey} />
+        <div data-reveal="wipe" className="relative h-56 w-full shrink-0 overflow-hidden rounded-lg sm:h-72 sm:w-80">
+          <CinematicMedia mediaKey={mediaKey} sizes="(min-width: 640px) 20rem, 100vw" parallax={0.08} />
         </div>
         <div className="text-center sm:text-left">
           <span className="text-3xl" aria-hidden="true">{icon}</span>

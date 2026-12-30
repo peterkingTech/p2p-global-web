@@ -11,7 +11,8 @@
   --color-ink: #0d0e10;            /* Midnight background — primary dark surface */
   --color-forest: #141518;         /* Midnight secondary background — alternate dark surface */
   --color-surface: #1b1d21;        /* raised card on dark */
-  --color-emerald: #1677d2;        /* Midnight accent on light — links, eyebrows, hover */
+  --color-emerald: #1166c0;        /* Midnight accent on light — links, eyebrows, hover (a shade deeper than the app's #1677d2 so small text passes WCAG AA, 5.3:1 on paper) */
+  --color-sky: #5aa8ee;            /* Midnight accent as TEXT on dark surfaces (7:1 on ink); buttons keep emerald-bright */
   --color-emerald-bright: #1677d2; /* buttons, focus ring (white text stays AA-readable) */
   --color-gold: #d7b86a;           /* Scripture references on dark */
   --color-gold-deep: #85661c;      /* Scripture references on light (AA contrast) */
@@ -33,6 +34,7 @@
   --color-surface: var(--color-surface);
   --color-emerald: var(--color-emerald);
   --color-emerald-bright: var(--color-emerald-bright);
+  --color-sky: var(--color-sky);
   --color-gold: var(--color-gold);
   --color-gold-deep: var(--color-gold-deep);
   --color-sage: var(--color-sage);
@@ -107,8 +109,10 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Chapters land exactly below the fixed header (76px tall, see Nav.tsx), so nothing of the previous section
+   shows between the header and the chapter's opening. */
 [id] {
-  scroll-margin-top: 88px;
+  scroll-margin-top: 76px;
 }
 
 body {
@@ -143,6 +147,11 @@ summary::-webkit-details-marker {
   /* Bright emerald reads on both the forest-black and soft-white surfaces. */
   outline: 2px solid var(--color-emerald-bright);
   outline-offset: 3px;
+}
+
+/* The Explore search field shows focus with its row's underline instead of a box around the text. */
+.explore-input:focus-visible {
+  outline: none;
 }
 
 ::selection {
@@ -264,5 +273,203 @@ summary::-webkit-details-marker {
 @media (prefers-reduced-motion: reduce) {
   .animate-kenburns {
     animation: none;
+  }
+}
+
+/* ─── Scroll cinematics (ScrollFx, WordRise, ScrollWords, PinnedSteps) ─────────────
+   Everything here is visible by default. The hidden starting states apply only under html[data-motion], which
+   ScrollFx sets when JavaScript runs and the visitor has not asked for reduced motion. */
+:root {
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Reading-progress line under the header. */
+.read-progress {
+  transform-origin: 0 50%;
+  transform: scaleX(var(--scroll, 0));
+}
+[dir="rtl"] .read-progress {
+  transform-origin: 100% 50%;
+}
+
+/* Chapter titles: each word rises from behind its own mask, one after another. */
+.word-rise__w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.word-rise__i {
+  display: inline-block;
+}
+html[data-motion] [data-reveal="words"] .word-rise__i {
+  transform: translate3d(0, 108%, 0);
+  transition: transform 1000ms var(--ease-cinema);
+  transition-delay: calc(var(--i, 0) * 70ms + 80ms);
+}
+html[data-motion] [data-reveal="words"].is-in .word-rise__i {
+  transform: none;
+}
+
+/* Pictures wipe open from the bottom, then settle from a slight zoom. The wipe is on the picture inside the
+   watched box: a fully clipped box would count as off-screen and never be revealed. */
+html[data-motion] [data-reveal="wipe"] > * {
+  clip-path: inset(100% 0 0 0);
+  transform: scale(1.12);
+  transition:
+    clip-path 1300ms var(--ease-cinema),
+    transform 1800ms var(--ease-cinema);
+}
+html[data-motion] [data-reveal="wipe"].is-in > * {
+  clip-path: inset(0 0 0 0);
+  transform: none;
+}
+
+/* Parallax layers drift against the scroll (ScrollFx sets --py); oversized so no edge ever shows. */
+html[data-motion] [data-parallax] {
+  transform: translate3d(0, var(--py, 0px), 0) scale(1.18);
+  will-change: transform;
+}
+
+/* Scripture lighting up word by word. */
+.scroll-words [data-w] {
+  transition: opacity 450ms ease-out;
+}
+.scroll-words[data-live] [data-w] {
+  opacity: 0.22;
+}
+.scroll-words[data-live] [data-w][data-on] {
+  opacity: 1;
+}
+
+/* Chapter openings: the blue glow drifts as the chapter passes (ScrollFx sets --py on the glow layer). */
+.chapter-glow {
+  background: radial-gradient(60% 90% at 85% 10%, rgba(22, 119, 210, 0.22) 0%, rgba(13, 14, 16, 0) 65%);
+}
+
+/* Pinned sideways timeline. Plain vertical list by default (phones, reduced motion). */
+.pinned-steps__track {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2.25rem;
+}
+.pinned-steps__step {
+  position: relative;
+  padding-inline-start: 1.75rem;
+  border-inline-start: 1px solid rgb(13 14 16 / 0.12);
+}
+.pinned-steps__dot {
+  position: absolute;
+  inset-inline-start: -5px;
+  top: 0.4rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--color-emerald);
+}
+.pinned-steps__n {
+  display: block;
+  font-size: 2rem;
+  line-height: 1;
+  color: rgb(13 14 16 / 0.55); /* 3:1 or better for large text */
+}
+.pinned-steps__title {
+  margin-top: 0.75rem;
+}
+.pinned-steps__body {
+  margin-top: 0.5rem;
+  color: rgb(13 14 16 / 0.72);
+}
+.pinned-steps__line {
+  display: none;
+}
+
+@media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
+  .pinned-steps {
+    height: calc(100vh + var(--steps, 4) * 55vh);
+  }
+  .pinned-steps__sticky {
+    position: sticky;
+    top: 76px;
+    height: calc(100vh - 76px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .pinned-steps__rail {
+    position: relative;
+    margin-top: 3rem;
+  }
+  .pinned-steps__line {
+    display: block;
+    position: absolute;
+    inset-inline: 1.5rem;
+    top: 0.3rem;
+    height: 2px;
+    border-radius: 2px;
+    background: rgb(13 14 16 / 0.1);
+    overflow: hidden;
+  }
+  .pinned-steps__fill {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-emerald), var(--color-sky));
+    transform-origin: 0 50%;
+    transform: scaleX(var(--progress, 0));
+  }
+  [dir="rtl"] .pinned-steps__fill {
+    transform-origin: 100% 50%;
+  }
+  .pinned-steps__track {
+    margin-top: 0;
+    display: flex;
+    gap: 3rem;
+    overflow: visible;
+    will-change: transform;
+  }
+  .pinned-steps__step {
+    flex: 0 0 min(30rem, 42vw);
+    padding: 2.5rem 0 0;
+    border: 0;
+  }
+  /* dimmed until reached, only when the scroll runtime is there to light them */
+  html[data-motion] .pinned-steps__step {
+    opacity: 0.3;
+    transform: translate3d(0, 1.25rem, 0);
+    transition:
+      opacity 600ms ease-out,
+      transform 700ms var(--ease-cinema);
+  }
+  html[data-motion] .pinned-steps__step[data-on] {
+    opacity: 1;
+    transform: none;
+  }
+  .pinned-steps__dot {
+    inset-inline-start: 0;
+    top: -0.05rem;
+    width: 13px;
+    height: 13px;
+    background: var(--color-paper);
+    border: 2px solid rgb(13 14 16 / 0.2);
+    transition:
+      background 400ms,
+      border-color 400ms,
+      transform 400ms var(--ease-cinema);
+  }
+  .pinned-steps__step[data-on] .pinned-steps__dot {
+    background: var(--color-emerald);
+    border-color: var(--color-emerald);
+    transform: scale(1.25);
+  }
+  .pinned-steps__n {
+    font-size: 4.5rem;
+    color: rgb(13 14 16 / 0.12);
+  }
+  .pinned-steps__step[data-on] .pinned-steps__n {
+    color: var(--color-emerald);
   }
 }

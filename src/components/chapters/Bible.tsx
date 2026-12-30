@@ -47,7 +47,7 @@ export default async function BibleChapter() {
       <section className="bg-ink py-24 text-paper">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
           <Reveal className="relative h-72 overflow-hidden rounded-2xl md:h-[440px]">
-            <CinematicMedia mediaKey="bibleDeepStudy" kenBurns grain={false} />
+            <CinematicMedia mediaKey="bibleDeepStudy" grain={false} parallax={0.12} />
           </Reveal>
           <Reveal delay={0.1}>
             <p className="type-eyebrow text-sage">{t("deepEyebrow")}</p>

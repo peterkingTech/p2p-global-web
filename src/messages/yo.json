@@ -12,7 +12,8 @@
     "positioning": "Mímú àwọn onígbàgbọ́ gbaradì láti dàgbà nínú Kristi. Gbogbo ènìyàn ń kọ́ ẹ̀kọ́ lọ́dọ̀ ẹnìkan. Gbogbo ènìyàn ń ran ẹnìkan lọ́wọ́ láti dàgbà. Ó ta gbòǹgbò nínú Ìwé Mímọ́. Jésù ló wà ní àárín. Fún ògo Rẹ̀.",
     "centerLine1": "Kì í ṣe iṣẹ́ wa. Iṣẹ́ Rẹ̀ ni.",
     "centerLine2": "Kì í ṣe ògo wa. Ògo Rẹ̀ ni.",
-    "centerLine3": "Jésù Kristi ló wà ní àárín."
+    "centerLine3": "Jésù Kristi ló wà ní àárín.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Ìran",
@@ -28,7 +29,13 @@
     "discipleship": "Ìdàpọ̀ ọmọ-ẹ̀yìn",
     "community": "Àwùjọ",
     "films": "Àwọn fíìmù",
-    "questions": "Àwọn ìbéèrè"
+    "questions": "Àwọn ìbéèrè",
+    "exploreShort": "Ṣàwárí",
+    "searchLabel": "Wá kí o sì ṣàwárí P2P",
+    "searchPlaceholder": "Wá nínú àwọn orí àti Kingdom Stories",
+    "noResults": "Kò sí àbájáde. Gbìyànjú ọ̀rọ̀ mìíràn.",
+    "results": "Àbájáde: {count}",
+    "backToTop": "Padà sí òkè"
   },
   "Footer": {
     "groupUnderstand": "Lóye P2P",
@@ -1858,5 +1865,18 @@
     "inAppBadge": "Nínú áàpù",
     "closing": "Ṣàwárí ìtàn náà. Ṣàwárí òtítọ́ náà. Máa bá ìrìn àjò rẹ lọ nínú áàpù P2P Global.",
     "cta": "Ní ìrírí Kingdom Stories nínú Áàpù"
+  },
+  "FounderNote": {
+    "eyebrow": "Ọ̀rọ̀ ìkíni káàbọ̀ láti ọ̀dọ̀ olùgbéejáde",
+    "heading": "Káàbọ̀ sí P2P Global",
+    "p1": "Ọjọ́ iwájú ìran kọ̀ọ̀kan dá lórí ohun tí ó ń kọ́ àti àwọn tí wọ́n ń fi ara wọn jì fún ìdàgbàsókè rẹ̀. Jálẹ̀ ìtàn, a ti ń fi ìgbàgbọ́ lé láti ọwọ́ ẹnìkan sí ẹlòmíràn, láti ìran kan sí ìran tí ó tẹ̀lé e. Orí ìpìlẹ̀ Bíbélì yìí ni a kọ́ P2P Global lé: gbogbo ènìyàn ń kẹ́kọ̀ọ́ lọ́dọ̀ ẹnìkan, wọ́n sì ń ran ẹnìkan lọ́wọ́ láti dàgbà.",
+    "p2": "Àlá mi ni láti rí i kí ayé kún fún ìmọ̀ ògo Ọlọ́run. Ìfẹ́ ọkàn mi ni láti rí i kí àwọn ènìyàn fẹ́ràn Ọlọ́run nítorí ẹni tí Ó jẹ́, kì í ṣe nítorí ohun tí Ó ń ṣe nìkan. Mo gbàgbọ́ pé èyí bẹ̀rẹ̀ pẹ̀lú mímọ̀ Ọ́ ní tòótọ́ àti dídàgbà jinlẹ̀ nínú Ọ̀rọ̀ Rẹ̀.",
+    "p3": "P2P Global wà fún àwọn tí òùngbẹ orísun omi tí ó jinlẹ̀ ń gbẹ. Nípasẹ̀ ẹ̀kọ́ tí ó dá lórí Ìwé Mímọ́ àti ìtọ́ni ọmọ-ẹ̀yìn láti ẹnìkan sí ẹnìkejì, ìṣàfilọ́lẹ̀ yìí ń ran àwọn onígbàgbọ́ lọ́wọ́ láti dàgbà nínú Kristi, ó sì ń mú wọn gbára dì láti ran àwọn ẹlòmíràn lọ́wọ́ láti dàgbà.",
+    "p4": "Ìran wa ni láti mú kí àwọn ohun èlò wọ̀nyí jẹ́ ọ̀fẹ́ pátápátá, kí a má ṣe fi àǹfààní láti dàgbà du ẹnikẹ́ni nítorí ipò owó rẹ̀. Ní ìkẹyìn, mo fẹ́ kọ́ àwọn ètò tí ń sin Ìjọba Ọlọ́run, tí ó sì ń mú kí ìdàgbàsókè ẹ̀mí wà ní àrọ́wọ́tó gbogbo ìran.",
+    "p5": "Èyí ju ìṣàfilọ́lẹ̀ lásán lọ; ó jẹ́ ìpinnu láti gbé àwọn ìran dìde tí wọ́n mọ Ọlọ́run, tí wọ́n sì ń ran àwọn ẹlòmíràn lọ́wọ́ láti mọ̀ Ọ́.",
+    "closing": "Káàbọ̀ sí P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Olùgbéejáde àti aṣáájú Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, olùdásílẹ̀ P2P Global"
   }
 }

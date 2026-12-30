@@ -2,7 +2,8 @@
 import { getTranslations } from "next-intl/server";
 import PageHero from "@/components/sections/PageHero";
 import Prose from "@/components/sections/Prose";
-import Reveal from "@/components/motion/Reveal";
+import PinnedSteps from "@/components/motion/PinnedSteps";
+import WordRise from "@/components/motion/WordRise";
 import { gettingStartedStepKeys, gettingStartedStepNumbers } from "@/content/copy";
 import TopicFilm from "@/components/films/TopicFilm";
 
@@ -16,22 +17,23 @@ export default async function GettingStartedChapter() {
 
       <TopicFilm id="03" actionHref="/#join" />
 
-      <section className="bg-paper py-24 text-ink">
-        <div className="mx-auto max-w-2xl px-6">
-          <ol className="flex flex-col gap-10">
-            {gettingStartedStepKeys.map((key) => (
-              <li key={key}>
-                <Reveal className="flex gap-6">
-                  <span className="w-10 shrink-0 font-display text-3xl text-ink/30">{gettingStartedStepNumbers[key]}</span>
-                  <div className="border-s border-ink/10 ps-6">
-                    <h2 className="text-lg font-medium">{tSteps(`${key}.title`)}</h2>
-                    <p className="mt-2 leading-relaxed text-ink/70">{tSteps(`${key}.body`)}</p>
-                  </div>
-                </Reveal>
-              </li>
-            ))}
-          </ol>
-        </div>
+      {/* The four first steps: a pinned sideways timeline on computers, a plain list on phones. */}
+      <section aria-labelledby="getting-started-steps" className="bg-paper text-ink">
+        <PinnedSteps
+          steps={gettingStartedStepKeys.map((key) => ({
+            n: gettingStartedStepNumbers[key],
+            title: tSteps(`${key}.title`),
+            body: tSteps(`${key}.body`),
+          }))}
+        >
+          <div className="mx-auto w-full max-w-6xl px-6 pt-24 lg:pt-0">
+            <p className="type-eyebrow text-emerald">{t("heroEyebrow")}</p>
+            <h3 id="getting-started-steps" className="type-section mt-4 max-w-2xl">
+              <WordRise text={t("heroSubtitle")} />
+            </h3>
+          </div>
+        </PinnedSteps>
+        <div className="h-24 lg:h-0" aria-hidden="true" />
       </section>
 
       {/* The complete App Manual (film 12): every part of the app, step by step. */}

@@ -9,7 +9,8 @@
     "centerLine2": "Nie nasza chwała. Jego chwała.",
     "centerLine3": "Jezus Chrystus w centrum.",
     "tagline": "Każdy uczy się od kogoś i pomaga komuś wzrastać.",
-    "positioning": "Przygotowujemy wierzących do wzrastania w Chrystusie. Każdy uczy się od kogoś. Każdy pomaga komuś wzrastać. Zakorzenieni w Piśmie. W centrum Jezus. Dla Jego chwały."
+    "positioning": "Przygotowujemy wierzących do wzrastania w Chrystusie. Każdy uczy się od kogoś. Każdy pomaga komuś wzrastać. Zakorzenieni w Piśmie. W centrum Jezus. Dla Jego chwały.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Wizja",
@@ -25,7 +26,13 @@
     "discipleship": "Uczniostwo",
     "community": "Wspólnota",
     "films": "Filmy",
-    "questions": "Pytania"
+    "questions": "Pytania",
+    "exploreShort": "Odkrywaj",
+    "searchLabel": "Szukaj i odkrywaj P2P",
+    "searchPlaceholder": "Szukaj w rozdziałach i Kingdom Stories",
+    "noResults": "Brak wyników. Spróbuj innego słowa.",
+    "results": "Wyniki: {count}",
+    "backToTop": "Wróć na górę"
   },
   "Footer": {
     "vision": "Wizja",
@@ -1860,5 +1867,18 @@
     "inAppBadge": "W aplikacji",
     "closing": "Odkryj historię. Poznaj prawdę. Kontynuuj swoją drogę w aplikacji P2P Global.",
     "cta": "Doświadcz Kingdom Stories w aplikacji"
+  },
+  "FounderNote": {
+    "eyebrow": "Powitanie od twórcy",
+    "heading": "Witamy w P2P Global",
+    "p1": "Przyszłość każdego pokolenia kształtuje to, czego się uczy, i to, kto inwestuje w jego wzrost. Przez całą historię wiara była przekazywana od jednej osoby do drugiej, z pokolenia na pokolenie. P2P Global opiera się na tym biblijnym fundamencie: każdy uczy się od kogoś i pomaga komuś wzrastać.",
+    "p2": "Moim marzeniem jest ujrzeć ziemię napełnioną poznaniem chwały Bożej. Moją pasją jest, aby ludzie kochali Boga za to, kim jest, a nie tylko za to, co czyni. Wierzę, że zaczyna się to od prawdziwego poznania Go i głębszego wzrastania w Jego Słowie.",
+    "p3": "P2P Global istnieje dla tych, którzy pragną głębszych źródeł. Dzięki nauce opartej na Piśmie i uczniostwu od osoby do osoby aplikacja pomaga wierzącym wzrastać w Chrystusie i przygotowuje ich do tego, by pomagali wzrastać innym.",
+    "p4": "Naszą wizją jest, aby te materiały były całkowicie bezpłatne, tak by nikt nie został pozbawiony szansy na wzrost z powodu swojej sytuacji finansowej. Ostatecznie chcę budować systemy, które służą Królestwu Bożemu i czynią wzrost duchowy dostępnym dla każdego pokolenia.",
+    "p5": "To coś więcej niż aplikacja – to zobowiązanie do wychowywania pokoleń, które znają Boga i pomagają innym Go poznać.",
+    "closing": "Witamy w P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Twórca aplikacji i lider Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, założyciel P2P Global"
   }
 }

@@ -90,7 +90,7 @@ export default async function LearningChapter() {
           </Reveal>
           <ul className="mt-10 space-y-5">
             {evalPoints.map((point, i) => (
-              <Reveal key={point} delay={i * 0.04} className="flex gap-4 border-b border-paper/10 pb-5 last:border-0">
+              <Reveal as="li" key={point} delay={i * 0.04} className="flex gap-4 border-b border-paper/10 pb-5 last:border-0">
                 <span className="mt-0.5 shrink-0 text-sage" aria-hidden="true">
                   <NextArrow />
                 </span>

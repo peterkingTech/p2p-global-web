@@ -31,7 +31,7 @@ export default async function EcosystemStrip() {
           {big.map((item, i) => (
             <Reveal key={item.key} delay={i * 0.08}>
               <div className="relative aspect-video overflow-hidden rounded-2xl">
-                <CinematicMedia mediaKey={featured[item.key as keyof typeof featured]} grain={false} />
+                <CinematicMedia mediaKey={featured[item.key as keyof typeof featured]} grain={false} sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw" />
               </div>
               <h3 className="type-card mt-6">{t(`items.${item.key}.title`)}</h3>
               <p className="mt-2 max-w-md leading-relaxed text-paper/80">{t(`items.${item.key}.body`)}</p>

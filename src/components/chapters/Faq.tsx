@@ -8,7 +8,7 @@ export default async function FaqChapter() {
   return (
     <>
       <PageHero id="faq" eyebrow={t("heroEyebrow")} title={t("heroTitle")} />
-      <Faq scope="all" />
+      <Faq scope="all" showHeading={false} />
     </>
   );
 }

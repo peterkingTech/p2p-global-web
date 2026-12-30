@@ -12,7 +12,8 @@
     "positioning": "Ịkwado ndị kwere ekwe ka ha too n'ime Kraịst. Onye ọ bụla na-amụta ihe n'aka mmadụ. Onye ọ bụla na-enyere mmadụ aka ito. Gbanyere mkpọrọgwụ n'Akwụkwọ Nsọ. Jizọs nọ n'etiti. Maka ebube Ya.",
     "centerLine1": "Ọ bụghị ọrụ anyị. Ọ bụ ọrụ Ya.",
     "centerLine2": "Ọ bụghị ebube anyị. Ọ bụ ebube Ya.",
-    "centerLine3": "Jizọs Kraịst nọ n'etiti."
+    "centerLine3": "Jizọs Kraịst nọ n'etiti.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Ọhụụ",
@@ -28,7 +29,13 @@
     "discipleship": "Ịbụ onye na-eso ụzọ",
     "community": "Obodo",
     "films": "Ihe nkiri",
-    "questions": "Ajụjụ"
+    "questions": "Ajụjụ",
+    "exploreShort": "Nyochaa",
+    "searchLabel": "Chọọ ma nyochaa P2P",
+    "searchPlaceholder": "Chọọ isi na Kingdom Stories",
+    "noResults": "Ọ dịghị ihe a hụrụ. Nwaa okwu ọzọ.",
+    "results": "Nsonaazụ: {count}",
+    "backToTop": "Laghachi n'elu"
   },
   "Footer": {
     "groupUnderstand": "Ghọta P2P",
@@ -1858,5 +1865,18 @@
     "inAppBadge": "N'ime ngwa ahụ",
     "closing": "Chọpụta akụkọ ahụ. Nyochaa eziokwu ahụ. Gaa n'ihu na njem gị n'ime ngwa P2P Global.",
     "cta": "Nweta Kingdom Stories n'ime ngwa ahụ"
+  },
+  "FounderNote": {
+    "eyebrow": "Nnabata sitere n’aka onye mepụtara ya",
+    "heading": "Nnọọ na P2P Global",
+    "p1": "Ọdịnihu ọgbọ ọ bụla na-adabere n’ihe ọ na-amụta na ndị na-etinye onwe ha n’uto ya. N’akụkọ ihe mere eme niile, a na-enyefe okwukwe site n’otu onye gaa n’onye ọzọ, site n’otu ọgbọ gaa n’ọgbọ na-esote. E wuru P2P Global n’ntọala a sitere na Baịbụl: onye ọ bụla na-amụta ihe n’aka mmadụ, na-enyekwa mmadụ aka ito.",
+    "p2": "Nrọ m bụ ịhụ ka ụwa jupụta n’ihe ọmụma nke ebube Chineke. Ọchịchọ obi m bụ ịhụ ka ndị mmadụ hụ Chineke n’anya n’ihi onye Ọ bụ, ọ bụghị naanị n’ihi ihe Ọ na-eme. Ekwere m na nke a na-amalite site n’ịmara Ya n’ezie na ito omimi n’Okwu Ya.",
+    "p3": "P2P Global dị maka ndị agụụ isi mmiri dị omimi na-agụ. Site n’mmụta dabere n’Akwụkwọ Nsọ na ime onye na-eso ụzọ site n’otu onye gaa n’onye ọzọ, ngwa a na-enyere ndị kwere ekwe aka ito na Kraịst, ma na-akwadokwa ha inyere ndị ọzọ aka ito.",
+    "p4": "Ọhụụ anyị bụ ime ka ihe ndị a bụrụ n’efu kpamkpam, ka a ghara igbochi onye ọ bụla ohere ito n’ihi ọnọdụ ego ya. N’ikpeazụ, achọrọ m iwu usoro ndị na-ejere Alaeze Chineke ozi ma mee ka uto ime mmụọ ruo ọgbọ ọ bụla aka.",
+    "p5": "Nke a karịrị ngwa; ọ bụ nkwa ịzụlite ọgbọ ndị maara Chineke ma na-enyere ndị ọzọ aka ịmara Ya.",
+    "closing": "Nnọọ na P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Onye mepụtara ngwa a na onye ndu Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, onye guzobere P2P Global"
   }
 }

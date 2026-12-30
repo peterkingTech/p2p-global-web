@@ -10,7 +10,7 @@ export default async function FinalCTA() {
   return (
     <section className="bg-ink">
       <div className="relative h-[70svh] min-h-[380px] overflow-hidden">
-        <CinematicMedia mediaKey="finalCta" grain={false} />
+        <CinematicMedia mediaKey="finalCta" grain={false} parallax={0.15} />
       </div>
 
       <div className="px-6 py-24 text-center">

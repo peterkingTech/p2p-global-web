@@ -9,12 +9,13 @@
     "centerLine2": "Nu slava noastră. Slava Lui.",
     "centerLine3": "Isus Hristos în centru.",
     "tagline": "Fiecare învață de la cineva și ajută pe cineva să crească.",
-    "positioning": "Îi echipăm pe credincioși să crească în Hristos. Fiecare învață de la cineva. Fiecare ajută pe cineva să crească. Înrădăcinați în Scriptură. Cu Isus în centru. Pentru slava Lui."
+    "positioning": "Îi echipăm pe credincioși să crească în Hristos. Fiecare învață de la cineva. Fiecare ajută pe cineva să crească. Înrădăcinați în Scriptură. Cu Isus în centru. Pentru slava Lui.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Viziune",
     "howItWorks": "Cum funcționează",
-    "experienceP2p": "Experimentează P2P",
+    "experienceP2p": "Trăiește P2P",
     "openMenu": "Deschide meniul",
     "closeMenu": "Închide meniul",
     "learning": "Învățare",
@@ -25,30 +26,36 @@
     "discipleship": "Ucenicie",
     "community": "Comunitate",
     "films": "Filme",
-    "questions": "Întrebări"
+    "questions": "Întrebări",
+    "exploreShort": "Explorează",
+    "searchLabel": "Caută și explorează P2P",
+    "searchPlaceholder": "Caută în capitole și Kingdom Stories",
+    "noResults": "Niciun rezultat. Încearcă alt cuvânt.",
+    "results": "Rezultate: {count}",
+    "backToTop": "Înapoi sus"
   },
   "Footer": {
     "vision": "Viziune",
     "howItWorks": "Cum funcționează",
     "discipleship": "Ucenicie",
     "missions": "Misiuni",
-    "kingdomStories": "Povești ale Împărăției",
-    "kingdomWins": "Victorii ale Împărăției",
+    "kingdomStories": "Kingdom Stories",
+    "kingdomWins": "Kingdom Wins",
     "families": "Familii",
     "churches": "Biserici",
     "faq": "Întrebări frecvente",
     "privacy": "Confidențialitate",
     "terms": "Termeni",
     "contact": "Contact",
-    "poweredBy": "Susținut de Amen Kingdom Tech Ministry",
+    "poweredBy": "Realizat de Amen Kingdom Tech Ministry",
     "groupUnderstand": "Înțelege P2P",
     "groupLearn": "Învață și crește",
     "groupCommunity": "Comunitate",
     "groupAbout": "Despre",
     "kingdomSchool": "Kingdom School",
-    "bible": "Biblia și studiul aprofundat",
+    "bible": "Biblia și Studiul Aprofundat",
     "livingTree": "Pomul Viu",
-    "peerGuide": "Ghizi",
+    "peerGuide": "Ghizii",
     "gifts": "Daruri și slujire",
     "messaging": "Mesaje și P2P Mail",
     "about": "Despre P2P",
@@ -60,9 +67,9 @@
     "learning": "Învățare"
   },
   "Hero": {
-    "ctaExperience": "Experimentează P2P",
+    "ctaExperience": "Trăiește P2P",
     "understandLine1": "Acest site te ajută să înțelegi P2P.",
-    "understandLine2": "Aplicația este locul unde o experimentezi.",
+    "understandLine2": "În aplicație îl trăiești.",
     "discoverJourney": "Descoperă călătoria ↓",
     "titleLine1": "Fiecare învață de la cineva.",
     "titleLine2": "Fiecare ajută pe cineva să crească.",
@@ -86,7 +93,7 @@
       "description": "Cum începe drumul — de la înscriere până la mersul alături de un ghid."
     },
     "generationalForest": {
-      "title": "Pădurea Generațională",
+      "title": "Pădurea Generațiilor",
       "description": "Cum se înmulțește ucenicia de-a lungul generațiilor de relații."
     },
     "prayer": {
@@ -94,7 +101,7 @@
       "description": "Rugăciunea împletită cu ucenicia de zi cu zi, disponibilă în aplicație la „Mai mult”."
     },
     "grain": {
-      "title": "Grâu și Invitații",
+      "title": "Grăunte și invitații",
       "description": "Să-i inviți pe alții pe acest drum — o mărturie, nu un punctaj."
     },
     "kingdomSchool": {
@@ -102,19 +109,19 @@
       "description": "Formare structurată în Împărăție, începând cu Core Foundations (peste 180 de lecții, și tot mai multe)."
     },
     "bible": {
-      "title": "Biblia și studiul aprofundat",
-      "description": "Citirea obișnuită a Scripturii, studiul biblic ghidat și studiul aprofundat pentru o înțelegere mai profundă."
+      "title": "Biblia și Studiul Aprofundat",
+      "description": "Citirea obișnuită a Scripturii, studiul biblic ghidat și Studiul Aprofundat pentru a merge mai adânc."
     },
     "livingTree": {
       "title": "Pomul Viu",
       "description": "Cum se vede creșterea: participare, învățare, aplicare și slujire."
     },
     "peerGuide": {
-      "title": "Ghizi",
+      "title": "Ghizii",
       "description": "Să însoțești pe cineva — și să devii capabil să ghidezi pe altcineva."
     },
     "studyTogether": {
-      "title": "Studiem împreună",
+      "title": "Studiem Împreună",
       "description": "O experiență comună de învățare care sprijină fiecare domeniu de învățare."
     },
     "messaging": {
@@ -127,18 +134,18 @@
     },
     "learning": {
       "title": "Învățare",
-      "description": "Cum învață, înțeleg, participă și cresc oamenii — Centrul de învățare, studiul împreună și evaluarea."
+      "description": "Cum învață, înțeleg, participă și cresc oamenii: Centrul de Învățare, Studiem Împreună și evaluarea."
     }
   },
   "JesusCenter": {
     "heading": "Isus Hristos în centru.",
-    "body": "P2P nu este eroul acestei povești. Este un instrument care îi ajută pe credincioși să învețe, să crească, să meargă alături de alții, să slujească și să se înmulțească. Nu Îl înlocuiește pe Isus Hristos, Scriptura, Duhul Sfânt, biserica locală sau pe păstorii și liderii pe care Dumnezeu i-a dat Bisericii Sale."
+    "body": "P2P nu este eroul acestei povești. Este un instrument care îi ajută pe credincioși să învețe, să crească, să meargă alături de alții, să slujească și să se înmulțească. Nu ține locul lui Isus Hristos, al Scripturii, al Duhului Sfânt, al bisericii locale și nici al păstorilor și conducătorilor pe care Dumnezeu i-a dat Bisericii Sale."
   },
   "Scripture": {
     "vision": {
       "eyebrow": "Viziune",
       "reference": "Habacuc 2:14",
-      "text": "Căci pământul va fi plin de cunoștința slavei Domnului, cum este marea plină de apă."
+      "text": "Căci pământul va fi plin de cunoștința slavei Domnului, ca fundul mării de apele care-l acoperă."
     },
     "mission": {
       "eyebrow": "Misiune",
@@ -148,13 +155,13 @@
     },
     "gifts": {
       "reference": "1 Petru 4:10",
-      "text": "Fiecare, după darul pe care l-a primit, să-l puneți în slujba altora, ca buni ispravnici ai harului felurit al lui Dumnezeu."
+      "text": "Ca niște buni ispravnici ai harului felurit al lui Dumnezeu, fiecare din voi să slujească altora după darul pe care l-a primit."
     }
   },
   "SeedToNationsSection": {
-    "eyebrow": "Metafora Centrală",
-    "heading": "De la Sămânță la Națiuni",
-    "body": "Lucrarea lui Dumnezeu începe adesea în moduri care par mici. O persoană. O conversație. Un verset. Un act de ascultare. Apoi începe multiplicarea."
+    "eyebrow": "Imaginea centrală",
+    "heading": "De la sămânță la națiuni",
+    "body": "Lucrarea lui Dumnezeu începe adesea în moduri care par mici. Un om. O conversație. Un verset din Scriptură. Un act de ascultare. Apoi începe înmulțirea."
   },
   "SeedToNations": {
     "seed": {
@@ -165,12 +172,12 @@
     "tree": {
       "stage": "Devine un copac",
       "title": "DEVINE UN COPAC",
-      "body": "Înrădăcinat în doctrină. Crescând în credință. Ucenicia nu înseamnă doar colectarea de informații — rădăcinile se adâncesc, caracterul crește, credința se maturizează."
+      "body": "Înrădăcinat în învățătura sănătoasă, crește în credință. Ucenicia nu înseamnă doar adunare de informații: rădăcinile se adâncesc, caracterul crește, credința se maturizează."
     },
     "forest": {
       "stage": "Copacii devin o pădure",
       "title": "COPACII DEVIN O PĂDURE",
-      "body": "Ucenicii se multiplică din generație în generație. Un ucenic ajută pe altul, care ajută pe altcineva. Procesul devine generațional."
+      "body": "Ucenicii se înmulțesc din generație în generație. Un ucenic îl ajută pe altul, care la rândul lui ajută pe altcineva. Lucrarea continuă peste generații."
     },
     "continents": {
       "stage": "Pădurile se răspândesc pe continente",
@@ -180,15 +187,15 @@
     "glory": {
       "stage": "Pământul acoperit cu slava Lui",
       "title": "PĂMÂNTUL ACOPERIT CU SLAVA LUI",
-      "body": "Cum este marea plină de apă. — Habacuc 2:14"
+      "body": "Ca fundul mării de apele care-l acoperă. — Habacuc 2:14"
     }
   },
   "DiscipleMultiplication": {
-    "eyebrow": "Cum se multiplică ucenicii",
+    "eyebrow": "Cum se înmulțesc ucenicii",
     "steps": {
       "learn": {
         "title": "EU ÎNVĂȚ",
-        "body": "Să primești de la un ghid — Scriptură, conversație și învățare."
+        "body": "Primesc de la un ghid: Scriptura, dialogul, învățătura."
       },
       "grow": {
         "title": "EU CRESC",
@@ -196,15 +203,15 @@
       },
       "helpSomeone": {
         "title": "AJUT PE CINEVA SĂ CREASCĂ",
-        "body": "Să mergi alături de cineva și să împărtășești ce te-au învățat alții — în relație, nu în ierarhie."
+        "body": "Merg alături de altcineva și împărtășesc ce am fost învățat: o relație, nu o ierarhie."
       },
       "theyHelp": {
         "title": "EI AJUTĂ PE CINEVA SĂ CREASCĂ",
-        "body": "Începe ucenicia de a doua generație."
+        "body": "Ucenicia trece la generația următoare."
       },
       "multiply": {
-        "title": "UCENICII SE MULTIPLICĂ",
-        "body": "Impactul generațional se extinde."
+        "title": "UCENICII SE ÎNMULȚESC",
+        "body": "Din generație în generație, rodul se extinde."
       },
       "nations": {
         "title": "NAȚIUNILE",
@@ -213,22 +220,22 @@
     },
     "heading": "O persoană ajută pe alta să crească",
     "body": "O persoană învață. O persoană crește. O persoană ajută pe alta să crească. Aceea, la rândul ei, ajută pe altcineva să crească. Acesta este modelul generațional din 2 Timotei 2:2.",
-    "ctaPeerGuide": "Ghizi",
-    "ctaForest": "Pădurea generațiilor"
+    "ctaPeerGuide": "Ghizii",
+    "ctaForest": "Pădurea Generațiilor"
   },
   "TreeJourney": {
-    "heading": "O Călătorie, Nu un Statut",
+    "heading": "Un drum, nu un statut",
     "stages": {
       "sprout": {
         "title": "LĂSTAR",
         "body": "Primele semne de creștere — participarea și învățarea au început."
       },
       "young": {
-        "title": "COPAC TÂNĂR",
+        "title": "POM TÂNĂR",
         "body": "Rădăcini care se adâncesc prin învățare și o creștere care devine vizibilă în practică."
       },
       "fruitful": {
-        "title": "COPAC RODITOR",
+        "title": "POM RODITOR",
         "body": "Învățătură aplicată în viață și împărtășită în slujire — rod pe care alții îl pot vedea."
       },
       "forestBuilder": {
@@ -257,11 +264,11 @@
     "learnMore": "Cum se vede creșterea"
   },
   "BodyOfChristEngine": {
-    "eyebrow": "Fiecare Credincios Are Daruri",
+    "eyebrow": "Fiecare credincios are daruri",
     "heading": "Motorul Trupului lui Hristos",
-    "exampleEyebrow": "Ilustrativ — Exemplu",
-    "exampleHeading": "Darul Tău Poate Sluji pe Cineva",
-    "discoverGifts": "Descoperă Viziunea Darurilor",
+    "exampleEyebrow": "Exemplu ilustrativ",
+    "exampleHeading": "Darul tău poate sluji cuiva",
+    "discoverGifts": "Descoperă viziunea darurilor",
     "categories": {
       "care": {
         "title": "ÎNGRIJIRE ȘI BUNĂSTARE",
@@ -274,8 +281,8 @@
         "outcome": "DEZVOLTARE DE APLICAȚII ȘI INSTRUMENTE"
       },
       "leadership": {
-        "title": "LIDERSHIP ȘI ADMINISTRARE",
-        "examples": "Administrare, managementul proiectelor, finanțe, operațiuni, strategie",
+        "title": "CONDUCERE ȘI ADMINISTRARE",
+        "examples": "Administrare, managementul proiectelor, finanțe, coordonarea activităților, strategie",
         "outcome": "ORGANIZARE ȘI EXTINDERE"
       },
       "creative": {
@@ -285,7 +292,7 @@
       },
       "education": {
         "title": "EDUCAȚIE",
-        "examples": "Predare, coaching lingvistic, meditații academice, dezvoltare de curriculum",
+        "examples": "Predare, pregătire în limbi străine, meditații, elaborare de programe de studiu",
         "outcome": "ÎNVĂȚARE ȘI PREGĂTIRE"
       },
       "ministry": {
@@ -296,7 +303,7 @@
       "practical": {
         "title": "AJUTOR PRACTIC",
         "examples": "Ospitalitate, transport, traducere, organizare, ajutor zilnic pentru cei în nevoie",
-        "outcome": "ÎI ÎNTĂREȘTE PE ALȚII"
+        "outcome": "ÎNTĂRIREA ALTORA"
       }
     },
     "examples": {
@@ -306,7 +313,7 @@
           "Consiliere",
           "Ucenicie"
         ],
-        "body": "Găzduiește un grup de încurajare centrat pe Scriptură pentru persoane care trec prin perioade dificile. Îngrijirea profesională și sprijinul spiritual pot coexista — unul nu îl înlocuiește pe celălalt."
+        "body": "Organizează un grup de încurajare centrat pe Scriptură pentru oameni care trec prin perioade grele. Îngrijirea de specialitate și sprijinul spiritual pot merge împreună: una nu o înlocuiește pe cealaltă."
       },
       "programmer": {
         "title": "PROGRAMATOR + MISIONAR",
@@ -314,12 +321,12 @@
           "Programare",
           "Evanghelizare"
         ],
-        "body": "Ajută la construirea instrumentelor digitale, mentorează dezvoltatori și sprijină evanghelizarea digitală."
+        "body": "Ajută la construirea de instrumente digitale, îi îndrumă pe alți programatori și sprijină evanghelizarea online."
       },
       "administrator": {
         "title": "ADMINISTRATOR + MENTOR",
         "tags": [
-          "Operațiuni",
+          "Coordonare",
           "Leadership"
         ],
         "body": "Ajută la organizarea grupurilor de ucenicie, coordonează echipe și sprijină inițiativele de rugăciune."
@@ -336,22 +343,22 @@
     "intro": "Trupul lui Hristos are multe mădulare, iar credincioșii au daruri diferite. Ce înveți poate modela felul în care slujești, iar cunoștințele, experiența și abilitățile pe care ți le-a dat Dumnezeu pot întări pe altcineva. Ucenicia devine slujire — iar slujirea este ispravnicie credincioasă, nu statut."
   },
   "KingdomServiceNetwork": {
-    "eyebrow": "O Viziune Asupra Modului în Care Slujesc Credincioșii",
-    "heading": "Darul Tău Poate Satisface o Nevoie",
-    "intro": "Trupul lui Hristos este cel mai puternic atunci când oamenii nu întreabă doar \"Ce pot primi?\", ci și \"Ce pot oferi?\"",
-    "lookingForHelp": "Caut Ajutor",
-    "offeringGift": "Îmi Ofer Darul",
+    "eyebrow": "O viziune despre felul în care slujesc credincioșii",
+    "heading": "Darul tău poate răspunde unei nevoi",
+    "intro": "Trupul lui Hristos este cel mai puternic atunci când oamenii nu se întreabă doar „Ce pot primi?”, ci și „Ce pot oferi?”",
+    "lookingForHelp": "Caut ajutor",
+    "offeringGift": "Îmi ofer darul",
     "queries": {
       "programmers": "Caut programatori creștini din apropiere",
       "translator": "Am nevoie de un traducător pentru conținut de ucenicie",
-      "accountability": "Caut un partener de responsabilitate pentru rugăciune",
+      "accountability": "Caut pe cineva cu care să mă rog și să ne încurajăm reciproc",
       "worship": "Caut pe cineva cu experiență în închinare",
-      "website": "Am nevoie de ajutor cu un site de slujire",
+      "website": "Am nevoie de ajutor cu site-ul unei lucrări creștine",
       "english": "Caut pe cineva care poate preda engleza"
     },
     "offers": {
       "counseling": "Ofer consiliere gratuită pentru credincioșii noi",
-      "websiteDesign": "Pot ajuta cu design-ul unui site de slujire",
+      "websiteDesign": "Pot ajuta la designul site-ului unei lucrări creștine",
       "mentoring": "Mentorez tineri profesioniști",
       "translation": "Disponibil pentru a ajuta la traducerea materialelor de ucenicie",
       "programming": "Disponibil pentru a preda programare",
@@ -392,11 +399,11 @@
     "intro": "Ucenicia ține de relații. P2P o sprijină acolo unde oamenii aparțin deja — acasă, în biserica locală și în comunitățile pe care le slujesc."
   },
   "GlobalCommunity": {
-    "eyebrow": "Comunitate Globală",
-    "headingLine1": "Un Trup.",
-    "headingLine2": "Mulți Oameni.",
-    "headingLine3": "Un Domn.",
-    "journeyEyebrow": "Călătoria Ta de Ucenicie",
+    "eyebrow": "Comunitate globală",
+    "headingLine1": "Un singur trup.",
+    "headingLine2": "Multe popoare.",
+    "headingLine3": "Un singur Domn.",
+    "journeyEyebrow": "Drumul tău de ucenicie",
     "journeySteps": {
       "discover": "DESCOPERĂ",
       "learn": "ÎNVAȚĂ",
@@ -412,78 +419,120 @@
   "KingdomStoriesPreview": {
     "readStory": "Citește povestea",
     "eyebrow": "Kingdom Stories",
-    "heading": "Cunoaște povestea poporului lui Dumnezeu",
+    "heading": "Să cunoaștem povestea poporului lui Dumnezeu",
     "body": "De la istoria biblică și viața lui Isus până la Biserica primară, Părinții Bisericii, istoria creștină și răspândirea Evangheliei — povestită cu grijă, ca să fie înțeleasă, nu doar răsfoită.",
     "exploreAll": "Descoperă Kingdom Stories"
   },
   "Faq": {
     "eyebrow": "Întrebări",
-    "heading": "Întrebări Frecvente",
+    "heading": "Întrebări frecvente",
     "items": {
       "whatIsP2p": {
-        "q": "Ce este P2P?"
+        "q": "Ce este P2P?",
+        "a": "P2P Global, adică Peer to Peer Global Discipleship Network, îi echipează pe credincioși să crească în Hristos. Fiecare învață de la cineva și fiecare ajută pe cineva să crească. Este înrădăcinat în Scriptură, are în centru pe Isus și există pentru slava Lui."
       },
       "whoBuilt": {
-        "q": "Cine a construit P2P?",
-        "a": "P2P Global Discipleship Network este susținută de Amen Kingdom Tech Ministry — o slujire tehnologică ce proiectează și construiește site-uri, aplicații și sisteme digitale pentru biserici, organizații și afaceri."
+        "q": "Cine a creat P2P?",
+        "a": "P2P Global Discipleship Network este realizată de Amen Kingdom Tech Ministry, o lucrare creștină în domeniul tehnologiei care proiectează și construiește site-uri, aplicații și sisteme digitale pentru biserici, organizații și firme."
       },
       "whatIsAmen": {
         "q": "Ce este Amen Kingdom Tech Ministry?",
-        "a": "O slujire tehnologică orientată spre scop, fondată din ascultare față de chemarea lui Dumnezeu în era digitală, existând pentru a-L reprezenta cu fidelitate în diferitele sfere de influență din lumea tehnologiei. Numele AMEN reflectă acordul cu ceea ce face Dumnezeu prin sistemele pe care le construiește — ghidat de Duhul Sfânt, nu doar de tendințe, și construit cu excelență, precizie și integritate."
+        "a": "Este o lucrare creștină în domeniul tehnologiei, născută cu un scop clar, întemeiată din ascultare față de chemarea lui Dumnezeu în era digitală și care există ca să-L reprezinte cu credincioșie în diferitele sfere de influență ale lumii tehnologiei. Numele AMEN exprimă acordul cu ceea ce face Dumnezeu prin sistemele pe care le construiește: călăuzite de Duhul Sfânt, nu doar de mode, și realizate cu excelență, precizie și integritate."
       },
       "commercial": {
-        "q": "Este P2P un produs comercial construit de Amen Kingdom Tech?",
-        "a": "Nu. P2P este o expresie de slujire a aceleiași chemări, nu o afacere — exact de aceea fiecare funcție este gratuită."
+        "q": "Este P2P un produs comercial al Amen Kingdom Tech?",
+        "a": "Nu. P2P este o lucrare născută din aceeași chemare, nu o afacere: tocmai de aceea fiecare funcție este gratuită."
       },
       "replaceChurch": {
-        "q": "P2P înlocuiește biserica mea locală?"
+        "q": "P2P înlocuiește biserica mea locală?",
+        "a": "Nu. P2P este gândit să întărească biserica locală, nu să concureze cu ea. Nu îi înlocuiește pe păstori sau conducerea legitimă a bisericii. Calitatea de membru, grija pastorală și rânduielile bisericești rămân acolo unde le este locul: în comunitatea ta."
       },
       "therapyReplacement": {
-        "q": "Este P2P un înlocuitor pentru terapie sau consiliere profesională?",
-        "a": "Nu. Acolo unde P2P atinge îngrijirea și bunăstarea, este încurajare între egali alături de ajutor profesional, niciodată un înlocuitor al acestuia. Oricine se află în criză ar trebui să contacteze un profesionist autorizat sau serviciile locale de urgență."
+        "q": "Înlocuiește P2P terapia sau consilierea de specialitate?",
+        "a": "Nu. Acolo unde P2P atinge îngrijirea și starea de bine, oferă încurajarea fraților și surorilor în credință alături de ajutorul de specialitate, niciodată în locul lui. Oricine se află într-o criză trebuie să contacteze un specialist autorizat sau serviciile locale de urgență."
       },
       "giftsMarketplace": {
-        "q": "Este Rețeaua de Daruri și Slujire o piață unde plătesc pentru ajutor?"
+        "q": "Este rețeaua Daruri și slujire o piață în care plătești pentru ajutor?",
+        "a": "Nu. Este o viziune despre felul în care credincioșii se pot sluji unii pe alții cu darurile lor, nu o piață comercială, o platformă de freelancing sau un catalog de servicii plătite. Orice funcție de descoperire a darurilor ar avea nevoie de protecție, confidențialitate și moderare potrivite cu ceea ce se oferă."
       },
       "whoCanJoin": {
         "q": "Cine se poate alătura P2P?",
-        "a": "Oricine dorește să crească ca ucenic al lui Isus și să ajute pe altcineva să facă același lucru — atât credincioși noi, cât și cei de mult timp. Un ghid de echipă este pur și simplu cineva puțin mai avansat pe cale, nu o autoritate îndepărtată."
+        "a": "Oricine dorește să crească ca ucenic al lui Isus și să ajute pe altcineva să facă la fel: atât cei noi în credință, cât și cei care cred de mult timp. Un ghid este pur și simplu cineva puțin mai înaintat pe drum, nu o autoritate îndepărtată."
       },
       "cost": {
-        "q": "Există vreun cost pentru a te alătura?"
+        "q": "Costă ceva să te alături?",
+        "a": "Nu: P2P este gratuit pentru persoane, familii, biserici, școli, organizații, comunități și alte grupuri și instituții. Nu există abonamente, statut premium sau conținut contra cost. Nu este un model de afaceri, ci o slujire, dusă mai departe în urmărirea viziunii lui Dumnezeu ca pământul să fie plin de cunoștința slavei Domnului, ca fundul mării de apele care-l acoperă (Habacuc 2:14)."
       },
       "whyFree": {
         "q": "De ce este totul gratuit?",
-        "a": "Pentru că P2P există pentru a sluji acea viziune, nu pentru a genera venituri din ea. A percepe taxe pentru ucenicie, rugăciune sau instrumentele care ajută pe cineva să crească ar contraveni chiar scopului pentru care a fost construită această rețea."
+        "a": "Pentru că P2P există ca să slujească acestei viziuni, nu ca să câștige bani din ea. A cere bani pentru ucenicie, rugăciune sau pentru instrumentele care ajută pe cineva să crească ar contrazice chiar scopul pentru care a fost creată această rețea."
       },
       "churchFree": {
-        "q": "Poate biserica mea să folosească și ea P2P gratuit?"
+        "q": "Poate biserica mea să folosească și ea P2P gratuit?",
+        "a": "Da. Bisericile, școlile, organizațiile, familiile și persoanele folosesc toate aceeași rețea gratuită: fără variantă plătită, fără plan premium și fără nimic ascuns în spatele unei plăți."
       },
       "websiteVsApp": {
-        "q": "Cum diferă acest site de aplicația P2P?"
+        "q": "Cum diferă acest site de aplicația P2P?",
+        "a": "Acest site te ajută să înțelegi P2P: ce este, de ce există și cum funcționează. Aplicația mobilă este locul unde îl trăiești: Scriptura, învățarea, relațiile, rugăciunea, familiile și bisericile. Acolo unde ceva descris aici este o direcție, nu o funcție deja disponibilă, site-ul spune acest lucru."
       },
       "peerGuide": {
-        "q": "Ce este un ghid de echipă?"
+        "q": "Ce este un ghid?",
+        "a": "Un ghid este un frate sau o soră în credință care merge alături de tine: împărtășește ce a învățat, te ajută să înțelegi și să aplici Scriptura și te încurajează să crești mai departe până când vei putea ghida pe altcineva. Un ghid nu îl înlocuiește pe păstorul tău sau biserica ta locală."
       },
       "livingTree": {
-        "q": "Ce este Copacul Viu?"
+        "q": "Ce este Pomul Viu?",
+        "a": "Pomul Viu face vizibilă dezvoltarea ta în ucenicie și dovezile concrete din spatele ei: participarea, învățarea, aplicarea și slujirea ta. Nu este un simbol de statut, un joc, un clasament spiritual sau o măsură a valorii tale."
       },
       "grain": {
-        "q": "Ce este Grâul?",
-        "a": "Grâul este registrul tău de recoltă. Fiecare persoană care se alătură P2P Global prin linkul tău personal de invitație adaugă un grăunte în profilul tău. Bazat pe Ioan 12:24 — un grăunte de grâu care cade în pământ și moare aduce mult rod."
+        "q": "Ce este Grăuntele?",
+        "a": "Grăuntele este registrul tău de recoltă. Fiecare persoană care se alătură P2P Global prin linkul tău personal de invitație adaugă un Grăunte în profilul tău. Pornește de la Ioan 12:24: grăuntele de grâu care cade pe pământ, dacă moare, aduce mult rod."
       },
       "kingdomSchool": {
-        "q": "Ce este Kingdom School?"
+        "q": "Ce este Kingdom School?",
+        "a": "Kingdom School este învățarea structurată în ucenicie din P2P. Începe cu Core Foundations, care cuprinde în prezent 188 de lecții publicate în trei cursuri: Evanghelia și mântuirea (84 de lecții), Temelia creștină (98 de lecții) și Introducere în Peer-to-Peer (6 lecții). Progresul este urmărit de la începutul drumului de creștere al participantului, iar învățarea continuă și după, alături de studiul biblic, Kingdom Stories și alte experiențe de învățare."
       },
       "generationalForest": {
-        "q": "Ce este Pădurea Generațională?"
+        "q": "Ce este Pădurea Generațiilor?",
+        "a": "Pădurea Generațiilor reprezintă relațiile de ucenicie și felul în care acestea se înmulțesc din generație în generație: oamenii care au ajutat pe cineva să crească și cei pe care aceștia îi ajută la rândul lor. Este o imagine a relațiilor, nu o hartă a oamenilor sau a națiunilor atinse."
+      },
+      "growthStages": {
+        "q": "Care sunt etapele de creștere?",
+        "a": "Sămânță adormită, Lăstar, Pom tânăr, Pom roditor, Constructor de pădure și Pădurea națiunilor. Un participant trece prin ele pe măsură ce se adună dovezi de participare, învățare, aplicare și slujire, nu în funcție de timpul petrecut sau de încercările făcute. Pădurea națiunilor este o țintă care ține de viziune, nu o afirmație că P2P a ajuns la fiecare națiune."
+      },
+      "languages": {
+        "q": "În ce limbi este disponibil P2P?",
+        "a": "Acest site poate fi citit în multe limbi, iar traducerile sunt încă în lucru: acolo unde o pagină nu a fost încă tradusă, ea apare în engleză. Scopul este ca oamenii să poată învăța în limba pe care o înțeleg cel mai bine."
+      },
+      "isAiTeacher": {
+        "q": "Pe P2P, IA îi învață sau îi evaluează pe oameni?",
+        "a": "Nu. P2P nu prezintă IA ca profesor, mentor, păstor sau evaluator spiritual. Modelul este acela al oamenilor care îi ajută pe alții să crească: prin Scriptură, învățare, relații, aplicare și slujire."
+      },
+      "peerGuideChange": {
+        "q": "Ce se întâmplă dacă mi se schimbă ghidul?",
+        "a": "Pentru relația principală de îndrumare, fiecare participant are un singur ghid activ la un moment dat, deși un ghid poate merge alături de mai mulți oameni. Și alte persoane, inclusiv păstori și slujitori care poartă de grijă, pot contribui la creșterea ta. Schimbarea ghidului nu șterge drumul pe care l-ai parcurs."
+      },
+      "evaluation": {
+        "q": "Cum este evaluată învățarea?",
+        "a": "Participantul parcurge lecțiile și evaluarea lor, care este corectată de alți participanți calificați, oameni reali. Întrebările de evaluare trebuie aprobate independent înainte ca învățarea să fie socotită evaluată, iar evaluarea privește acea unitate de învățare anume. Cei care au parcurs și au promovat o anumită unitate pot deveni calificați să evalueze aceeași unitate. Trimiterea unei încercări nu este o realizare, încercările nereușite nu sunt prezentate drept creștere, iar evaluatorul nu este IA."
+      },
+      "bibleDeepStudy": {
+        "q": "Face Biblia parte din Învățare?",
+        "a": "Nu: Biblia este o zonă principală, cu locul ei propriu în aplicație, separată de Învățare, pentru că Scriptura este în centrul a tot ce înseamnă P2P. Cuprinde citirea obișnuită a Scripturii și studiu biblic ghidat. Studiul Aprofundat este o experiență separată în cadrul Studiului biblic, pentru a merge mai adânc; nu înlocuiește citirea obișnuită a Bibliei."
+      },
+      "p2pMail": {
+        "q": "Ce este P2P Mail?",
+        "a": "P2P Mail este căsuța oficială P2P: o zonă aparte în Mesaje, separată de conversațiile tale personale. Nu este un cont obișnuit de e-mail și nu înlocuiește serviciile externe de e-mail."
+      },
+      "privacy": {
+        "q": "Pot conducătorii bisericii să-mi vadă reflecțiile private?",
+        "a": "Nu. Reflecțiile private rămân private în mod implicit. Și grupurile sunt private în mod implicit: au acces doar persoanele care au fost adăugate sau invitate și sunt autorizate."
       }
     }
   },
   "FinalCTA": {
     "headingLine1": "Fiecare învață de la cineva.",
     "question": "Pe cine vei ajuta să crească?",
-    "ctaExperience": "Experimentează P2P",
+    "ctaExperience": "Trăiește P2P",
     "headingLine2": "Fiecare ajută pe cineva să crească.",
     "ctaExplore": "Descoperă viziunea",
     "freeNote": "Gratuit pentru persoane, familii, biserici, școli, organizații, comunități și alte grupuri și instituții."
@@ -514,18 +563,18 @@
     },
     "notEyebrow": "Ce nu înlocuiește P2P",
     "notItems": [
-      "P2P nu Îl înlocuiește pe Isus Hristos, Scriptura, Duhul Sfânt, biserica locală sau pe păstorii și liderii legitimi ai bisericii.",
+      "P2P nu ține locul lui Isus Hristos, al Scripturii, al Duhului Sfânt, al bisericii locale și nici al păstorilor și al conducerii legitime a bisericii.",
       "P2P nu prezintă IA ca profesor, mentor, păstor sau evaluator spiritual. Oamenii sunt cei care îi ajută pe oameni să crească."
     ]
   },
   "LearningJourney": {
     "eyebrow": "Scriptură și învățare",
-    "heading": "Înrădăcinați în Scriptură. Învățând împreună.",
+    "heading": "Înrădăcinați în Scriptură. Învățăm împreună.",
     "body": "Învățarea în P2P nu este un singur curs sau o bibliotecă de conținut. Ea aduce împreună citirea Bibliei, ucenicia structurată, istoria Bisericii și studiul în comun — arătând mereu spre Scriptura însăși.",
     "items": {
       "bible": {
         "title": "Biblia",
-        "body": "Biblia este o zonă principală a aplicației, separată de învățare — citirea obișnuită a Scripturii, studiu biblic ghidat și studiu aprofundat pentru o înțelegere mai profundă."
+        "body": "Biblia este o zonă principală a aplicației, separată de Învățare: citirea obișnuită a Scripturii, studiu biblic ghidat și Studiul Aprofundat pentru a merge mai adânc."
       },
       "kingdomSchool": {
         "title": "Kingdom School",
@@ -541,7 +590,7 @@
       }
     },
     "ctaLearning": "Descoperă Kingdom School",
-    "ctaBible": "Biblia și studiul aprofundat"
+    "ctaBible": "Biblia și Studiul Aprofundat"
   },
   "AppExperience": {
     "eyebrow": "Înțelege aici. Trăiește în aplicație.",
@@ -550,15 +599,15 @@
     "areas": {
       "home": {
         "title": "Acasă",
-        "body": "Un punct de pornire personal — continuă-ți drumul de ucenicie, vezi ce contează acum și ajungi la părțile importante ale P2P."
+        "body": "Un punct de pornire personal: îți continui drumul de ucenicie, vezi ce contează acum și ajungi la părțile importante ale P2P."
       },
       "learning": {
         "title": "Învățare",
-        "body": "Zona centrală de învățare: Kingdom School, Kingdom Stories, Centrul de învățare, studiul împreună și alte experiențe de învățare ghidate."
+        "body": "Zona centrală de învățare: Kingdom School, Kingdom Stories, Centrul de Învățare, Studiem Împreună și alte experiențe de învățare ghidate."
       },
       "bible": {
         "title": "Biblia",
-        "body": "Scriptura are locul ei, separat de învățare — citirea obișnuită a Bibliei și studiu biblic ghidat, inclusiv studiul aprofundat."
+        "body": "Scriptura are locul ei propriu, separat de Învățare: citirea obișnuită a Bibliei și studiu biblic ghidat, inclusiv Studiul Aprofundat."
       },
       "messages": {
         "title": "Mesaje",
@@ -609,7 +658,7 @@
     "watch": "Vizionează · {duration}",
     "languageNote": "Alege o voce și subtitrări cu butonul de limbă din player. Vor apărea mai multe limbi pe măsură ce sunt verificate și publicate.",
     "homeEyebrow": "The Habakkuk 2:14 Movement",
-    "homeHeading": "Cum acoperă apele fundul mării",
+    "homeHeading": "Ca apele care acoperă fundul mării",
     "homeBody": "Începe cu filmul care prezintă mișcarea — nevoia spirituală, chemarea de a cunoaște și de a trăi Cuvântul lui Dumnezeu, responsabilitatea de a-l transmite și viziunea unui pământ plin de slava Lui. Alte zece filme scurte explică fiecare parte a P2P.",
     "homeCta": "Vezi toate cele unsprezece filme",
     "items": {
@@ -627,18 +676,18 @@
       },
       "04": {
         "title": "Ce este un ghid?",
-        "description": "Însoțirea de la om la om: relația dintre ghid și ucenic și felul în care funcționează relațiile de ucenicie."
+        "description": "Însoțirea de la om la om: relația dintre ghid și cel pe care îl însoțește și felul în care funcționează relațiile de ucenicie."
       },
       "05": {
         "title": "O biserică ce face ucenici",
         "description": "Cum sprijină P2P bisericile și comunitățile lor de ucenicie."
       },
       "06": {
-        "title": "Biblia și studiul aprofundat",
-        "description": "Experiența Bibliei în P2P și studiul aprofundat pentru o înțelegere mai profundă."
+        "title": "Biblia și Studiul Aprofundat",
+        "description": "Experiența Bibliei în P2P și Studiul Aprofundat pentru a merge mai adânc."
       },
       "07": {
-        "title": "Învățând cu P2P",
+        "title": "Învățarea în P2P",
         "description": "Cum funcționează învățarea în P2P."
       },
       "08": {
@@ -693,8 +742,8 @@
     "04": {
       "learn": [
         "Ce este un ghid și de ce există însoțirea de la om la om.",
-        "Relația dintre ghid și ucenic și felul în care sprijină ucenicia.",
-        "Că un ghid nu Îl înlocuiește niciodată pe Hristos, Scriptura, Duhul Sfânt sau biserica locală."
+        "Relația dintre ghid și cel pe care îl însoțește și felul în care sprijină ucenicia.",
+        "Că un ghid nu ține niciodată locul lui Hristos, al Scripturii, al Duhului Sfânt sau al bisericii locale."
       ],
       "action": "Vezi cum se înmulțește ucenicia"
     },
@@ -704,12 +753,12 @@
         "Cum învață și crește împreună o comunitate de biserică.",
         "Cum slujește P2P bisericii locale în loc s-o înlocuiască."
       ],
-      "action": "Prezintă P2P bisericii tale"
+      "action": "Adu P2P în biserica ta"
     },
     "06": {
       "learn": [
         "Experiența Bibliei în P2P.",
-        "Ce este studiul aprofundat și cum diferă de citirea obișnuită a Bibliei.",
+        "Ce este Studiul Aprofundat și cum diferă de citirea obișnuită a Bibliei.",
         "De ce Scriptura este în centrul a tot ce face P2P."
       ],
       "action": "Vezi cum funcționează învățarea"
@@ -785,12 +834,1051 @@
     "fullscreen": "Ecran complet",
     "exitFullscreen": "Ieși din ecran complet",
     "close": "Închide",
-    "thanks": "Mulțumim că ai urmărit",
+    "thanks": "Îți mulțumim că ai urmărit filmul",
     "watchAgain": "Vizionează din nou",
     "error": "Videoclipul nu a putut fi redat. Verifică-ți conexiunea și încearcă din nou. Poziția ta a fost salvată.",
     "retry": "Încearcă din nou",
     "englishOnly": "Acest film este în engleză. Alte limbi vor apărea aici când vor fi publicate.",
     "audioMissing": "Vocea în {lang} nu este încă disponibilă — audio original cu subtitrări în {lang}.",
     "allMissing": "Acest videoclip nu este încă disponibil în {lang} — audio original și subtitrări în engleză."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Pădurea Generațiilor",
+    "metaDescription": "Cum se înmulțește ucenicia din generație în generație prin relații: principiul din 2 Timotei 2:2.",
+    "heroEyebrow": "Pădurea Generațiilor",
+    "heroTitle": "Ucenicie din generație în generație.",
+    "heroSubtitle": "O persoană ajută pe alta să crească, iar aceasta, la rândul ei, ajută pe altcineva.",
+    "prose1Eyebrow": "Ce reprezintă",
+    "prose1Heading": "O pădure de relații",
+    "prose1Body": "Pomul Viu arată creșterea unui singur participant. Pădurea Generațiilor reprezintă relațiile dintre participanți și înmulțirea uceniciei din generație în generație: oamenii care au ajutat pe cineva să crească și cei pe care aceștia îi ajută la rândul lor.",
+    "layersEyebrow": "Principiul generațiilor",
+    "layersHeading": "2 Timotei 2:2, câte o generație pe rând",
+    "prose2Eyebrow": "O imagine onestă",
+    "prose2Heading": "Relații, nu un tabel de scor",
+    "prose2Body": "Pădurea Generațiilor nu este o hartă a oamenilor sau a națiunilor atinse și nu măsoară importanța nimănui. Ea reprezintă relații reale de ucenicie. P2P nu va pretinde o răspândire sau rezultate care nu au fost verificate."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "O persoană învață",
+      "detail": "Cineva primește ce i se împărtășește: Scriptura, înțelegere și încurajare."
+    },
+    "grows": {
+      "label": "O persoană crește",
+      "detail": "Ce a învățat prinde rădăcini și este pus în practică în viață și în slujire."
+    },
+    "helps": {
+      "label": "O persoană ajută pe alta să crească",
+      "detail": "Cel care a crescut merge acum alături de altcineva."
+    },
+    "continues": {
+      "label": "Aceasta ajută, la rândul ei, pe altcineva să crească",
+      "detail": "Modelul continuă și începe următoarea generație de ucenicie."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Grăunte și invitații",
+    "metaDescription": "Registrul tău personal de recoltă și cum îi poți invita pe alții la Kingdom School.",
+    "heroEyebrow": "Grăunte și invitații",
+    "heroTitle": "Un grăunte de grâu care cade în pământ.",
+    "heroSubtitle": "Amintirea personală a celor pe care i-ai invitat pe acest drum și a rodului care urmează.",
+    "prose1Eyebrow": "Ce este Grăuntele",
+    "prose1Heading": "Nu un punctaj. O mărturie.",
+    "prose1Body1": "Fiecare persoană care se alătură P2P Global prin linkul tău personal de invitație adaugă un Grăunte în profilul tău. Pornește de la Ioan 12:24: grăuntele de grâu care cade pe pământ, dacă moare, aduce mult rod. Grăuntele nu este un loc într-un clasament și nici o monedă pe care o cheltuiești. Este o amintire discretă și permanentă a celor pe care i-ai adus cu tine pe acest drum.",
+    "prose1Body2": "Linkul tău personal de invitație se află în profilul tău. Trimite-l cuiva; dacă persoana se alătură, acesta este un Grăunte: o amintire mică și concretă a încă unui om care merge acum pe acest drum."
+  },
+  "ProfilePage": {
+    "metaTitle": "Profilul meu",
+    "metaDescription": "Profilul meu adună la un loc drumul de ucenicie al unui participant: Pomul Viu, etapa de creștere și reperele atinse.",
+    "heroEyebrow": "Profilul meu",
+    "heroTitle": "Drumul tău, într-un singur loc.",
+    "heroSubtitle": "O privire personală asupra creșterii tale, nu o vitrină publică.",
+    "prose1Eyebrow": "Ce este",
+    "prose1Heading": "O evidență personală a creșterii",
+    "prose1Body": "Profilul meu este una dintre zonele principale ale aplicației. Adună la un loc drumul tău de ucenicie, inclusiv Pomul tău Viu și reperele care arată cum crești: ce ai realizat și ce urmează.",
+    "featuresEyebrow": "În profilul tău",
+    "featuresHeading": "Ce adună la un loc Profilul meu"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Pomul tău Viu",
+      "body": "O imagine a dezvoltării tale în ucenicie și a dovezilor concrete pe care se sprijină."
+    },
+    "stage": {
+      "title": "Etapa ta de creștere",
+      "body": "Unde te afli pe drum, începând de la Sămânța adormită, și de ce."
+    },
+    "milestones": {
+      "title": "Repere",
+      "body": "Ce ai realizat, ce a mai rămas și cum contribuie fiecare dintre participare, învățare, aplicare și slujire."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Rugăciune",
+    "metaDescription": "Rugăciunea de pocăință, colecția de rugăciuni, instrumentul pentru mărturisirea zilnică și jurnalul de rugăciune din P2P Global.",
+    "heroEyebrow": "Rugăciune",
+    "heroTitle": "Rugăciunea face parte din aplicație, nu e un adaos.",
+    "heroSubtitle": "Rugăciunea ca parte a uceniciei de zi cu zi: la îndemână, nu ascunsă într-un colț.",
+    "prose1Eyebrow": "De ce este aici",
+    "prose1Heading": "Rugăciunea devine participare",
+    "prose1Body": "Ucenicia fără rugăciune este doar informație. În aplicație, Rugăciunea se găsește la „Mai mult”: la îndemână, alături de tot restul, ca parte a uceniciei de zi cu zi.",
+    "toolsEyebrow": "Instrumentele de rugăciune",
+    "toolsHeading": "Patru moduri de a te ruga"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Rugăciunea de pocăință",
+      "body": "Un ecran deosebit, mereu la îndemână. O rugăciune de predare pentru oricine vrea să înceapă viața cu Isus sau să-I predea din nou viața. Când o rostești, îi poți spune imediat ghidului tău."
+    },
+    "library": {
+      "title": "Colecția de rugăciuni",
+      "body": "Patru categorii: Har și milă, Bunăvoință, Vindecare, Mărturisiri și declarații. Rugăciuni biblice întemeiate pe Scriptură, disponibile oricând."
+    },
+    "confessionBuilder": {
+      "title": "Mărturisirea mea",
+      "body": "Alcătuiește-ți mărturisirea zilnică de credință. Alege versete, așază-le în ordine, setează o notificare de dimineață și trezește-te cu propriile tale cuvinte de credință."
+    },
+    "journal": {
+      "title": "Jurnal de rugăciune",
+      "body": "Scrie-ți rugăciunile și marchează-le pe cele ascultate. Rugăciunile ascultate devin mărturia ta personală: dovada credincioșiei lui Dumnezeu în propria ta viață."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Ghizii",
+    "metaDescription": "Ce este un ghid, cum funcționează relația cu ghidul și cum poate fiecare participant să devină în stare să ghideze pe altcineva.",
+    "heroEyebrow": "Ghizii",
+    "heroTitle": "Cineva care merge alături de tine.",
+    "heroSubtitle": "Un frate sau o soră în credință care împărtășește ce a învățat și te ajută să devii în stare să ajuți pe altcineva.",
+    "prose1Eyebrow": "Ce este un ghid",
+    "prose1Heading": "Un frate în credință, mergând alături de tine",
+    "prose1Body": "Pavel l-a învățat pe Timotei. Timotei trebuia să încredințeze ce primise unor oameni de încredere, care să-i învețe și pe alții. Lanțul era unul de relații, nu de instituții, iar P2P există ca să facă practic același model astăzi.",
+    "whatTheyDoEyebrow": "Ce fac",
+    "whatTheyDoHeading": "Ce face un ghid",
+    "relationshipEyebrow": "Cum funcționează relația",
+    "relationshipHeading": "Clară și de durată",
+    "churchEyebrow": "Alături de biserică",
+    "churchHeading": "Nu înlocuiește conducerea pastorală",
+    "churchBody": "Relația cu ghidul sprijină biserica locală. Nu îi înlocuiește pe păstori, pe slujitorii care poartă de grijă turmei sau conducerea legitimă a bisericii și nu ține niciodată locul grijii pe care o oferă o comunitate locală.",
+    "becomingEyebrow": "Să devii ghid",
+    "becomingHeading": "Ce primești, dai mai departe"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Un ghid este un alt participant care merge alături de tine pe drumul uceniciei. Nu este un păstor și nici o autoritate peste tine, ci un frate sau o soră în credință care împărtășește ce a învățat.",
+    "whatTheyDo": [
+      "Merge alături de un alt participant",
+      "Împărtășește ce a învățat",
+      "Îl ajută pe celălalt să înțeleagă și să aplice Scriptura",
+      "Încurajează învățarea și creșterea continuă",
+      "Îl ajută pe participant să devină în stare să ghideze pe altcineva"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Un singur ghid activ",
+        "body": "Fiecare participant are un singur ghid activ la un moment dat, ca relația să rămână clară."
+      },
+      "multiple": {
+        "title": "Un ghid poate însoți mai mulți",
+        "body": "Un ghid poate sprijini mai mulți participanți."
+      },
+      "many": {
+        "title": "Contribuie și alții",
+        "body": "Și alți oameni, inclusiv păstori și slujitori care poartă de grijă, pot contribui la creșterea unui participant, în timp ce relația principală cu ghidul rămâne clară."
+      },
+      "lasting": {
+        "title": "Creșterea nu se pierde niciodată",
+        "body": "Schimbarea ghidului nu șterge drumul parcurs de un participant. Creșterea și istoricul contribuției sale rămân."
+      }
+    },
+    "becomingAGuide": "Scopul fiecărei relații cu un ghid este ca participantul să devină în stare să ghideze pe altcineva. O persoană învață. O persoană crește. O persoană ajută pe alta să crească. Aceasta, la rândul ei, ajută pe altcineva să crească. Acesta este modelul din 2 Timotei 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Mesaje și P2P Mail",
+    "metaDescription": "Conversații private, grupuri private, comunicare în familie și în biserică, apeluri și căsuța oficială P2P Mail.",
+    "heroEyebrow": "Mesaje",
+    "heroTitle": "Comunicare în slujba uceniciei.",
+    "heroSubtitle": "Conversații private și relații, gândite pentru a merge împreună, nu pentru un flux de social media.",
+    "featuresEyebrow": "Moduri de a păstra legătura",
+    "featuresHeading": "Mesaje, grupuri și apeluri",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Căsuța oficială P2P",
+    "mailBody1": "P2P Mail este zona oficială de comunicare internă din Mesaje. Aici primești comunicările oficiale de la P2P, separat de conversațiile tale personale.",
+    "mailBody2": "P2P Mail nu este un cont obișnuit de e-mail și nu înlocuiește serviciile externe de e-mail.",
+    "crisisBody": "P2P este o rețea de ucenicie între frați și surori în credință, nu un serviciu de urgență. Oricine se află în pericol imediat sau în criză trebuie să contacteze direct serviciile locale de urgență sau un specialist autorizat."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Mesaje între două persoane",
+      "body": "Conversații private cu oamenii alături de care mergi, inclusiv cu ghidul tău."
+    },
+    "groups": {
+      "title": "Grupuri private",
+      "body": "Grupurile sunt private în mod implicit: au acces doar persoanele care au fost adăugate sau invitate și sunt autorizate."
+    },
+    "familyChurch": {
+      "title": "Familie și biserică",
+      "body": "Comunicare pentru Cercul Familiei tale și pentru comunitatea bisericii tale."
+    },
+    "studyTogether": {
+      "title": "Studiem Împreună",
+      "body": "Conversații legate de ceea ce învățați împreună."
+    },
+    "audio": {
+      "title": "Apeluri audio",
+      "body": "Vorbește cu oamenii alături de care mergi."
+    },
+    "video": {
+      "title": "Apeluri video",
+      "body": "Vă vedeți față în față, oriunde v-ați afla."
+    },
+    "group": {
+      "title": "Apeluri de grup",
+      "body": "Apeluri cu mai multe persoane, acolo unde sunt disponibile."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School este formarea structurată a P2P pentru creșterea în Împărăția lui Dumnezeu. Începe cu Core Foundations: peste 180 de lecții, și numărul lor crește.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "O temelie biblică solidă.",
+    "heroSubtitle": "Formare structurată în Împărăție: lecții, evaluări și pregătire mai aprofundată, gratuit și în ritmul tău.",
+    "prose1Eyebrow": "Mediul de învățare",
+    "prose1Heading": "Multe moduri de a învăța. O singură direcție.",
+    "prose1Body": "În P2P, învățarea nu se limitează la un singur curs sau la un singur tip de conținut. Zona Învățare din aplicație adună mai multe experiențe. Biblia nu este una dintre ele: este o zonă principală, cu locul ei propriu alături de Învățare. Totul țintește spre același scop: să înțelegem Scriptura și s-o trăim.",
+    "experiencesEyebrow": "În Învățare",
+    "experiencesHeading": "Cum se leagă experiențele de învățare",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Învățare structurată în ucenicie. Începe cu Core Foundations și continuă cu alte cursuri Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Să cunoști povestea poporului lui Dumnezeu: istoria biblică, Isus Hristos, Biserica primară, istoria creștină și răspândirea Evangheliei."
+      },
+      "learningCentre": {
+        "title": "Centrul de Învățare",
+        "body": "Locul unde învățarea ta este organizată, ca să vezi ce urmează și ce așteaptă să fie verificat."
+      },
+      "studyTogether": {
+        "title": "Studiem Împreună",
+        "body": "Studiu alături de alții, împreună cu alte experiențe de învățare ghidate."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Peste 180 de lecții, și numărul lor crește.",
+    "foundationsBody1": "Core Foundations este programul de bază de ucenicie al Kingdom School. Cuprinde peste 180 de lecții în trei cursuri, iar numărul lor crește. Progresul în el este urmărit încă de la începutul drumului de creștere al fiecărui participant.",
+    "foundationsBody2": "Core Foundations este o temelie, nu o linie de sosire. Învățarea continuă și după: prin alte cursuri Kingdom School, citirea și studiul Bibliei, Kingdom Stories, planuri de învățare și alte experiențe.",
+    "coursesLabel": "Trei cursuri",
+    "courses": {
+      "gospel": "Evanghelia și mântuirea",
+      "foundation": "Temelia creștină",
+      "orientation": "Introducere în Peer-to-Peer"
+    },
+    "lessonsCount": "Lecții: {count}",
+    "totalLabel": "Total lecții",
+    "workflowEyebrow": "Centrul de Învățare",
+    "workflowHeading": "Un flux de lucru clar și ordonat",
+    "workflowBody": "Centrul de Învățare îți ține învățarea în ordine prin patru stări simple:",
+    "workflow": {
+      "todo": {
+        "title": "De făcut",
+        "body": "Activități pregătite pentru tine, la care poți lucra."
+      },
+      "submitted": {
+        "title": "Trimise",
+        "body": "Lucrări pe care le-ai terminat și le-ai predat."
+      },
+      "feedback": {
+        "title": "Feedback",
+        "body": "Răspunsuri care te ajută să înțelegi și să crești mai departe."
+      },
+      "waiting": {
+        "title": "În așteptarea verificării",
+        "body": "Lucrări trimise care încă așteaptă să fie verificate."
+      }
+    },
+    "evalEyebrow": "Evaluare",
+    "evalHeading": "Când este recunoscută învățarea",
+    "evalPoints": [
+      "Participantul parcurge lecțiile respective și evaluarea lor.",
+      "Evaluările sunt corectate de alți participanți calificați, oameni reali.",
+      "Întrebările de evaluare trebuie aprobate independent înainte ca învățarea să poată fi socotită evaluată.",
+      "Evaluarea se face pentru fiecare unitate de învățare în parte.",
+      "Cei care au parcurs și au promovat o anumită unitate pot deveni calificați să evalueze aceeași unitate.",
+      "Trimiterea unei încercări nu este o realizare, iar încercările nereușite nu sunt niciodată prezentate drept creștere.",
+      "Nu IA evaluează. Oamenii îi ajută pe oameni să crească."
+    ],
+    "continueEyebrow": "Explorează mai departe",
+    "totalValue": "Peste 180, și tot mai multe",
+    "introEyebrow": "Ce este Kingdom School",
+    "introHeading": "Formare structurată în Împărăție",
+    "introBody": "Kingdom School este partea structurată a învățării în P2P: lecții organizate în cursuri, fiecare cu evaluarea ei, care construiesc o temelie biblică solidă. Începe cu Core Foundations și continuă cu alte cursuri Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Pomul Viu",
+    "metaDescription": "Cum se vede creșterea în P2P (participare, învățare, aplicare și slujire) și etapele de la Sămânța adormită până la Pădurea națiunilor.",
+    "heroEyebrow": "Pomul Viu",
+    "heroTitle": "Creștere dovedită prin fapte.",
+    "heroSubtitle": "O imagine a creșterii în ucenicie: nu un statut, nu un joc, nu un clasament.",
+    "prose1Eyebrow": "Ce este Pomul Viu",
+    "prose1Heading": "Imaginea unui drum real",
+    "prose1Body1": "Pomul Viu face vizibilă dezvoltarea unui participant în ucenicie și dovezile concrete ale participării, învățării, aplicării și slujirii sale.",
+    "prose1Body2": "Nu este un simbol de statut, un joc, un clasament spiritual sau o măsură a valorii unui om. Creșterea spirituală nu este o competiție. Pomul îl ajută pe participant să vadă unde se află, ce a contribuit la creșterea lui și ce urmează.",
+    "dimensionsEyebrow": "Matricea creșterii",
+    "dimensionsHeading": "Patru dimensiuni ale creșterii",
+    "dimensionsBody": "Creșterea se bazează pe dovezi concrete, nu doar pe activitate și niciodată pe încercări nereușite.",
+    "dimensions": {
+      "participation": {
+        "title": "Participare",
+        "body": "O participare reală la drumul uceniciei și la relațiile de ucenicie."
+      },
+      "learning": {
+        "title": "Învățare",
+        "body": "Lecții parcurse până la capăt, care au trecut o evaluare aprobată. Core Foundations cuprinde în prezent 188 de lecții publicate în trei cursuri, iar alte experiențe de învățare recunoscute contribuie și ele la drumul mai larg al învățării."
+      },
+      "application": {
+        "title": "Aplicare",
+        "body": "Fapte practice, distincte și verificate, care arată că ce s-a învățat este pus în practică. Aplicarea se adună în timp și nu se reduce niciodată la minute petrecute, formulare trimise sau volum de activitate."
+      },
+      "service": {
+        "title": "Slujire",
+        "body": "Contribuții reale și aprobate. Contribuțiile duplicate sau nesemnificative nu sunt socotite drept slujiri separate."
+      }
+    },
+    "stagesEyebrow": "Etapele creșterii",
+    "stagesHeading": "Șase etape de creștere ale participantului",
+    "stageOf": "Etapa {n} din 6",
+    "milestonesEyebrow": "Repere",
+    "milestonesHeading": "Progres pe care îl poți înțelege",
+    "milestonesBody": "În loc de un singur punctaj, progresul unui participant este explicat prin repere:",
+    "milestones": [
+      "Ce a fost deja realizat.",
+      "Ce dovezi au dus la etapa actuală.",
+      "Ce a mai rămas de realizat.",
+      "Ce repere sunt necesare pentru a înainta.",
+      "Cum contribuie fiecare dintre participare, învățare, aplicare și slujire."
+    ],
+    "milestonesNote": "Criteriile le sunt explicate participanților în aplicație. Pragurile interne detaliate nu sunt publicate aici.",
+    "treeEyebrow": "Cum crește pomul",
+    "treeHeading": "Viața firească a unui măr",
+    "treeBody": "Pomul Viu pornește de la creșterea reală a unui măr: de la sămânța care încolțește până la pomul matur.",
+    "relationEyebrow": "Două sisteme legate",
+    "relationHeading": "Creșterea pomului și creșterea participantului nu sunt identice",
+    "relationBody1": "Dezvoltarea vizuală a mărului și matricea de creștere a participantului sunt legate, dar nu sunt același sistem. Etapele biologice ale pomului descriu cum crește imaginea. Etapele participantului, de la Sămânța adormită până la Pădurea națiunilor, descriu dezvoltarea în ucenicie pe baza dovezilor.",
+    "relationBody2": "O etapă biologică nu este o avansare, iar o etapă a participantului nu este o descriere botanică. Pomul ajută ca creșterea să se vadă; dovezile sunt cele care o definesc."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "SĂMÂNȚĂ ADORMITĂ",
+      "headline": "Drumul începe.",
+      "body": "Ceva a fost sădit. Participantul a început drumul uceniciei, iar semnele creșterii urmează să apară."
+    },
+    "sprout": {
+      "title": "LĂSTAR",
+      "headline": "Creșterea a început.",
+      "body": "Se văd primele semne de creștere: participarea pe drum și o învățare care începe să prindă rădăcini."
+    },
+    "youngTree": {
+      "title": "POM TÂNĂR",
+      "headline": "Rădăcinile coboară mai adânc.",
+      "body": "Învățarea se clădește și este pusă în practică. Creșterea devine constantă în mai mult de o dimensiune."
+    },
+    "fruitfulTree": {
+      "title": "POM RODITOR",
+      "headline": "Aduce rod.",
+      "body": "Ce s-a învățat este trăit zi de zi și împărtășit într-o slujire reală. Rodul uceniciei se vede, nu doar în viața participantului, ci și prin el."
+    },
+    "forestBuilder": {
+      "title": "CONSTRUCTOR DE PĂDURE",
+      "headline": "Îi ajută pe alții să crească.",
+      "body": "Participantul îi ajută pe alții să crească, iar ucenicia începe să se înmulțească prin relații: modelul din 2 Timotei 2:2."
+    },
+    "forestOfNations": {
+      "title": "PĂDUREA NAȚIUNILOR",
+      "headline": "Viziunea din Habacuc 2:14.",
+      "body": "O țintă care ține de viziune: ucenicia care se înmulțește peste generații și națiuni, până când pământul va fi plin de cunoștința slavei Domnului. Nu înseamnă că P2P a ajuns deja la fiecare națiune."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Primii pași",
+    "metaDescription": "Cum începe drumul în P2P: înscrierea, mersul alături de un ghid și începerea Core Foundations.",
+    "heroEyebrow": "Primii pași",
+    "heroTitle": "Cum începe drumul.",
+    "heroSubtitle": "Fără termene. Fără presiune. O imagine clară a ceea ce se întâmplă la început.",
+    "proseEyebrow": "Ce urmează",
+    "proseHeading": "Ritmul îl păstrezi tu",
+    "proseBody": "De aici ritmul e simplu: Scriptură, învățare, aplicare și slujire, pas cu pas, alături de ghidul tău, până când vei fi gata să ajuți pe altcineva să crească."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories este o experiență de învățare: istoria biblică, Isus Hristos, Biserica primară, Părinții Bisericii, istoria creștină și răspândirea Evangheliei.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Să cunoaștem povestea poporului lui Dumnezeu",
+    "heroSubtitle": "Scriptura, istoria biblică, Isus Hristos, Biserica primară și povestea Bisericii care continuă.",
+    "introEyebrow": "O experiență de învățare",
+    "introHeading": "Mai mult decât înregistrări audio și video inspiraționale",
+    "introBody1": "Kingdom Stories face parte din zona Învățare a P2P. Îi ajută pe oameni să înțeleagă Scriptura, istoria biblică, pe Isus Hristos, Biserica primară, istoria creștină și povestea Bisericii care continuă și azi.",
+    "introBody2": "Înțelegerea contează mai mult decât răsfoirea. Faptul că ai deschis o categorie sau o poveste nu dovedește, de unul singur, că ai învățat: contează ce ai înțeles și ce duci mai departe în viață.",
+    "areasEyebrow": "Conținutul",
+    "areasHeading": "Șase domenii ale poveștii",
+    "areas": {
+      "biblicalHistory": "Istoria biblică",
+      "jesusChrist": "Isus Hristos",
+      "earlyChurch": "Biserica primară și apostolii",
+      "churchFathers": "Creștinismul timpuriu și Părinții Bisericii",
+      "globalChurch": "Istoria creștină și Biserica din toată lumea",
+      "missions": "Misiunile și răspândirea Evangheliei"
+    },
+    "moreEyebrow": "Lecturi suplimentare",
+    "moreHeading": "Mai mult din povestea Bisericii",
+    "readStory": "Citește povestea",
+    "prose1Eyebrow": "Despre acuratețe",
+    "prose1Heading": "Povești spuse cu grijă",
+    "prose1Body1": "Aceasta este o colecție în creștere, nu o sursă de statistici inventate sau de afirmații neverificate. Când împărtășim o poveste, ne străduim s-o prezentăm corect și în contextul potrivit: istoria creștină merită aceeași onestitate pe care am dori-o pentru propria noastră istorie.",
+    "prose1Body2": "Fiecare prezentare de aici este un punct de plecare, nu ultimul cuvânt despre subiect. Aprofundarea fiecărui domeniu are loc în Kingdom Stories, în aplicație."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Înapoi la Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Confidențialitate",
+    "metaDescription": "Politica de confidențialitate P2P.",
+    "eyebrow": "Informații legale",
+    "heading": "Politica de confidențialitate",
+    "body": "O politică de confidențialitate completă va fi publicată aici înainte ca P2P să colecteze date personale prin acest site. În prezent, acest site nu stochează informații personale în afară de ceea ce păstrează local browserul tău."
+  },
+  "TermsPage": {
+    "metaTitle": "Termeni",
+    "metaDescription": "Termenii de utilizare P2P.",
+    "eyebrow": "Informații legale",
+    "heading": "Termeni de utilizare",
+    "body": "Termenii de utilizare completi vor fi publicați aici pe măsură ce funcțiile P2P devin disponibile. Acesta este un site informativ care prezintă Peer to Peer Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Alătură-te P2P",
+      "body": "Descarcă aplicația și creează-ți contul. Drumul tău începe de la Acasă, punctul tău personal de pornire în P2P."
+    },
+    "peerGuide": {
+      "title": "Mergi alături de un ghid",
+      "body": "În P2P ucenicia se trăiește în relații. Un ghid merge alături de tine în timp ce înveți, câte un singur ghid activ pe rând."
+    },
+    "foundations": {
+      "title": "Începe Core Foundations",
+      "body": "Progresul în Core Foundations este urmărit încă de la începutul drumului tău de creștere. Învață în ritmul tău, parcurge fiecare lecție și evaluarea ei și pune în practică ce înveți."
+    },
+    "rhythm": {
+      "title": "Crește mai departe și ajută pe altcineva",
+      "body": "Citește Scriptura, continuă să înveți, slujește unde poți. Cu timpul vei putea merge alături de altcineva."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Trăiește P2P",
+    "metaDescription": "Cum poți trăi P2P Global în aplicație: unde este disponibilă acum și cum începe drumul.",
+    "eyebrow": "Trăiește {name}",
+    "heading": "Pe cine vei ajuta să crească?",
+    "androidComingSoon": "Android: în curând",
+    "iosComingSoon": "În curând și pe iOS",
+    "storeNote": "Aplicația nu este încă publicată în Play Store: preferăm să spunem sincer acest lucru decât să punem un link către ceva ce nu există.",
+    "beforeEyebrow": "Înainte să începi",
+    "beforeHeading": "Cum începe drumul",
+    "understandMore": "Vrei să înțelegi mai multe mai întâi?",
+    "forChurches": "Pentru biserici",
+    "freeNote": "Gratuit pentru persoane, familii, biserici, școli, organizații, comunități și alte grupuri și instituții."
+  },
+  "FaqPage": {
+    "metaTitle": "Întrebări frecvente",
+    "metaDescription": "Răspunsuri la întrebările frecvente despre P2P: ce este, ce nu este și cum se raportează la biserica ta.",
+    "heroEyebrow": "Întrebări frecvente",
+    "heroTitle": "Întrebări frecvente"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Kingdom Wins",
+    "metaDescription": "Iată ce a făcut Dumnezeu: un loc unde credincioșii povestesc lucrarea Lui în viața lor.",
+    "heroEyebrow": "Kingdom Wins",
+    "heroTitle": "Iată ce a făcut Dumnezeu",
+    "heroSubtitle": "Un spațiu în care comunitatea povestește ce face El, în cuvinte, imagini și video.",
+    "prose1Eyebrow": "A cui este slava",
+    "prose1Heading": "Nu P2P este subiectul poveștii",
+    "prose1Body": "Când cineva povestește o biruință a Împărăției, scopul nu este niciodată creșterea sau extinderea P2P. Povestea arată mereu spre Isus: spre ce a făcut El într-o viață, într-o familie sau într-o comunitate.",
+    "shapeEyebrow": "Ce povestim",
+    "shapeHeading": "Ce se împărtășește aici",
+    "shapeBody": "Acestea sunt tipurile de povești pe care le va cuprinde pagina: categorii, nu rezultate declarate. Deocamdată nu a fost publicată nicio mărturie.",
+    "categories": {
+      "prayer": {
+        "title": "RUGĂCIUNE ASCULTATĂ",
+        "outcome": "Dumnezeu lucrând într-o nevoie anume, concretă."
+      },
+      "life": {
+        "title": "O VIAȚĂ SCHIMBATĂ",
+        "outcome": "Cineva care ajunge să-L cunoască pe Isus sau crește în El."
+      },
+      "family": {
+        "title": "O FAMILIE REFĂCUTĂ",
+        "outcome": "Împăcare, vindecare, speranță reînnoită acasă."
+      },
+      "group": {
+        "title": "UN GRUP CARE SE NAȘTE",
+        "outcome": "Credincioși care se găsesc unii pe alții și încep să crească împreună."
+      },
+      "church": {
+        "title": "O BISERICĂ ÎNTĂRITĂ",
+        "outcome": "O comunitate locală încurajată sau mai bine pregătită."
+      },
+      "sent": {
+        "title": "CINEVA TRIMIS",
+        "outcome": "Un credincios care pășește în slujire sau în misiune."
+      }
+    },
+    "howEyebrow": "Cum va funcționa",
+    "howHeading": "Un proces simplu și onest",
+    "steps": {
+      "share": {
+        "title": "Povestește",
+        "body": "Un credincios povestește ce a făcut Dumnezeu, în cuvinte, printr-o fotografie sau un scurt video."
+      },
+      "reviewed": {
+        "title": "Verificată",
+        "body": "Înainte de publicare, povestea este verificată, ca să fie spusă sincer și în context: fără exagerări, fără invenții."
+      },
+      "pointsToHim": {
+        "title": "Arată spre El",
+        "body": "Publicată astfel încât să-I dea slavă lui Isus, nu lui P2P și nici celui care o povestește."
+      }
+    },
+    "prose2Eyebrow": "Onestitatea înainte de toate",
+    "prose2Heading": "Nicio poveste inventată",
+    "prose2Body": "Pe măsură ce comunitatea crește, această pagină va cuprinde mărturii reale ale unor oameni reali. Până atunci nu vom inventa povești, cifre sau parteneriate doar ca pagina să pară mai plină decât este."
+  },
+  "MissionsPage": {
+    "metaTitle": "Misiuni",
+    "metaDescription": "Vezi câmpul. Ascultă povestea. Roagă-te pentru lucrători. Învață din lucrare. Mergi unde te trimite Dumnezeu.",
+    "heroEyebrow": "Misiuni",
+    "heroTitle": "Vezi misiunea. Ascultă povestea.",
+    "heroSubtitle": "Roagă-te pentru lucrători. Învață din lucrare. Mergi unde te trimite Dumnezeu.",
+    "prose1Eyebrow": "Nu P2P hotărăște",
+    "prose1Heading": "Nu P2P îți stabilește chemarea",
+    "prose1Body": "Lucrarea misionară Îi aparține lui Dumnezeu și se împlinește prin biserica locală și prin oamenii pe care îi trimite El. Rolul P2P este doar să-i ajute pe credincioși să vadă câmpul, să se pregătească bine, să se roage concret și să rămână legați de ceea ce face El, niciodată să hotărască în locul cuiva care îi este chemarea.",
+    "prose2Eyebrow": "Pregătirea contează",
+    "prose2Heading": "Credincioși, nu doar grăbiți",
+    "prose2Body": "O inimă pentru misiune nu este suficientă de una singură: lucrătorii care rezistă sunt cei care s-au pregătit bine, în Scriptură, în caracter, în smerenie față de alte culturi și într-o reală responsabilitate față de o biserică ce îi trimite. Drumul de ucenicie al P2P există și pentru a pune această temelie înainte ca cineva să plece.",
+    "closingBody": "Roagă-te pentru lucrători. Dăruiește cât poți. Mergi unde te trimite El.",
+    "closingCta": "Începe cu ucenicia",
+    "journey": {
+      "field": {
+        "title": "CÂMPUL",
+        "body": "Vezi unde lucrează Dumnezeu în lume."
+      },
+      "story": {
+        "title": "POVESTEA",
+        "body": "Ascultă cum lucrează El, povestit sincer și fără exagerări."
+      },
+      "scripture": {
+        "title": "SCRIPTURA",
+        "body": "Întemeiază fiecare misiune pe Cuvânt, nu doar pe urgență."
+      },
+      "prayer": {
+        "title": "RUGĂCIUNEA",
+        "body": "Roagă-te concret pentru lucrători, nu doar pentru nevoie."
+      },
+      "learning": {
+        "title": "PREGĂTIREA",
+        "body": "Află ce cere de fapt o misiune credincioasă, într-o altă cultură."
+      },
+      "response": {
+        "title": "RĂSPUNSUL",
+        "body": "Răspunde cum te călăuzește Dumnezeu: prin rugăciune, prin dăruire sau mergând."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Pentru biserici",
+    "metaDescription": "Cum sprijină P2P bisericile și comunitățile lor de ucenicie, gratuit pentru fiecare biserică.",
+    "heroEyebrow": "Pentru biserici",
+    "heroTitle": "În slujba bisericii locale.",
+    "heroSubtitle": "P2P sprijină bisericile și comunitățile lor de ucenicie. Nu le înlocuiește niciodată.",
+    "prose1Eyebrow": "Angajamentul de bază",
+    "prose1Heading": "Gratuit pentru fiecare biserică.",
+    "prose1Body1": "P2P este gratuit pentru biserici, ca și pentru persoane, familii, școli, organizații, comunități și alte grupuri și instituții. Fără abonament, fără variantă plătită, fără funcții ascunse în spatele unei plăți. Mică sau mare, biserică de casă sau comunitate cu tradiție: fiecare biserică este binevenită.",
+    "prose1Body2": "P2P există ca să slujească bisericii locale, nu ca să-i vândă ceva.",
+    "prose2Eyebrow": "Cea mai importantă întrebare",
+    "prose2Heading": "Facem cu adevărat ucenici?",
+    "prose2Body1": "Fiecare păstor cunoaște această întrebare. Prezența la întâlniri se poate număra. Ucenicia se vede mai greu: dacă oamenii sunt formați de Cuvânt, dacă noii credincioși au pe cineva alături și dacă cineva este pregătit să ajute pe altul să crească.",
+    "prose2Body2": "P2P ajută o biserică să cultive relații de ucenicie în toată comunitatea ei: oameni care îi ajută pe alții să crească, sub grija conducerii proprii a bisericii.",
+    "experienceEyebrow": "Biserica în P2P",
+    "experienceHeading": "Ce adună la un loc zona bisericii",
+    "features": {
+      "people": {
+        "title": "Oameni și relații",
+        "body": "Comunitatea bisericii și relațiile de ucenicie din ea."
+      },
+      "shepherds": {
+        "title": "Păstor și copăstor",
+        "body": "Roluri care reflectă conducerea bisericii și grija ei pentru oameni."
+      },
+      "learning": {
+        "title": "Învățare și programă",
+        "body": "Învățare comună pentru comunitatea bisericii, inclusiv Kingdom School."
+      },
+      "bible": {
+        "title": "Biblia și studiul",
+        "body": "Citirea Scripturii și studiu biblic pentru toată comunitatea."
+      },
+      "prayer": {
+        "title": "Rugăciune",
+        "body": "Ne rugăm unii pentru alții și unii cu alții."
+      },
+      "communication": {
+        "title": "Comunicare și apeluri",
+        "body": "Mesaje și apeluri pentru comunitatea bisericii."
+      },
+      "media": {
+        "title": "Media",
+        "body": "Fotografii, video și alte materiale împărtășite în comunitatea bisericii."
+      },
+      "assignments": {
+        "title": "Teme și reflecții",
+        "body": "Teme de învățare și un spațiu pentru reflecție personală."
+      },
+      "custom": {
+        "title": "Învățare proprie bisericii",
+        "body": "Conținut de învățare adaptat contextului fiecărei biserici."
+      }
+    },
+    "noteBody": "Această pagină descrie experiența gândită pentru biserici. Instrumentele și permisiunile specifice pentru conducători sunt explicate în aplicație, pe măsură ce devin disponibile.",
+    "privacyEyebrow": "Confidențialitate",
+    "privacyHeading": "Reflecțiile private rămân private.",
+    "privacyBody1": "Reflecțiile private rămân private în mod implicit. P2P nu le dă conducătorilor bisericii acces la conținutul reflecțiilor private ale cuiva.",
+    "privacyBody2": "Grupurile sunt private în mod implicit: au acces doar persoanele care au fost adăugate sau invitate și sunt autorizate.",
+    "ctaEyebrow": "Primii pași",
+    "ctaHeading": "Adu P2P în biserica ta.",
+    "ctaBody": "Începe prin a înțelege cum funcționează P2P, apoi trăiește-l în aplicație. Este gratuit pentru fiecare biserică.",
+    "ctaButton": "Trăiește P2P",
+    "ctaSecondary": "Cum funcționează P2P",
+    "heroImageAlt": "Turla unei biserici pe un cer senin"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Familii",
+    "metaDescription": "Cercul Familiei sprijină ucenicia trăită împreună și relațiile din familie: întâlniri, învățare, rugăciune și creștere împreună.",
+    "heroEyebrow": "Familii",
+    "heroTitle": "Ucenicia începe acolo unde trăim",
+    "heroSubtitle": "Înainte să se întâmple într-un grup sau într-un curs, ucenicia se trăiește la masa din bucătărie.",
+    "prose1Eyebrow": "Prima școală",
+    "prose1Heading": "Familia, primul loc al uceniciei",
+    "prose1Body": "Deuteronom 6 pune limpede în seama casei responsabilitatea de a transmite credința: să vorbești despre Cuvântul lui Dumnezeu „când vei fi acasă, când vei pleca în călătorie, când te vei culca și când te vei scula”. P2P nu încearcă să înlocuiască acest lucru. Îl sprijină prin Cercul Familiei: un spațiu comun pentru ucenicie și relații în familie.",
+    "prose2Eyebrow": "Nu încă o aplicație de gestionat",
+    "prose2Heading": "Obiceiuri, nu obligații",
+    "prose2Body": "Nimic din toate acestea nu vrea să pună și mai multă presiune pe familii deja ocupate. Ținta sunt obiceiuri mici, care se pot repeta, câteva minute de câteva ori pe săptămână, nu încă o obligație care concurează pentru timpul familiei.",
+    "rows": {
+      "gather": {
+        "title": "ADUNAȚI-VĂ",
+        "body": "Începe o întâlnire sau alătură-te uneia: un mod simplu ca familia să se adune în jurul Scripturii, la masă, în mașină sau înainte de culcare."
+      },
+      "learn": {
+        "title": "ÎNVĂȚAȚI MAI DEPARTE",
+        "body": "Continuați să învățați împreună de unde ați rămas, ca creșterea de acasă să aibă continuitate."
+      },
+      "pray": {
+        "title": "RUGAȚI-VĂ ÎMPREUNĂ",
+        "body": "Rugăciunea în familie: să-I spuneți lui Dumnezeu ce e greu și să-I mulțumiți pentru ce e bun."
+      },
+      "connect": {
+        "title": "PĂSTRAȚI LEGĂTURA",
+        "body": "Chatul familiei și oamenii din Cercul Familiei tale, ca relațiile să rămână apropiate pe tot parcursul săptămânii."
+      },
+      "remember": {
+        "title": "AMINTIȚI-VĂ DRUMUL",
+        "body": "Istoric și momente importante: o privire înapoi la ce a făcut Dumnezeu în familia voastră."
+      }
+    },
+    "circleEyebrow": "Cercul Familiei",
+    "circleHeading": "Un spațiu comun pentru toată familia",
+    "circleItems": [
+      "Alătură-te întâlnirii",
+      "Continuă învățarea",
+      "Începe o întâlnire",
+      "Chatul familiei",
+      "Învățare",
+      "Rugăciune",
+      "Oameni",
+      "Istoric și momente importante"
+    ],
+    "heroImageAlt": "O familie stând aproape unii de alții, acasă"
+  },
+  "GiftsPage": {
+    "metaTitle": "Daruri și slujire",
+    "metaDescription": "Motorul Trupului lui Hristos: cum pot darurile profesionale, creative și de slujire să slujească Împărăției.",
+    "heroEyebrow": "Daruri și slujire",
+    "heroTitle": "Fiecare credincios are daruri",
+    "heroSubtitle": "Ucenicia nu înseamnă doar să primești. Înseamnă și să înveți să dai mai departe ce a pus Dumnezeu în tine.",
+    "prose1Eyebrow": "Trupul lui Hristos",
+    "prose1Heading": "Mai mult decât lecții biblice",
+    "prose1Body1": "Un credincios nu este doar un student al Scripturii. Este terapeut, programator, administrator, artist, profesor, lider de închinare: un om cu abilități și daruri reale, care pot întări Împărăția, nu doar propria carieră.",
+    "prose1Body2": "Ce înveți poate modela felul în care slujești. Ce a pus Dumnezeu în tine poate întări pe altcineva.",
+    "prose2Eyebrow": "Limite clare",
+    "prose2Heading": "Slujire, nu statut",
+    "prose2Body": "Acesta nu este, în mod intenționat, un loc pentru influență, clasamente sau insigne de „cel mai activ contributor”. Singurul cuvânt care contează aici este <strong>slujirea</strong>. Iar acolo unde grija atinge domenii sensibile, precum consilierea, sănătatea mintală sau subiectele medicale, contează întotdeauna calificarea profesională și limitele potrivite: încurajarea spirituală nu înlocuiește tratamentul de specialitate, iar cele două pot merge împreună.",
+    "heroImageAlt": "Voluntari care împachetează împreună cutii cu provizii"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Ucenicie",
+    "metaDescription": "Modelul de ucenicie P2P: învățare unii de la alții, creștere, îndrumare și înmulțire, întemeiate pe 2 Timotei 2:2.",
+    "heroEyebrow": "Ucenicie",
+    "heroTitle": "Fiecare învață de la cineva",
+    "heroSubtitle": "Fiecare ajută pe cineva să crească. Acesta este, pe scurt, tot modelul P2P.",
+    "prose1Eyebrow": "Modelul biblic",
+    "prose1Heading": "Modelul vine din Biblie",
+    "prose1Body1": "Pavel l-a învățat pe Timotei. Timotei a fost chemat să încredințeze ce primise unor oameni de încredere, care să-i învețe apoi și pe alții. Nu este o ierarhie de conducere, ci un lanț de relații și credincioșie despre care Scriptura presupune că va continua, din generație în generație.",
+    "prose1Body2": "P2P există ca să facă practic acest model: Scriptură, rugăciune și comunitate organizate în jurul unor relații reale, nu al consumului pasiv de conținut.",
+    "prose2Eyebrow": "Îndrumare, nu ierarhie",
+    "prose2Heading": "Un ghid, nu un cleric",
+    "prose2Body": "În P2P, un „ghid” este cineva care merge alături de tine: nu o autoritate cu titlu care stă deasupra ta și nici un înlocuitor al păstorului tău. A ghida pe cineva înseamnă pur și simplu să împărtășești, într-o relație, ce ai fost învățat. <strong>Oricine a crescut poate ajuta pe altcineva să crească.</strong>",
+    "beginJourney": "Începe drumul",
+    "heroImageAlt": "Mâini așezate pe Biblii deschise, în timp ce oamenii studiază împreună Scriptura"
+  },
+  "FounderNote": {
+    "eyebrow": "Un cuvânt de bun venit de la dezvoltator",
+    "heading": "Bine ai venit în P2P Global",
+    "p1": "Viitorul fiecărei generații este modelat de ceea ce învață și de cei care investesc în creșterea ei. De-a lungul istoriei, credința a fost transmisă de la o persoană la alta, de la o generație la următoarea. P2P Global este clădit pe această temelie biblică: fiecare învață de la cineva și ajută pe cineva să crească.",
+    "p2": "Visul meu este să văd pământul plin de cunoștința slavei lui Dumnezeu. Pasiunea mea este să văd oameni care Îl iubesc pe Dumnezeu pentru cine este El, nu doar pentru ce face. Cred că totul începe cu a-L cunoaște cu adevărat și a crește tot mai adânc în Cuvântul Lui.",
+    "p3": "P2P Global există pentru cei care tânjesc după fântâni mai adânci. Prin învățare întemeiată pe Scriptură și prin ucenicie de la om la om, aplicația îi ajută pe credincioși să crească în Hristos și îi pregătește să-i ajute și pe alții să crească.",
+    "p4": "Viziunea noastră este ca aceste resurse să fie complet gratuite, pentru ca nimeni să nu fie lipsit de șansa de a crește din cauza situației financiare. În cele din urmă, doresc să construiesc sisteme care slujesc Împărăției lui Dumnezeu și fac creșterea spirituală accesibilă fiecărei generații.",
+    "p5": "Aceasta este mai mult decât o aplicație: este un angajament de a ridica generații care Îl cunosc pe Dumnezeu și îi ajută pe alții să-L cunoască.",
+    "closing": "Bine ai venit în P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Dezvoltator și coordonator Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, fondatorul P2P Global"
+  },
+  "AboutPage": {
+    "metaTitle": "Despre noi",
+    "metaDescription": "De ce există P2P, temelia lui teologică și relația lui cu Scriptura și cu biserica locală.",
+    "heroEyebrow": "Despre noi",
+    "heroTitle": "De ce există P2P",
+    "heroSubtitle": "Nu o platformă mai mare. Un instrument credincios pentru un model străvechi.",
+    "prose1Eyebrow": "Temelia teologică",
+    "prose1Heading": "Isus Hristos în centru",
+    "prose1Body": "P2P nu este eroul propriei povești. Nu Îl înlocuiește pe Isus Hristos, Scriptura, Duhul Sfânt, biserica locală sau pe păstorii și conducerea legitimă a bisericii. Există ca unul dintre multele instrumente pe care Dumnezeu le poate folosi ca să-i ajute pe credincioși să învețe, să crească, să meargă alături de alții, să slujească și să se înmulțească.",
+    "prose2Eyebrow": "Cum înțelegem ucenicia",
+    "prose2Heading": "De la om la om, nu de sus în jos",
+    "prose2Body": "Numele nu este întâmplător. P2P pornește de la convingerea că creșterea spirituală se trăiește în relații și în reciprocitate: fiecare învață de la cineva și fiecare, oricât de nou ar fi în credință, are ceva de oferit altcuiva. Un ghid este un frate sau o soră puțin mai înaintați pe drum, nu o autoritate îndepărtată.",
+    "prose3Eyebrow": "Relația cu Scriptura",
+    "prose3Heading": "Ultimul cuvânt îl are Cuvântul",
+    "prose3Body": "Fiecare plan de studiu, fiecare îndemn și fiecare material din P2P are rolul de a-l readuce pe om la Biblia însăși, nu de a-i lua locul. Dacă ceva de aici ar părea vreodată că adaugă la ce spune Scriptura sau o contrazice, Scriptura are întâietate: P2P este un instrument pentru a te apropia de text, niciodată o autoritate deasupra lui.",
+    "prose4Eyebrow": "Relația cu biserica",
+    "prose4Heading": "Un instrument de sprijin, nu un înlocuitor",
+    "prose4Body": "P2P pornește de la premisa că fiecare credincios care îl folosește face parte dintr-o biserică locală, sau este îndrumat spre una, cu propria conducere, propriile rânduieli și o responsabilitate reciprocă reală. Nimic de aici nu este gândit să fie singura comunitate spirituală a cuiva. Vezi cum arată acest lucru în practică pe paginile <churches>Biserici</churches> și <families>Familii</families>.",
+    "prose5Eyebrow": "Privind înainte",
+    "prose5Heading": "O viziune care încă se desfășoară",
+    "prose5Body": "O parte din ce este descris pe acest site reprezintă direcția gândită pentru P2P, nu o afirmație că totul este deja disponibil. Pe măsură ce P2P crește, site-ul va fi actualizat ca să reflecte ce este real și să arate limpede ce urmează.",
+    "prose6Eyebrow": "Oameni, nu mașini",
+    "prose6Heading": "Oamenii îi ajută pe oameni să crească",
+    "prose6Body": "P2P nu prezintă IA ca profesor, mentor, păstor sau evaluator spiritual. Tehnologia slujește relațiilor; nu le înlocuiește."
+  },
+  "VisionPage": {
+    "metaTitle": "Viziune",
+    "metaDescription": "Căci pământul va fi plin de cunoștința slavei Domnului, ca fundul mării de apele care-l acoperă. Viziunea din spatele P2P.",
+    "heroEyebrow": "Viziune",
+    "heroTitle": "Pământul plin de slava Lui",
+    "heroSubtitle": "Habacuc 2:14 nu este un slogan pentru P2P, ci orizontul spre care țintește tot ce facem aici.",
+    "prose1Eyebrow": "De unde pornește totul",
+    "prose1Heading": "O viziune mai mare decât o platformă",
+    "prose1Body1": "În cele din urmă, P2P nu urmărește să construiască o platformă mai mare, mai mulți utilizatori sau un produs mai impresionant. Este vorba despre a lua parte, într-un mod mic, obișnuit și credincios, la răspândirea cunoștinței slavei Domnului în fiecare oraș și în fiecare națiune.",
+    "prose1Body2": "De aceea, măsura succesului nu este niciodată rețeaua în sine, ci întrebarea dacă oamenii ajung cu adevărat să-L cunoască mai profund pe Isus Hristos și ajută pe altcineva să facă la fel.",
+    "prose2Eyebrow": "Isus în centru",
+    "prose2Heading": "Nu lucrarea noastră. Lucrarea Lui.",
+    "prose2Body": "P2P este un instrument: un ansamblu de mijloace și relații care îi ajută pe credincioși să învețe, să crească, să meargă alături de alții, să slujească, să facă ucenici și să se înmulțească. Nu Îl înlocuiește pe Isus, Scriptura, Duhul Sfânt sau biserica locală. Acolo unde această viziune aduce rod, slava Îi aparține Lui, nu unei platforme.",
+    "heroImageAlt": "Soarele răsărind deasupra unei mări liniștite"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Cum funcționează",
+    "metaDescription": "Cum funcționează P2P Global: ucenicie de la om la om, învățare, Biblia, Pomul Viu, ghizii, familiile, bisericile și aplicația P2P.",
+    "heroEyebrow": "Cum funcționează",
+    "heroTitle": "Cum funcționează P2P",
+    "heroSubtitle": "De la primul tău pas până când ajuți pe altcineva să crească.",
+    "proseEyebrow": "Întâi înțelegi, apoi trăiești",
+    "proseHeading": "Site-ul explică. În aplicație participi.",
+    "proseBody": "Fiecare parte a P2P este explicată aici pe înțelesul tuturor, ca atunci când deschizi aplicația să știi deja ce te așteaptă. Citește ce te interesează sau citește totul.",
+    "topicsEyebrow": "Descoperă fiecare parte",
+    "topicsHeading": "Cum se leagă toate părțile"
+  },
+  "BiblePage": {
+    "metaTitle": "Biblia și Studiul Aprofundat",
+    "metaDescription": "Citirea Bibliei este o parte centrală a P2P, cu locul ei propriu în aplicație, iar Studiul Aprofundat oferă o experiență aparte pentru a studia Scriptura mai în profunzime.",
+    "heroEyebrow": "Biblia",
+    "heroTitle": "Cuvântul în centru.",
+    "heroSubtitle": "Citirea Bibliei este o parte centrală a P2P, de aceea are locul ei propriu în aplicație și nu este ascunsă în Învățare.",
+    "prose1Eyebrow": "De ce are locul ei",
+    "prose1Heading": "Scriptura nu este o funcție printre multe altele",
+    "prose1Body": "Fiecare parte a P2P are rolul de a-i readuce pe oameni la Biblia însăși. De aceea Biblia rămâne o zonă principală a aplicației, separată de zona generală Învățare.",
+    "featuresEyebrow": "Citirea Scripturii",
+    "featuresHeading": "În jurul a ce este gândită experiența Bibliei",
+    "features": {
+      "text": {
+        "title": "Textul biblic",
+        "body": "Citește Scriptura însăși, capitol cu capitol."
+      },
+      "audio": {
+        "title": "Biblia audio",
+        "body": "Ascultă Scriptura, acolo unde au fost introduse înregistrări audio licențiate."
+      },
+      "translations": {
+        "title": "Alegerea traducerii",
+        "body": "Alege o traducere a Bibliei dintre cele pe care aplicația are licență să le ofere."
+      },
+      "navigation": {
+        "title": "Navigare pe capitole și versete",
+        "body": "Mergi direct la pasajul pe care îl cauți."
+      },
+      "search": {
+        "title": "Căutare în Scriptură",
+        "body": "Găsește pasaje din toată Scriptura."
+      },
+      "compare": {
+        "title": "Compararea traducerilor",
+        "body": "Citește un pasaj în mai multe traduceri disponibile."
+      },
+      "highlight": {
+        "title": "Evidențiere",
+        "body": "Evidențiază versetele alese."
+      },
+      "deeper": {
+        "title": "Studiu mai profund",
+        "body": "Un drum de la citire la un studiu mai atent al textului."
+      }
+    },
+    "deepEyebrow": "Studiul Aprofundat",
+    "deepHeading": "Un spațiu aparte pentru a merge mai adânc",
+    "deepBody1": "Studiul Aprofundat este o experiență separată în cadrul Studiului biblic. Este diferit de citirea obișnuită a Bibliei: este pentru momentele în care vrei să încetinești și să cercetezi un pasaj mai îndeaproape.",
+    "deepBody2": "Studiul Aprofundat nu înlocuiește citirea obișnuită a Bibliei. Citirea Scripturii în mod regulat, simplu și cu rugăciune rămâne inima drumului.",
+    "availabilityNote": "Traducerile, versiunile și înregistrările audio ale Bibliei apar în aplicație doar acolo unde au fost introduse și licența permite acest lucru. Acest site nu enumeră versiuni anume."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Sămânța încolțește",
+      "body": "Sămânța absoarbe apă și iese din repaus."
+    },
+    "rootTip": {
+      "title": "Vârful activ al rădăcinii",
+      "body": "Primul vârf de rădăcină pătrunde în pământ."
+    },
+    "youngRoots": {
+      "title": "Rădăcini tinere",
+      "body": "Rădăcini fine încep să absoarbă apă și substanțe hrănitoare."
+    },
+    "rootDevelopment": {
+      "title": "Dezvoltarea rădăcinilor",
+      "body": "Sistemul de rădăcini se extinde și ancorează pomul."
+    },
+    "shootEmergence": {
+      "title": "Apariția lăstarului",
+      "body": "Un lăstar verde străpunge pământul spre lumină."
+    },
+    "leafDevelopment": {
+      "title": "Dezvoltarea frunzelor",
+      "body": "Primele frunze adevărate se desfac și încep să hrănească planta."
+    },
+    "branchDevelopment": {
+      "title": "Dezvoltarea ramurilor",
+      "body": "Ramurile se întind și dau formă pomului."
+    },
+    "blossom": {
+      "title": "Înflorire",
+      "body": "Pomul înflorește."
+    },
+    "fruitDevelopment": {
+      "title": "Formarea fructelor",
+      "body": "Florile polenizate se umflă și devin mere."
+    },
+    "matureTree": {
+      "title": "Pom matur",
+      "body": "Un pom matur aduce rod an de an și poartă sămânța pentru ce va urma."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Studiem Împreună",
+    "metaDescription": "Studiem Împreună este o experiență de învățare comună care sprijină Kingdom School, Studiul biblic, Kingdom Stories și întregul drum al învățării.",
+    "heroEyebrow": "Studiem Împreună",
+    "heroTitle": "Învățătura e mai bună împărtășită.",
+    "heroSubtitle": "O experiență de învățare comună care poate sprijini fiecare parte a drumului învățării.",
+    "prose1Eyebrow": "Ce este",
+    "prose1Heading": "Învățare împreună, nu singur în fața conținutului",
+    "prose1Body1": "Studiem Împreună le permite oamenilor să învețe unii alături de alții: să citească, să discute, să pună întrebări și să aplice împreună ce învață. Poate sprijini diferitele zone de învățare din P2P: Kingdom School, Studiul biblic, Kingdom Stories și altele.",
+    "prose1Body2": "Studiem Împreună are propria comunicare în P2P, ca discuția să rămână legată de ceea ce se învață.",
+    "supportsEyebrow": "Unde ajută",
+    "supportsHeading": "Un mod de a învăța, multe domenii",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Parcurgerea împreună a lecțiilor Kingdom School."
+      },
+      "bible": {
+        "title": "Studiul biblic",
+        "body": "Studierea împreună a unui pasaj din Scriptură."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Cunoașterea împreună a poveștii Bisericii."
+      },
+      "community": {
+        "title": "Familii și biserici",
+        "body": "Învățare împreună, ca familie sau ca comunitate a bisericii."
+      }
+    },
+    "privateEyebrow": "Privat în mod implicit",
+    "privateHeading": "Împărtășit, dar nu public",
+    "privateBody": "Grupurile sunt private în mod implicit: au acces doar persoanele care au fost adăugate sau invitate și sunt autorizate. Studiul împreună nu schimbă niciodată felul în care este evaluată învățarea fiecăruia: fiecare unitate de învățare este evaluată tot separat."
+  },
+  "LearningPage": {
+    "metaTitle": "Învățare",
+    "metaDescription": "Cum învață, înțeleg, participă și cresc oamenii prin P2P: experiențele de învățare, Centrul de Învățare și felul în care este evaluată învățarea.",
+    "heroEyebrow": "Învățare",
+    "heroTitle": "O învățare care duce la creștere.",
+    "heroSubtitle": "Înțelegere, participare, evaluare și aplicare: gratuit, în ritmul tău, înrădăcinate în Scriptură și împărtășite cu alții."
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "ISTORIA BIBLICĂ",
+      "body": "Povestea spusă de Scriptură: creația, patriarhii, Israel, regii, profeții și exilul.",
+      "article": [
+        "Biblia spune o singură poveste care se desfășoară în timp. Începe cu Dumnezeu care face cerurile și pământul și cu omenirea creată după chipul Lui, apoi trece repede la realitatea păcatului și a urmărilor lui. De la Geneza 12 povestea se concentrează asupra unui om, Avraam, căruia Dumnezeu i-a promis că prin sămânța lui vor fi binecuvântate toate familiile pământului.",
+        "Această promisiune străbate istoria urmașilor lui Avraam: Isaac, Iacov și Iosif; robia lui Israel în Egipt și ieșirea din Egipt sub conducerea lui Moise; legământul dat la Sinai; intrarea în Canaan și vremea judecătorilor. A urmat regalitatea în Israel, cu Saul, David și Solomon, iar Dumnezeu i-a promis lui David o împărăție veșnică.",
+        "După Solomon, regatul s-a divizat. Profeții au chemat Israelul și Iuda înapoi la credincioșie și au avertizat despre judecată; regatul de nord a căzut sub Asiria, iar mai târziu Ierusalimul a căzut sub Babilon. Totuși, aceiași profeți au vorbit despre restaurare și despre un Împărat care avea să vină, iar după exil o rămășiță s-a întors să rezidească. Vechiul Testament se încheie încă așteptând împlinirea acelei promisiuni."
+      ]
+    },
+    "jesus-christ": {
+      "title": "ISUS HRISTOS",
+      "body": "Cine este Isus, ce a învățat și ce a făcut, moartea și învierea Lui: centrul întregii povești.",
+      "article": [
+        "Cele patru Evanghelii, după Matei, Marcu, Luca și Ioan, spun povestea lui Isus din Nazaret, născut în Betleem și crescut în Galileea. Ele Îl prezintă ca împlinirea promisiunilor făcute lui Avraam și lui David: Mesia, Fiul lui Dumnezeu.",
+        "Isus a vestit că Împărăția lui Dumnezeu s-a apropiat. A chemat ucenici să-L urmeze, a învățat cu autoritate, i-a vindecat pe bolnavi și i-a primit pe păcătoși, și a dedicat o mare parte a slujirii Sale investiției într-un grup mic de doisprezece: un model de ucenicie care a modelat tot ce a urmat.",
+        "Evangheliile acordă cea mai mare atenție ultimei Sale săptămâni: intrarea în Ierusalim, arestarea și răstignirea sub guvernatorul roman Ponțiu Pilat. A treia zi, mărturisesc ele, a înviat din morți și S-a arătat ucenicilor Săi, trimițându-i să facă ucenici din toate neamurile (Matei 28:19-20). Credința creștină se sprijină pe această mărturie: Isus Hristos răstignit, înviat și Domn."
+      ]
+    },
+    "early-church": {
+      "title": "BISERICA PRIMARĂ ȘI APOSTOLII",
+      "body": "Cincizecimea, apostolii și răspândirea Evangheliei, așa cum sunt consemnate în Faptele Apostolilor și în epistolele Noului Testament.",
+      "article": [
+        "Cartea Faptele Apostolilor începe acolo unde se încheie Evangheliile. După înălțarea lui Isus, Duhul Sfânt a fost turnat peste ucenicii Săi la Ierusalim, în ziua Cincizecimii; Petru a predicat și aproape trei mii de oameni au fost botezați (Fapte 2). Primii credincioși stăruiau în învățătura apostolilor, în legătura frățească, în frângerea pâinii și în rugăciuni.",
+        "Prigoana i-a risipit pe credincioși dincolo de Ierusalim, iar Evanghelia a ajuns în Samaria, la un dregător etiopian și în casa sutașului roman Corneliu. Convertirea lui Saul din Tars, apostolul Pavel, a dus la călătorii misionare prin Asia Mică și Grecia, iar în orașe precum Antiohia, Filipi, Corint și Efes s-au înființat biserici.",
+        "Multe dintre epistolele Noului Testament au fost scrise acestor biserici tinere, pentru a învăța învățătura sănătoasă, a corecta greșelile și a încuraja o viață credincioasă. Îndemnul lui Pavel către Timotei, de a încredința ce auzise unor oameni de încredere, care să fie în stare să-i învețe și pe alții (2 Timotei 2:2), exprimă modelul relațional, din generație în generație, care stă în inima P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "CREȘTINISMUL TIMPURIU ȘI PĂRINȚII BISERICII",
+      "body": "Generațiile de după apostoli, care au păzit credința, au formulat-o cu grijă și au transmis-o mai departe.",
+      "article": [
+        "Generațiile care au urmat apostolilor sunt adesea numite primii Părinți ai Bisericii. Unii dintre ei, precum Clement Romanul, Ignatie al Antiohiei și Policarp al Smirnei, au scris pe la începutul secolului al II-lea epistole care se citesc și astăzi și care încurajau bisericile să rămână unite și credincioase sub presiune.",
+        "În secolele al II-lea și al III-lea, autori precum Iustin Martirul, Irineu de Lyon și Tertulian au explicat și au apărat credința împotriva neînțelegerilor și a învățăturilor false. Irineu, în special, a subliniat continuitatea învățăturii apostolilor, transmisă prin biserici.",
+        "După ce creștinismul a fost legalizat în Imperiul Roman, la începutul secolului al IV-lea, Biserica s-a adunat în sinoade pentru a-și formula limpede mărturisirea comună. Sinodul de la Niceea din 325 a afirmat că Fiul este pe deplin Dumnezeu, mărturisire pe care Atanasie a apărat-o cu un mare preț personal. Aceste figuri sunt studiate nu pentru că ar fi fost fără greșeală, ci pentru că au transmis cu credincioșie ce primiseră."
+      ]
+    },
+    "christian-history": {
+      "title": "ISTORIA CREȘTINĂ",
+      "body": "Lunga poveste a Bisericii, de la primele crezuri până astăzi.",
+      "article": [
+        "Povestea Bisericii începe în secolul I cu un grup mic de ucenici la Ierusalim, iar Faptele Apostolilor consemnează cum Evanghelia s-a răspândit repede de-a lungul drumurilor comerciale romane prin călătoriile misionare ale lui Pavel și ale altora, ajungând în câteva decenii în cea mai mare parte a lumii mediteraneene.",
+        "Primele secole au fost marcate de perioade de prigoană romană, dar și de lucrarea răbdătoare de clarificare a învățăturilor de bază ale credinței creștine. Sinoade precum cel de la Niceea (325) și cel de la Calcedon (451) au dat crezurile care se rostesc și astăzi în biserici din toată lumea, afirmând mărturisirea comună a Bisericii despre cine este Isus.",
+        "În secolele următoare, comunitățile monahale au păstrat cunoașterea și Scriptura de-a lungul Evului Mediu; în 1054, Biserica de Răsărit și cea de Apus s-au despărțit oficial; iar Reforma din secolul al XVI-lea, declanșată în 1517 de provocarea adresată Bisericii de Martin Luther la Wittenberg, a reînnoit chemarea la Scriptură ca autoritate supremă a Bisericii. De acolo, Evanghelia a continuat să se răspândească prin mișcările misionare din secolele următoare, iar de aici preia povestea categoria următoare."
+      ]
+    },
+    "revival": {
+      "title": "TREZIRI SPIRITUALE",
+      "body": "Perioade în care Dumnezeu a lucrat în moduri neobișnuite, văzute de mulți.",
+      "article": [
+        "Istoria Bisericii cuprinde perioade repetate în care convingerea reînnoită și rugăciunea s-au răspândit în comunități întregi mai repede decât ar fi putut organiza vreun om. Prima Mare Trezire a cuprins Marea Britanie și coloniile americane în anii 1730-1740, prin predicatori precum George Whitefield și Jonathan Edwards, urmată de a Doua Mare Trezire la începutul anilor 1800.",
+        "Trezirea din Țara Galilor din 1904-1905, legată de un tânăr evanghelist pe nume Evan Roberts, a adus un val de convertiri și de rugăciune publică în toată Țara Galilor, despre care au scris ziarele vremii. La scurt timp, în 1906, a început la Los Angeles trezirea de pe Azusa Street, condusă de William J. Seymour, întâlnire pe care istoricii o consideră în general punctul de pornire al mișcării penticostale moderne din toată lumea.",
+        "Treziri precum cea din Africa de Est, începută în anii 1930, au transformat biserici regionale întregi prin mărturisire, împăcare și o ucenicie reînnoită. Ce au în comun aceste perioade nu este o rețetă, ci credincioși obișnuiți care au răspuns unei conștiențe neobișnuite a apropierii lui Dumnezeu, în moduri care au durat mult după acel moment."
+      ]
+    },
+    "global-church": {
+      "title": "BISERICA DIN TOATĂ LUMEA",
+      "body": "Cum trăiesc aceeași credință credincioși din culturi și continente diferite.",
+      "article": [
+        "Una dintre cele mai importante schimbări din istoria modernă a Bisericii este una geografică: cercetătorii care studiază creștinismul mondial, printre care Center for the Study of Global Christianity și Pew Research Center, documentează de decenii felul în care centrul de greutate al Bisericii s-a mutat dinspre Europa și America de Nord spre Africa, Asia și America Latină, unde a avut loc cea mai rapidă creștere din ultimul secol.",
+        "Asta înseamnă că astăzi creștinul „obișnuit” este mai puțin probabil să fie european sau nord-american decât aproape oricând de la Biserica primară încoace și mai probabil să se închine într-o limbă, un stil și un cadru modelate de o cultură foarte diferită de cele care i-au trimis pe primii misionari moderni.",
+        "Ce ține unită această Biserică mondială, atât de diversă cultural, nu este uniformitatea, ci o mărturisire comună despre Isus Hristos, exprimată în limbi, muzici și forme de adunare remarcabil de diferite. Modelul P2P, de la om la om, reflectă aceeași convingere: credința călătorește prin relații, nu pentru că ar aparține vreunei culturi anume."
+      ]
+    },
+    "missions": {
+      "title": "MISIUNI",
+      "body": "Cei trimiși să ducă Evanghelia dincolo de culturi și granițe.",
+      "article": [
+        "Misiunea creștină pornește din Noul Testament însuși, dar mișcarea misionară modernă este adesea socotită de la William Carey, un cizmar englez devenit misionar, a cărui broșură din 1792 și lucrare ulterioară în India au contribuit la nașterea unui val de societăți misionare protestante care, de-a lungul secolului al XIX-lea, au trimis lucrători în toată lumea.",
+        "Figuri precum Hudson Taylor, care a fondat China Inland Mission în 1865 și a fost printre primii care i-au încurajat pe misionari să adopte îmbrăcămintea și obiceiurile locale în loc să impună cultura occidentală, au influențat felul în care generațiile următoare au gândit trecerea Evangheliei dincolo de culturi: cu respect, nu ca o prelungire a puterii coloniale.",
+        "Astăzi, una dintre cele mai clare tendințe în misiunea mondială este inversarea direcției: bisericile din Africa, Asia și America Latină, multe dintre ele înființate de misionari din secolele al XIX-lea și al XX-lea, trimit acum la rândul lor numeroși misionari în toată lumea, inclusiv înapoi în Occidentul cu tradiție creștină. Misiunea a devenit ceva ce face împreună întreaga Biserică din lume, în toate direcțiile."
+      ]
+    },
+    "people": {
+      "title": "OAMENI",
+      "body": "Figuri a căror credință a modelat Biserica de după ei.",
+      "article": [
+        "Istoria Bisericii este purtată mai departe de oameni concreți, ale căror vieți se studiază și astăzi. Augustin de Hipona (354-430) a modelat teologia occidentală vreme de peste o mie de ani prin convertirea sa și prin scrierile despre har, păcat și natura Bisericii. Atanasie și-a petrecut mare parte din viață apărând înțelegerea niceeană despre Hristos împotriva unei opoziții aprige, cu un preț personal real.",
+        "În secolul al XIII-lea, Francisc de Assisi a întruchipat simplitatea și grija pentru săraci într-un fel care modelează și azi felul în care creștinii se raportează la bunuri și la creație. Reforma i-a dat pe Martin Luther și, mai târziu, pe Jean Calvin, iar trezirea wesleyană din secolul al XVIII-lea, prin John și Charles Wesley, a lăsat în urmă nu doar imnuri care se cântă și azi, ci un întreg model de ucenicie în grupuri mici, construit pe responsabilitate reciprocă.",
+        "Figuri misionare precum Hudson Taylor și Amy Carmichael, care a slujit zeci de ani copii vulnerabili în India, ne amintesc că fidelitatea se măsoară de obicei în decenii de muncă discretă, nu în momente spectaculoase. Niciuna dintre aceste figuri nu a fost fără cusur, dar viețile lor fac parte din moștenirea pe care a primit-o fiecare credincios de astăzi."
+      ]
+    },
+    "movements": {
+      "title": "MIȘCĂRI",
+      "body": "Momente în care ucenicia s-a înmulțit mai repede decât se aștepta oricine.",
+      "article": [
+        "Pe lângă figuri individuale, istoria Bisericii cuprinde mișcări întregi construite în jurul unui anumit fel de a forma ucenici. Monahismul timpuriu, organizat prin Regula lui Benedict de Nursia în secolul al VI-lea, a dat naștere unor comunități rânduite în jurul rugăciunii comune, al muncii și al Scripturii, care au păstrat credința de-a lungul unor secole nesigure.",
+        "În secolul al XVIII-lea, mișcarea metodistă condusă de John Wesley i-a organizat pe cei convertiți în mici „clase” de vreo doisprezece oameni, care se întâlneau săptămânal pentru responsabilitate reciprocă și încurajare în credință. Istoricii consideră că această structură a susținut creșterea rapidă a metodismului, iar modelele de ucenicie de la om la om se inspiră direct din ea și astăzi.",
+        "Mai recent, mișcarea bisericilor de casă, care a susținut Biserica din China prin decenii de restricții, și răspândirea în toată lumea a lucrărilor în campusuri și a modelelor de ucenicie în grupuri mici sau în celule au un fir comun: credința se înmulțește cel mai repede nu doar prin instituții, ci prin credincioși obișnuiți care aleg să investească în câțiva oameni."
+      ]
+    },
+    "persecution": {
+      "title": "PRIGOANĂ ȘI PERSEVERENȚĂ",
+      "body": "Prețul pe care îl plătesc unii credincioși și credința care îi susține.",
+      "article": [
+        "Prigoana face parte din povestea Bisericii încă de la început: Faptele Apostolilor consemnează uciderea cu pietre a lui Ștefan, considerat îndeobște primul martir creștin, iar împărați romani precum Nero și, mai târziu, Dioclețian au dus prigoane organizate în primele trei secole, înainte ca creștinismul să fie legalizat în imperiu.",
+        "Părintele bisericesc Tertulian scria că „sângele martirilor este sămânța creștinilor”, iar istoricii au văzut de atunci acest tipar repetându-se: prigoana a coincis adesea cu creșterea Bisericii, în loc s-o stingă.",
+        "Prigoana creștinilor continuă astăzi în unele părți ale lumii, iar organizații precum Open Doors și Voice of the Martyrs documentează aceste situații în detaliu pentru oricine vrea să le înțeleagă sau să se roage concret. Nu vom pune aici cifre sau afirmații pe care nu le-am verificat, dar avem mereu în vedere această realitate, iar ea modelează felul în care P2P privește rugăciunea pentru Biserica persecutată: ca parte a uceniciei obișnuite, nu ca pe o preocupare separată."
+      ]
+    },
+    "christianity-today": {
+      "title": "CREȘTINISMUL ASTĂZI",
+      "body": "Ce face Dumnezeu în Biserică acum, povestit cu onestitate.",
+      "article": [
+        "Creștinismul rămâne cea mai mare religie din lume ca număr de credincioși și, așa cum arată categoria despre Biserica din toată lumea, regiunile în care crește cel mai repede astăzi se află în Sudul Global, nu în Occidentul cu tradiție creștină, care în multe locuri trece printr-o secularizare continuă, chiar dacă imigrația și mișcările de înnoire aduc propriile schimbări.",
+        "Instrumentele digitale au schimbat felul în care mulți credincioși se apropie de Scriptură, de învățătură și de comunitate, în bine și în rău: aceeași tehnologie care îi permite unui credincios dintr-o țară să studieze alături de un ghid din altă țară poate face ca și credința să pară ceva consumat în singurătate, nu trăit în comunitate. Această tensiune este unul dintre motivele pentru care există P2P: să folosească tehnologia în slujba relațiilor reale, nu în locul lor.",
+        "Nimic din toate acestea nu este o poveste încheiată. Orice s-ar spune despre acest moment din istoria Bisericii, ucenicia obișnuită, un om care îl ajută pe altul să-L urmeze pe Isus, rămâne la fel de la îndemână și la fel de necesară ca în secolul I."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "În Kingdom Stories",
+    "topic": "Tema {n}",
+    "chapterCount": "Capitole: {count}",
+    "readIntroduction": "Citește introducerea",
+    "readChapterOne": "Citește capitolul 1",
+    "body": "Aceasta este o poveste reală din Kingdom Stories, din aplicația P2P Global, cu ilustrațiile și narațiunea originale. Citește și ascultă aici introducerea și capitolul 1; restul poveștii continuă în aplicație.",
+    "heroAlt": "Lumină aurie care străpunge nori întunecați deasupra mării",
+    "coverAlt": "Un peisaj de grădină cu munți, mare, animale și doi oameni: coperta poveștii „Creation: The Beginning of Everything”",
+    "overviewAlt": "Soarele răsărind deasupra unei mări întunecate, sub un cer cu nori",
+    "imageCredit": "Imagine: {credit}",
+    "contents": "Cuprins",
+    "introduction": "Introducere",
+    "chapterLabel": "Capitolul {n}",
+    "onWebsite": "Citește și ascultă aici",
+    "continueInApp": "Continuă în aplicație",
+    "readerLabel": "Cititorul poveștii",
+    "listenIntroduction": "Ascultă introducerea",
+    "listenChapter": "Ascultă acest capitol",
+    "centralTheme": "Tema centrală",
+    "primaryScripture": "Textul biblic principal",
+    "reflection": "Reflecție",
+    "lessons": "Învățături din acest capitol",
+    "reflectionQuestions": "Întrebări de reflecție",
+    "reflectionPrivate": "În aplicație, reflecțiile tale sunt private: doar tu le poți vedea.",
+    "comprehensiveCheck": "Verificarea înțelegerii",
+    "comprehensiveCheckNote": "În aplicație, un alt participant care a terminat acest capitol îți citește răspunsul și îți răspunde: feedbackul vine de la oameni, nu de la IA.",
+    "upNext": "Urmează · Capitolul {n}",
+    "continuesNote": "{remaining, plural, one {Capitolul rămas continuă} few {Celelalte # capitole continuă} other {Celelalte # de capitole continuă}} în aplicația P2P Global, unde poți citi, asculta, reflecta și studia împreună cu alții.",
+    "lockedNote": "Acest capitol continuă în aplicația P2P Global, unde îl poți citi, asculta și unde poți reflecta asupra lui.",
+    "backToChapterOne": "Înapoi la capitolul 1",
+    "moreEyebrow": "Mai multe Kingdom Stories",
+    "moreHeading": "Continuă cu alte povești în aplicație",
+    "inAppBadge": "În aplicație",
+    "closing": "Descoperă povestea. Explorează adevărul. Continuă-ți drumul în aplicația P2P Global.",
+    "cta": "Trăiește Kingdom Stories în aplicație"
   }
 }

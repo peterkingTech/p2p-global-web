@@ -16,6 +16,9 @@ type Props = {
   variant?: "feature" | "card" | "inline" | "poster" | "button";
   tone?: "dark" | "light";
   priority?: boolean;
+  /** The film title's element: "h3" (default) under a section heading; "p" where the card comes before the
+   * section's own h2 in reading order (otherwise the heading levels run backwards). */
+  titleAs?: "h3" | "p";
 };
 
 function PlayIcon({ className = "" }: { className?: string }) {
@@ -30,7 +33,8 @@ function PlayIcon({ className = "" }: { className?: string }) {
  * A film poster (or watch button) that opens the shared FilmPlayer. Nothing
  * loads until the visitor presses play.
  */
-export default function FilmCard({ id, variant = "card", tone = "dark", priority = false }: Props) {
+export default function FilmCard({ id, variant = "card", tone = "dark", priority = false, titleAs = "h3" }: Props) {
+  const Title = titleAs;
   const t = useTranslations("Films");
   const f = films[id];
   const title = t(`items.${id}.title`);
@@ -143,9 +147,9 @@ export default function FilmCard({ id, variant = "card", tone = "dark", priority
     <div className={dark ? "text-paper" : "text-ink"}>
       {poster}
       <div className={variant === "feature" ? "mt-6" : "mt-4"}>
-        <h3 lang="en" dir="ltr" className={variant === "feature" ? "type-section" : "type-card"}>
+        <Title lang="en" dir="ltr" className={variant === "feature" ? "type-section" : "type-card"}>
           {title}
-        </h3>
+        </Title>
         <p className={`mt-2 leading-relaxed ${variant === "feature" ? "type-lead" : "text-sm"} ${dark ? "text-paper/70" : "text-ink/65"}`}>
           {description}
         </p>

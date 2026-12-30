@@ -4,19 +4,20 @@
   },
   "Metadata": {
     "title": "P2P Global — Peer to Peer Global Discipleship Network",
-    "description": "P2P Global ni mtandao wa uanafunzi kutoka mtu hadi mtu unaowaandaa waumini kukua katika Kristo. Kila mtu anajifunza kutoka kwa mtu fulani. Kila mtu anamsaidia mtu fulani kukua. Wenye mizizi katika Maandiko. Yesu katikati. Kwa utukufu wake.",
+    "description": "P2P Global ni mtandao wa uanafunzi kati ya waumini wenzao unaowaandaa waumini kukua katika Kristo. Kila mtu anajifunza kutoka kwa mtu fulani. Kila mtu anamsaidia mtu fulani kukua. Wenye mizizi katika Maandiko. Yesu ndiye kiini. Kwa utukufu wake.",
     "shortDescription": "Kila mtu anajifunza kutoka kwa mtu fulani na kumsaidia mtu fulani kukua."
   },
   "Brand": {
     "tagline": "Kila mtu anajifunza kutoka kwa mtu fulani na kumsaidia mtu fulani kukua.",
-    "positioning": "Kuwaandaa waumini kukua katika Kristo. Kila mtu anajifunza kutoka kwa mtu fulani. Kila mtu anamsaidia mtu fulani kukua. Wenye mizizi katika Maandiko. Yesu katikati. Kwa utukufu wake.",
+    "positioning": "Kuwaandaa waumini kukua katika Kristo. Kila mtu anajifunza kutoka kwa mtu fulani. Kila mtu anamsaidia mtu fulani kukua. Wenye mizizi katika Maandiko. Yesu ndiye kiini. Kwa utukufu wake.",
     "centerLine1": "Si kazi yetu. Ni kazi yake.",
     "centerLine2": "Si utukufu wetu. Ni utukufu wake.",
-    "centerLine3": "Yesu Kristo katikati."
+    "centerLine3": "Yesu Kristo ndiye kiini.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Maono",
-    "howItWorks": "Jinsi Inavyofanya Kazi",
+    "howItWorks": "Jinsi inavyofanya kazi",
     "learning": "Kujifunza",
     "stories": "Kingdom Stories",
     "explore": "Gundua P2P",
@@ -28,7 +29,13 @@
     "discipleship": "Uanafunzi",
     "community": "Jamii",
     "films": "Filamu",
-    "questions": "Maswali"
+    "questions": "Maswali",
+    "exploreShort": "Gundua",
+    "searchLabel": "Tafuta na ugundue P2P",
+    "searchPlaceholder": "Tafuta sura na Kingdom Stories",
+    "noResults": "Hakuna matokeo. Jaribu neno jingine.",
+    "results": "Matokeo: {count}",
+    "backToTop": "Rudi juu"
   },
   "Footer": {
     "groupUnderstand": "Elewa P2P",
@@ -36,7 +43,7 @@
     "groupCommunity": "Jamii",
     "groupAbout": "Kuhusu",
     "vision": "Maono",
-    "howItWorks": "Jinsi Inavyofanya Kazi",
+    "howItWorks": "Jinsi inavyofanya kazi",
     "discipleship": "Uanafunzi",
     "missions": "Umisheni",
     "kingdomStories": "Kingdom Stories",
@@ -66,12 +73,12 @@
     "titleLine1": "Kila mtu anajifunza kutoka kwa mtu fulani.",
     "titleLine2": "Kila mtu anamsaidia mtu fulani kukua.",
     "tagline1": "Kuwaandaa waumini kukua katika Kristo.",
-    "tagline2": "Wenye mizizi katika Maandiko. Yesu katikati. Kwa utukufu wake.",
-    "description": "P2P Global ni mtandao wa uanafunzi kutoka mtu hadi mtu — watu wanaowasaidia wengine kukua kupitia Maandiko, kujifunza, mahusiano, utendaji na huduma.",
+    "tagline2": "Wenye mizizi katika Maandiko. Yesu ndiye kiini. Kwa utukufu wake.",
+    "description": "P2P Global ni mtandao wa uanafunzi kati ya waumini wenzao — watu wanaowasaidia wengine kukua kupitia Maandiko, kujifunza, mahusiano, utendaji na huduma.",
     "ctaExperience": "Jionee P2P",
     "ctaVision": "Gundua maono",
     "understandLine1": "Tovuti hii inakusaidia kuielewa P2P.",
-    "understandLine2": "Programu ndipo unapoijionea.",
+    "understandLine2": "Katika programu ndipo unapoijionea.",
     "discoverJourney": "Gundua safari ↓",
     "imageAlt": "Watu wameketi kwa duara wakijifunza pamoja Biblia zilizofunguliwa"
   },
@@ -86,15 +93,15 @@
     "steps": {
       "learn": {
         "title": "Jifunze kutoka kwa mtu",
-        "body": "Kila mshiriki hutembea pamoja na mwelekezi — ndugu wa kiume au wa kike katika imani anayeshiriki alichojifunza na kusaidia kuelewa na kutenda Maandiko."
+        "body": "Kila mshiriki hutembea pamoja na mwelekezi — mwamini mwenzake anayeshiriki alichojifunza na kumsaidia kuelewa na kutenda Maandiko."
       },
       "grow": {
         "title": "Kua katika Kristo",
-        "body": "Ukuaji una mizizi katika Maandiko na huonekana maishani: mafunzo yanayoeleweka, kutendwa na kuishiwa katika huduma."
+        "body": "Ukuaji una mizizi katika Maandiko na huonekana maishani: mafunzo yanayoeleweka, yanayotendwa na kudhihirishwa katika huduma."
       },
       "guide": {
         "title": "Msaidie mtu kukua",
-        "body": "Ulichopokea, unampa mwingine. Kadiri muda unavyokwenda, kila mshiriki huweza kutembea pamoja na mtu mwingine — kwa mfano wa 2 Timotheo 2:2."
+        "body": "Ulichopokea, unampa mwingine. Kwa wakati wake, kila mshiriki anafikia hatua ya kutembea pamoja na mtu mwingine — kwa mfano wa 2 Timotheo 2:2."
       }
     },
     "notEyebrow": "Kile ambacho P2P haichukui nafasi yake",
@@ -130,7 +137,7 @@
       "description": "Kutembea pamoja na mtu — na kuweza kumwongoza mtu mwingine."
     },
     "studyTogether": {
-      "title": "Tujifunze pamoja",
+      "title": "Tujifunze Pamoja",
       "description": "Uzoefu wa pamoja wa kujifunza unaosaidia kila eneo la kujifunza."
     },
     "generationalForest": {
@@ -143,14 +150,14 @@
     },
     "prayer": {
       "title": "Maombi",
-      "description": "Maombi yaliyofumwa katika uanafunzi wa kila siku, yanapatikana katika programu chini ya «Zaidi»."
+      "description": "Maombi kama sehemu ya uanafunzi wa kila siku, yanayopatikana katika programu chini ya Zaidi."
     },
     "profile": {
       "title": "Wasifu wangu",
       "description": "Safari yako mahali pamoja — Mti wako Ulio Hai, hatua yako ya ukuaji na hatua zako muhimu."
     },
     "grain": {
-      "title": "Nafaka na Mialiko",
+      "title": "Chembe na Mialiko",
       "description": "Kuwaalika wengine katika safari — ni ushuhuda, si alama."
     },
     "learning": {
@@ -159,14 +166,14 @@
     }
   },
   "JesusCenter": {
-    "heading": "Yesu Kristo katikati.",
+    "heading": "Yesu Kristo ndiye kiini.",
     "body": "P2P si shujaa wa hadithi hii. Ni chombo kinachowasaidia waumini kujifunza, kukua, kutembea na wengine, kutumika na kuzidishwa. Haichukui nafasi ya Yesu Kristo, Maandiko, Roho Mtakatifu, kanisa la mahali, wala wachungaji na viongozi ambao Mungu amelipa Kanisa lake."
   },
   "Scripture": {
     "vision": {
       "eyebrow": "Maono",
       "reference": "Habakuki 2:14",
-      "text": "Kwa maana dunia itajazwa maarifa ya utukufu wa Bwana, kama maji yaifunikavyo bahari."
+      "text": "Kwa maana dunia itajazwa maarifa ya utukufu wa BWANA, kama maji yaifunikavyo bahari."
     },
     "mission": {
       "eyebrow": "Utume",
@@ -176,7 +183,7 @@
     },
     "gifts": {
       "reference": "1 Petro 4:10",
-      "text": "Kila mmoja wenu na atumie karama aliyopokea kuwahudumia wengine, kama mawakili wema wa neema ya Mungu."
+      "text": "Kila mmoja na atumie karama aliyoipata kwa kuhudumiana, kama mawakili wema wa neema ya Mungu iliyo ya namna nyingi."
     }
   },
   "SeedToNationsSection": {
@@ -193,12 +200,12 @@
     "tree": {
       "stage": "Inakuwa mti",
       "title": "INAKUWA MTI",
-      "body": "Wenye mizizi katika mafundisho. Ukikua katika imani. Uanafunzi si kukusanya taarifa tu — mizizi inaingia ndani, tabia inakua, imani inakomaa."
+      "body": "Una mizizi katika mafundisho. Unakua katika imani. Uanafunzi si kukusanya taarifa tu — mizizi inaingia ndani, tabia inakua, imani inakomaa."
     },
     "forest": {
       "stage": "Miti inakuwa msitu",
       "title": "MITI INAKUWA MSITU",
-      "body": "Wanafunzi huzidishwa kizazi hadi kizazi. Mwanafunzi mmoja humsaidia mwingine, naye humsaidia mwingine. Mchakato unakuwa wa vizazi."
+      "body": "Wanafunzi huongezeka kizazi hadi kizazi. Mwanafunzi mmoja humsaidia mwingine, naye humsaidia mwingine. Ndivyo inavyoendelea kizazi baada ya kizazi."
     },
     "continents": {
       "stage": "Misitu inaenea mabara",
@@ -230,15 +237,15 @@
       },
       "theyHelp": {
         "title": "WAO WANAMSAIDIA MTU KUKUA",
-        "body": "Kizazi cha pili cha uanafunzi kinaanza."
+        "body": "Hapa ndipo kizazi cha pili cha wanafunzi kinapoanza."
       },
       "multiply": {
         "title": "WANAFUNZI WANAZIDISHWA",
-        "body": "Athari ya vizazi inapanuka."
+        "body": "Matunda yake yanaenea kizazi hadi kizazi."
       },
       "nations": {
         "title": "MATAIFA",
-        "body": "Maono: dunia iliyojaa maarifa ya utukufu wa Bwana."
+        "body": "Maono: dunia iliyojaa maarifa ya utukufu wa BWANA."
       }
     },
     "ctaPeerGuide": "Waelekezi",
@@ -280,13 +287,13 @@
       },
       "forestNations": {
         "title": "MSITU WA MATAIFA",
-        "body": "Maono ya Habakuki 2:14 — upeo wa maono, si dai kuhusu ufikiaji wa sasa."
+        "body": "Maono ya Habakuki 2:14 — lengo la kiwango cha maono, si dai kwamba tayari tumefika huko."
       }
     }
   },
   "BodyOfChristEngine": {
     "eyebrow": "Kila muumini ana karama",
-    "heading": "Injini ya Mwili wa Kristo",
+    "heading": "Mwili wa Kristo ukitenda kazi",
     "intro": "Mwili wa Kristo una viungo vingi, na waumini wana karama tofauti. Unachojifunza kinaweza kuunda jinsi unavyotumika, na maarifa, uzoefu na ujuzi ambao Mungu amekupa vinaweza kumtia nguvu mtu mwingine. Uanafunzi unakuwa huduma — na huduma ni uwakili mwaminifu, si cheo.",
     "exampleEyebrow": "Kielelezo — Mfano",
     "exampleHeading": "Karama yako inaweza kumhudumia mtu",
@@ -366,7 +373,7 @@
   "KingdomServiceNetwork": {
     "eyebrow": "Maono ya jinsi waumini wanavyotumika",
     "heading": "Karama yako inaweza kukidhi hitaji",
-    "intro": "Mwili wa Kristo una nguvu zaidi watu wanapouliza si tu «Ninaweza kupokea nini?» bali pia «Ninaweza kutoa nini?»",
+    "intro": "Mwili wa Kristo una nguvu zaidi watu wanapouliza si tu \"Ninaweza kupokea nini?\" bali pia \"Ninaweza kutoa nini?\"",
     "lookingForHelp": "Kutafuta msaada",
     "offeringGift": "Kutoa karama yako",
     "queries": {
@@ -388,7 +395,7 @@
     "disclaimer": "Hii ni mifano inayoonyesha maono, si orodha inayofanya kazi. P2P si soko la kibiashara, si jukwaa la kazi huru, wala si orodha ya huduma za kulipia — kiini chake ni huduma, uwakili na kuwasaidia wengine. Kipengele chochote cha kugundua karama kingehitaji ulinzi, faragha na usimamizi unaolingana na kinachotolewa."
   },
   "Ecosystem": {
-    "eyebrow": "Mahali uanafunzi unapoishiwa",
+    "eyebrow": "Mahali uanafunzi unapotendeka",
     "heading": "Familia. Makanisa. Jamii.",
     "intro": "Uanafunzi ni wa kimahusiano. P2P inausaidia pale ambapo watu tayari wanahusika — nyumbani, katika kanisa la mahali, na katika jamii wanazozitumikia.",
     "explore": "Chunguza",
@@ -470,7 +477,7 @@
         "body": "Kujifunza hadithi ya watu wa Mungu — kuanzia historia ya Biblia na maisha ya Yesu hadi Kanisa la kwanza, historia ya Kikristo na kuenea kwa injili."
       },
       "studyTogether": {
-        "title": "Tujifunze pamoja",
+        "title": "Tujifunze Pamoja",
         "body": "Kujifunza pamoja na wengine, ili uelewa ushirikiwe, upimwe na utendwe — si kutumiwa peke yako tu."
       }
     },
@@ -479,7 +486,7 @@
   },
   "AppExperience": {
     "eyebrow": "Elewa hapa. Jionee katika programu.",
-    "heading": "Mahali P2P inapoishiwa",
+    "heading": "Mahali P2P inapotekelezwa maishani",
     "body": "Tovuti hii inaeleza P2P. Katika programu ya simu ndipo watu wanaposhiriki kwa kweli — katika Maandiko, kujifunza, mahusiano, maombi, familia na kanisa. Hizi ndizo sehemu zake kuu:",
     "areas": {
       "home": {
@@ -525,10 +532,10 @@
   },
   "Films": {
     "metaTitle": "Filamu kuhusu P2P",
-    "metaDescription": "Filamu fupi kumi na moja zinazotambulisha P2P Global — maono, waelekezi, makanisa, familia, Biblia, kujifunza na maisha yanayotokana nayo.",
+    "metaDescription": "Filamu fupi kumi na moja zinazotambulisha P2P Global — maono, waelekezi, makanisa, familia, Biblia, kujifunza na kuyaishi.",
     "heroEyebrow": "Kuhusu P2P",
     "heroTitle": "Gundua maono, kusudi na uzoefu wa P2P Global.",
-    "heroSubtitle": "Filamu kumi na moja — kuanzia «The Habakkuk 2:14 Movement» hadi jinsi kujifunza kunavyokuwa maisha.",
+    "heroSubtitle": "Filamu kumi na moja — kuanzia \"The Habakkuk 2:14 Movement\" hadi jinsi kujifunza kunavyogeuka kuwa maisha.",
     "featuredEyebrow": "Filamu maalum",
     "groupEyebrow": "Sehemu ya {n}",
     "groups": {
@@ -557,11 +564,11 @@
       },
       "03": {
         "title": "Karibu P2P",
-        "description": "Karibu P2P na uzoefu wa msingi wa mtandao."
+        "description": "Ukaribisho wa P2P na uzoefu wa msingi wa mtandao."
       },
       "04": {
         "title": "Mwelekezi ni nani?",
-        "description": "Kuambatana kutoka mtu hadi mtu: uhusiano kati ya mwelekezi na mwanafunzi, na jinsi mahusiano ya uanafunzi yanavyofanya kazi."
+        "description": "Uelekezi wa mwamini mwenzako: uhusiano kati ya mwelekezi na anayejifunza, na jinsi mahusiano ya uanafunzi yanavyofanya kazi."
       },
       "05": {
         "title": "Kanisa linalofanya wanafunzi",
@@ -572,7 +579,7 @@
         "description": "Uzoefu wa Biblia katika P2P, na mafunzo ya kina kwa uelewa wa ndani zaidi."
       },
       "07": {
-        "title": "Kujifunza na P2P",
+        "title": "Kujifunza katika P2P",
         "description": "Jinsi kujifunza kunavyofanya kazi katika P2P."
       },
       "08": {
@@ -604,7 +611,7 @@
       "learn": [
         "Hitaji la kiroho, na wito wa kulijua na kuliishi Neno la Mungu.",
         "Jukumu letu la kulipitisha kwa wengine — kupitia mahusiano na kizazi hadi kizazi.",
-        "Maono ya dunia iliyojaa maarifa ya utukufu wa Bwana."
+        "Maono ya dunia iliyojaa maarifa ya utukufu wa BWANA."
       ],
       "action": "Tazama filamu zote"
     },
@@ -626,8 +633,8 @@
     },
     "04": {
       "learn": [
-        "Mwelekezi ni nani, na kwa nini kuambatana kutoka mtu hadi mtu kupo.",
-        "Uhusiano kati ya mwelekezi na mwanafunzi, na jinsi unavyosaidia uanafunzi.",
+        "Mwelekezi ni nani, na kwa nini uelekezi wa mwamini mwenzako upo.",
+        "Uhusiano kati ya mwelekezi na anayejifunza, na jinsi unavyosaidia uanafunzi.",
         "Kwamba mwelekezi kamwe hachukui nafasi ya Kristo, Maandiko, Roho Mtakatifu au kanisa la mahali."
       ],
       "action": "Ona jinsi uanafunzi unavyozidishwa"
@@ -638,7 +645,7 @@
         "Jinsi jamii ya kanisa inavyojifunza na kukua pamoja.",
         "Jinsi P2P inavyolitumikia kanisa la mahali badala ya kuchukua nafasi yake."
       ],
-      "action": "Litambulishe kanisa lako kwa P2P"
+      "action": "Leta P2P kanisani kwako"
     },
     "06": {
       "learn": [
@@ -702,11 +709,11 @@
     "languagesLabel": "Sauti na manukuu",
     "voice": "Sauti",
     "subtitles": "Manukuu",
-    "off": "Zima",
+    "off": "Imezimwa",
     "original": "asili",
     "man": "mwanamume",
     "woman": "mwanamke",
-    "done": "Imekamilika",
+    "done": "Sawa",
     "speedTitle": "Kasi ya kucheza",
     "speedLabel": "Kasi ya kucheza {speed}x",
     "normal": "Kawaida",
@@ -726,5 +733,1150 @@
     "englishOnly": "Filamu hii iko kwa Kiingereza. Lugha nyingine zitaonekana hapa zitakapochapishwa.",
     "audioMissing": "Sauti kwa {lang} bado haipatikani — sauti ya asili pamoja na manukuu kwa {lang}.",
     "allMissing": "Video hii bado haipatikani kwa {lang} — sauti ya asili na manukuu ya Kiingereza."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Msitu wa Vizazi",
+    "metaDescription": "Jinsi uanafunzi unavyozidi kupitia vizazi vya mahusiano — kanuni ya 2 Timotheo 2:2.",
+    "heroEyebrow": "Msitu wa Vizazi",
+    "heroTitle": "Uanafunzi kizazi hadi kizazi.",
+    "heroSubtitle": "Mtu mmoja anamsaidia mwingine kukua — naye anamsaidia mtu mwingine tena.",
+    "prose1Eyebrow": "Unachowakilisha",
+    "prose1Heading": "Msitu wa mahusiano",
+    "prose1Body": "Mti Ulio Hai unaonyesha ukuaji wa mshiriki mmoja. Msitu wa Vizazi unawakilisha mahusiano kati ya washiriki na jinsi uanafunzi unavyozidi kizazi hadi kizazi — watu waliomsaidia mtu kukua, na watu ambao nao wanawasaidia.",
+    "layersEyebrow": "Kanuni ya vizazi",
+    "layersHeading": "2 Timotheo 2:2, kizazi kimoja baada ya kingine",
+    "prose2Eyebrow": "Picha ya kweli",
+    "prose2Heading": "Mahusiano, si ubao wa alama",
+    "prose2Body": "Msitu wa Vizazi si ramani ya watu au mataifa yaliyofikiwa, wala si kipimo cha umuhimu wa mtu yeyote. Unawakilisha mahusiano halisi ya uanafunzi. P2P haitadai ufikiaji au matokeo ambayo hayajathibitishwa."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Mtu mmoja anajifunza",
+      "detail": "Mtu anapokea kile anachoshirikishwa — Maandiko, uelewa na kutiwa moyo."
+    },
+    "grows": {
+      "label": "Mtu mmoja anakua",
+      "detail": "Mafunzo hayo yanatia mizizi na kutendwa maishani na katika huduma."
+    },
+    "helps": {
+      "label": "Mtu mmoja anamsaidia mwingine kukua",
+      "detail": "Yule aliyekua sasa anatembea pamoja na mtu mwingine."
+    },
+    "continues": {
+      "label": "Naye anamsaidia mtu mwingine kukua",
+      "detail": "Mfano unaendelea, na kizazi kinachofuata cha wanafunzi kinaanza."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Chembe na Mialiko",
+    "metaDescription": "Kumbukumbu yako binafsi ya mavuno, na jinsi ya kuwaalika wengine kwenye Kingdom School.",
+    "heroEyebrow": "Chembe na Mialiko",
+    "heroTitle": "Chembe ya ngano inayoanguka ardhini.",
+    "heroSubtitle": "Kumbukumbu yako binafsi ya wale uliowaalika katika safari hii — na matunda yanayofuata.",
+    "prose1Eyebrow": "Chembe ni nini",
+    "prose1Heading": "Si alama. Ni ushuhuda.",
+    "prose1Body1": "Kila mtu anayejiunga na P2P Global kupitia kiungo chako binafsi cha mwaliko anaongeza Chembe moja kwenye wasifu wako. Msingi wake ni Yohana 12:24 — chembe ya ngano ikianguka ardhini ikafa, hutoa mazao mengi. Chembe si namba ya mashindano wala sarafu ya kutumia. Ni kumbukumbu tulivu na ya kudumu ya wale uliowaleta katika safari pamoja nawe.",
+    "prose1Body2": "Kiungo chako binafsi cha mwaliko kiko kwenye wasifu wako. Mshirikishe mtu, na akijiunga, hiyo ni Chembe — kumbukumbu ndogo na mahususi ya mtu mmoja zaidi anayetembea sasa katika njia hii."
+  },
+  "ProfilePage": {
+    "metaTitle": "Wasifu wangu",
+    "metaDescription": "Wasifu wangu unaleta pamoja safari ya uanafunzi ya mshiriki — ikiwa ni pamoja na Mti wake Ulio Hai, hatua yake ya ukuaji na hatua zake muhimu.",
+    "heroEyebrow": "Wasifu wangu",
+    "heroTitle": "Safari yako, mahali pamoja.",
+    "heroSubtitle": "Mtazamo wako binafsi wa ukuaji wako — si maonyesho mbele ya watu.",
+    "prose1Eyebrow": "Ni nini",
+    "prose1Heading": "Kumbukumbu binafsi ya ukuaji",
+    "prose1Body": "Wasifu wangu ni mojawapo ya sehemu kuu za programu. Unaleta pamoja safari yako ya uanafunzi, ikiwa ni pamoja na Mti wako Ulio Hai na hatua muhimu zinazoonyesha jinsi unavyokua — ulichofikia, na kilicho mbele yako.",
+    "featuresEyebrow": "Kwenye wasifu wako",
+    "featuresHeading": "Wasifu wangu unaleta pamoja nini"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Mti wako Ulio Hai",
+      "body": "Picha ya ukuaji wako katika uanafunzi na ushahidi ulio nyuma yake."
+    },
+    "stage": {
+      "title": "Hatua yako ya ukuaji",
+      "body": "Mahali ulipo katika safari, kuanzia Mbegu Iliyolala na kuendelea — na kwa nini."
+    },
+    "milestones": {
+      "title": "Hatua muhimu",
+      "body": "Ulichofikia, kilichobaki, na jinsi ushiriki, kujifunza, utendaji na huduma vinavyochangia kila kimoja."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Maombi",
+    "metaDescription": "Sala ya Mwenye Dhambi, maktaba ya maombi, kiunda ukiri, na shajara ya maombi ndani ya P2P Global.",
+    "heroEyebrow": "Maombi",
+    "heroTitle": "Maombi yamejengwa ndani ya programu, si kuongezwa pembeni.",
+    "heroSubtitle": "Maombi kama sehemu ya uanafunzi wa kila siku — karibu nawe, si yamefichwa.",
+    "prose1Eyebrow": "Kwa nini yapo hapa",
+    "prose1Heading": "Maombi yanakuwa ushiriki",
+    "prose1Body": "Uanafunzi bila maombi ni taarifa tu. Katika programu, Maombi yanapatikana chini ya Zaidi — karibu nawe pamoja na kila kitu kingine, kama sehemu ya uanafunzi wa kila siku.",
+    "toolsEyebrow": "Zana za maombi",
+    "toolsHeading": "Njia nne za kuomba"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Sala ya Mwenye Dhambi",
+      "body": "Ukurasa mtakatifu — unaopatikana wakati wote. Sala ya kujitoa kwa yeyote anayetaka kuanza na Yesu au kumrudishia maisha yake upya. Ukiiomba, unaweza kumjulisha mwelekezi wako mara moja."
+    },
+    "library": {
+      "title": "Maktaba ya maombi",
+      "body": "Makundi manne — Neema na Rehema, Kibali, Uponyaji, na Ukiri na Matamko. Maombi ya kibiblia yaliyojengwa juu ya Maandiko, yanayopatikana wakati wowote."
+    },
+    "confessionBuilder": {
+      "title": "Kiunda ukiri",
+      "body": "Tunga ukiri wako binafsi wa kila siku. Chagua maandiko. Yapange. Weka kikumbusho cha asubuhi. Amka ukikutana na maneno yako mwenyewe ya imani."
+    },
+    "journal": {
+      "title": "Shajara ya maombi",
+      "body": "Andika maombi yako. Yawekee alama yanapojibiwa. Maombi yako yaliyojibiwa yanakuwa kumbukumbu yako binafsi ya ushuhuda — ushahidi wa uaminifu wa Mungu katika maisha yako mwenyewe."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Waelekezi",
+    "metaDescription": "Mwelekezi ni nani, jinsi uhusiano huu unavyofanya kazi, na jinsi kila mshiriki anavyoweza kufikia hatua ya kumwongoza mtu mwingine.",
+    "heroEyebrow": "Waelekezi",
+    "heroTitle": "Mtu anayetembea kando yako.",
+    "heroSubtitle": "Mwamini mwenzako anayeshiriki alichojifunza — na anayekusaidia kufikia hatua ya kumsaidia mtu mwingine.",
+    "prose1Eyebrow": "Mwelekezi ni nani",
+    "prose1Heading": "Mwenzako, anayetembea pamoja nawe",
+    "prose1Body": "Paulo alimfundisha Timotheo. Timotheo naye alipaswa kuwakabidhi watu waaminifu kile alichopokea, nao wangewafundisha wengine pia. Mnyororo huo ulikuwa wa kimahusiano, si wa kitaasisi — na P2P ipo ili kufanya mfano huo uwezekane leo kwa vitendo.",
+    "whatTheyDoEyebrow": "Wanachofanya",
+    "whatTheyDoHeading": "Kazi ya mwelekezi",
+    "relationshipEyebrow": "Jinsi uhusiano unavyofanya kazi",
+    "relationshipHeading": "Wazi, na wa kudumu",
+    "churchEyebrow": "Pamoja na kanisa",
+    "churchHeading": "Si mbadala wa uongozi wa kichungaji",
+    "churchBody": "Uhusiano wa mwelekezi unalisaidia kanisa la mahali. Hauchukui nafasi ya wachungaji, walezi wa kiroho au uongozi halali wa kanisa, na kamwe hauchukui nafasi ya malezi ambayo kusanyiko la mahali hutoa.",
+    "becomingEyebrow": "Kuwa mwelekezi",
+    "becomingHeading": "Ulichopokea, unampa mwingine"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Mwelekezi ni mshiriki mwenzako anayetembea pamoja na mshiriki mwingine katika safari yake ya uanafunzi. Si mchungaji, na si mwenye mamlaka juu yako — ni mwenzako anayeshiriki alichojifunza.",
+    "whatTheyDo": [
+      "Hutembea pamoja na mshiriki mwingine",
+      "Hushiriki alichojifunza",
+      "Humsaidia mwenzake kuelewa na kutenda Maandiko",
+      "Humtia moyo aendelee kujifunza na kukua",
+      "Humsaidia mshiriki kufikia hatua ya kumwongoza mtu mwingine"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Mwelekezi mmoja kwa wakati mmoja",
+        "body": "Kila mshiriki ana mwelekezi mmoja tu kwa wakati mmoja, ili uhusiano ubaki wazi."
+      },
+      "multiple": {
+        "title": "Mwelekezi anaweza kutembea na wengi",
+        "body": "Mwelekezi anaweza kumsaidia zaidi ya mshiriki mmoja."
+      },
+      "many": {
+        "title": "Wengine pia wanachangia",
+        "body": "Watu wengine — wakiwemo wachungaji na walezi wa kiroho — wanaweza pia kuchangia ukuaji wa mshiriki, huku uhusiano mkuu na mwelekezi ukibaki wazi."
+      },
+      "lasting": {
+        "title": "Ukuaji haufutwi kamwe",
+        "body": "Kubadilisha mwelekezi hakufuti ukuaji wa mshiriki. Historia ya ukuaji wake na mchango wake inabaki."
+      }
+    },
+    "becomingAGuide": "Lengo la kila uhusiano wa mwelekezi ni kwamba mshiriki afikie hatua ya kumwongoza mtu mwingine. Mtu mmoja anajifunza. Mtu mmoja anakua. Mtu mmoja anamsaidia mwingine kukua. Naye anamsaidia mtu mwingine kukua. Huu ndio mfano wa 2 Timotheo 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Ujumbe na P2P Mail",
+    "metaDescription": "Mazungumzo ya faragha, vikundi vya faragha, mawasiliano ya familia na kanisa, simu, na sanduku rasmi la barua P2P Mail.",
+    "heroEyebrow": "Ujumbe",
+    "heroTitle": "Mawasiliano yanayohudumia uanafunzi.",
+    "heroSubtitle": "Mazungumzo ya faragha na mahusiano — yaliyoundwa kwa ajili ya kutembea pamoja, si kwa ajili ya mtiririko wa mitandao ya kijamii.",
+    "featuresEyebrow": "Njia za kuwasiliana",
+    "featuresHeading": "Ujumbe, vikundi na simu",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Sanduku rasmi la barua la P2P",
+    "mailBody1": "P2P Mail ni eneo rasmi la mawasiliano ya ndani lililo ndani ya Ujumbe. Hapo ndipo mawasiliano rasmi kutoka P2P yanapopokelewa — yakiwa tofauti na mazungumzo yako binafsi.",
+    "mailBody2": "P2P Mail si akaunti ya kawaida ya barua pepe, wala si mbadala wa huduma za barua pepe za nje.",
+    "crisisBody": "P2P ni mtandao wa uanafunzi kati ya waumini wenzao, si huduma ya dharura. Yeyote aliye katika hatari ya haraka au katika dharura anapaswa kuwasiliana moja kwa moja na huduma za dharura za eneo lake au na mtaalamu mwenye leseni."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Ujumbe wa ana kwa ana",
+      "body": "Mazungumzo ya faragha na watu unaotembea nao, akiwemo mwelekezi wako."
+    },
+    "groups": {
+      "title": "Vikundi vya faragha",
+      "body": "Vikundi ni vya faragha kwa chaguo-msingi — ni watu walioongezwa au kualikwa tu, na walioidhinishwa, wanaoweza kuvifikia."
+    },
+    "familyChurch": {
+      "title": "Familia na kanisa",
+      "body": "Mawasiliano kwa Mduara wako wa Familia na jamii ya kanisa lako."
+    },
+    "studyTogether": {
+      "title": "Tujifunze Pamoja",
+      "body": "Mazungumzo yanayohusiana na mnachojifunza pamoja."
+    },
+    "audio": {
+      "title": "Simu za sauti",
+      "body": "Ongea na watu unaotembea nao."
+    },
+    "video": {
+      "title": "Simu za video",
+      "body": "Onaneni uso kwa uso, popote mlipo."
+    },
+    "group": {
+      "title": "Simu za kikundi",
+      "body": "Simu na watu kadhaa, pale huduma hii inapopatikana."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School ni mafunzo ya Ufalme yaliyopangwa ya P2P, yakianza na Core Foundations — masomo zaidi ya 180, na yanaongezeka.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Msingi imara wa kibiblia.",
+    "heroSubtitle": "Mafunzo ya Ufalme yaliyopangwa — masomo, tathmini na mafunzo ya kina zaidi, bure na kwa kasi yako mwenyewe.",
+    "prose1Eyebrow": "Mazingira ya kujifunza",
+    "prose1Heading": "Njia nyingi za kujifunza. Mwelekeo mmoja.",
+    "prose1Body": "Kujifunza katika P2P hakuishii kwenye kozi moja au aina moja ya maudhui. Sehemu ya Kujifunza katika programu inaleta pamoja uzoefu kadhaa. Biblia si mojawapo — ni sehemu kuu yenye mahali pake kando ya Kujifunza. Kila kitu kinaelekea lengo moja: kuyaelewa Maandiko na kuyaishi.",
+    "experiencesEyebrow": "Ndani ya Kujifunza",
+    "experiencesHeading": "Jinsi uzoefu wa kujifunza unavyohusiana",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Mafunzo ya uanafunzi yaliyopangwa. Yanaanza na Core Foundations na kuendelea na mafunzo mengine ya Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Kujifunza hadithi ya watu wa Mungu — historia ya Biblia, Yesu Kristo, Kanisa la kwanza, historia ya Kikristo na kuenea kwa injili."
+      },
+      "learningCentre": {
+        "title": "Kituo cha Mafunzo",
+        "body": "Mahali mafunzo yako yanapopangwa, ili uone unachopaswa kufanya baadaye na kinachosubiri kukaguliwa."
+      },
+      "studyTogether": {
+        "title": "Tujifunze Pamoja",
+        "body": "Kujifunza pamoja na wengine, sambamba na uzoefu mwingine wa kujifunza unaoongozwa."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Masomo zaidi ya 180, na yanaongezeka.",
+    "foundationsBody1": "Core Foundations ni mtaala mkuu wa uanafunzi wa Kingdom School. Una masomo zaidi ya 180 katika kozi tatu, na yanaongezeka. Unafuatiliwa tangu mwanzo kabisa wa safari ya ukuaji ya mshiriki.",
+    "foundationsBody2": "Core Foundations ni msingi, si mstari wa mwisho. Watu wanaendelea kujifunza zaidi ya hapo — kupitia mafunzo mengine ya Kingdom School, usomaji na mafunzo ya Biblia, Kingdom Stories, mipango ya kujifunza na uzoefu mwingine wa kujifunza.",
+    "coursesLabel": "Kozi tatu",
+    "courses": {
+      "gospel": "Injili na Wokovu",
+      "foundation": "Msingi wa Kikristo",
+      "orientation": "Utangulizi wa Peer to Peer"
+    },
+    "lessonsCount": "Masomo {count}",
+    "totalLabel": "Jumla ya masomo",
+    "workflowEyebrow": "Kituo cha Mafunzo",
+    "workflowHeading": "Mtiririko wazi na uliopangwa",
+    "workflowBody": "Kituo cha Mafunzo kinapanga mafunzo kulingana na hali nne rahisi:",
+    "workflow": {
+      "todo": {
+        "title": "Ya kufanya",
+        "body": "Mafunzo yaliyo tayari uyafanyie kazi."
+      },
+      "submitted": {
+        "title": "Yaliyowasilishwa",
+        "body": "Kazi uliyoikamilisha na kuiwasilisha."
+      },
+      "feedback": {
+        "title": "Maoni",
+        "body": "Majibu yanayokusaidia kuelewa na kuendelea kukua."
+      },
+      "waiting": {
+        "title": "Yanasubiri kukaguliwa",
+        "body": "Kazi zilizowasilishwa ambazo bado zinasubiri kukaguliwa."
+      }
+    },
+    "evalEyebrow": "Tathmini",
+    "evalHeading": "Jinsi mafunzo yanavyohesabiwa",
+    "evalPoints": [
+      "Mshiriki anakamilisha somo husika na tathmini yake.",
+      "Tathmini zinakaguliwa na washiriki wenzao waliohitimu — watu halisi, si mashine.",
+      "Maswali ya tathmini lazima yaidhinishwe kwa kujitegemea kabla somo halijahesabiwa kuwa limetathminiwa.",
+      "Tathmini inategemea somo husika pekee.",
+      "Watu waliokamilisha na kufaulu somo fulani wanaweza kustahili kutathmini somo hilo hilo.",
+      "Kuwasilisha jaribio si mafanikio, na majaribio yaliyoshindwa kamwe hayaonyeshwi kama ukuaji.",
+      "AI si mtathmini. Ni watu wanaowasaidia watu kukua."
+    ],
+    "continueEyebrow": "Endelea kuchunguza",
+    "totalValue": "Zaidi ya 180, na yanaongezeka",
+    "introEyebrow": "Kingdom School ni nini",
+    "introHeading": "Mafunzo ya Ufalme yaliyopangwa",
+    "introBody": "Kingdom School ni sehemu iliyopangwa ya kujifunza katika P2P: masomo yaliyopangwa katika kozi, kila moja na tathmini yake, yanayojenga msingi imara wa kibiblia. Inaanza na Core Foundations na kuendelea na mafunzo mengine ya Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Mti Ulio Hai",
+    "metaDescription": "Jinsi ukuaji unavyoonekana katika P2P — ushiriki, kujifunza, utendaji na huduma — na hatua kuanzia Mbegu Iliyolala hadi Msitu wa Mataifa.",
+    "heroEyebrow": "Mti Ulio Hai",
+    "heroTitle": "Ukuaji unaothibitishwa kwa ushahidi.",
+    "heroSubtitle": "Picha ya ukuaji katika uanafunzi — si cheo, si mchezo, wala si orodha ya ushindani.",
+    "prose1Eyebrow": "Mti Ulio Hai ni nini",
+    "prose1Heading": "Picha ya safari halisi",
+    "prose1Body1": "Mti Ulio Hai unaonyesha ukuaji wa mshiriki katika uanafunzi na ushahidi wa ushiriki wake, kujifunza kwake, utendaji wake na huduma yake.",
+    "prose1Body2": "Si alama ya hadhi, si mchezo, si orodha ya ubora wa kiroho, wala si kipimo cha thamani ya mtu. Ukuaji wa kiroho si mashindano. Mti unamsaidia mshiriki kuona alipo, kilichochangia, na kilicho mbele yake.",
+    "dimensionsEyebrow": "Vipimo vya ukuaji",
+    "dimensionsHeading": "Vipimo vinne vya ukuaji",
+    "dimensionsBody": "Ukuaji unategemea ushahidi — si shughuli tu, na kamwe si majaribio yaliyoshindwa.",
+    "dimensions": {
+      "participation": {
+        "title": "Ushiriki",
+        "body": "Ushiriki wenye maana katika safari ya uanafunzi na katika mahusiano ya uanafunzi."
+      },
+      "learning": {
+        "title": "Kujifunza",
+        "body": "Mafunzo yaliyokamilishwa na kufaulu tathmini iliyoidhinishwa. Kwa sasa Core Foundations ina masomo 188 yaliyochapishwa katika kozi tatu, na uzoefu mwingine wa kujifunza unaotambuliwa pia huchangia safari pana ya kujifunza."
+      },
+      "application": {
+        "title": "Utendaji",
+        "body": "Matendo ya vitendo yaliyo tofauti na yaliyothibitishwa yanayoonyesha kwamba mafunzo yanatendewa kazi. Utendaji hujilimbikiza — kamwe haupimwi kwa dakika zilizotumika, fomu zilizowasilishwa au wingi wa shughuli."
+      },
+      "service": {
+        "title": "Huduma",
+        "body": "Michango iliyoidhinishwa na yenye maana. Michango inayojirudia au isiyo na uzito haihesabiwi kama huduma tofauti yenye maana."
+      }
+    },
+    "stagesEyebrow": "Hatua za ukuaji",
+    "stagesHeading": "Hatua sita za ukuaji wa mshiriki",
+    "stageOf": "Hatua ya {n} kati ya 6",
+    "milestonesEyebrow": "Hatua muhimu",
+    "milestonesHeading": "Maendeleo unayoweza kuyaelewa",
+    "milestonesBody": "Badala ya alama moja, maendeleo ya mshiriki yanaelezwa kupitia hatua muhimu:",
+    "milestones": [
+      "Kilichokwisha kufikiwa.",
+      "Ushahidi uliochangia hatua ya sasa.",
+      "Kilichobaki kufikiwa.",
+      "Hatua muhimu zinazohitajika ili kusonga mbele.",
+      "Jinsi ushiriki, kujifunza, utendaji na huduma vinavyochangia kila kimoja."
+    ],
+    "milestonesNote": "Vigezo vinaelezwa kwa washiriki ndani ya programu. Viwango vya ndani kwa undani havichapishwi hapa.",
+    "treeEyebrow": "Jinsi mti unavyokua",
+    "treeHeading": "Maisha ya asili ya mti wa tufaha",
+    "treeBody": "Mti Ulio Hai umechota kutoka kwa ukuaji halisi wa mti wa tufaha — kuanzia mbegu inayoota hadi mti uliokomaa.",
+    "relationEyebrow": "Mifumo miwili inayohusiana",
+    "relationHeading": "Ukuaji wa mti na ukuaji wa mshiriki si kitu kimoja",
+    "relationBody1": "Ukuaji wa picha ya mti wa tufaha na vipimo vya ukuaji wa mshiriki vinahusiana, lakini si mfumo mmoja. Hatua za kibiolojia za mti zinaeleza jinsi picha inavyokua. Hatua za mshiriki — kuanzia Mbegu Iliyolala hadi Msitu wa Mataifa — zinaeleza ukuaji katika uanafunzi kwa msingi wa ushahidi.",
+    "relationBody2": "Hatua ya kibiolojia si kupandishwa cheo, na hatua ya mshiriki si maelezo ya kimimea. Mti husaidia ukuaji uonekane; ushahidi ndio unaoufafanua."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "MBEGU ILIYOLALA",
+      "headline": "Safari inaanza.",
+      "body": "Kitu kimepandwa. Mshiriki ameanza safari ya uanafunzi, na ushahidi wa ukuaji bado unakuja."
+    },
+    "sprout": {
+      "title": "CHIPUKIZI",
+      "headline": "Ukuaji umeanza.",
+      "body": "Dalili za kwanza za ukuaji zinaonekana — ushiriki katika safari, na mafunzo yanayoanza kutia mizizi."
+    },
+    "youngTree": {
+      "title": "MTI MCHANGA",
+      "headline": "Mizizi inaingia ndani zaidi.",
+      "body": "Mafunzo yanaongezeka na kutendewa kazi. Ukuaji unakuwa thabiti katika zaidi ya kipimo kimoja."
+    },
+    "fruitfulTree": {
+      "title": "MTI UNAOZAA MATUNDA",
+      "headline": "Kuzaa matunda.",
+      "body": "Mafunzo yanatendwa katika maisha ya kila siku na kushirikiwa katika huduma yenye maana. Matunda ya uanafunzi yanaonekana — si kwa mshiriki peke yake, bali kupitia yeye."
+    },
+    "forestBuilder": {
+      "title": "MJENZI WA MSITU",
+      "headline": "Kuwasaidia wengine kukua.",
+      "body": "Mshiriki anawasaidia wengine kukua, na uanafunzi unaanza kuzidi kupitia mahusiano — mfano wa 2 Timotheo 2:2."
+    },
+    "forestOfNations": {
+      "title": "MSITU WA MATAIFA",
+      "headline": "Maono ya Habakuki 2:14.",
+      "body": "Lengo la kiwango cha maono: uanafunzi unaozidi kizazi hadi kizazi na taifa hadi taifa mpaka dunia ijazwe maarifa ya utukufu wa BWANA. Si dai kwamba P2P tayari imefikia kila taifa."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Kuanza",
+    "metaDescription": "Jinsi safari ya P2P inavyoanza — kujiunga, kutembea na mwelekezi, na kuanza Core Foundations.",
+    "heroEyebrow": "Kuanza",
+    "heroTitle": "Jinsi safari inavyoanza.",
+    "heroSubtitle": "Hakuna tarehe ya mwisho. Hakuna shinikizo. Picha wazi ya kinachotokea kwanza.",
+    "proseEyebrow": "Kinachofuata",
+    "proseHeading": "Mdundo ni wako kuudumisha",
+    "proseBody": "Kuanzia hapa mdundo ni rahisi: Maandiko, kujifunza, utendaji na huduma, hatua moja baada ya nyingine, pamoja na mwelekezi wako — hadi utakapokuwa tayari kumsaidia mtu mwingine kukua."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories ni uzoefu wa kujifunza: historia ya Biblia, Yesu Kristo, Kanisa la kwanza, Mababa wa Kanisa, historia ya Kikristo na kuenea kwa injili.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Jifunze hadithi ya watu wa Mungu",
+    "heroSubtitle": "Maandiko, historia ya Biblia, Yesu Kristo, Kanisa la kwanza, na hadithi inayoendelea ya Kanisa.",
+    "introEyebrow": "Uzoefu wa kujifunza",
+    "introHeading": "Zaidi ya sauti na video za kutia moyo",
+    "introBody1": "Kingdom Stories ni sehemu ya Kujifunza katika P2P. Inawasaidia watu kuelewa Maandiko, historia ya Biblia, Yesu Kristo, Kanisa la kwanza, historia ya Kikristo na hadithi inayoendelea ya Kanisa.",
+    "introBody2": "Kuelewa ni muhimu kuliko kupitia tu. Kufikia kundi fulani au kufungua hadithi peke yake hakuonyeshi kwamba umejifunza — kilicho muhimu ni kile kinachoeleweka na kuchukuliwa maishani.",
+    "areasEyebrow": "Mwelekeo wa maudhui",
+    "areasHeading": "Maeneo sita ya hadithi",
+    "areas": {
+      "biblicalHistory": "Historia ya Biblia",
+      "jesusChrist": "Yesu Kristo",
+      "earlyChurch": "Kanisa la kwanza na mitume",
+      "churchFathers": "Ukristo wa awali na Mababa wa Kanisa",
+      "globalChurch": "Historia ya Kikristo na Kanisa la ulimwengu",
+      "missions": "Umisheni na kuenea kwa injili"
+    },
+    "moreEyebrow": "Usomaji zaidi",
+    "moreHeading": "Zaidi kutoka katika hadithi ya Kanisa",
+    "readStory": "Soma hadithi",
+    "prose1Eyebrow": "Kuhusu usahihi",
+    "prose1Heading": "Hadithi zilizosimuliwa kwa uangalifu",
+    "prose1Body1": "Hii ni maktaba inayokua, si chanzo cha takwimu za kubuni au madai yasiyothibitishwa. Tunaposhiriki hadithi, tunajitahidi kuieleza kwa usahihi na kuipa muktadha unaofaa — historia ya Kikristo inastahili uaminifu ule ule ambao tungetaka utumike kwa historia yetu wenyewe.",
+    "prose1Body2": "Kila muhtasari hapa ni mwanzo tu, si neno la mwisho kuhusu mada yake. Mafunzo ya kina zaidi katika kila eneo yanafanyika ndani ya Kingdom Stories katika programu."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Rudi kwenye Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Faragha",
+    "metaDescription": "Sera ya faragha ya P2P.",
+    "eyebrow": "Kisheria",
+    "heading": "Sera ya faragha",
+    "body": "Sera kamili ya faragha itachapishwa hapa kabla P2P haijakusanya taarifa zozote binafsi kupitia tovuti hii. Kwa sasa hakuna kitu kwenye tovuti hii kinachohifadhi taarifa binafsi zaidi ya kile ambacho kivinjari chako kinahifadhi ndani ya kifaa chako."
+  },
+  "TermsPage": {
+    "metaTitle": "Masharti",
+    "metaDescription": "Masharti ya matumizi ya P2P.",
+    "eyebrow": "Kisheria",
+    "heading": "Masharti ya matumizi",
+    "body": "Masharti kamili ya matumizi yatachapishwa hapa kadiri huduma za P2P zinavyoanza kufanya kazi. Tovuti hii ni tovuti ya taarifa inayoeleza kuhusu P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Jiunge na P2P",
+      "body": "Pakua programu na ufungue akaunti yako. Safari yako inaanzia Nyumbani — mahali pako binafsi pa kuanzia katika P2P."
+    },
+    "peerGuide": {
+      "title": "Tembea na mwelekezi",
+      "body": "Uanafunzi katika P2P ni wa kimahusiano. Mwelekezi anatembea pamoja nawe unapojifunza — mwelekezi mmoja kwa wakati mmoja."
+    },
+    "foundations": {
+      "title": "Anza Core Foundations",
+      "body": "Core Foundations inafuatiliwa tangu mwanzo kabisa wa safari yako ya ukuaji. Jifunze kwa kasi yako mwenyewe, kamilisha kila somo na tathmini yake, na utendee kazi unachojifunza."
+    },
+    "rhythm": {
+      "title": "Endelea kukua — na umsaidie mtu mwingine",
+      "body": "Soma Maandiko, endelea kujifunza, tumika pale unapoweza. Kwa wakati wake, utaweza kutembea pamoja na mtu mwingine."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Jionee P2P",
+    "metaDescription": "Jinsi ya kujionea P2P Global katika programu — inapatikana wapi kwa sasa, na jinsi safari inavyoanza.",
+    "eyebrow": "Jionee {name}",
+    "heading": "Utamsaidia nani kukua?",
+    "androidComingSoon": "Android — inakuja hivi karibuni",
+    "iosComingSoon": "iOS pia inakuja hivi karibuni",
+    "storeNote": "Programu bado haijawekwa kwenye Play Store — tungependa kuwa wakweli hapa kuliko kuweka kiungo cha mahali ambapo bado hapapo.",
+    "beforeEyebrow": "Kabla hujaanza",
+    "beforeHeading": "Jinsi safari inavyoanza",
+    "understandMore": "Ungependa kuelewa zaidi kwanza?",
+    "forChurches": "Kwa makanisa",
+    "freeNote": "Bure kwa watu binafsi, familia, makanisa, shule, mashirika, jamii na vikundi na taasisi nyingine."
+  },
+  "FaqPage": {
+    "metaTitle": "Maswali yanayoulizwa mara kwa mara",
+    "metaDescription": "Majibu ya maswali ya kawaida kuhusu P2P — ni nini, si nini, na inavyohusiana na kanisa lako.",
+    "heroEyebrow": "Maswali yanayoulizwa mara kwa mara",
+    "heroTitle": "Maswali ya kawaida"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Kingdom Wins",
+    "metaDescription": "Tazama Mungu alichofanya — mahali ambapo waumini wanashiriki hadithi za kazi yake katika maisha yao.",
+    "heroEyebrow": "Kingdom Wins",
+    "heroTitle": "Tazama Mungu alichofanya",
+    "heroSubtitle": "Mahali pa jamii kushiriki kile anachofanya — kwa maneno, picha na video.",
+    "prose1Eyebrow": "Utukufu ni wa nani",
+    "prose1Heading": "P2P si kiini cha hadithi",
+    "prose1Body": "Mtu anaposhiriki ushindi wa Ufalme, lengo kamwe si ukuaji au ufikiaji wa P2P. Hadithi kila mara inamwelekea Yesu — kile alichofanya katika maisha ya mtu, familia au jamii.",
+    "shapeEyebrow": "Sura ya ushindi",
+    "shapeHeading": "Kinachoshirikiwa hapa",
+    "shapeBody": "Hizi ndizo aina za hadithi ambazo ukurasa huu utabeba — makundi, si madai. Bado hakuna ushindi mahususi uliochapishwa.",
+    "categories": {
+      "prayer": {
+        "title": "MAOMBI YALIYOJIBIWA",
+        "outcome": "Mungu akitenda katika hitaji mahususi lililotajwa."
+      },
+      "life": {
+        "title": "MAISHA YALIYOBADILISHWA",
+        "outcome": "Mtu akimjua Yesu, au akikua ndani yake."
+      },
+      "family": {
+        "title": "FAMILIA ILIYORUDISHWA",
+        "outcome": "Upatanisho, uponyaji na tumaini jipya nyumbani."
+      },
+      "group": {
+        "title": "KIKUNDI KILICHOANZISHWA",
+        "outcome": "Waumini wakikutana na kuanza kukua pamoja."
+      },
+      "church": {
+        "title": "KANISA LILILOIMARISHWA",
+        "outcome": "Kusanyiko la mahali likitiwa moyo au kuwezeshwa."
+      },
+      "sent": {
+        "title": "MTU ALIYETUMWA",
+        "outcome": "Muumini akiingia katika huduma au umisheni."
+      }
+    },
+    "howEyebrow": "Jinsi itakavyofanya kazi",
+    "howHeading": "Utaratibu rahisi na wa kweli",
+    "steps": {
+      "share": {
+        "title": "Shiriki",
+        "body": "Muumini anashiriki kile Mungu alichofanya — kwa maneno, picha au video fupi."
+      },
+      "reviewed": {
+        "title": "Hukaguliwa",
+        "body": "Hushirikiwa kwa uaminifu, pamoja na muktadha, kabla ya kuchapishwa — bila kutia chumvi, bila kubuni."
+      },
+      "pointsToHim": {
+        "title": "Humwelekea yeye",
+        "body": "Huchapishwa kwa namna inayompa Yesu utukufu, si P2P wala mtu anayeshiriki."
+      }
+    },
+    "prose2Eyebrow": "Uaminifu kwanza",
+    "prose2Heading": "Hakuna hadithi za kubuni",
+    "prose2Body": "Ukurasa huu utakuwa na shuhuda za kweli kutoka kwa watu halisi kadiri jamii inavyokua. Hadi wakati huo, hatutabuni hadithi, takwimu au ushirikiano ili tu ukurasa huu uonekane umejaa kuliko ulivyo."
+  },
+  "MissionsPage": {
+    "metaTitle": "Umisheni",
+    "metaDescription": "Ona shamba. Sikia hadithi. Waombee watenda kazi. Jifunze kutokana na kazi. Nenda mahali Mungu anapokutuma.",
+    "heroEyebrow": "Umisheni",
+    "heroTitle": "Ona utume. Sikia hadithi.",
+    "heroSubtitle": "Waombee watenda kazi. Jifunze kutokana na kazi. Nenda mahali Mungu anapokutuma.",
+    "prose1Eyebrow": "Si uamuzi wa P2P",
+    "prose1Heading": "P2P haiamui wito wako",
+    "prose1Body": "Kazi ya umisheni ni ya Mungu, inayofanywa kupitia kanisa la mahali na watu anaowatuma. Nafasi ya P2P ni kuwasaidia waumini tu kuona shamba, kujifunza vizuri, kuomba kwa umahususi, na kuendelea kuunganishwa na kile anachofanya — kamwe si kumwamulia mtu wito wake.",
+    "prose2Eyebrow": "Maandalizi ni muhimu",
+    "prose2Heading": "Waaminifu, si wenye haraka tu",
+    "prose2Body": "Moyo wa umisheni peke yake hautoshi — watenda kazi wanaodumu ni wale waliojiandaa vizuri: katika Maandiko, katika tabia, katika unyenyekevu kati ya tamaduni tofauti, na katika uwajibikaji wa kweli kwa kanisa linalowatuma. Njia ya uanafunzi ya P2P ipo kwa sehemu ili kujenga msingi huo kabla mtu yeyote hajaondoka.",
+    "closingBody": "Waombee watenda kazi. Toa kadiri unavyoweza. Nenda mahali anapokutuma.",
+    "closingCta": "Anza na uanafunzi",
+    "journey": {
+      "field": {
+        "title": "SHAMBA",
+        "body": "Ona mahali Mungu anapofanya kazi duniani kote."
+      },
+      "story": {
+        "title": "HADITHI",
+        "body": "Sikia jinsi anavyotenda, ikisimuliwa kwa uaminifu na bila kutia chumvi."
+      },
+      "scripture": {
+        "title": "MAANDIKO",
+        "body": "Jenga kila utume juu ya Neno, si juu ya haraka tu."
+      },
+      "prayer": {
+        "title": "MAOMBI",
+        "body": "Waombee watenda kazi kwa umahususi, si hitaji peke yake."
+      },
+      "learning": {
+        "title": "KUJIFUNZA",
+        "body": "Jifunze kile ambacho umisheni wa uaminifu kati ya tamaduni tofauti unahitaji kwa kweli."
+      },
+      "response": {
+        "title": "MWITIKIO",
+        "body": "Itikia kama Mungu anavyokuongoza — kwa maombi, kutoa, au kwenda."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Kwa makanisa",
+    "metaDescription": "Jinsi P2P inavyosaidia makanisa na jamii zao za uanafunzi — bure kwa kila kanisa.",
+    "heroEyebrow": "Kwa makanisa",
+    "heroTitle": "Kulitumikia kanisa la mahali.",
+    "heroSubtitle": "P2P inasaidia makanisa na jamii zao za uanafunzi. Kamwe haichukui nafasi yao.",
+    "prose1Eyebrow": "Ahadi kuu",
+    "prose1Heading": "Bure kwa kila kanisa.",
+    "prose1Body1": "P2P ni bure kwa makanisa — na kwa watu binafsi, familia, makanisa, shule, mashirika, jamii na vikundi na taasisi nyingine. Hakuna usajili wa kulipia, hakuna ngazi ya malipo, hakuna huduma iliyofichwa nyuma ya malipo. Dogo au kubwa, kanisa la nyumbani au kusanyiko lililoimarika, kila kanisa linakaribishwa.",
+    "prose1Body2": "P2P ipo kulitumikia kanisa la mahali, si kuliuzia.",
+    "prose2Eyebrow": "Swali muhimu zaidi",
+    "prose2Heading": "Je, kweli tunafanya wanafunzi?",
+    "prose2Body1": "Kila mchungaji analijua swali hili. Mahudhurio yanaweza kuhesabiwa. Uanafunzi ni mgumu zaidi kuuona: kama watu wanaundwa katika Neno, kama waumini wapya wanatembea na mtu, na kama kuna mtu anayeandaliwa kumsaidia mwingine kukua.",
+    "prose2Body2": "P2P inalisaidia kanisa kukuza mahusiano ya uanafunzi katika jamii yake yote — watu wanaowasaidia watu kukua, chini ya malezi ya uongozi wa kanisa lenyewe.",
+    "experienceEyebrow": "Uzoefu wa kanisa",
+    "experienceHeading": "Uzoefu wa kanisa unaleta pamoja nini",
+    "features": {
+      "people": {
+        "title": "Watu na mahusiano",
+        "body": "Jamii ya kanisa, na mahusiano ya uanafunzi yaliyo ndani yake."
+      },
+      "shepherds": {
+        "title": "Mchungaji na Mchungaji Msaidizi",
+        "body": "Majukumu yanayoakisi uongozi wa kanisa lenyewe na malezi yake kwa watu wake."
+      },
+      "learning": {
+        "title": "Kujifunza na mtaala",
+        "body": "Mafunzo ya pamoja kwa jamii ya kanisa, ikiwa ni pamoja na Kingdom School."
+      },
+      "bible": {
+        "title": "Biblia na mafunzo yake",
+        "body": "Usomaji wa Maandiko na mafunzo ya Biblia kwa jamii nzima."
+      },
+      "prayer": {
+        "title": "Maombi",
+        "body": "Kuombeana na kuomba pamoja."
+      },
+      "communication": {
+        "title": "Mawasiliano na simu",
+        "body": "Ujumbe na simu kwa jamii ya kanisa."
+      },
+      "media": {
+        "title": "Picha na video",
+        "body": "Picha, sauti na video zinazoshirikiwa ndani ya jamii ya kanisa."
+      },
+      "assignments": {
+        "title": "Kazi na tafakari",
+        "body": "Kazi za kujifunza, na nafasi ya tafakari binafsi."
+      },
+      "custom": {
+        "title": "Mafunzo maalum ya kanisa",
+        "body": "Maudhui ya kujifunza yaliyoandaliwa kwa mazingira ya kanisa husika."
+      }
+    },
+    "noteBody": "Ukurasa huu unaeleza uzoefu wa kanisa uliokusudiwa. Zana mahususi za uongozi na ruhusa zinaelezwa ndani ya programu kadiri zinavyopatikana.",
+    "privacyEyebrow": "Faragha",
+    "privacyHeading": "Tafakari binafsi hubaki faragha.",
+    "privacyBody1": "Tafakari binafsi hubaki faragha kwa chaguo-msingi. P2P haiwapi viongozi wa kanisa uwezo wa kuona maudhui ya tafakari binafsi za mtu.",
+    "privacyBody2": "Vikundi ni vya faragha kwa chaguo-msingi — ni watu walioongezwa au kualikwa tu, na walioidhinishwa, wanaoweza kuvifikia.",
+    "ctaEyebrow": "Anza",
+    "ctaHeading": "Leta P2P kanisani kwako.",
+    "ctaBody": "Anza kwa kuelewa jinsi P2P inavyofanya kazi, kisha uijionee katika programu. Ni bure kwa kila kanisa.",
+    "ctaButton": "Jionee P2P",
+    "ctaSecondary": "Jinsi P2P inavyofanya kazi",
+    "heroImageAlt": "Mnara wa kanisa chini ya anga safi"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Familia",
+    "metaDescription": "Mduara wa Familia unasaidia uanafunzi wa pamoja na mahusiano ndani ya familia — kukusanyika, kujifunza, kuomba na kukua pamoja.",
+    "heroEyebrow": "Familia",
+    "heroTitle": "Uanafunzi huanzia tunapoishi",
+    "heroSubtitle": "Kabla haujatokea katika kikundi au mtaala, uanafunzi hutokea mezani pa chakula.",
+    "prose1Eyebrow": "Darasa la kwanza",
+    "prose1Heading": "Familia kama mahali pa kwanza pa uanafunzi",
+    "prose1Body": "Kumbukumbu la Torati 6 linaweka wazi jukumu la kurithisha imani ndani ya nyumba — kulinena Neno la Mungu \"uketipo katika nyumba yako, na utembeapo njiani, na ulalapo, na uondokapo.\" P2P haijaribu kuchukua nafasi ya hilo. Inalisaidia, kupitia Mduara wa Familia: mahali pa pamoja pa uanafunzi na mahusiano ndani ya familia.",
+    "prose2Eyebrow": "Si programu nyingine ya kusimamia",
+    "prose2Heading": "Mazoea, si masharti",
+    "prose2Body": "Hakuna kati ya haya kinachokusudiwa kuongeza mzigo kwa familia ambazo tayari zina shughuli nyingi. Lengo ni mazoea madogo yanayoweza kurudiwa — dakika chache, mara chache kwa wiki — si wajibu mwingine unaoshindania muda wa familia.",
+    "rows": {
+      "gather": {
+        "title": "KUSANYIKENI",
+        "body": "Anzisha kusanyiko, au jiunge na moja — njia rahisi kwa familia kukutana pamoja kuzunguka Maandiko, mezani, garini au kabla ya kulala."
+      },
+      "learn": {
+        "title": "ENDELEENI KUJIFUNZA",
+        "body": "Endeleeni kujifunza pamoja mahali mlipoishia, ili ukuaji nyumbani uwe na mwendelezo."
+      },
+      "pray": {
+        "title": "OMBENI PAMOJA",
+        "body": "Maombi ya familia — kutaja yaliyo magumu, na kumshukuru Mungu kwa yaliyo mema."
+      },
+      "connect": {
+        "title": "ENDELEENI KUUNGANIKA",
+        "body": "Gumzo la familia na watu walio katika Mduara wako wa Familia, ili mahusiano yabaki karibu wiki nzima."
+      },
+      "remember": {
+        "title": "KUMBUKENI SAFARI",
+        "body": "Historia na matukio muhimu — kutazama nyuma kile Mungu alichofanya katika familia yenu."
+      }
+    },
+    "circleEyebrow": "Mduara wa Familia",
+    "circleHeading": "Mahali pa pamoja kwa familia nzima",
+    "circleItems": [
+      "Jiunge na kusanyiko",
+      "Endelea kujifunza",
+      "Anzisha kusanyiko",
+      "Gumzo la familia",
+      "Kujifunza",
+      "Maombi",
+      "Watu",
+      "Historia na matukio muhimu"
+    ],
+    "heroImageAlt": "Familia imeketi karibu karibu nyumbani"
+  },
+  "GiftsPage": {
+    "metaTitle": "Karama na huduma",
+    "metaDescription": "Mwili wa Kristo ukitenda kazi: jinsi karama za kitaaluma, za ubunifu na za huduma zinavyoweza kuutumikia Ufalme.",
+    "heroEyebrow": "Karama na huduma",
+    "heroTitle": "Kila muumini ana karama",
+    "heroSubtitle": "Uanafunzi si kupokea tu. Ni pia kujifunza kutoa kile ambacho Mungu ameweka ndani yako.",
+    "prose1Eyebrow": "Mwili wa Kristo",
+    "prose1Heading": "Zaidi ya masomo ya Biblia",
+    "prose1Body1": "Muumini si mwanafunzi wa Maandiko peke yake. Ni mtaalamu wa tiba, mtengenezaji wa programu, msimamizi, msanii, mwalimu, kiongozi wa ibada — mtu mwenye ujuzi halisi na karama halisi zinazoweza kuuimarisha Ufalme, si kazi yake binafsi tu.",
+    "prose1Body2": "Unachojifunza kinaweza kuunda jinsi unavyotumika. Kile ambacho Mungu ameweka ndani yako kinaweza kumtia nguvu mtu mwingine.",
+    "prose2Eyebrow": "Mipaka",
+    "prose2Heading": "Huduma, si cheo",
+    "prose2Body": "Kwa makusudi, hapa si mahali pa ushawishi, viwango au beji za \"mchangiaji bora.\" Neno pekee lenye maana hapa ni <strong>huduma</strong>. Na pale malezi yanapogusa maeneo nyeti — ushauri nasaha, afya ya akili, masuala ya kitabibu — sifa za kitaaluma na mipaka inayofaa ni muhimu daima; kutiwa moyo kiroho si mbadala wa matibabu ya kitaalamu, na vyote viwili vinaweza kwenda pamoja.",
+    "heroImageAlt": "Wajitolea wakifunga masanduku ya mahitaji pamoja"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Uanafunzi",
+    "metaDescription": "Mfumo wa uanafunzi wa P2P: kujifunza pamoja na waumini wenzako, kukua, kuongozwa na kuzidi, kwa msingi wa 2 Timotheo 2:2.",
+    "heroEyebrow": "Uanafunzi",
+    "heroTitle": "Kila mtu anajifunza kutoka kwa mtu fulani",
+    "heroSubtitle": "Kila mtu anamsaidia mtu fulani kukua. Huo ndio mfumo mzima wa P2P.",
+    "prose1Eyebrow": "Mfano wa kibiblia",
+    "prose1Heading": "Mfano huu ni wa kibiblia",
+    "prose1Body1": "Paulo alimfundisha Timotheo. Timotheo aliitwa kuwakabidhi watu waaminifu kile alichopokea, nao wangewafundisha wengine pia. Huo si mfumo wa ngazi za usimamizi — ni mnyororo wa uaminifu wa kimahusiano ambao Maandiko yanatarajia uendelee, kizazi baada ya kizazi.",
+    "prose1Body2": "P2P ipo ili kufanya mfano huo utekelezeke: Maandiko, maombi na jamii vilivyopangwa kuzunguka mahusiano halisi, si kupokea maudhui bila kushiriki.",
+    "prose2Eyebrow": "Uelekezi, si ngazi za mamlaka",
+    "prose2Heading": "Mwelekezi, si kasisi",
+    "prose2Body": "Katika P2P, \"mwelekezi\" ni mtu anayetembea kando yako — si mwenye cheo anayesimama juu yako, wala si mbadala wa mchungaji wako. Kumwongoza mtu ni kushiriki tu kile ulichofundishwa, ndani ya uhusiano. <strong>Yeyote aliyekua anaweza kumsaidia mtu mwingine kukua.</strong>",
+    "beginJourney": "Anza safari",
+    "heroImageAlt": "Mikono juu ya Biblia zilizofunguliwa watu wanapojifunza Maandiko pamoja"
+  },
+  "FounderNote": {
+    "eyebrow": "Ukaribisho kutoka kwa msanidi",
+    "heading": "Karibu P2P Global",
+    "p1": "Mustakabali wa kila kizazi unaundwa na kile kinachojifunza na wale wanaowekeza katika ukuaji wake. Katika historia yote, imani imepitishwa kutoka mtu mmoja hadi mwingine, kutoka kizazi kimoja hadi kingine. P2P Global imejengwa juu ya msingi huu wa kibiblia: kila mtu anajifunza kutoka kwa mtu fulani na kumsaidia mtu fulani kukua.",
+    "p2": "Ndoto yangu ni kuona dunia ikijazwa maarifa ya utukufu wa Mungu. Shauku yangu ni kuona watu wakimpenda Mungu kwa jinsi alivyo, si tu kwa kile anachofanya. Ninaamini hili linaanza kwa kumjua kweli na kukua zaidi katika Neno lake.",
+    "p3": "P2P Global ipo kwa ajili ya wale wanaotamani visima virefu zaidi. Kupitia kujifunza kunakojengwa juu ya Maandiko na uanafunzi kati ya waumini wenzao, programu hii inawasaidia waumini kukua katika Kristo huku ikiwaandaa kuwasaidia wengine kukua.",
+    "p4": "Maono yetu ni kufanya rasilimali hizi kuwa bure kabisa, ili mtu yeyote asinyimwe nafasi ya kukua kwa sababu ya hali yake ya kifedha. Hatimaye, ninataka kujenga mifumo inayoutumikia Ufalme wa Mungu na kufanya ukuaji wa kiroho upatikane kwa kila kizazi.",
+    "p5": "Hii ni zaidi ya programu; ni ahadi ya kuinua vizazi vinavyomjua Mungu na kuwasaidia wengine wamjue.",
+    "closing": "Karibu P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Msanidi na Kiongozi wa Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, mwanzilishi wa P2P Global"
+  },
+  "AboutPage": {
+    "metaTitle": "Kuhusu",
+    "metaDescription": "Kwa nini P2P ipo, msingi wake wa kitheolojia, na uhusiano wake na Maandiko na kanisa la mahali.",
+    "heroEyebrow": "Kuhusu",
+    "heroTitle": "Kwa nini P2P ipo",
+    "heroSubtitle": "Si jukwaa kubwa zaidi. Ni chombo cha uaminifu kwa ajili ya mfano wa kale.",
+    "prose1Eyebrow": "Msingi wa kitheolojia",
+    "prose1Heading": "Yesu Kristo ndiye kiini",
+    "prose1Body": "P2P si shujaa wa hadithi yake yenyewe. Haichukui nafasi ya Yesu Kristo, Maandiko, Roho Mtakatifu, kanisa la mahali, wala wachungaji na uongozi halali wa kanisa. Ipo kama chombo kimoja kati ya vingi ambavyo Mungu anaweza kutumia kuwasaidia waumini kujifunza, kukua, kutembea na wengine, kutumika na kuzidi.",
+    "prose2Eyebrow": "Mtazamo wa uanafunzi",
+    "prose2Heading": "Wenzao kwa wenzao, si kutoka juu kwenda chini",
+    "prose2Body": "Jina hili halikuja kwa bahati. P2P inaamini kwamba ukuaji wa kiroho ni wa kimahusiano na wa kusaidiana — kila mtu anajifunza kutoka kwa mtu fulani, na kila mtu, hata akiwa mchanga kiasi gani katika imani, ana kitu cha kumpa mwingine. Mwelekezi ni mwamini mwenzako aliyetangulia kidogo njiani, si mwenye mamlaka aliye mbali.",
+    "prose3Eyebrow": "Uhusiano na Maandiko",
+    "prose3Heading": "Neno lina neno la mwisho",
+    "prose3Body": "Kila mpango wa kujifunza, swali la kuongoza na kipande cha maudhui katika P2P kimekusudiwa kumrudisha mtu kwenye Biblia yenyewe, si kuchukua nafasi yake. Ikiwa chochote hapa kitaonekana kuongeza au kupinga kile Maandiko yanachosema, Maandiko ndiyo yanayoshinda — P2P ni chombo cha kujihusisha na maandiko, kamwe si mamlaka mbadala juu yake.",
+    "prose4Eyebrow": "Uhusiano na kanisa",
+    "prose4Heading": "Chombo cha kusaidia, si mbadala",
+    "prose4Body": "P2P inachukulia kwamba kila muumini anayeitumia ni mshiriki, au anaelekezwa kuwa mshiriki, wa kanisa la mahali — lenye uongozi wake, sakramenti zake na uwajibikaji wake. Hakuna kitu hapa kilichoundwa kuwa jamii pekee ya kiroho ya mtu. Ona jinsi hili linavyotekelezwa katika kurasa za <churches>Makanisa</churches> na <families>Familia</families>.",
+    "prose5Eyebrow": "Tukitazama mbele",
+    "prose5Heading": "Maono ambayo bado yanafunuka",
+    "prose5Body": "Baadhi ya yanayoelezwa kwenye tovuti hii ni mwelekeo uliokusudiwa wa P2P, si dai kwamba kila sehemu tayari inapatikana. Kadiri P2P inavyokua, tovuti hii itasasishwa kuonyesha kilicho halisi, na kuweka alama wazi kwa kile ambacho bado kinakuja.",
+    "prose6Eyebrow": "Watu, si mashine",
+    "prose6Heading": "Watu huwasaidia watu kukua",
+    "prose6Body": "P2P haitoi AI kama mwalimu, mshauri, mchungaji au mtathmini wa kiroho. Teknolojia inahudumia mahusiano; haichukui nafasi yake."
+  },
+  "VisionPage": {
+    "metaTitle": "Maono",
+    "metaDescription": "Kwa maana dunia itajazwa maarifa ya utukufu wa BWANA, kama maji yaifunikavyo bahari. Maono yaliyo nyuma ya P2P.",
+    "heroEyebrow": "Maono",
+    "heroTitle": "Dunia iliyojaa utukufu wake",
+    "heroSubtitle": "Habakuki 2:14 si kauli mbiu ya P2P — ni upeo ambao kila kitu hapa kinaulenga.",
+    "prose1Eyebrow": "Mahali hili linapoanzia",
+    "prose1Heading": "Maono makubwa kuliko jukwaa",
+    "prose1Body1": "Hatimaye P2P haihusu kujenga jukwaa kubwa zaidi, watumiaji wengi zaidi au bidhaa ya kuvutia zaidi. Inahusu kushiriki — kwa njia ndogo, ya kawaida na ya uaminifu — katika kuenea kwa maarifa ya utukufu wa BWANA katika kila mji na taifa.",
+    "prose1Body2": "Hiyo inamaanisha kipimo cha mafanikio kamwe si mtandao wenyewe. Ni kama watu kweli wanamjua Yesu Kristo kwa kina zaidi, na kumsaidia mtu mwingine kufanya vivyo hivyo.",
+    "prose2Eyebrow": "Yesu ndiye kiini",
+    "prose2Heading": "Si kazi yetu. Ni kazi yake.",
+    "prose2Body": "P2P ni chombo — mkusanyiko wa zana na mahusiano yanayowasaidia waumini kujifunza, kukua, kutembea na wengine, kutumika, kufanya wanafunzi na kuzidi. Si mbadala wa Yesu, wa Maandiko, wa Roho Mtakatifu, wala wa kanisa la mahali. Maono haya yanapofanikiwa, utukufu ni wake, si wa jukwaa.",
+    "heroImageAlt": "Jua likichomoza juu ya bahari tulivu"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Jinsi inavyofanya kazi",
+    "metaDescription": "Jinsi P2P Global inavyofanya kazi — uanafunzi kati ya waumini wenzao, kujifunza, Biblia, Mti Ulio Hai, waelekezi, familia, makanisa na programu ya P2P.",
+    "heroEyebrow": "Jinsi inavyofanya kazi",
+    "heroTitle": "Jinsi P2P inavyofanya kazi",
+    "heroSubtitle": "Kuanzia hatua yako ya kwanza hadi kumsaidia mtu mwingine kukua.",
+    "proseEyebrow": "Elewa, kisha jionee",
+    "proseHeading": "Tovuti hii inaeleza. Katika programu ndipo unaposhiriki.",
+    "proseBody": "Kila sehemu ya P2P inaelezwa hapa kwa lugha rahisi, ili unapofungua programu tayari uelewe unachoingia. Soma kinachokuhusu — au soma kila kitu.",
+    "topicsEyebrow": "Chunguza kila sehemu",
+    "topicsHeading": "Jinsi sehemu zinavyoshikamana"
+  },
+  "BiblePage": {
+    "metaTitle": "Biblia na mafunzo ya kina",
+    "metaDescription": "Usomaji wa Biblia ni sehemu kuu ya P2P, yenye mahali pake katika programu — na mafunzo ya kina yanatoa uzoefu tofauti wa kuchunguza Maandiko zaidi.",
+    "heroEyebrow": "Biblia",
+    "heroTitle": "Neno ndilo kiini.",
+    "heroSubtitle": "Usomaji wa Biblia ni sehemu kuu ya P2P — kwa hiyo una mahali pake katika programu, haujafichwa ndani ya Kujifunza.",
+    "prose1Eyebrow": "Kwa nini inasimama peke yake",
+    "prose1Heading": "Maandiko si huduma moja tu kati ya nyingi",
+    "prose1Body": "Kila sehemu ya P2P imekusudiwa kuwarudisha watu kwenye Biblia yenyewe. Ndiyo sababu Biblia inabaki kuwa sehemu kuu katika programu, tofauti na eneo la jumla la Kujifunza.",
+    "featuresEyebrow": "Kusoma Maandiko",
+    "featuresHeading": "Uzoefu wa Biblia umejengwa kuzunguka nini",
+    "features": {
+      "text": {
+        "title": "Maandishi ya Biblia",
+        "body": "Soma Maandiko yenyewe, sura kwa sura."
+      },
+      "audio": {
+        "title": "Biblia ya sauti",
+        "body": "Kusikiliza Maandiko, pale ambapo rekodi za sauti zenye leseni zimewekwa."
+      },
+      "translations": {
+        "title": "Kuchagua tafsiri",
+        "body": "Kuchagua tafsiri ya Biblia, kutoka kwa zile ambazo programu ina leseni ya kuzitoa."
+      },
+      "navigation": {
+        "title": "Kwenda kwenye sura na mstari",
+        "body": "Nenda moja kwa moja kwenye kifungu unachotafuta."
+      },
+      "search": {
+        "title": "Kutafuta katika Maandiko",
+        "body": "Tafuta vifungu katika Maandiko yote."
+      },
+      "compare": {
+        "title": "Kulinganisha tafsiri",
+        "body": "Kusoma kifungu katika tafsiri zaidi ya moja zinazopatikana."
+      },
+      "highlight": {
+        "title": "Kuwekea alama",
+        "body": "Wekea alama mistari uliyochagua."
+      },
+      "deeper": {
+        "title": "Mafunzo ya ndani zaidi",
+        "body": "Njia kutoka kusoma hadi kuchunguza maandiko kwa makini zaidi."
+      }
+    },
+    "deepEyebrow": "Mafunzo ya kina",
+    "deepHeading": "Mahali maalum pa kwenda ndani zaidi",
+    "deepBody1": "Mafunzo ya kina ni uzoefu tofauti ndani ya Mafunzo ya Biblia. Ni tofauti na usomaji wa kawaida wa Biblia — kwa nyakati unapotaka kupunguza mwendo na kuchunguza kifungu kwa makini zaidi.",
+    "deepBody2": "Mafunzo ya kina hayachukui nafasi ya usomaji wa kawaida wa Biblia. Kusoma Maandiko mara kwa mara, kwa urahisi na kwa maombi kunabaki kuwa kiini cha safari.",
+    "availabilityNote": "Tafsiri, matoleo na rekodi za sauti mahususi za Biblia huonekana katika programu pale tu zilipowekwa na leseni zake zinaporuhusu. Tovuti hii haiorodheshi matoleo mahususi."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Mbegu inayoota",
+      "body": "Mbegu inafyonza maji na kuamka kutoka usingizini."
+    },
+    "rootTip": {
+      "title": "Ncha hai ya mzizi",
+      "body": "Ncha ya kwanza ya mzizi inasukuma kuingia udongoni."
+    },
+    "youngRoots": {
+      "title": "Mizizi michanga",
+      "body": "Mizizi midogo inaanza kufyonza maji na virutubisho."
+    },
+    "rootDevelopment": {
+      "title": "Ukuaji wa mizizi",
+      "body": "Mfumo wa mizizi unaenea na kuushikilia mti imara."
+    },
+    "shootEmergence": {
+      "title": "Kuchipua kwa shina",
+      "body": "Chipukizi la kijani linatokeza juu ya ardhi kuelekea mwanga."
+    },
+    "leafDevelopment": {
+      "title": "Ukuaji wa majani",
+      "body": "Majani halisi ya kwanza yanafunguka na kuanza kulisha mmea."
+    },
+    "branchDevelopment": {
+      "title": "Ukuaji wa matawi",
+      "body": "Matawi yanarefuka na kuunda umbo la mti."
+    },
+    "blossom": {
+      "title": "Kuchanua maua",
+      "body": "Mti unachanua maua."
+    },
+    "fruitDevelopment": {
+      "title": "Ukuaji wa matunda",
+      "body": "Maua yaliyochavushwa yanavimba na kuwa matufaha yanayokua."
+    },
+    "matureTree": {
+      "title": "Mti uliokomaa",
+      "body": "Mti uliokomaa huzaa matunda msimu baada ya msimu, ukibeba mbegu kwa ajili ya kinachofuata."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Tujifunze Pamoja",
+    "metaDescription": "Tujifunze Pamoja ni uzoefu wa kujifunza kwa pamoja unaosaidia Kingdom School, Mafunzo ya Biblia, Kingdom Stories na safari pana ya kujifunza.",
+    "heroEyebrow": "Tujifunze Pamoja",
+    "heroTitle": "Kujifunza ni bora zaidi kukiwa kwa pamoja.",
+    "heroSubtitle": "Uzoefu wa kujifunza kwa pamoja unaoweza kusaidia kila sehemu ya safari ya kujifunza.",
+    "prose1Eyebrow": "Ni nini",
+    "prose1Heading": "Kujifunza kwa pamoja, si maudhui ya kusoma peke yako",
+    "prose1Body1": "Tujifunze Pamoja kunawawezesha watu kujifunza pamoja — kusoma, kujadili, kuuliza maswali na kutendea kazi wanachojifunza pamoja. Kunaweza kusaidia maeneo mbalimbali ya kujifunza katika P2P: Kingdom School, Mafunzo ya Biblia, Kingdom Stories na mengineyo.",
+    "prose1Body2": "Tujifunze Pamoja kuna mawasiliano yake ndani ya P2P, ili mazungumzo yabaki yakihusiana na kinachojifunzwa.",
+    "supportsEyebrow": "Mahali kunaposaidia",
+    "supportsHeading": "Njia moja ya kujifunza, maeneo mengi",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Kupitia masomo ya Kingdom School pamoja."
+      },
+      "bible": {
+        "title": "Mafunzo ya Biblia",
+        "body": "Kujifunza kifungu cha Maandiko pamoja."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Kujifunza hadithi ya Kanisa pamoja."
+      },
+      "community": {
+        "title": "Familia na makanisa",
+        "body": "Kujifunza pamoja kama familia au kama jamii ya kanisa."
+      }
+    },
+    "privateEyebrow": "Faragha kwa chaguo-msingi",
+    "privateHeading": "Kwa pamoja, lakini si hadharani",
+    "privateBody": "Vikundi ni vya faragha kwa chaguo-msingi — ni watu walioongezwa au kualikwa tu, na walioidhinishwa, wanaoweza kuvifikia. Kujifunza pamoja kamwe hakubadilishi jinsi mafunzo ya mtu mwenyewe yanavyotathminiwa — kila somo bado linatathminiwa peke yake."
+  },
+  "LearningPage": {
+    "metaTitle": "Kujifunza",
+    "metaDescription": "Jinsi watu wanavyojifunza, kuelewa, kushiriki na kukua kupitia P2P — uzoefu wa kujifunza, Kituo cha Mafunzo na jinsi mafunzo yanavyotathminiwa.",
+    "heroEyebrow": "Kujifunza",
+    "heroTitle": "Kujifunza kunakoongoza kwenye ukuaji.",
+    "heroSubtitle": "Kuelewa, kushiriki, kutathminiwa na kutenda — bure, kwa kasi yako mwenyewe, kukiwa na mizizi katika Maandiko na pamoja na wengine."
+  },
+  "Faq": {
+    "eyebrow": "Maswali",
+    "heading": "Maswali yanayoulizwa mara kwa mara",
+    "items": {
+      "whatIsP2p": {
+        "q": "P2P ni nini?",
+        "a": "P2P Global — Peer to Peer Global Discipleship Network — inawaandaa waumini kukua katika Kristo. Kila mtu anajifunza kutoka kwa mtu fulani, na kila mtu anamsaidia mtu fulani kukua. Ina mizizi katika Maandiko, Yesu ndiye kiini chake, na ni kwa utukufu wake."
+      },
+      "whoBuilt": {
+        "q": "Nani aliyeunda P2P?",
+        "a": "P2P Global Discipleship Network inawezeshwa na Amen Kingdom Tech Ministry — huduma ya kiteknolojia inayobuni na kujenga tovuti, programu na mifumo ya kidijitali kwa ajili ya makanisa, mashirika na biashara."
+      },
+      "whatIsAmen": {
+        "q": "Amen Kingdom Tech Ministry ni nini?",
+        "a": "Huduma ya kiteknolojia yenye kusudi, iliyoanzishwa kwa kutii wito wa Mungu katika zama za kidijitali, na ipo ili kumwakilisha kwa uaminifu katika nyanja mbalimbali za ushawishi katika ulimwengu wa teknolojia. Jina AMEN linaonyesha kukubaliana na kile Mungu anachofanya kupitia mifumo inayojengwa nayo — ikiongozwa na Roho Mtakatifu badala ya mitindo ya wakati tu, na ikijengwa kwa ubora, usahihi na uadilifu."
+      },
+      "commercial": {
+        "q": "Je, P2P ni bidhaa ya kibiashara iliyoundwa na Amen Kingdom Tech?",
+        "a": "Hapana. P2P ni udhihirisho wa kihuduma wa wito huo huo, si biashara — na ndiyo sababu hasa kila huduma ndani yake ni bure."
+      },
+      "replaceChurch": {
+        "q": "Je, P2P inachukua nafasi ya kanisa langu la mahali?",
+        "a": "Hapana. P2P imejengwa ili kuliimarisha kanisa la mahali, si kushindana nalo. Haichukui nafasi ya wachungaji wala uongozi halali wa kanisa. Uanachama, malezi ya kichungaji na sakramenti vinabaki mahali vinapostahili — katika kusanyiko lako."
+      },
+      "therapyReplacement": {
+        "q": "Je, P2P ni mbadala wa tiba au ushauri nasaha wa kitaalamu?",
+        "a": "Hapana. Pale P2P inapogusa malezi na ustawi, ni kutiana moyo kati ya waumini wenzao sambamba na msaada wa kitaalamu, kamwe si mbadala wake. Yeyote aliye katika dharura anapaswa kuwasiliana na mtaalamu mwenye leseni au huduma za dharura za eneo lake."
+      },
+      "giftsMarketplace": {
+        "q": "Je, Gifts & Service Network ni soko ambapo ninalipia msaada?",
+        "a": "Hapana. Ni maono ya jinsi waumini wanavyoweza kuhudumiana kwa karama zao — si soko la kibiashara, si jukwaa la kazi huru, wala si orodha ya huduma za kulipia. Kipengele chochote cha kugundua karama kingehitaji ulinzi, faragha na usimamizi unaolingana na kinachotolewa."
+      },
+      "whoCanJoin": {
+        "q": "Nani anaweza kujiunga na P2P?",
+        "a": "Yeyote anayetaka kukua kama mwanafunzi wa Yesu na kumsaidia mtu mwingine kufanya vivyo hivyo — waumini wapya na waumini wa muda mrefu pia. Mwelekezi ni mtu aliyetangulia kidogo njiani, si mwenye mamlaka aliye mbali."
+      },
+      "cost": {
+        "q": "Je, kuna gharama ya kujiunga?",
+        "a": "Hapana — P2P ni bure kwa watu binafsi, familia, makanisa, shule, mashirika, jamii na vikundi na taasisi nyingine. Hakuna usajili wa kulipia, hakuna uanachama wa malipo, wala vikwazo vya malipo. Huu si mfumo wa biashara; ni huduma, inayofanywa kwa kufuatilia maono ya Mungu kwamba dunia ijazwe maarifa ya utukufu wa BWANA, kama maji yaifunikavyo bahari (Habakuki 2:14)."
+      },
+      "whyFree": {
+        "q": "Kwa nini kila kitu ni bure?",
+        "a": "Kwa sababu P2P ipo kuyatumikia maono hayo, si kuyatumia kupata mapato. Kutoza malipo kwa ajili ya uanafunzi, maombi au zana za kumsaidia mtu kukua kungepingana na kile hasa mtandao huu ulichojengwa kufanya."
+      },
+      "churchFree": {
+        "q": "Je, kanisa letu nalo linaweza kutumia P2P bure?",
+        "a": "Ndiyo. Makanisa, shule, mashirika, familia na watu binafsi wote wanatumia mtandao ule ule wa bure — hakuna ngazi ya malipo, hakuna mpango wa malipo ya ziada, na hakuna kilichofichwa nyuma ya malipo."
+      },
+      "websiteVsApp": {
+        "q": "Tovuti hii ina tofauti gani na programu ya P2P?",
+        "a": "Tovuti hii inakusaidia kuielewa P2P — ni nini, kwa nini ipo na jinsi inavyofanya kazi. Katika programu ya simu ndipo unapoijionea: Maandiko, kujifunza, mahusiano, maombi, familia na makanisa. Pale ambapo kinachoelezwa hapa ni mwelekeo na si huduma iliyopo sasa, tovuti inasema hivyo."
+      },
+      "peerGuide": {
+        "q": "Mwelekezi ni nani?",
+        "a": "Mwelekezi ni mwamini mwenzako anayetembea pamoja nawe — akishiriki alichojifunza, akikusaidia kuelewa na kutenda Maandiko, na akikutia moyo uendelee kukua hadi uweze kumwongoza mtu mwingine. Mwelekezi hachukui nafasi ya mchungaji wako wala kanisa lako la mahali."
+      },
+      "livingTree": {
+        "q": "Mti Ulio Hai ni nini?",
+        "a": "Mti Ulio Hai unaonyesha ukuaji wako katika uanafunzi na ushahidi ulio nyuma yake — ushiriki wako, kujifunza kwako, utendaji wako na huduma yako. Si alama ya hadhi, si mchezo, si orodha ya ubora wa kiroho, wala si kipimo cha thamani yako."
+      },
+      "growthStages": {
+        "q": "Hatua za ukuaji ni zipi?",
+        "a": "Mbegu Iliyolala, Chipukizi, Mti Mchanga, Mti Unaozaa Matunda, Mjenzi wa Msitu na Msitu wa Mataifa. Mshiriki anapita katika hatua hizi kadiri ushahidi wa ushiriki, kujifunza, utendaji na huduma unavyoongezeka — si kwa muda uliotumika au majaribio yaliyofanywa. Msitu wa Mataifa ni lengo la kiwango cha maono, si dai kwamba P2P imefikia kila taifa."
+      },
+      "grain": {
+        "q": "Chembe ni nini?",
+        "a": "Chembe ni kumbukumbu yako ya mavuno. Kila mtu anayejiunga na P2P Global kupitia kiungo chako binafsi cha mwaliko anaongeza Chembe moja kwenye wasifu wako. Msingi wake ni Yohana 12:24 — chembe ya ngano ikianguka ardhini ikafa, hutoa mazao mengi."
+      },
+      "kingdomSchool": {
+        "q": "Kingdom School ni nini?",
+        "a": "Kingdom School ni mafunzo ya uanafunzi yaliyopangwa ya P2P. Yanaanza na Core Foundations, ambayo kwa sasa ina masomo 188 yaliyochapishwa katika kozi tatu — Injili na Wokovu (masomo 84), Msingi wa Kikristo (masomo 98) na Utangulizi wa Peer to Peer (masomo 6) — yanayofuatiliwa tangu mwanzo wa safari ya ukuaji ya mshiriki. Kujifunza kunaendelea zaidi ya hapo, sambamba na mafunzo ya Biblia, Kingdom Stories na uzoefu mwingine wa kujifunza."
+      },
+      "languages": {
+        "q": "P2P inapatikana kwa lugha gani?",
+        "a": "Tovuti hii inaweza kusomwa kwa lugha nyingi, na tafsiri bado zinakamilishwa — pale ukurasa ambao bado haujatafsiriwa, unaonyeshwa kwa Kiingereza. Lengo ni watu waweze kujifunza kwa lugha wanayoielewa vizuri zaidi."
+      },
+      "generationalForest": {
+        "q": "Msitu wa Vizazi ni nini?",
+        "a": "Msitu wa Vizazi unawakilisha mahusiano ya uanafunzi na jinsi yanavyozidi kizazi hadi kizazi — watu waliomsaidia mtu kukua, na watu ambao nao wanawasaidia. Ni picha ya mahusiano, si ramani ya watu au mataifa yaliyofikiwa."
+      },
+      "isAiTeacher": {
+        "q": "Je, AI inafundisha au kutathmini watu katika P2P?",
+        "a": "Hapana. P2P haitoi AI kama mwalimu, mshauri, mchungaji au mtathmini wa kiroho. Mfumo ni watu wanaowasaidia watu kukua — kupitia Maandiko, kujifunza, mahusiano, utendaji na huduma."
+      },
+      "peerGuideChange": {
+        "q": "Nini kinatokea mwelekezi wangu akibadilika?",
+        "a": "Kila mshiriki ana mwelekezi mmoja kwa wakati mmoja kwa ajili ya uhusiano mkuu wa malezi, ingawa mwelekezi mmoja anaweza kutembea na watu kadhaa. Watu wengine, wachungaji na walezi wa kiroho wanaweza pia kuchangia ukuaji wako. Kubadilisha mwelekezi hakufuti ukuaji wako."
+      },
+      "evaluation": {
+        "q": "Mafunzo yanatathminiwaje?",
+        "a": "Mshiriki anakamilisha somo na tathmini yake, ambayo inakaguliwa na washiriki wenzao waliohitimu — watu halisi, si mashine. Maswali ya tathmini lazima yaidhinishwe kwa kujitegemea kabla somo halijahesabiwa kuwa limetathminiwa, na tathmini inahusu somo hilo mahususi. Watu waliokamilisha na kufaulu somo fulani wanaweza kustahili kutathmini somo hilo hilo. Kuwasilisha jaribio si mafanikio, majaribio yaliyoshindwa hayaonyeshwi kama ukuaji, na AI si mtathmini."
+      },
+      "bibleDeepStudy": {
+        "q": "Je, Biblia ni sehemu ya Kujifunza?",
+        "a": "Hapana — Biblia ni sehemu kuu yenye mahali pake katika programu, tofauti na Kujifunza, kwa sababu Maandiko ndiyo kiini cha kila kitu katika P2P. Inajumuisha usomaji wa kawaida wa Maandiko na mafunzo ya Biblia yanayoongozwa. Mafunzo ya kina ni uzoefu tofauti ndani ya Mafunzo ya Biblia kwa ajili ya kwenda ndani zaidi; hayachukui nafasi ya usomaji wa kawaida wa Biblia."
+      },
+      "p2pMail": {
+        "q": "P2P Mail ni nini?",
+        "a": "P2P Mail ni sanduku rasmi la barua la P2P — eneo lake lenyewe ndani ya Ujumbe, likiwa tofauti na mazungumzo yako binafsi. Si akaunti ya kawaida ya barua pepe na haichukui nafasi ya huduma za barua pepe za nje."
+      },
+      "privacy": {
+        "q": "Je, viongozi wa kanisa wanaweza kuona tafakari zangu binafsi?",
+        "a": "Hapana. Tafakari binafsi hubaki faragha kwa chaguo-msingi. Vikundi pia ni vya faragha kwa chaguo-msingi — ni watu walioongezwa au kualikwa tu, na walioidhinishwa, wanaoweza kuvifikia."
+      }
+    }
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "HISTORIA YA BIBLIA",
+      "body": "Hadithi inayosimuliwa na Maandiko — uumbaji, mababa wa imani, Israeli, wafalme, manabii na uhamisho.",
+      "article": [
+        "Biblia inasimulia hadithi moja inayoendelea kufunuka. Inaanza na Mungu akiziumba mbingu na nchi, na wanadamu walioumbwa kwa mfano wake, kisha inageukia haraka uhalisia wa dhambi na matokeo yake. Kuanzia Mwanzo 12, hadithi inamlenga mtu mmoja, Abrahamu, ambaye Mungu alimwahidi kwamba kupitia uzao wake jamaa zote za dunia zingebarikiwa.",
+        "Ahadi hiyo inapita katika historia ya uzao wa Abrahamu: Isaka, Yakobo na Yusufu; utumwa wa Israeli huko Misri na Kutoka chini ya Musa; agano lililotolewa Sinai; kuingia Kanaani; na wakati wa waamuzi. Kisha ukaja ufalme wa Israeli chini ya Sauli, Daudi na Sulemani, na Mungu akamwahidi Daudi ufalme wa kudumu.",
+        "Baada ya Sulemani ufalme uligawanyika. Manabii waliwaita Israeli na Yuda warudi kwenye uaminifu na kuwaonya juu ya hukumu; ufalme wa kaskazini ulianguka mikononi mwa Ashuru, na baadaye Yerusalemu ukaanguka mikononi mwa Babeli. Hata hivyo, manabii hao hao walizungumza juu ya kurejeshwa na juu ya Mfalme ajaye, na baada ya uhamisho mabaki walirudi kujenga upya. Agano la Kale linafungwa likiwa bado linasubiri ahadi hiyo itimie."
+      ]
+    },
+    "jesus-christ": {
+      "title": "YESU KRISTO",
+      "body": "Yesu ni nani, alichofundisha na kufanya, kifo chake na ufufuo wake — kiini cha hadithi nzima.",
+      "article": [
+        "Injili nne — Mathayo, Marko, Luka na Yohana — zinasimulia hadithi ya Yesu wa Nazareti, aliyezaliwa Bethlehemu na kukulia Galilaya. Zinamwonyesha kama utimilifu wa ahadi zilizotolewa kwa Abrahamu na Daudi: Masihi, Mwana wa Mungu.",
+        "Yesu alitangaza kwamba ufalme wa Mungu umekaribia. Aliwaita wanafunzi wamfuate, alifundisha kwa mamlaka, aliwaponya wagonjwa na kuwakaribisha wenye dhambi — na alitoa sehemu kubwa ya huduma yake kuwekeza katika kikundi kidogo cha kumi na wawili, mfano wa uanafunzi ulioathiri kila kilichofuata.",
+        "Injili zinatoa nafasi kubwa zaidi kwa wiki yake ya mwisho: kuingia kwake Yerusalemu, kukamatwa kwake, na kusulubiwa kwake chini ya liwali wa Kirumi Pontio Pilato. Siku ya tatu, zinashuhudia, alifufuka kutoka kwa wafu na kuwatokea wafuasi wake, akiwatuma wakawafanye mataifa yote kuwa wanafunzi (Mathayo 28:19–20). Imani ya Kikristo inasimama juu ya ushuhuda huo: Yesu Kristo aliyesulubiwa, aliyefufuka, na aliye Bwana."
+      ]
+    },
+    "early-church": {
+      "title": "KANISA LA KWANZA NA MITUME",
+      "body": "Pentekoste, mitume, na kuenea kwa injili kulikoandikwa katika Matendo ya Mitume na nyaraka za Agano Jipya.",
+      "article": [
+        "Kitabu cha Matendo ya Mitume kinaanzia pale Injili zinapoishia. Baada ya Yesu kupaa mbinguni, Roho Mtakatifu alimiminwa juu ya wafuasi wake siku ya Pentekoste huko Yerusalemu; Petro alihubiri, na watu wapatao elfu tatu wakabatizwa (Matendo 2). Waumini wa kwanza walidumu katika fundisho la mitume, katika ushirika, katika kuumega mkate na katika kusali.",
+        "Mateso yaliwatawanya waumini nje ya Yerusalemu, na injili ikafika Samaria, kwa ofisa mmoja wa Kushi, na kwa nyumba ya akida wa Kirumi Kornelio. Kuongoka kwa Sauli wa Tarso — mtume Paulo — kulileta safari za kimisionari katika Asia Ndogo na Uyunani, na makanisa yakaanzishwa katika miji kama Antiokia, Filipi, Korintho na Efeso.",
+        "Nyaraka za Agano Jipya ziliandikiwa mengi ya makanisa haya changa — zikifundisha mafundisho sahihi, zikirekebisha makosa na kutia moyo maisha ya uaminifu. Agizo la Paulo kwa Timotheo, kuwakabidhi watu waaminifu kile alichosikia, watakaowafundisha wengine pia (2 Timotheo 2:2), linaeleza mfano wa kimahusiano na wa vizazi ulio kiini cha P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "UKRISTO WA AWALI NA MABABA WA KANISA",
+      "body": "Vizazi vilivyofuata baada ya mitume, vilivyoilinda imani, kuieleza kwa uangalifu na kuikabidhi kwa wengine.",
+      "article": [
+        "Vizazi vilivyowafuata mitume mara nyingi huitwa Mababa wa Kanisa wa mwanzo. Baadhi yao — kama Klementi wa Rumi, Ignatio wa Antiokia na Polikarpo wa Smirna — waliandika barua karibu na mwanzo wa karne ya pili ambazo bado zinasomwa leo, zikiyatia moyo makanisa kubaki na umoja na uaminifu katikati ya shinikizo.",
+        "Katika karne ya pili na ya tatu, waandishi kama Justino Shahidi, Irenaeus wa Lyon na Tertuliano waliieleza na kuitetea imani dhidi ya kutoeleweka na mafundisho ya uongo. Irenaeus hasa alisisitiza mwendelezo wa mafundisho ya mitume, yaliyokabidhiwa kupitia makanisa.",
+        "Baada ya Ukristo kuhalalishwa katika Dola ya Kirumi mwanzoni mwa karne ya nne, Kanisa lilikutana katika mabaraza ili kueleza wazi imani yake ya pamoja. Baraza la Nikea mwaka 325 lilithibitisha kwamba Mwana ni Mungu kamili — ukiri ambao Athanasio aliutetea kwa gharama kubwa binafsi. Watu hawa wanasomwa si kwa sababu hawakuwa na kasoro, bali kwa sababu walikabidhi kwa uaminifu kile walichopokea."
+      ]
+    },
+    "christian-history": {
+      "title": "HISTORIA YA KIKRISTO",
+      "body": "Hadithi ndefu ya Kanisa, kuanzia kanuni za imani za mwanzo hadi leo.",
+      "article": [
+        "Hadithi ya Kanisa inaanza katika karne ya kwanza na kikundi kidogo cha wanafunzi huko Yerusalemu, na kitabu cha Matendo ya Mitume kinaeleza jinsi injili ilivyoenea haraka kupitia njia za biashara za Kirumi kwa safari za kimisionari za Paulo na wengine, ikifikia sehemu kubwa ya ulimwengu wa Bahari ya Mediterania ndani ya miongo michache.",
+        "Karne za mwanzo ziliundwa na vipindi vya mateso ya Kirumi sambamba na kazi ya kudumu ya kufafanua imani kuu ya Kikristo. Mabaraza kama Nikea (325) na Kalkedoni (451) yalitoa kanuni za imani ambazo bado zinakiriwa makanisani duniani kote leo, zikithibitisha ukiri wa pamoja wa Kanisa kuhusu Yesu ni nani.",
+        "Katika karne zilizofuata, jumuiya za watawa zilihifadhi elimu na Maandiko katika kipindi cha Zama za Kati; makanisa ya Mashariki na Magharibi yalitengana rasmi mwaka 1054; na Matengenezo ya Kanisa ya karne ya 16 — yaliyochochewa na changamoto ya Martin Luther kwa Kanisa huko Wittenberg mwaka 1517 — yalifanya upya wito wa Maandiko kuwa mamlaka ya mwisho ya Kanisa. Kuanzia hapo, injili iliendelea kuenea kupitia harakati za kimisionari za karne zilizofuata, ambapo ndipo kundi linalofuata linapoendelea."
+      ]
+    },
+    "revival": {
+      "title": "UAMSHO",
+      "body": "Nyakati ambazo Mungu alitenda kwa njia zisizo za kawaida, zilizoshuhudiwa na wengi.",
+      "article": [
+        "Historia ya Kanisa ina vipindi vinavyojirudia ambapo kuguswa upya moyoni na maombi vilienea katika jamii nzima kwa kasi kuliko mtu yeyote angeweza kupanga. Uamsho Mkuu wa Kwanza ulienea Uingereza na makoloni ya Amerika katika miaka ya 1730–40 chini ya wahubiri kama George Whitefield na Jonathan Edwards, ukafuatwa na Uamsho Mkuu wa Pili mwanzoni mwa miaka ya 1800.",
+        "Uamsho wa Wales wa mwaka 1904–05, unaohusishwa na mwinjilisti kijana aitwaye Evan Roberts, ulishuhudia wimbi la watu kuokoka na maombi ya hadhara kote Wales, jambo lililoripotiwa na magazeti ya wakati huo. Muda mfupi baadaye, Uamsho wa Azusa Street ulianza Los Angeles mwaka 1906 chini ya William J. Seymour, mkutano ambao wanahistoria wengi wanauona kuwa chanzo cha vuguvugu la kisasa la Kipentekoste duniani.",
+        "Uamsho kama Uamsho wa Afrika Mashariki kuanzia miaka ya 1930 na kuendelea uliyabadilisha makanisa ya kanda nzima kuzunguka kuungama dhambi, upatanisho na uanafunzi uliofanywa upya. Kinachounganisha vipindi hivi si kanuni fulani — ni waumini wa kawaida wakiitikia hisia isiyo ya kawaida kwamba Mungu yu karibu, kwa njia zilizodumu zaidi ya wakati huo wenyewe."
+      ]
+    },
+    "global-church": {
+      "title": "KANISA LA ULIMWENGU",
+      "body": "Jinsi waumini katika tamaduni na mabara mbalimbali wanavyoishi imani ile ile.",
+      "article": [
+        "Mojawapo ya mabadiliko makubwa zaidi katika historia ya kisasa ya Kanisa ni ya kijiografia: watafiti wanaofuatilia Ukristo duniani — wakiwemo Center for the Study of Global Christianity na Pew Research Center — wamerekodi kwa miongo kadhaa jinsi kitovu cha Kanisa kilivyohama kutoka Ulaya na Amerika Kaskazini kuelekea Afrika, Asia na Amerika ya Kusini, ambako ukuaji wa haraka zaidi umetokea katika karne iliyopita.",
+        "Hii inamaanisha kwamba Mkristo \"wa kawaida\" leo ana uwezekano mdogo wa kuwa Mzungu wa Ulaya au Amerika Kaskazini kuliko karibu wakati wowote tangu Kanisa la kwanza, na ana uwezekano mkubwa zaidi wa kuabudu kwa lugha, mtindo na mazingira yaliyoundwa na utamaduni tofauti sana na ule uliowatuma wamisionari wa kwanza wa kisasa.",
+        "Kinachoshikilia pamoja Kanisa hili la ulimwengu lenye tamaduni nyingi si kufanana — ni ukiri wa pamoja kuhusu Yesu Kristo, unaoonyeshwa kwa lugha, muziki na namna za kukusanyika zinazotofautiana kwa kushangaza. Mfumo wa P2P wa uanafunzi kati ya waumini wenzao unaakisi imani hiyo hiyo: imani husafiri kupitia mahusiano, si kwa sababu inamilikiwa na utamaduni mmoja."
+      ]
+    },
+    "missions": {
+      "title": "UMISHENI",
+      "body": "Wale waliotumwa kupeleka injili kuvuka tamaduni na mipaka.",
+      "article": [
+        "Umisheni wa Kikristo unarudi hadi Agano Jipya lenyewe, lakini vuguvugu la kisasa la kimisionari mara nyingi linahesabiwa kuanzia kwa William Carey, fundi viatu Mwingereza aliyekuja kuwa mmisionari. Kijitabu chake cha mwaka 1792 na kazi yake iliyofuata nchini India vilisaidia kuanzisha wimbi la mashirika ya kimisionari ya Kiprotestanti yaliyotuma watenda kazi duniani kote katika karne ya 19.",
+        "Watu kama Hudson Taylor, aliyeanzisha China Inland Mission mwaka 1865 na kuwa wa kwanza kuwahimiza wamisionari kuvaa mavazi na kufuata desturi za wenyeji badala ya kulazimisha utamaduni wa Magharibi, waliathiri jinsi vizazi vilivyofuata vilivyofikiri kuhusu kupeleka injili katika tamaduni nyingine kwa heshima, si kama upanuzi wa nguvu za kikoloni.",
+        "Leo, mojawapo ya mielekeo iliyo wazi zaidi katika umisheni wa ulimwengu ni kugeuka kwake: makanisa ya Afrika, Asia na Amerika ya Kusini — mengi yakiwa yalianzishwa na wamisionari wa karne ya 19 na 20 — sasa yanatuma idadi kubwa ya wamisionari wao wenyewe duniani kote, ikiwemo kurudi Magharibi iliyokuwa ya Kikristo kihistoria. Umisheni umekuwa kitu ambacho Kanisa zima la ulimwengu hufanya pamoja, kila upande."
+      ]
+    },
+    "people": {
+      "title": "WATU",
+      "body": "Watu ambao imani yao iliunda Kanisa lililowafuata.",
+      "article": [
+        "Historia ya Kanisa inasonga mbele kupitia watu mahususi ambao maisha yao bado yanasomwa leo. Augustino wa Hippo (354–430) aliunda theolojia ya Magharibi kwa zaidi ya miaka elfu moja baada ya kuongoka kwake na maandishi yake kuhusu neema, dhambi na asili ya Kanisa. Athanasio alitumia sehemu kubwa ya maisha yake kutetea uelewa wa Nikea kuhusu Kristo dhidi ya upinzani mkali, kwa gharama halisi binafsi.",
+        "Fransisko wa Asizi katika karne ya 13 aliishi maisha ya usahili na kuwajali maskini kwa namna ambayo bado inaathiri jinsi Wakristo wanavyofikiri kuhusu mali na uumbaji. Matengenezo ya Kanisa yalimtoa Martin Luther na baadaye John Calvin, huku uamsho wa Wesley wa karne ya 18 chini ya John na Charles Wesley ukiacha si nyimbo tu zinazoimbwa hadi leo, bali mfumo mzima wa uanafunzi wa vikundi vidogo uliojengwa juu ya kuwajibika kwa kila mmoja.",
+        "Wamisionari kama Hudson Taylor na Amy Carmichael, aliyetumia miongo kuwahudumia watoto walio hatarini nchini India, wanatukumbusha kwamba uaminifu kwa kawaida hupimwa kwa miongo ya kazi isiyo na umaarufu, si kwa tukio moja la kusisimua. Hakuna kati ya watu hawa aliyekosa kasoro — lakini maisha yao ni sehemu ya urithi ambao kila muumini leo ameupokea."
+      ]
+    },
+    "movements": {
+      "title": "HARAKATI",
+      "body": "Nyakati ambazo uanafunzi ulizidi kwa kasi kuliko mtu yeyote alivyotarajia.",
+      "article": [
+        "Mbali na watu binafsi, historia ya Kanisa ina harakati nzima zilizojengwa kuzunguka njia fulani ya kuunda wanafunzi. Utawa wa mwanzo, uliopangwa rasmi na Kanuni ya Benedikto wa Nursia katika karne ya 6, uliunda jumuiya zilizopangwa kuzunguka maombi ya pamoja, kazi na Maandiko, zilizoihifadhi imani katika karne zisizo na utulivu.",
+        "Vuguvugu la Methodisti la karne ya 18 chini ya John Wesley liliwapanga waongofu katika \"class meetings\" ndogo za watu kumi na wawili hivi, waliokutana kila wiki kwa ajili ya kuwajibika kwa kila mmoja na kutiana moyo katika imani — mpangilio ambao wanahistoria wanauona kuwa ndio uliodumisha ukuaji wa haraka wa Methodisti, na ambao mifumo ya uanafunzi kati ya waumini wenzao inauchota moja kwa moja leo.",
+        "Hivi karibuni zaidi, vuguvugu la makanisa ya nyumbani lililolihifadhi Kanisa la China katika miongo ya vikwazo, na kuenea duniani kwa huduma za vyuoni na mifumo ya uanafunzi ya vikundi vidogo au makanisa ya seli, vyote vina uzi mmoja: imani huzidi kwa kasi zaidi si kupitia taasisi pekee, bali kupitia waumini wa kawaida wanaowekeza kwa makusudi kwa watu wachache."
+      ]
+    },
+    "persecution": {
+      "title": "MATESO NA UVUMILIVU",
+      "body": "Gharama ambayo baadhi ya waumini hubeba, na imani inayowashikilia.",
+      "article": [
+        "Mateso ni sehemu ya hadithi ya Kanisa tangu siku zake za kwanza kabisa — kitabu cha Matendo ya Mitume kinaeleza kupigwa mawe kwa Stefano, anayechukuliwa na wengi kuwa shahidi wa kwanza wa Kikristo, na watawala wa Kirumi wakiwemo Nero na baadaye Diokletiani walifanya mateso yaliyopangwa katika karne tatu za kwanza kabla Ukristo haujahalalishwa katika dola hiyo.",
+        "Baba wa Kanisa wa mwanzo Tertuliano aliandika kwamba \"damu ya mashahidi ni mbegu ya Kanisa\" — mfano ambao wanahistoria wameuona ukijirudia tangu hapo: mara nyingi mateso yameambatana na ukuaji badala ya kulizima Kanisa lililolengwa.",
+        "Mateso dhidi ya Wakristo yanaendelea katika sehemu za dunia leo, na mashirika kama Open Doors na Voice of the Martyrs yanarekodi hali hizi kwa undani kwa yeyote anayetaka kuelewa au kuomba kwa umahususi. Hatutaweka hapa takwimu au madai mahususi ambayo hatujayathibitisha — lakini tunaukumbuka uhalisia huu, na unaathiri jinsi P2P inavyoona kuliombea Kanisa linaloteswa kama sehemu ya uanafunzi wa kawaida, si jambo la pembeni."
+      ]
+    },
+    "christianity-today": {
+      "title": "UKRISTO LEO",
+      "body": "Kile Mungu anachofanya katika Kanisa sasa hivi, kikisimuliwa kwa uaminifu.",
+      "article": [
+        "Ukristo bado ni dini kubwa zaidi duniani kwa idadi ya wafuasi, na — kama kundi la Kanisa la Ulimwengu hapo juu linavyogusia — maeneo yake yanayokua kwa kasi zaidi leo yako Kusini mwa Dunia badala ya Magharibi iliyokuwa ya Kikristo kihistoria, ambayo inaendelea kushuhudia kupungua kwa dini katika maeneo mengi hata wakati uhamiaji na harakati za uamsho zikileta mabadiliko yao.",
+        "Zana za kidijitali zimebadilisha jinsi waumini wengi wanavyojihusisha na Maandiko, mafundisho na jamii, kwa mema na kwa mabaya — teknolojia ile ile inayomwezesha muumini katika nchi moja kujifunza pamoja na mwelekezi katika nchi nyingine inaweza pia kuifanya imani ionekane kama kitu cha kutumia peke yako badala ya kuishi katika jamii. Mvutano huo ni sehemu ya sababu P2P ipo: kutumia teknolojia kuhudumia mahusiano halisi, si kuyachukua nafasi.",
+        "Hakuna kati ya haya ni hadithi iliyokamilika. Lolote lile lililo kweli kuhusu kipindi hiki cha historia ya Kanisa, uanafunzi wa kawaida — mtu mmoja akimsaidia mwingine kumfuata Yesu — unabaki kupatikana na kuhitajika kama ulivyokuwa katika karne ya kwanza."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "Ndani ya Kingdom Stories",
+    "topic": "Mada ya {n}",
+    "chapterCount": "Sura {count}",
+    "readIntroduction": "Soma Utangulizi",
+    "readChapterOne": "Soma Sura ya 1",
+    "body": "Hii ni Kingdom Story halisi kutoka programu ya P2P Global, pamoja na michoro yake asili na usimulizi wake. Soma na usikilize Utangulizi na Sura ya 1 hapa — sehemu iliyobaki ya hadithi inaendelea katika programu.",
+    "heroAlt": "Mwanga wa dhahabu ukipenya mawingu meusi juu ya bahari",
+    "coverAlt": "Mandhari ya bustani yenye milima, bahari, wanyama na watu wawili — jalada la Creation: The Beginning of Everything",
+    "overviewAlt": "Jua likichomoza juu ya bahari yenye giza chini ya anga lenye mawingu",
+    "imageCredit": "Picha: {credit}",
+    "contents": "Yaliyomo",
+    "introduction": "Utangulizi",
+    "chapterLabel": "Sura ya {n}",
+    "onWebsite": "Soma na usikilize hapa",
+    "continueInApp": "Endelea katika programu",
+    "readerLabel": "Kisomaji cha hadithi",
+    "listenIntroduction": "Sikiliza utangulizi",
+    "listenChapter": "Sikiliza sura hii",
+    "centralTheme": "Wazo kuu",
+    "primaryScripture": "Andiko kuu",
+    "reflection": "Tafakari",
+    "lessons": "Mafunzo kutoka sura hii",
+    "reflectionQuestions": "Maswali ya kutafakari",
+    "reflectionPrivate": "Katika programu, tafakari zako ni za faragha — ni wewe tu unayeweza kuziona.",
+    "comprehensiveCheck": "Kipimo cha uelewa",
+    "comprehensiveCheckNote": "Katika programu, mshiriki mwenzako aliyekwisha kumaliza sura hii anasoma jibu lako na kulijibu — maoni yanatoka kwa waumini wenzako, si kwa AI.",
+    "upNext": "Inayofuata · Sura ya {n}",
+    "continuesNote": "{remaining, plural, one {Sura iliyobaki inaendelea} other {Sura # zilizobaki zinaendelea}} katika programu ya P2P Global, ambapo unaweza kusoma, kusikiliza, kutafakari na kujifunza pamoja na wengine.",
+    "lockedNote": "Sura hii inaendelea katika programu ya P2P Global, ambapo unaweza kuisoma, kuisikiliza na kuitafakari.",
+    "backToChapterOne": "Rudi kwenye Sura ya 1",
+    "moreEyebrow": "Kingdom Stories zaidi",
+    "moreHeading": "Endelea na hadithi zaidi katika programu",
+    "inAppBadge": "Katika programu",
+    "closing": "Gundua hadithi. Chunguza ukweli. Endelea na safari yako katika programu ya P2P Global.",
+    "cta": "Jionee Kingdom Stories katika programu"
   }
 }

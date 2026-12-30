@@ -32,7 +32,7 @@ export default function Filmstrip({ items, ariaLabel }: Props) {
           const className = "relative h-[380px] w-[75vw] shrink-0 snap-start overflow-hidden rounded-lg sm:w-[320px]";
           const content = (
             <>
-              <CinematicMedia mediaKey={item.mediaKey} grain={false} vignette={false} />
+              <CinematicMedia mediaKey={item.mediaKey} grain={false} vignette={false} sizes="(min-width: 1024px) 34vw, (min-width: 640px) 50vw, 100vw" />
               {/* Readability: a firm forest gradient under the text, photo clear above it. */}
               <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/75 to-transparent to-70%" aria-hidden="true" />
               <div className="relative z-10 flex h-full flex-col justify-end p-6 text-paper">

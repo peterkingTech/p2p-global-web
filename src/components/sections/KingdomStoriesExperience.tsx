@@ -140,7 +140,7 @@ export default function KingdomStoriesExperience() {
                 >
                   <span className="min-w-0 flex-1">
                     <span className="type-eyebrow block text-sage">{t("introduction")}</span>
-                    <span className="mt-1 block text-xs text-emerald-bright">{t("onWebsite")}</span>
+                    <span className="mt-1 block text-xs text-sky">{t("onWebsite")}</span>
                   </span>
                 </button>
               </li>
@@ -162,7 +162,7 @@ export default function KingdomStoriesExperience() {
                         <span lang="en" dir="ltr" className={`font-display mt-1 block text-lg leading-snug ${open ? "text-paper" : "text-paper/70"}`}>
                           {c.title}
                         </span>
-                        <span className={`mt-1 flex items-center gap-1.5 text-xs ${open ? "text-emerald-bright" : "text-paper/50"}`}>
+                        <span className={`mt-1 flex items-center gap-1.5 text-xs ${open ? "text-sky" : "text-paper/65"}`}>
                           {!open && <LockIcon />}
                           {open ? t("onWebsite") : t("continueInApp")}
                         </span>
@@ -223,7 +223,7 @@ export default function KingdomStoriesExperience() {
                   </button>
                 </motion.div>
               ) : tab === "introduction" ? (
-                <motion.article key="intro" role="tabpanel" {...fade} className="p-6 sm:p-10">
+                <motion.div key="intro" role="tabpanel" {...fade} className="p-6 sm:p-10">
                   <p className="type-eyebrow text-emerald">{t("introduction")}</p>
                   <div className="mt-5">
                     <Listen label={t("listenIntroduction")} src={story.introduction.audio} />
@@ -232,7 +232,7 @@ export default function KingdomStoriesExperience() {
                     <div className="relative aspect-video overflow-hidden rounded-xl">
                       <Image src={story.images.overview} alt={t("overviewAlt")} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
                     </div>
-                    <figcaption className="mt-2 text-xs text-ink/50">{t("imageCredit", { credit: story.credit })}</figcaption>
+                    <figcaption className="mt-2 text-xs text-ink/65">{t("imageCredit", { credit: story.credit })}</figcaption>
                   </figure>
                   <div lang="en" dir="ltr" className="mt-8">
                     <p className="text-sm text-ink/60">
@@ -255,9 +255,9 @@ export default function KingdomStoriesExperience() {
                   >
                     {t("readChapterOne")} <NextArrow />
                   </button>
-                </motion.article>
+                </motion.div>
               ) : (
-                <motion.article key="ch1" role="tabpanel" {...fade} className="p-6 sm:p-10">
+                <motion.div key="ch1" role="tabpanel" {...fade} className="p-6 sm:p-10">
                   <p className="type-eyebrow text-emerald">{t("chapterLabel", { n: 1 })}</p>
                   <h3 lang="en" dir="ltr" className="type-section mt-3">
                     {ch.title}
@@ -342,7 +342,7 @@ export default function KingdomStoriesExperience() {
                       {t("continuesNote", { remaining: story.chapters.length - 1 })}
                     </p>
                   </div>
-                </motion.article>
+                </motion.div>
               )}
             </AnimatePresence>
           </div>
@@ -375,7 +375,7 @@ export default function KingdomStoriesExperience() {
                 <p className="mt-auto pt-6 text-sm text-paper/50">
                   {t("chapterCount", { count: s.chapterCount })} &middot; {s.primaryScripture}
                 </p>
-                <p className="mt-2 text-[11px] text-paper/35">{story.credit}</p>
+                <p className="mt-2 text-[11px] text-paper/60">{story.credit}</p>
                 </div>
               </div>
             ))}

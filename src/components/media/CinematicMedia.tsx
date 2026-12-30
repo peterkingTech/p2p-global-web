@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getMedia } from "@/content/media";
 import Scene from "@/components/media/Scene";
 
@@ -7,6 +8,10 @@ type Props = {
   kenBurns?: boolean;
   grain?: boolean;
   vignette?: boolean;
+  /** How wide the panel shows, so the browser fetches a photo of the right size. Full width unless a card says less. */
+  sizes?: string;
+  /** Drift against the scroll by this share (e.g. 0.1); the picture is oversized so no edge shows. */
+  parallax?: number;
   children?: React.ReactNode;
 };
 
@@ -22,6 +27,8 @@ export default function CinematicMedia({
   kenBurns = false,
   grain = true,
   vignette = true,
+  sizes = "100vw",
+  parallax,
   children,
 }: Props) {
   const asset = getMedia(mediaKey);
@@ -47,14 +54,14 @@ export default function CinematicMedia({
           />
         </div>
       ) : asset.photo ? (
-        <div className="absolute inset-0" style={backdrop}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+        <div className="absolute inset-0" style={backdrop} data-parallax={parallax}>
+          {/* Optimised by next/image: AVIF/WebP at the width the screen needs, loaded as the panel comes near. */}
+          <Image
             src={asset.photo}
             alt=""
-            loading="lazy"
-            decoding="async"
-            className={`absolute inset-0 h-full w-full object-cover ${kenBurns ? "animate-kenburns" : ""}`}
+            fill
+            sizes={sizes}
+            className={`object-cover ${kenBurns ? "animate-kenburns" : ""}`}
             style={{ objectPosition: asset.position }}
           />
         </div>

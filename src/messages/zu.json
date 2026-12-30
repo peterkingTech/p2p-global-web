@@ -4,19 +4,20 @@
   },
   "Metadata": {
     "title": "P2P Global — Peer to Peer Global Discipleship Network",
-    "description": "I-P2P Global iyinethiwekhi yobufundi esuka kumuntu iye komunye, elungiselela amakholwa ukuba akhule kuKristu. Wonke umuntu ufunda kothile. Wonke umuntu usiza othile ukuba akhule. Sisekelwe emiBhalweni. UJesu esizindeni. Ngenxa yenkazimulo yaKhe.",
+    "description": "I-P2P Global iyinethiwekhi yobufundi lapho amakholwa esizana khona, ihlomisa amakholwa ukuba akhule kuKristu. Wonke umuntu ufunda kothile. Wonke umuntu usiza othile ukuba akhule. Sisekelwe emiBhalweni. Sigxile kuJesu. Ngenxa yenkazimulo yaKhe.",
     "shortDescription": "Wonke umuntu ufunda kothile futhi usiza othile ukuba akhule."
   },
   "Brand": {
     "tagline": "Wonke umuntu ufunda kothile futhi usiza othile ukuba akhule.",
-    "positioning": "Silungiselela amakholwa ukuba akhule kuKristu. Wonke umuntu ufunda kothile. Wonke umuntu usiza othile ukuba akhule. Sisekelwe emiBhalweni. UJesu esizindeni. Ngenxa yenkazimulo yaKhe.",
+    "positioning": "Sihlomisa amakholwa ukuba akhule kuKristu. Wonke umuntu ufunda kothile. Wonke umuntu usiza othile ukuba akhule. Sisekelwe emiBhalweni. Sigxile kuJesu. Ngenxa yenkazimulo yaKhe.",
     "centerLine1": "Akuwona umsebenzi wethu. Ngumsebenzi waKhe.",
     "centerLine2": "Akuyona inkazimulo yethu. Yinkazimulo yaKhe.",
-    "centerLine3": "UJesu Kristu esizindeni."
+    "centerLine3": "UJesu Kristu enkabeni.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Umbono",
-    "howItWorks": "Indlela Esebenza Ngayo",
+    "howItWorks": "Indlela esebenza ngayo",
     "learning": "Ukufunda",
     "stories": "Kingdom Stories",
     "explore": "Hlola i-P2P",
@@ -28,7 +29,13 @@
     "discipleship": "Ubufundi",
     "community": "Umphakathi",
     "films": "Amafilimu",
-    "questions": "Imibuzo"
+    "questions": "Imibuzo",
+    "exploreShort": "Hlola",
+    "searchLabel": "Sesha futhi uhlole i-P2P",
+    "searchPlaceholder": "Sesha izahluko ne-Kingdom Stories",
+    "noResults": "Akukho okutholakele. Zama elinye igama.",
+    "results": "Imiphumela: {count}",
+    "backToTop": "Buyela phezulu"
   },
   "Footer": {
     "groupUnderstand": "Qonda i-P2P",
@@ -36,11 +43,11 @@
     "groupCommunity": "Umphakathi",
     "groupAbout": "Mayelana nathi",
     "vision": "Umbono",
-    "howItWorks": "Indlela Esebenza Ngayo",
+    "howItWorks": "Indlela esebenza ngayo",
     "discipleship": "Ubufundi",
     "missions": "Imishini",
     "kingdomStories": "Kingdom Stories",
-    "kingdomWins": "Ukunqoba KoMbuso",
+    "kingdomWins": "Kingdom Wins",
     "families": "Imindeni",
     "churches": "Amabandla",
     "faq": "Imibuzo evame ukubuzwa",
@@ -49,9 +56,9 @@
     "contact": "Xhumana nathi",
     "poweredBy": "Kuxhaswa yi-Amen Kingdom Tech Ministry",
     "kingdomSchool": "Kingdom School",
-    "bible": "IBhayibheli nokufunda okujulile",
+    "bible": "IBhayibheli noKufunda Okujulile",
     "livingTree": "Isihlahla Esiphilayo",
-    "peerGuide": "Abaholi",
+    "peerGuide": "Abahlahlandlela",
     "gifts": "Izipho nenkonzo",
     "messaging": "Imilayezo ne-P2P Mail",
     "about": "Mayelana ne-P2P",
@@ -65,9 +72,9 @@
   "Hero": {
     "titleLine1": "Wonke umuntu ufunda kothile.",
     "titleLine2": "Wonke umuntu usiza othile ukuba akhule.",
-    "tagline1": "Silungiselela amakholwa ukuba akhule kuKristu.",
-    "tagline2": "Sisekelwe emiBhalweni. UJesu esizindeni. Ngenxa yenkazimulo yaKhe.",
-    "description": "I-P2P Global iyinethiwekhi yobufundi esuka kumuntu iye komunye — abantu abasiza abanye ukuba bakhule ngemiBhalo, ukufunda, ubudlelwano, ukusebenzisa nenkonzo.",
+    "tagline1": "Sihlomisa amakholwa ukuba akhule kuKristu.",
+    "tagline2": "Sisekelwe emiBhalweni. Sigxile kuJesu. Ngenxa yenkazimulo yaKhe.",
+    "description": "I-P2P Global iyinethiwekhi yobufundi lapho amakholwa esizana khona — abantu abasiza abanye ukuba bakhule ngemiBhalo, ukufunda, ubudlelwano, ukusebenzisa nenkonzo.",
     "ctaExperience": "Zizwele i-P2P",
     "ctaVision": "Hlola umbono",
     "understandLine1": "Le webhusayithi ikusiza ukuba uqonde i-P2P.",
@@ -81,12 +88,12 @@
   "HowItActuallyWorks": {
     "eyebrow": "Kusuka kumuntu kuya komunye",
     "heading": "Ubufundi obudluliswa busuka kumuntu oyedwa buye komunye",
-    "subheading": "Akuyona inkundla efundisa abantu, kodwa ngabantu abasiza abanye ukuba bakhule — ngemiBhalo, ubudlelwano, ukusebenzisa nenkonzo.",
+    "subheading": "Akuyona inkundla efundisa abantu. Ngabantu abasiza abanye ukuba bakhule — ngemiBhalo, ubudlelwano, ukusebenzisa nenkonzo.",
     "learnMore": "Bona ukuthi isebenza kanjani",
     "steps": {
       "learn": {
         "title": "Funda kothile",
-        "body": "Wonke obambe iqhaza uhamba nomholi — umfowethu noma udadewethu okholweni owabelana ngalokho akufundile futhi asize ekuqondeni nasekusebenziseni imiBhalo."
+        "body": "Wonke obambe iqhaza uhamba nomhlahlandlela — ikholwa elikanye naye elabelana naye ngalokho elikufundile futhi limsize ukuba aqonde futhi asebenzise imiBhalo."
       },
       "grow": {
         "title": "Khula kuKristu",
@@ -97,7 +104,7 @@
         "body": "Lokho okwamukelile, ukudlulisela komunye. Ngokuhamba kwesikhathi, wonke obambe iqhaza uyakwazi ukuhamba nomunye umuntu — ngokwesibonelo sika-2 Thimothewu 2:2."
       }
     },
-    "notEyebrow": "Lokho i-P2P engathathi indawo yakho",
+    "notEyebrow": "I-P2P ayithathi indawo yalokhu",
     "notItems": [
       "I-P2P ayithathi indawo kaJesu Kristu, imiBhalo, uMoya oNgcwele, ibandla lendawo, noma abefundisi nabaholi bebandla abasemthethweni.",
       "I-P2P ayiyethuli i-AI njengothisha, umeluleki, umalusi noma umhloli ongokomoya. Ngabantu abasiza abantu ukuba bakhule."
@@ -105,37 +112,37 @@
   },
   "ExploreFurther": {
     "eyebrow": "Ngena ujule",
-    "heading": "Qonda ingxenye ngayinye ngaphambi kokuba uyizwe.",
+    "heading": "Qonda ingxenye ngayinye ngaphambi kokuba uyizizwele.",
     "body": "Ingxenye ngayinye ye-P2P ichazwa ekhasini layo. Funda lokho okubalulekile kuwe manje, noma ubuye kamuva — ku-app yilapho uzizwela khona."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
       "title": "Ukuqala",
-      "description": "Indlela uhambo oluqala ngayo — kusukela ekubhaliseni kuya ekuhambeni nomholi."
+      "description": "Indlela uhambo oluqala ngayo — kusukela ekujoyineni kuya ekuhambeni nomhlahlandlela."
     },
     "kingdomSchool": {
       "title": "Kingdom School",
-      "description": "Ukuqeqeshwa okuhlelekile koMbuso, kuqala nge-Core Foundations (izifundo ezingaphezu kuka-180, futhi ziyanda)."
+      "description": "Imfundo ehlelekile yoMbuso, eqala nge-Core Foundations (izifundo ezingaphezu kuka-180, futhi ziyanda)."
     },
     "bible": {
-      "title": "IBhayibheli nokufunda okujulile",
-      "description": "Ukufunda imiBhalo nsuku zonke, ukufunda iBhayibheli okuholwayo, nokufunda okujulile ukuze uqonde kakhudlwana."
+      "title": "IBhayibheli noKufunda Okujulile",
+      "description": "Ukufunda imiBhalo okujwayelekile, ukutadisha iBhayibheli okusekelwayo, noKufunda Okujulile ukuze ujule kakhudlwana."
     },
     "livingTree": {
       "title": "Isihlahla Esiphilayo",
       "description": "Indlela ukukhula okubonakala ngayo: ukubamba iqhaza, ukufunda, ukusebenzisa nenkonzo."
     },
     "peerGuide": {
-      "title": "Abaholi",
-      "description": "Ukuhamba nothile — nokuba ngokwazi ukuhola omunye."
+      "title": "Abahlahlandlela",
+      "description": "Ukuhamba eceleni kothile — kuze nawe ukwazi ukuhola omunye."
     },
     "studyTogether": {
-      "title": "Asifunde ndawonye",
-      "description": "Ulwazi lokufunda okuhlanganyelwe olusekela yonke imikhakha yokufunda."
+      "title": "Asifunde Ndawonye",
+      "description": "Indlela yokufunda ndawonye esekela zonke izingxenye zokufunda."
     },
     "generationalForest": {
       "title": "Ihlathi Lezizukulwane",
-      "description": "Indlela ubufundi obanda ngayo ngezizukulwane zobudlelwano."
+      "description": "Indlela ubufundi obanda ngayo ngobudlelwano obudlula isizukulwane ngesizukulwane."
     },
     "messaging": {
       "title": "Imilayezo ne-P2P Mail",
@@ -146,20 +153,20 @@
       "description": "Umthandazo olukwe ebufundini bansuku zonke, utholakala ku-app ngaphansi kokuthi «Okwengeziwe»."
     },
     "profile": {
-      "title": "Iphrofayela yami",
-      "description": "Uhambo lwakho endaweni eyodwa — Isihlahla Sakho Esiphilayo, isigaba sokukhula nezigaba ezibalulekile."
+      "title": "Iphrofayela Yami",
+      "description": "Uhambo lwakho endaweni eyodwa — Isihlahla Esiphilayo sakho, isigaba sakho sokukhula nezinyathelo ezibalulekile."
     },
     "grain": {
-      "title": "Uhlamvu Nezimemo",
+      "title": "Uhlamvu nezimemo",
       "description": "Ukumema abanye ohambweni — kungubufakazi, hhayi amaphuzu."
     },
     "learning": {
       "title": "Ukufunda",
-      "description": "Indlela abantu abafunda, abaqonda, ababamba iqhaza nabakhula ngayo — Isikhungo Sokufunda, ukufunda ndawonye nokuhlolwa."
+      "description": "Indlela abantu abafunda, abaqonda, ababamba iqhaza nabakhula ngayo — Isikhungo Sokufunda, i-Asifunde Ndawonye nokuhlolwa."
     }
   },
   "JesusCenter": {
-    "heading": "UJesu Kristu esizindeni.",
+    "heading": "UJesu Kristu enkabeni.",
     "body": "I-P2P akuyona iqhawe kule ndaba. Iyithuluzi elisiza amakholwa ukuba afunde, akhule, ahambe nabanye, akhonze futhi ande. Ayithathi indawo kaJesu Kristu, imiBhalo, uMoya oNgcwele, ibandla lendawo, noma abefundisi nabaholi uNkulunkulu abanikeze iBandla laKhe."
   },
   "Scripture": {
@@ -171,8 +178,8 @@
     "mission": {
       "eyebrow": "Inhloso",
       "reference": "2 Thimothewu 2:2",
-      "text": "Nalokho owakuzwa kimi phambi kofakazi abaningi, kuphathise abantu abathembekileyo abayakufaneleka ukufundisa nabanye.",
-      "footer": "Wonke umuntu ufunda kothile futhi usiza othile ukuba akhule. Lesi yisibonelo sobufundi se-P2P."
+      "text": "Nalokho owakuzwa kimi phambi kofakazi abaningi, lokho ukuphathise abantu abathembekileyo abayakufaneleka ukufundisa nabanye.",
+      "footer": "Wonke umuntu ufunda kothile futhi usiza othile ukuba akhule. Le yindlela yobufundi ye-P2P."
     },
     "gifts": {
       "reference": "1 Petru 4:10",
@@ -180,8 +187,8 @@
     }
   },
   "SeedToNationsSection": {
-    "eyebrow": "Umfanekiso omkhulu",
-    "heading": "Kusukela Embewini Kuya Ezizweni",
+    "eyebrow": "Umfanekiso oyinhloko",
+    "heading": "Kusukela embewini kuya ezizweni",
     "body": "Umsebenzi kaNkulunkulu uvame ukuqala ngezindlela ezibonakala zincane. Umuntu oyedwa. Ingxoxo eyodwa. Umbhalo owodwa. Isenzo esisodwa sokulalela. Bese kuqala ukwanda."
   },
   "SeedToNations": {
@@ -214,11 +221,11 @@
   "DiscipleMultiplication": {
     "eyebrow": "Indlela abafundi abanda ngayo",
     "heading": "Umuntu oyedwa usiza omunye ukuba akhule",
-    "body": "Umuntu oyedwa uyafunda. Umuntu oyedwa uyakhula. Umuntu oyedwa usiza omunye ukuba akhule. Naye-ke usiza omunye ukuba akhule. Lesi yisibonelo sezizukulwane sika-2 Thimothewu 2:2.",
+    "body": "Umuntu oyedwa uyafunda. Umuntu oyedwa uyakhula. Umuntu oyedwa usiza omunye ukuba akhule. Naye-ke usiza omunye ukuba akhule. Le yindlela ye-2 Thimothewu 2:2, isizukulwane ngesizukulwane.",
     "steps": {
       "learn": {
         "title": "NGIYAFUNDA",
-        "body": "Ukwamukela kumholi — imiBhalo, ingxoxo nokufunda."
+        "body": "Ngamukela kumhlahlandlela wami — imiBhalo, izingxoxo nokufunda."
       },
       "grow": {
         "title": "NGIYAKHULA",
@@ -226,28 +233,28 @@
       },
       "helpSomeone": {
         "title": "NGISIZA OTHILE UKUBA AKHULE",
-        "body": "Ukuhamba eceleni kothile nokwabelana ngalokho engikufundisiwe — ebudlelwaneni, hhayi ezikhundleni."
+        "body": "Ngihamba eceleni komunye futhi ngabelane ngalokho engakufundiswa — ngobudlelwano, hhayi ngezikhundla."
       },
       "theyHelp": {
         "title": "BONA BASIZA OTHILE UKUBA AKHULE",
-        "body": "Isizukulwane sesibili sobufundi siyaqala."
+        "body": "Manje sekukhona isizukulwane sesibili sabafundi."
       },
       "multiply": {
         "title": "ABAFUNDI BAYANDA",
-        "body": "Umthelela wezizukulwane uyanda."
+        "body": "Umthelela uqhubeka usuka kwesinye isizukulwane uye kwesinye."
       },
       "nations": {
         "title": "IZIZWE",
         "body": "Umbono: umhlaba ogcwele ukwazi inkazimulo kaJehova."
       }
     },
-    "ctaPeerGuide": "Abaholi",
+    "ctaPeerGuide": "Abahlahlandlela",
     "ctaForest": "Ihlathi Lezizukulwane"
   },
   "TreeJourney": {
     "eyebrow": "Isihlahla Esiphilayo",
     "heading": "Uhambo, hhayi isikhundla",
-    "body": "Isihlahla Esiphilayo sibonisa ukukhula kobambe iqhaza ebufundini — izimpawu zokubamba kwakhe iqhaza, ukufunda, ukusebenzisa nenkonzo. Akuwona umdlalo, akukhona ukulinganiswa ngezikhundla, futhi akusona isilinganiso sokubaluleka kwanoma ubani.",
+    "body": "Isihlahla Esiphilayo sibonisa ukukhula ebufundini komuntu obambe iqhaza — ubufakazi bokubamba kwakhe iqhaza, ukufunda, ukusebenzisa nenkonzo. Akuwona umdlalo, akukhona ukuqhudelana, futhi akusona isilinganiso sokubaluleka kwanoma ubani.",
     "ariaLabel": "Izigaba zokukhula zeSihlahla Esiphilayo se-P2P",
     "dimensionsEyebrow": "Ukukhula kubonakala ngezindlela ezine",
     "dimensions": {
@@ -263,16 +270,16 @@
         "body": "Uhambo luyaqala. Kukhona okutshaliwe."
       },
       "sprout": {
-        "title": "UHLUMANA",
+        "title": "UHLUMELA",
         "body": "Izimpawu zokuqala zokukhula — ukubamba iqhaza nokufunda sekuqalile."
       },
       "young": {
-        "title": "ISIHLAHLA ESISESISHA",
-        "body": "Izimpande ezijula ngokufunda, nokukhula okuqala ukubonakala ekwenzeni."
+        "title": "ISIHLAHLA ESISAKHULA",
+        "body": "Izimpande zijula ngokufunda, futhi ukukhula kuqala ukubonakala empilweni."
       },
       "fruitful": {
         "title": "ISIHLAHLA ESITHELAYO",
-        "body": "Ukufunda okusetshenziswa empilweni futhi kwabelwane ngakho enkonzweni — izithelo abanye abangazibona."
+        "body": "Lokho okufundiwe kusetshenziswa empilweni futhi kwabelwane ngakho enkonzweni — izithelo abanye abangazibona."
       },
       "forestBuilder": {
         "title": "UMAKHI WEHLATHI",
@@ -280,15 +287,15 @@
       },
       "forestNations": {
         "title": "IHLATHI LEZIZWE",
-        "body": "Umbono kaHabakuki 2:14 — umkhathizwe wombono, hhayi isimangalo mayelana nokufinyelela kwamanje."
+        "body": "Umbono kaHabakuki 2:14 — yilokho esikubhekile embonweni, hhayi isimangalo sokuthi sesifinyelele kangakanani."
       }
     }
   },
   "BodyOfChristEngine": {
     "eyebrow": "Wonke ikholwa linezipho",
-    "heading": "Injini Yomzimba KaKristu",
-    "intro": "Umzimba kaKristu unamalungu amaningi, futhi amakholwa anezipho ezahlukene. Lokho okufundayo kungalolonga indlela okhonza ngayo, futhi ulwazi, okuhlangenwe nakho namakhono uNkulunkulu akunike wona angaqinisa omunye. Ubufundi buba yinkonzo — futhi inkonzo ingubuphathi obuthembekile, hhayi isikhundla.",
-    "exampleEyebrow": "Umfanekiso — Isibonelo",
+    "heading": "Injini yoMzimba kaKristu",
+    "intro": "Umzimba kaKristu unamalungu amaningi, futhi amakholwa anezipho ezahlukene. Lokho okufundayo kungalolonga indlela okhonza ngayo, futhi ulwazi, okuhlangenwe nakho namakhono uNkulunkulu akunike wona kungaqinisa omunye. Ubufundi buba yinkonzo — futhi inkonzo ingukuphatha ngokwethembeka okunikiwe, hhayi isikhundla.",
+    "exampleEyebrow": "Isibonelo nje",
     "exampleHeading": "Isipho sakho singakhonza othile",
     "discoverGifts": "Thola umbono ngezipho",
     "categories": {
@@ -308,8 +315,8 @@
         "outcome": "UKWAKHA AMA-APP NAMATHULUZI"
       },
       "leadership": {
-        "title": "UBUHOLI NOKULAWULA",
-        "examples": "Ukulawula, ukuphatha amaphrojekthi, ezezimali, ukusebenza kwansuku zonke, amasu",
+        "title": "UBUHOLI NOKUPHATHA",
+        "examples": "Ukuphatha, ukuphatha amaphrojekthi, ezezimali, ukuphathwa kwemisebenzi, amasu",
         "outcome": "UKUHLELA NOKWANDISA"
       },
       "creative": {
@@ -338,17 +345,17 @@
         "body": "Uhola iqembu lokukhuthaza eligxile emiBhalweni labantu abadlula ezikhathini ezinzima. Ukunakekelwa ngochwepheshe nokusekelwa ngokomoya kungahamba ndawonye — okukodwa akuthathi indawo yokunye."
       },
       "programmer": {
-        "title": "UMHLELI WAMAKHOMPYUTHA + UMFUNDISI WEZITHUNYWA",
+        "title": "UMHLELI WEZINHLELO ZEKHOMPYUTHA + UMISHINARI",
         "tags": [
           "Ukuhlela amakhompyutha",
           "Ukushumayela ivangeli"
         ],
-        "body": "Usiza ukwakha amathuluzi edijithali, uhola abakhi bama-app, futhi usekela ukufinyelela ngedijithali."
+        "body": "Usiza ukwakha amathuluzi edijithali, weluleka abakhi bezinhlelo, futhi usekela ukushumayela ngedijithali."
       },
       "administrator": {
-        "title": "UMLAWULI + UMELULEKI",
+        "title": "UMPHATHI + UMELULEKI",
         "tags": [
-          "Ukusebenza kwansuku zonke",
+          "Ukuphathwa kwemisebenzi",
           "Ubuholi"
         ],
         "body": "Usiza ukuhlela amaqembu obufundi, ukuxhumanisa amathimba, nokusekela izinhlelo zomthandazo."
@@ -390,7 +397,7 @@
   "Ecosystem": {
     "eyebrow": "Lapho ubufundi buphilwa khona",
     "heading": "Imindeni. Amabandla. Imiphakathi.",
-    "intro": "Ubufundi busekelwe ebudlelwaneni. I-P2P ibusekela lapho abantu sebevele bekhona — ekhaya, ebandleni lendawo nasemiphakathini abayikhonzayo.",
+    "intro": "Ubufundi busekelwe ebudlelwaneni. I-P2P ibusekela lapho abantu sebevele beyingxenye khona — ekhaya, ebandleni lendawo nasemiphakathini abayikhonzayo.",
     "explore": "Hlola",
     "items": {
       "family": {
@@ -407,7 +414,7 @@
       },
       "prayer": {
         "title": "UMTHANDAZO",
-        "body": "Umthandazo olukwe ebufundini bansuku zonke — abantu bangempela, imithandazo yangempela, akukho kulinganiswa ngezikhundla."
+        "body": "Umthandazo olukwe ebufundini bansuku zonke — abantu bangempela, imithandazo yangempela, akukho kuqhudelana."
       },
       "missions": {
         "title": "IMISHINI",
@@ -421,9 +428,9 @@
   },
   "GlobalCommunity": {
     "eyebrow": "Umphakathi womhlaba wonke",
-    "headingLine1": "Umzimba Owodwa.",
-    "headingLine2": "Abantu Abaningi.",
-    "headingLine3": "INkosi Eyodwa.",
+    "headingLine1": "Umzimba owodwa.",
+    "headingLine2": "Abantu abaningi.",
+    "headingLine3": "INkosi eyodwa.",
     "journeyEyebrow": "Uhambo lwakho lobufundi",
     "journeySteps": {
       "discover": "THOLA",
@@ -439,8 +446,8 @@
   },
   "KingdomStoriesPreview": {
     "eyebrow": "Kingdom Stories",
-    "heading": "Funda indaba yabantu bakaNkulunkulu",
-    "body": "Kusukela emlandweni weBhayibheli nempilweni kaJesu kuya eBandleni lokuqala, oBaba beBandla, umlando wobuKristu nokusakazeka kwevangeli — kuxoxwa ngokucophelela, ukuze kuqondwe, hhayi nje ukuphenyw' amakhasi.",
+    "heading": "Ukufunda indaba yabantu bakaNkulunkulu",
+    "body": "Kusukela emlandweni weBhayibheli nempilweni kaJesu kuya eBandleni lokuqala, oBaba beBandla, umlando wobuKristu nokusakazeka kweVangeli — kuxoxwa ngokucophelela, ukuze kuqondwe, hhayi nje ukuphenywa.",
     "readStory": "Funda indaba",
     "exploreAll": "Hlola i-Kingdom Stories"
   },
@@ -455,27 +462,27 @@
   "LearningJourney": {
     "eyebrow": "ImiBhalo nokufunda",
     "heading": "Sisekelwe emiBhalweni. Sifunda ndawonye.",
-    "body": "Ukufunda ku-P2P akusona isifundo esisodwa noma umtapo wolwazi. Kuhlanganisa ukufunda iBhayibheli, ubufundi obuhlelekile, umlando weBandla nokufunda ndawonye — njalo kukhomba emiBhalweni uqobo.",
+    "body": "Ukufunda ku-P2P akusona isifundo esisodwa noma umtapo wokuqukethwe. Kuhlanganisa ukufunda iBhayibheli, ubufundi obuhlelekile, indaba yeBandla nokufunda ndawonye — njalo kubuyisela emiBhalweni uqobo.",
     "items": {
       "bible": {
         "title": "IBhayibheli",
-        "body": "IBhayibheli liyingxenye eyinhloko ye-app, elihlukile ekufundeni — ukufunda imiBhalo nsuku zonke, ukufunda okuholwayo, nokufunda okujulile ukuze uqonde kakhudlwana."
+        "body": "IBhayibheli liyingxenye eyinhloko ye-app, elihlukile ekuthini Ukufunda — ukufunda imiBhalo okujwayelekile, ukutadisha iBhayibheli okusekelwayo, noKufunda Okujulile ukuze ujule kakhudlwana."
       },
       "kingdomSchool": {
         "title": "Kingdom School",
-        "body": "Ukufunda ubufundi okuhlelekile, kuqala nge-Core Foundations — njengamanje izifundo ezingu-188 ezishicilelwe ezifundweni ezintathu, ezifundwa kusukela ekuqaleni kohambo — futhi kuqhubeke ngale kwalokho."
+        "body": "Ukufunda ubufundi okuhlelekile, kuqala nge-Core Foundations — njengamanje izifundo ezishicilelwe ezingu-188 ezifundweni ezintathu, ezilandelelwa kusukela ekuqaleni kohambo — futhi kuqhubeke ngale kwayo."
       },
       "stories": {
         "title": "Kingdom Stories",
         "body": "Ukufunda indaba yabantu bakaNkulunkulu — kusukela emlandweni weBhayibheli nempilweni kaJesu kuya eBandleni lokuqala, umlando wobuKristu nokusakazeka kwevangeli."
       },
       "studyTogether": {
-        "title": "Asifunde ndawonye",
+        "title": "Asifunde Ndawonye",
         "body": "Ukufunda eceleni kwabanye, ukuze ukuqonda kwabelwane, kuhlolwe futhi kusetshenziswe — hhayi nje ukwamukelwa wedwa."
       }
     },
     "ctaLearning": "Hlola i-Kingdom School",
-    "ctaBible": "IBhayibheli nokufunda okujulile"
+    "ctaBible": "IBhayibheli noKufunda Okujulile"
   },
   "AppExperience": {
     "eyebrow": "Qonda lapha. Zizwele ku-app.",
@@ -488,23 +495,23 @@
       },
       "learning": {
         "title": "Ukufunda",
-        "body": "Ingxenye eyinhloko yokufunda: Kingdom School, Kingdom Stories, Isikhungo Sokufunda, ukufunda ndawonye nezinye izindlela zokufunda ezoholwayo."
+        "body": "Ingxenye eyinhloko yokufunda: i-Kingdom School, i-Kingdom Stories, Isikhungo Sokufunda, i-Asifunde Ndawonye nezinye izindlela zokufunda ezisekelwayo."
       },
       "bible": {
         "title": "IBhayibheli",
-        "body": "ImiBhalo inendawo yayo, ehlukile ekufundeni — ukufunda iBhayibheli nsuku zonke nokufunda okuholwayo, kuhlanganise nokufunda okujulile."
+        "body": "ImiBhalo inendawo yayo, ehlukile ekuthini Ukufunda — ukufunda iBhayibheli okujwayelekile nokutadisha iBhayibheli okusekelwayo, kuhlanganise noKufunda Okujulile."
       },
       "messages": {
         "title": "Imilayezo",
         "body": "Izingxoxo eziyimfihlo nobudlelwano bobufundi — ne-P2P Mail, ibhokisi lemilayezo elisemthethweni le-P2P, endaweni yalo."
       },
       "profile": {
-        "title": "Iphrofayela yami",
-        "body": "Uhambo lwakho endaweni eyodwa, kuhlanganise neSihlahla Sakho Esiphilayo nezigaba ezibalulekile ezibonisa ukuthi ukhula kanjani."
+        "title": "Iphrofayela Yami",
+        "body": "Uhambo lwakho endaweni eyodwa, kuhlanganise neSihlahla Esiphilayo sakho nezinyathelo ezibalulekile ezibonisa ukuthi ukhula kanjani."
       },
       "more": {
         "title": "Okwengeziwe",
-        "body": "Ezinye izingxenye, kuhlanganise noMthandazo nokuthi Thola."
+        "body": "Ezinye izingxenye, kuhlanganise nokuthi Umthandazo nokuthi Thola."
       }
     },
     "cta": "Zizwele i-P2P"
@@ -525,7 +532,7 @@
   },
   "Films": {
     "metaTitle": "Amafilimu mayelana ne-P2P",
-    "metaDescription": "Amafilimu amafushane ayishumi nanye ethula i-P2P Global — umbono, abaholi, amabandla, imindeni, iBhayibheli, ukufunda nempilo evela kukho.",
+    "metaDescription": "Amafilimu amafushane ayishumi nanye ethula i-P2P Global — umbono, abahlahlandlela, amabandla, imindeni, iBhayibheli, ukufunda, nokukuphila.",
     "heroEyebrow": "Mayelana ne-P2P",
     "heroTitle": "Thola umbono, inhloso nokuhlangenwe nakho kwe-P2P Global.",
     "heroSubtitle": "Amafilimu ayishumi nanye — kusukela ku-«The Habakkuk 2:14 Movement» kuya endleleni ukufunda okuba yimpilo ngayo.",
@@ -535,7 +542,7 @@
       "vision": "Umbono wethu",
       "together": "Ukukhula ndawonye",
       "living": "Ukufunda nokuphila",
-      "manual": "Ukusebenzisa uhlelo"
+      "manual": "Ukusebenzisa i-app"
     },
     "playLabel": "Dlala {title}",
     "close": "Vala",
@@ -560,19 +567,19 @@
         "description": "Ukwamukelwa ku-P2P nokuhlangenwe nakho okuyisisekelo kwenethiwekhi."
       },
       "04": {
-        "title": "Ungubani umholi?",
-        "description": "Ukuhambisana kusuka kumuntu kuya komunye: ubudlelwano phakathi komholi nofundayo, nendlela ubudlelwano bobufundi obusebenza ngayo."
+        "title": "Uyini umhlahlandlela?",
+        "description": "Ukuholwa ngekholwa elikanye nawe: ubudlelwano phakathi komhlahlandlela nofundayo, nendlela ubudlelwano bobufundi obusebenza ngayo."
       },
       "05": {
         "title": "Ibandla elenza abafundi",
         "description": "Indlela i-P2P esekela ngayo amabandla nemiphakathi yawo yobufundi."
       },
       "06": {
-        "title": "IBhayibheli nokufunda okujulile",
-        "description": "Ukuhlangenwe nakho kweBhayibheli ku-P2P, nokufunda okujulile ukuze uqonde kakhudlwana."
+        "title": "IBhayibheli noKufunda Okujulile",
+        "description": "Ingxenye yeBhayibheli ku-P2P, noKufunda Okujulile ukuze ujule kakhudlwana."
       },
       "07": {
-        "title": "Ukufunda ne-P2P",
+        "title": "Ukufunda ku-P2P",
         "description": "Indlela ukufunda okusebenza ngayo ku-P2P."
       },
       "08": {
@@ -592,8 +599,8 @@
         "description": "Indlela ukufunda okuholela ngayo ekusebenziseni, ebudlelwaneni obuguqukile nasenkonzweni."
       },
       "12": {
-        "title": "Incwadi Yokusebenzisa Uhlelo lwe-P2P Global",
-        "description": "Yonke ingxenye yohlelo, isinyathelo ngesinyathelo: kusukela ezinyathelweni zokuqala kuya ekufundeni, emthandazweni, emishini nasekukhuleni."
+        "title": "Incwadi yokusebenzisa i-app ye-P2P Global",
+        "description": "Yonke ingxenye ye-app, isinyathelo ngesinyathelo: kusukela ezinyathelweni zakho zokuqala kuya ekufundeni, emthandazweni, emishini nasekukhuleni."
       }
     }
   },
@@ -626,9 +633,9 @@
     },
     "04": {
       "learn": [
-        "Ungubani umholi, nokuthi kungani ukuhambisana kusuka kumuntu kuya komunye kukhona.",
-        "Ubudlelwano phakathi komholi nofundayo, nendlela obusekela ngayo ubufundi.",
-        "Ukuthi umholi akasoze athatha indawo kaKristu, imiBhalo, uMoya oNgcwele noma ibandla lendawo."
+        "Uyini umhlahlandlela, nokuthi kungani lokhu kuholwa ngekholwa elikanye nawe kukhona.",
+        "Ubudlelwano phakathi komhlahlandlela nofundayo, nendlela obusekela ngayo ubufundi.",
+        "Ukuthi umhlahlandlela akasoze athatha indawo kaKristu, imiBhalo, uMoya oNgcwele noma ibandla lendawo."
       ],
       "action": "Bona ukuthi ubufundi bwanda kanjani"
     },
@@ -642,9 +649,9 @@
     },
     "06": {
       "learn": [
-        "Ukuhlangenwe nakho kweBhayibheli ku-P2P.",
-        "Kuyini ukufunda okujulile, nokuthi kwehluke kanjani ekufundeni iBhayibheli nsuku zonke.",
-        "Kungani imiBhalo isesizindeni sakho konke ku-P2P."
+        "Ingxenye yeBhayibheli ku-P2P.",
+        "Kuyini Ukufunda Okujulile, nokuthi kwehluke kanjani ekufundeni iBhayibheli okujwayelekile.",
+        "Kungani imiBhalo isenkabeni yakho konke ku-P2P."
       ],
       "action": "Bona ukuthi ukufunda kusebenza kanjani"
     },
@@ -690,8 +697,8 @@
     },
     "12": {
       "learn": [
-        "Indlela yokwakha i-akhawunti yakho nokuzulazula ohlelweni.",
-        "Indlela yokufunda, ukufunda nokulalela iBhayibheli, ukuthandaza nokuhlala uxhumana.",
+        "Indlela yokwakha i-akhawunti yakho nokuthola indlela ku-app.",
+        "Indlela yokufunda izifundo, ukufunda nokulalela iBhayibheli, ukuthandaza nokuhlala uxhumana.",
         "Indlela yokwabelana ngemishini, ukulandela ukukhula kwakho nokuhlala uphephile."
       ],
       "action": "Joyina i-P2P Global"
@@ -703,10 +710,10 @@
     "voice": "Izwi",
     "subtitles": "Imibhalo engezansi",
     "off": "Kuvaliwe",
-    "original": "okokuqala",
+    "original": "okwangempela",
     "man": "owesilisa",
     "woman": "owesifazane",
-    "done": "Kuqediwe",
+    "done": "Kulungile",
     "speedTitle": "Isivinini sokudlala",
     "speedLabel": "Isivinini sokudlala {speed}x",
     "normal": "Okujwayelekile",
@@ -726,5 +733,1150 @@
     "englishOnly": "Le filimu ingesiNgisi. Ezinye izilimi zizovela lapha uma sezishicilelwe.",
     "audioMissing": "Izwi ngolimi lwe-{lang} alikatholakali — umsindo wokuqala nemibhalo engezansi ngolimi lwe-{lang}.",
     "allMissing": "Le vidiyo ayikatholakali ngolimi lwe-{lang} — umsindo wokuqala nemibhalo engezansi yesiNgisi."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Ihlathi Lezizukulwane",
+    "metaDescription": "Indlela ubufundi obanda ngayo ngobudlelwano obudlula isizukulwane ngesizukulwane — umgomo we-2 Thimothewu 2:2.",
+    "heroEyebrow": "Ihlathi Lezizukulwane",
+    "heroTitle": "Ubufundi obudlula isizukulwane ngesizukulwane.",
+    "heroSubtitle": "Umuntu oyedwa usiza omunye ukuba akhule — naye-ke usiza omunye.",
+    "prose1Eyebrow": "Lokho elikumelayo",
+    "prose1Heading": "Ihlathi lobudlelwano",
+    "prose1Body": "Isihlahla Esiphilayo sibonisa ukukhula komuntu oyedwa. Ihlathi Lezizukulwane limele ubudlelwano phakathi kwababambe iqhaza nokwanda kobufundi isizukulwane ngesizukulwane — abantu abasiza othile ukuba akhule, kanye nabantu nabo abasizayo.",
+    "layersEyebrow": "Umgomo wezizukulwane",
+    "layersHeading": "2 Thimothewu 2:2, isizukulwane ngesizukulwane",
+    "prose2Eyebrow": "Isithombe esiqotho",
+    "prose2Heading": "Ubudlelwano, hhayi ibhodi lamaphuzu",
+    "prose2Body": "Ihlathi Lezizukulwane aliyona imephu yabantu noma yezizwe esezifinyelelwe, futhi aliyona into yokulinganisa ukubaluleka kwanoma ubani. Limele ubudlelwano bangempela bobufundi. I-P2P ngeke isho ukuthi isifinyelele kubantu abathile noma izuze imiphumela engakaqinisekiswa."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Umuntu oyedwa uyafunda",
+      "detail": "Othile wamukela lokho akwabelwa kona — imiBhalo, ukuqonda nesikhuthazo."
+    },
+    "grows": {
+      "label": "Umuntu oyedwa uyakhula",
+      "detail": "Lokho akufundile kuyagxila, kusetshenziswe empilweni nasenkonzweni."
+    },
+    "helps": {
+      "label": "Umuntu oyedwa usiza omunye ukuba akhule",
+      "detail": "Lowo okhulile uhamba eceleni komunye umuntu."
+    },
+    "continues": {
+      "label": "Naye-ke usiza omunye ukuba akhule",
+      "detail": "Le ndlela iyaqhubeka, futhi isizukulwane esilandelayo sabafundi siyaqala."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Uhlamvu nezimemo",
+    "metaDescription": "Umlando wakho wesivuno nendlela yokumema abanye ku-Kingdom School.",
+    "heroEyebrow": "Uhlamvu nezimemo",
+    "heroTitle": "Uhlamvu lukakolweni oluwela emhlabathini.",
+    "heroSubtitle": "Umlando wakho wabantu owabamemayo kulolu hambo — nezithelo ezilandelayo.",
+    "prose1Eyebrow": "Luyini Uhlamvu",
+    "prose1Heading": "Akusona isibalo samaphuzu. Kungubufakazi.",
+    "prose1Body1": "Wonke umuntu ojoyina i-P2P Global ngesixhumanisi sakho sokumema wengeza Uhlamvu olulodwa kuphrofayela yakho. Lokhu kusekelwe kuJohane 12:24 — uhlamvu lukakolweni oluwela emhlabathini lufe luthela izithelo eziningi. Uhlamvu aluyona inombolo yokuqhudelana noma imali oyisebenzisayo. Lungumlando othule nohlala njalo wabantu owangena nabo kulolu hambo.",
+    "prose1Body2": "Isixhumanisi sakho sokumema sitholakala kuphrofayela yakho. Sabelane nomuntu, futhi uma ejoyina, lokho kungUhlamvu — isikhumbuzo esincane nesiqondile somunye umuntu manje ohamba kule ndlela."
+  },
+  "ProfilePage": {
+    "metaTitle": "Iphrofayela Yami",
+    "metaDescription": "Iphrofayela Yami ihlanganisa uhambo lobufundi lomuntu obambe iqhaza — kuhlanganise neSihlahla Esiphilayo sakhe, isigaba sakhe sokukhula nezinyathelo ezibalulekile.",
+    "heroEyebrow": "Iphrofayela Yami",
+    "heroTitle": "Uhambo lwakho, endaweni eyodwa.",
+    "heroSubtitle": "Ukubuka ukukhula kwakho okungokwakho — hhayi umbukiso phambi kwabantu.",
+    "prose1Eyebrow": "Iyini",
+    "prose1Heading": "Umlando wakho wokukhula",
+    "prose1Body": "Iphrofayela Yami ingenye yezingxenye eziyinhloko ze-app. Ihlanganisa uhambo lwakho lobufundi, kuhlanganise neSihlahla Esiphilayo sakho nezinyathelo ezibalulekile ezibonisa ukuthi ukhula kanjani — lokho osukuzuzile, nalokho okusekuzayo.",
+    "featuresEyebrow": "Kuphrofayela yakho",
+    "featuresHeading": "Lokho okuhlanganiswa yiPhrofayela Yami"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Isihlahla Esiphilayo sakho",
+      "body": "Isithombe esibonisa ukukhula kwakho ebufundini kanye nobufakazi bakho."
+    },
+    "stage": {
+      "title": "Isigaba sakho sokukhula",
+      "body": "Lapho ukhona ohambweni, kusukela esigabeni sokuthi Imbewu Elele kuqhubeke — nokuthi kungani."
+    },
+    "milestones": {
+      "title": "Izinyathelo ezibalulekile",
+      "body": "Lokho osukuzuzile, lokho okusasele, nendlela ukubamba iqhaza, ukufunda, ukusebenzisa nenkonzo ngakunye okunomthelela ngayo."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Umthandazo",
+    "metaDescription": "UMthandazo Wesoni, umtapo wemithandazo, isakhi sokuvuma nencwadi yemithandazo ku-P2P Global.",
+    "heroEyebrow": "Umthandazo",
+    "heroTitle": "Umthandazo uyingxenye ye-app, awusona isengezo.",
+    "heroSubtitle": "Umthandazo njengengxenye yobufundi bansuku zonke — useduze, awufihliwe.",
+    "prose1Eyebrow": "Kungani ukhona lapha",
+    "prose1Heading": "Umthandazo uba yindlela yokubamba iqhaza",
+    "prose1Body": "Ubufundi obungenawo umthandazo bungulwazi nje kuphela. Ku-app, Umthandazo utholakala ngaphansi kokuthi «Okwengeziwe» — useduze kanye nakho konke okunye, njengengxenye yobufundi bansuku zonke.",
+    "toolsEyebrow": "Amathuluzi omthandazo",
+    "toolsHeading": "Izindlela ezine zokuthandaza"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "UMthandazo Wesoni",
+      "body": "Isikrini esingcwele — esitholakala ngaso sonke isikhathi. Umthandazo wokuzinikela kanoma ubani ofuna ukuqala impilo noJesu noma ukuphinde azinikele kuYe. Uma uwuthandazile — ungatshela umhlahlandlela wakho ngokushesha."
+    },
+    "library": {
+      "title": "Umtapo wemithandazo",
+      "body": "Izigaba ezine: «Umusa nesihe», «Ukuthandeka», «Ukuphiliswa» nethi «Ukuvuma nezimemezelo». Imithandazo esekelwe emiBhalweni, etholakala noma nini."
+    },
+    "confessionBuilder": {
+      "title": "Isakhi sokuvuma",
+      "body": "Yakha isivumo sakho sansuku zonke. Khetha amavesi. Uwahlele. Setha isikhumbuzo sasekuseni. Vuka ubingelelwa ngamazwi akho okholo."
+    },
+    "journal": {
+      "title": "Incwadi yemithandazo",
+      "body": "Bhala imithandazo yakho. Phawula leyo ephenduliwe. Imithandazo yakho ephenduliwe iba ngumlando wobufakazi bakho — ubufakazi bokuthembeka kukaNkulunkulu empilweni yakho."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Abahlahlandlela",
+    "metaDescription": "Uyini umhlahlandlela, indlela ubudlelwano nomhlahlandlela obusebenza ngayo, nokuthi wonke obambe iqhaza angakwazi kanjani ukuhola omunye.",
+    "heroEyebrow": "Abahlahlandlela",
+    "heroTitle": "Umuntu ohamba eceleni kwakho.",
+    "heroSubtitle": "Ikholwa elikanye nawe elabelana nawe ngalokho elikufundile — futhi likusize ukuze nawe ukwazi ukusiza omunye.",
+    "prose1Eyebrow": "Uyini umhlahlandlela",
+    "prose1Heading": "Ikholwa elikanye nawe, elihamba eceleni kwakho",
+    "prose1Body": "UPawulu wafundisa uThimothewu. UThimothewu kwakufanele aphathise lokho akwamukela abantu abathembekileyo, ababezofundisa nabanye. Lolu chungechunge lwalusekelwe ebudlelwaneni, hhayi esikhungweni — futhi i-P2P ikhona ukuze yenze leyo ndlela isebenze nanamuhla.",
+    "whatTheyDoEyebrow": "Lokho abakwenzayo",
+    "whatTheyDoHeading": "Lokho umhlahlandlela akwenzayo",
+    "relationshipEyebrow": "Indlela ubudlelwano obusebenza ngayo",
+    "relationshipHeading": "Bucacile, futhi buyahlala",
+    "churchEyebrow": "Eceleni kwebandla",
+    "churchHeading": "Akuthathi indawo yobuholi bobufundisi",
+    "churchBody": "Ubudlelwano nomhlahlandlela busekela ibandla lendawo. Abuthathi indawo yabefundisi, abelusi noma ubuholi bebandla obusemthethweni, futhi abungeni esikhundleni sokunakekela okunikezwa yibandla lendawo.",
+    "becomingEyebrow": "Ukuba ngumhlahlandlela",
+    "becomingHeading": "Lokho okwamukelayo, ukudlulisela komunye"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Umhlahlandlela ngomunye obambe iqhaza ohamba eceleni komunye ohambweni lwakhe lobufundi. Akayena umfundisi, futhi akanagunya phezu kwakho — ngikholwa elikanye nawe elabelana ngalokho elikufundile.",
+    "whatTheyDo": [
+      "Uhamba eceleni komunye obambe iqhaza",
+      "Wabelana ngalokho akufundile",
+      "Usiza omunye ukuba aqonde futhi asebenzise imiBhalo",
+      "Ukhuthaza ukuqhubeka nokufunda nokukhula",
+      "Usiza lowo obambe iqhaza ukuze naye akwazi ukuhola omunye"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Umhlahlandlela oyedwa ngesikhathi",
+        "body": "Wonke obambe iqhaza unomhlahlandlela oyedwa kuphela ngesikhathi, ukuze ubudlelwano buhlale bucacile."
+      },
+      "multiple": {
+        "title": "Umhlahlandlela angahamba nabaningi",
+        "body": "Umhlahlandlela angasekela abantu abangaphezu koyedwa ababambe iqhaza."
+      },
+      "many": {
+        "title": "Nabanye bayasiza",
+        "body": "Abanye abantu — kuhlanganise nabefundisi nabelusi — nabo bangaba nesandla ekukhuleni komuntu, kodwa ubudlelwano obuyinhloko nomhlahlandlela buhlala bucacile."
+      },
+      "lasting": {
+        "title": "Ukukhula akuqali phansi",
+        "body": "Ukushintsha umhlahlandlela akwenzi ukuthi ukukhula komuntu kuqale phansi. Ukukhula kwakhe nomlando walokho akunikele ngakho kuhlala kukhona."
+      }
+    },
+    "becomingAGuide": "Inhloso yabo bonke ubudlelwano nomhlahlandlela ukuthi lowo obambe iqhaza akwazi ukuhola omunye. Umuntu oyedwa uyafunda. Umuntu oyedwa uyakhula. Umuntu oyedwa usiza omunye ukuba akhule. Naye-ke usiza omunye ukuba akhule. Le yindlela ye-2 Thimothewu 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Imilayezo ne-P2P Mail",
+    "metaDescription": "Izingxoxo eziyimfihlo, amaqembu ayimfihlo, ukuxhumana komndeni nebandla, izingcingo, nebhokisi elisemthethweni le-P2P Mail.",
+    "heroEyebrow": "Imilayezo",
+    "heroTitle": "Ukuxhumana okusebenzela ubufundi.",
+    "heroSubtitle": "Izingxoxo eziyimfihlo nobudlelwano — kwakhelwe ukuhamba ndawonye, hhayi inkundla yokuthumela okuthunyelwayo komphakathi.",
+    "featuresEyebrow": "Izindlela zokuxhumana",
+    "featuresHeading": "Imilayezo, amaqembu nezingcingo",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Ibhokisi lemilayezo elisemthethweni le-P2P",
+    "mailBody1": "I-P2P Mail iyindawo esemthethweni yokuxhumana kwangaphakathi ngaphakathi kweMilayezo. Yilapho kutholakala khona imilayezo esemthethweni evela ku-P2P — ihlukaniswe nezingxoxo zakho zomuntu siqu.",
+    "mailBody2": "I-P2P Mail akuyona i-akhawunti ye-imeyili evamile, futhi ayithathi indawo yezinsiza ze-imeyili zangaphandle.",
+    "crisisBody": "I-P2P iyinethiwekhi yobufundi lapho amakholwa esizana khona, hhayi insiza yezimo eziphuthumayo. Noma ubani osengozini ngokushesha noma osenkingeni enkulu kufanele athintane ngqo nezinsiza zezimo eziphuthumayo zendawo noma nochwepheshe onelayisensi."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Imilayezo yomuntu nomuntu",
+      "body": "Izingxoxo eziyimfihlo nabantu ohamba nabo, kuhlanganise nomhlahlandlela wakho."
+    },
+    "groups": {
+      "title": "Amaqembu ayimfihlo",
+      "body": "Amaqembu ayimfihlo ngokuzenzakalelayo — angangenwa kuphela abantu abengeziwe noma abamenyiwe, futhi abanemvume."
+    },
+    "familyChurch": {
+      "title": "Umndeni nebandla",
+      "body": "Ukuxhumana kweSiyingi Somndeni wakho nomphakathi webandla lakho."
+    },
+    "studyTogether": {
+      "title": "Asifunde Ndawonye",
+      "body": "Izingxoxo ezihlobene nalokho enikufunda ndawonye."
+    },
+    "audio": {
+      "title": "Izingcingo zezwi",
+      "body": "Khuluma nabantu ohamba nabo."
+    },
+    "video": {
+      "title": "Izingcingo zevidiyo",
+      "body": "Bonanani ubuso nobuso, noma ngabe nikuphi."
+    },
+    "group": {
+      "title": "Izingcingo zeqembu",
+      "body": "Izingcingo nabantu abaningana, lapho kutholakala khona."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "I-Kingdom School iyimfundo ehlelekile yoMbuso ye-P2P, eqala nge-Core Foundations — izifundo ezingaphezu kuka-180, futhi ziyanda.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Isisekelo esiqinile seBhayibheli.",
+    "heroSubtitle": "Imfundo ehlelekile yoMbuso — izifundo, ukuhlolwa nokuqeqeshwa okujulile, mahhala futhi ngesivinini sakho.",
+    "prose1Eyebrow": "Indawo yokufunda",
+    "prose1Heading": "Izindlela eziningi zokufunda. Umgomo owodwa.",
+    "prose1Body": "Ukufunda ku-P2P akugcini esifundweni esisodwa noma ohlotsheni olulodwa lokuqukethwe. Ingxenye ethi Ukufunda ku-app ihlanganisa izindlela eziningana zokufunda. IBhayibheli aliyona enye yazo — liyingxenye eyinhloko enendawo yalo eceleni kokuthi Ukufunda. Konke kukhomba emgomweni ofanayo: ukuqonda imiBhalo nokuyiphila.",
+    "experiencesEyebrow": "Ngaphakathi kokuthi Ukufunda",
+    "experiencesHeading": "Indlela izingxenye zokufunda ezihlobana ngayo",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ukufunda ubufundi okuhlelekile. Kuqala nge-Core Foundations bese kuqhubeka nezinye izifundo ze-Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Ukufunda indaba yabantu bakaNkulunkulu — umlando weBhayibheli, uJesu Kristu, iBandla lokuqala, umlando wobuKristu nokusakazeka kweVangeli."
+      },
+      "learningCentre": {
+        "title": "Isikhungo Sokufunda",
+        "body": "Lapho ukufunda kwakho kuhlelwa khona, ukuze ubone ukuthi yini okufanele uyenze ngokulandelayo nokuthi yini elinde ukubuyekezwa."
+      },
+      "studyTogether": {
+        "title": "Asifunde Ndawonye",
+        "body": "Ukufunda eceleni kwabanye, kanye nezinye izindlela zokufunda ezisekelwayo."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Izifundo ezingaphezu kuka-180, futhi ziyanda.",
+    "foundationsBody1": "I-Core Foundations iyisifundo esiyinhloko sobufundi se-Kingdom School. Inezifundo ezingaphezu kuka-180 ezihlukaniswe ezifundweni ezintathu, futhi ziyanda. Ukuqhubeka kwayo kulandelelwa kusukela ekuqaleni kohambo lokukhula lomuntu obambe iqhaza.",
+    "foundationsBody2": "I-Core Foundations iyisisekelo, hhayi umugqa wokuqeda. Abantu baqhubeka nokufunda ngale kwayo — ngezinye izifundo ze-Kingdom School, ngokufunda nokutadisha iBhayibheli, nge-Kingdom Stories, ngezinhlelo zokufunda nangezinye izindlela zokufunda.",
+    "coursesLabel": "Izifundo ezintathu",
+    "courses": {
+      "gospel": "IVangeli nensindiso",
+      "foundation": "Isisekelo sobuKristu",
+      "orientation": "Isingeniso se-Peer-to-Peer"
+    },
+    "lessonsCount": "Izifundo ezingu-{count}",
+    "totalLabel": "Izifundo zizonke",
+    "workflowEyebrow": "Isikhungo Sokufunda",
+    "workflowHeading": "Indlela yokusebenza ecacile nehlelekile",
+    "workflowBody": "Isikhungo Sokufunda sihlela ukufunda kwakho ngezimo ezine ezilula:",
+    "workflow": {
+      "todo": {
+        "title": "Okufanele kwenziwe",
+        "body": "Izifundo esezikulungele ukuba uzenze."
+      },
+      "submitted": {
+        "title": "Okuthunyelwe",
+        "body": "Umsebenzi osuwuqedile futhi wawuthumela."
+      },
+      "feedback": {
+        "title": "Impendulo",
+        "body": "Izimpendulo ezikusiza ukuba uqonde futhi uqhubeke ukhula."
+      },
+      "waiting": {
+        "title": "Kulinde ukubuyekezwa",
+        "body": "Umsebenzi othunyelwe osalinde ukubuyekezwa."
+      }
+    },
+    "evalEyebrow": "Ukuhlola",
+    "evalHeading": "Indlela ukufunda okubalwa ngayo",
+    "evalPoints": [
+      "Obambe iqhaza uqeda isifundo nokuhlolwa kwaso.",
+      "Ukuhlolwa kubhekwa ngabantu abafanelekayo — amakholwa akanye nawe.",
+      "Imibuzo yokuhlola kufanele igunyazwe ngokuzimela ngaphambi kokuba isifundo sibalwe njengesihloliwe.",
+      "Ukuhlola kusekelwe esifundweni esithile ngqo.",
+      "Abantu abaqede futhi baphumelela esifundweni esithile bangafaneleka ukuhlola leso sifundo.",
+      "Ukuthumela umzamo akukona ukuphumelela, futhi imizamo engaphumelelanga ayilokothi iboniswe njengokukhula.",
+      "I-AI ayiyena umhloli. Ngabantu abasiza abantu ukuba bakhule."
+    ],
+    "continueEyebrow": "Qhubeka uhlola",
+    "totalValue": "Ngaphezu kuka-180, futhi ziyanda",
+    "introEyebrow": "Iyini i-Kingdom School",
+    "introHeading": "Imfundo ehlelekile yoMbuso",
+    "introBody": "I-Kingdom School iyingxenye ehlelekile yokufunda ku-P2P: izifundo ezihlelwe ngezifundo ezinkulu, ngasinye sinokuhlolwa kwaso, ezakha isisekelo esiqinile seBhayibheli. Iqala nge-Core Foundations bese iqhubeka nezinye izifundo ze-Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Isihlahla Esiphilayo",
+    "metaDescription": "Indlela ukukhula okubonakala ngayo ku-P2P — ukubamba iqhaza, ukufunda, ukusebenzisa nenkonzo — nezigaba kusukela ku-Imbewu Elele kuya ku-Ihlathi Lezizwe.",
+    "heroEyebrow": "Isihlahla Esiphilayo",
+    "heroTitle": "Ukukhula okubonakala ngobufakazi.",
+    "heroSubtitle": "Isithombe sokukhula ebufundini — hhayi isikhundla, umdlalo noma ukuqhudelana.",
+    "prose1Eyebrow": "Siyini Isihlahla Esiphilayo",
+    "prose1Heading": "Isithombe sohambo lwangempela",
+    "prose1Body1": "Isihlahla Esiphilayo sibonisa ukukhula ebufundini komuntu obambe iqhaza kanye nobufakazi bokubamba kwakhe iqhaza, ukufunda, ukusebenzisa nenkonzo.",
+    "prose1Body2": "Asiluphawu lwesikhundla, umdlalo, ukulinganiswa ngokomoya, noma isilinganiso sokubaluleka komuntu. Ukukhula ngokomoya akuwona umncintiswano. Isihlahla sisiza obambe iqhaza ukuba abone lapho ekhona, lokho okube nesandla ekukhuleni kwakhe, nalokho okusekuzayo.",
+    "dimensionsEyebrow": "Izindlela zokukhula",
+    "dimensionsHeading": "Izindlela ezine zokukhula",
+    "dimensionsBody": "Ukukhula kusekelwe ebufakazini — hhayi nje emisebenzini eyenziwayo, futhi nakanye emizamweni engaphumelelanga.",
+    "dimensions": {
+      "participation": {
+        "title": "Ukubamba iqhaza",
+        "body": "Ukubamba iqhaza okunenjongo ohambweni lobufundi nasebudlelwaneni bobufundi."
+      },
+      "learning": {
+        "title": "Ukufunda",
+        "body": "Izifundo eziqediwe futhi zaphumelela ekuhlolweni okugunyaziwe. Njengamanje i-Core Foundations inezifundo ezishicilelwe ezingu-188 ezifundweni ezintathu, futhi nezinye izindlela zokufunda ezamukelekile zinomthelela ohambweni lokufunda olubanzi."
+      },
+      "application": {
+        "title": "Ukusebenzisa",
+        "body": "Izenzo ezibonakalayo ezihlukene neziqinisekisiwe ezibonisa ukuthi lokho okufundiwe kuyasetshenziswa. Ukusebenzisa kuyanqwabelana — akulokothi kubalwe ngemizuzu esetshenzisiwe, amafomu athunyelwe noma ubuningi bemisebenzi."
+      },
+      "service": {
+        "title": "Inkonzo",
+        "body": "Iminikelo egunyaziwe nenenjongo. Iminikelo ephindiwe noma engabalulekile ayibalwa njengenkonzo ehlukile nenenjongo."
+      }
+    },
+    "stagesEyebrow": "Izigaba zokukhula",
+    "stagesHeading": "Izigaba eziyisithupha zokukhula",
+    "stageOf": "Isigaba {n} kwezingu-6",
+    "milestonesEyebrow": "Izinyathelo ezibalulekile",
+    "milestonesHeading": "Intuthuko ongayiqonda",
+    "milestonesBody": "Esikhundleni samaphuzu awodwa, intuthuko yobambe iqhaza ichazwa ngezinyathelo ezibalulekile:",
+    "milestones": [
+      "Lokho osekuzuziwe.",
+      "Ubufakazi obube nomthelela esigabeni samanje.",
+      "Lokho okusasele ukuba kuzuzwe.",
+      "Izinyathelo ezibalulekile ezidingekayo ukuze uqhubekele phambili.",
+      "Indlela ukubamba iqhaza, ukufunda, ukusebenzisa nenkonzo ngakunye okunomthelela ngayo."
+    ],
+    "milestonesNote": "Imibandela ichazelwa ababambe iqhaza ku-app. Imikhawulo yangaphakathi enemininingwane ayishicilelwa lapha.",
+    "treeEyebrow": "Indlela isihlahla esikhula ngayo",
+    "treeHeading": "Impilo yemvelo yesihlahla sama-aphula",
+    "treeBody": "Isihlahla Esiphilayo sithatha isibonelo ekukhuleni kwangempela kwesihlahla sama-aphula — kusukela embewini ehlumayo kuya esihlahleni esivuthiwe.",
+    "relationEyebrow": "Izinhlelo ezimbili ezihlobene",
+    "relationHeading": "Ukukhula kwesihlahla nokukhula komuntu akufani ncamashi",
+    "relationBody1": "Ukukhula kwesithombe sesihlahla sama-aphula nezindlela zokukhula zomuntu obambe iqhaza kuyahlobana, kodwa akusilo uhlelo olulodwa. Izigaba zemvelo zesihlahla zichaza indlela isithombe esikhula ngayo. Izigaba zobambe iqhaza — kusukela ku-Imbewu Elele kuya ku-Ihlathi Lezizwe — zichaza ukukhula ebufundini okusekelwe ebufakazini.",
+    "relationBody2": "Isigaba semvelo akusikho ukukhushulwa esikhundleni, futhi isigaba sobambe iqhaza akuyona incazelo yezitshalo. Isihlahla sisiza ukwenza ukukhula kubonakale; ubufakazi yibo obuchaza ukukhula."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "IMBEWU ELELE",
+      "headline": "Uhambo luyaqala.",
+      "body": "Kukhona okutshaliwe. Obambe iqhaza useqalile uhambo lobufundi, futhi ubufakazi bokukhula busazovela."
+    },
+    "sprout": {
+      "title": "UHLUMELA",
+      "headline": "Ukukhula sekuqalile.",
+      "body": "Ubufakazi bokuqala bokukhula buyabonakala — ukubamba iqhaza ohambweni, nokufunda osekuqalile ukugxila."
+    },
+    "youngTree": {
+      "title": "ISIHLAHLA ESISAKHULA",
+      "headline": "Izimpande zijula kakhulu.",
+      "body": "Ukufunda kuyanda futhi kuyasetshenziswa. Ukukhula kuya ngokuqina ezindleleni ezingaphezu kweyodwa."
+    },
+    "fruitfulTree": {
+      "title": "ISIHLAHLA ESITHELAYO",
+      "headline": "Siyathela izithelo.",
+      "body": "Lokho okufundiwe kusetshenziswa empilweni yansuku zonke futhi kwabelwane ngakho enkonzweni enenjongo. Izithelo zobufundi ziyabonakala — hhayi kuye kuphela obambe iqhaza, kodwa nangaye kwabanye."
+    },
+    "forestBuilder": {
+      "title": "UMAKHI WEHLATHI",
+      "headline": "Usiza abanye ukuba bakhule.",
+      "body": "Obambe iqhaza usiza abanye ukuba bakhule, futhi ubufundi buqala ukwanda ngobudlelwano — ngendlela ye-2 Thimothewu 2:2."
+    },
+    "forestOfNations": {
+      "title": "IHLATHI LEZIZWE",
+      "headline": "Umbono kaHabakuki 2:14.",
+      "body": "Yilokho esikubhekile embonweni: ubufundi bande ezizukulwaneni nasezizweni kuze kube yilapho umhlaba ugcwala ukwazi inkazimulo kaJehova. Akusona isimangalo sokuthi i-P2P isifinyelele kuzo zonke izizwe."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Ukuqala",
+    "metaDescription": "Indlela uhambo lwe-P2P oluqala ngayo — ukujoyina, ukuhamba nomhlahlandlela, nokuqala i-Core Foundations.",
+    "heroEyebrow": "Ukuqala",
+    "heroTitle": "Indlela uhambo oluqala ngayo.",
+    "heroSubtitle": "Akukho sikhathi esibekiwe. Akukho ngcindezi. Isithombe esicacile salokho okwenzeka kuqala.",
+    "proseEyebrow": "Okulandelayo",
+    "proseHeading": "Uqhubeka ngesivinini sakho",
+    "proseBody": "Kusukela lapha indlela ilula: imiBhalo, ukufunda, ukusebenzisa nenkonzo, isinyathelo ngesinyathelo, uhamba nomhlahlandlela wakho — uze ulungele ukusiza omunye ukuba akhule."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "I-Kingdom Stories iyindlela yokufunda: umlando weBhayibheli, uJesu Kristu, iBandla lokuqala, oBaba beBandla, umlando wobuKristu nokusakazeka kweVangeli.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Ukufunda indaba yabantu bakaNkulunkulu",
+    "heroSubtitle": "ImiBhalo, umlando weBhayibheli, uJesu Kristu, iBandla lokuqala, nendaba eqhubekayo yeBandla.",
+    "introEyebrow": "Indlela yokufunda",
+    "introHeading": "Okungaphezu kwemisindo namavidiyo akhuthazayo",
+    "introBody1": "I-Kingdom Stories iyingxenye yokuthi Ukufunda ku-P2P. Isiza abantu ukuba baqonde imiBhalo, umlando weBhayibheli, uJesu Kristu, iBandla lokuqala, umlando wobuKristu nendaba eqhubekayo yeBandla.",
+    "introBody2": "Ukuqonda kubaluleke ngaphezu kokuphenya nje. Ukufinyelela esigabeni esithile noma ukuvula indaba akukhombisi ngakho kodwa ukuthi ufundile — okubalulekile yilokho okuqondwayo futhi kuphilwe empilweni.",
+    "areasEyebrow": "Okuqukethwe",
+    "areasHeading": "Izingxenye eziyisithupha zendaba",
+    "areas": {
+      "biblicalHistory": "Umlando weBhayibheli",
+      "jesusChrist": "UJesu Kristu",
+      "earlyChurch": "IBandla lokuqala nabaPhostoli",
+      "churchFathers": "UbuKristu bokuqala noBaba beBandla",
+      "globalChurch": "Umlando wobuKristu neBandla lomhlaba wonke",
+      "missions": "Imishini nokusakazeka kweVangeli"
+    },
+    "moreEyebrow": "Okunye ongakufunda",
+    "moreHeading": "Okunye okuvela endabeni yeBandla",
+    "readStory": "Funda indaba",
+    "prose1Eyebrow": "Mayelana nokunemba",
+    "prose1Heading": "Izindaba, zixoxwa ngokucophelela",
+    "prose1Body1": "Lona ngumtapo okhulayo, hhayi umthombo wezibalo eziqanjiwe noma izimangalo ezingaqinisekisiwe. Lapho kuxoxwa khona indaba, sizama ukuyiveza ngokunemba futhi siyinike isimo sayo esifanele — umlando wobuKristu ufanelwe ukwethembeka okufanayo nesingakufuna kumlando wethu.",
+    "prose1Body2": "Isifinyezo ngasinye lapha siyisiqalo, hhayi izwi lokugcina ngesihloko saso. Ukufunda okujulile ngengxenye ngayinye kwenzeka ku-Kingdom Stories ngaphakathi ku-app."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Buyela ku-Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Ubumfihlo",
+    "metaDescription": "Inqubomgomo yobumfihlo ye-P2P.",
+    "eyebrow": "Ezomthetho",
+    "heading": "Inqubomgomo yobumfihlo",
+    "body": "Inqubomgomo yobumfihlo egcwele izoshicilelwa lapha ngaphambi kokuba i-P2P iqoqe noma yimiphi imininingwane yomuntu siqu ngale webhusayithi. Njengamanje akukho lutho kule sayithi olugcina imininingwane yomuntu siqu ngaphandle kwalokho okugcinwa yisiphequluli sakho kudivayisi yakho."
+  },
+  "TermsPage": {
+    "metaTitle": "Imigomo",
+    "metaDescription": "Imigomo yokusetshenziswa ye-P2P.",
+    "eyebrow": "Ezomthetho",
+    "heading": "Imigomo yokusetshenziswa",
+    "body": "Imigomo egcwele yokusetshenziswa izoshicilelwa lapha njengoba izici ze-P2P ziqala ukusebenza. Le webhusayithi iyisayithi yolwazi echaza i-P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Joyina i-P2P",
+      "body": "Landa i-app bese wakha i-akhawunti yakho. Uhambo lwakho luqala ku-Ikhaya — indawo yakho yokuqala ku-P2P."
+    },
+    "peerGuide": {
+      "title": "Hamba nomhlahlandlela",
+      "body": "Ubufundi ku-P2P busekelwe ebudlelwaneni. Umhlahlandlela uhamba eceleni kwakho njengoba ufunda — umhlahlandlela oyedwa ngesikhathi."
+    },
+    "foundations": {
+      "title": "Qala i-Core Foundations",
+      "body": "I-Core Foundations ilandelelwa kusukela ekuqaleni kohambo lwakho lokukhula. Funda ngesivinini sakho, uqede isifundo ngasinye nokuhlolwa kwaso, futhi usebenzise lokho okufundayo."
+    },
+    "rhythm": {
+      "title": "Qhubeka ukhula — futhi usize omunye",
+      "body": "Funda imiBhalo, qhubeka ufunda, ukhonze lapho ungakwazi khona. Ngokuhamba kwesikhathi, uzokwazi ukuhamba eceleni komunye."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Zizwele i-P2P",
+    "metaDescription": "Indlela yokuzizwela i-P2P Global ku-app — ukutholakala kwayo njengamanje, nendlela uhambo oluqala ngayo.",
+    "eyebrow": "Zizwele i-{name}",
+    "heading": "Ubani ozomsiza ukuba akhule?",
+    "androidComingSoon": "I-Android — iyeza maduze",
+    "iosComingSoon": "Ne-iOS iyeza maduze",
+    "storeNote": "I-app ayikabi khona ku-Play Store — sincamela ukukusho ngokwethembeka kunokuxhumanisa endaweni engekho.",
+    "beforeEyebrow": "Ngaphambi kokuthi uqale",
+    "beforeHeading": "Indlela uhambo oluqala ngayo",
+    "understandMore": "Ufuna ukuqonda kabanzi kuqala?",
+    "forChurches": "Okwamabandla",
+    "freeNote": "Mahhala kubantu ngabanye, imindeni, amabandla, izikole, izinhlangano, imiphakathi namanye amaqembu nezikhungo."
+  },
+  "FaqPage": {
+    "metaTitle": "Imibuzo evame ukubuzwa",
+    "metaDescription": "Izimpendulo zemibuzo evamile mayelana ne-P2P — iyini, ayiyona yini, nokuthi ihlobana kanjani nebandla lakho.",
+    "heroEyebrow": "Imibuzo evame ukubuzwa",
+    "heroTitle": "Imibuzo evamile"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Kingdom Wins",
+    "metaDescription": "Bheka lokho uNkulunkulu akwenzile — indawo lapho amakholwa abelana khona ngezindaba zomsebenzi waKhe ezimpilweni zawo.",
+    "heroEyebrow": "Kingdom Wins",
+    "heroTitle": "Bheka lokho uNkulunkulu akwenzile",
+    "heroSubtitle": "Indawo lapho umphakathi wabelana khona ngalokho akwenzayo — ngamazwi, ngezithombe nangevidiyo.",
+    "prose1Eyebrow": "Inkazimulo ingekabani",
+    "prose1Heading": "I-P2P akuyona indikimba yendaba",
+    "prose1Body": "Uma othile exoxa ngokunqoba koMbuso, inhloso akusoze kwaba ukukhula noma ukwanda kwe-P2P. Indaba ihlala ikhomba kuJesu — lokho akwenzile empilweni yomuntu, emndenini noma emphakathini.",
+    "shapeEyebrow": "Ukunqoba kubukeka kanjani",
+    "shapeHeading": "Lokho okwabelwana ngakho lapha",
+    "shapeBody": "Lezi yizinhlobo zezindaba ezizoba kuleli khasi — izigaba, hhayi izimangalo. Akukakashicilelwa ukunqoba okuthile.",
+    "categories": {
+      "prayer": {
+        "title": "UMTHANDAZO OPHENDULIWE",
+        "outcome": "UNkulunkulu esebenza esidingweni esithile esishiwo ngegama."
+      },
+      "life": {
+        "title": "IMPILO EGUQUKILE",
+        "outcome": "Othile ufika ekumazini uJesu, noma ukhula kuYe."
+      },
+      "family": {
+        "title": "UMNDENI OBUYISELWE",
+        "outcome": "Ukubuyisana, ukuphiliswa, ithemba elivuselelwe ekhaya."
+      },
+      "group": {
+        "title": "IQEMBU ELISUNGULIWE",
+        "outcome": "Amakholwa ayatholana futhi aqale ukukhula ndawonye."
+      },
+      "church": {
+        "title": "IBANDLA ELIQINISIWE",
+        "outcome": "Ibandla lendawo likhuthazwa noma lihlonyiswa."
+      },
+      "sent": {
+        "title": "OTHUNYWAYO",
+        "outcome": "Ikholwa lingena enkonzweni noma emsebenzini wokuthunywa."
+      }
+    },
+    "howEyebrow": "Kuzosebenza kanjani",
+    "howHeading": "Inqubo elula neqotho",
+    "steps": {
+      "share": {
+        "title": "Yabelana",
+        "body": "Ikholwa lixoxa ngalokho uNkulunkulu akwenzile — ngamazwi, ngesithombe noma ngevidiyo emfushane."
+      },
+      "reviewed": {
+        "title": "Kuyabuyekezwa",
+        "body": "Kuxoxwa ngokwethembeka, kunesimo esicacile, ngaphambi kokuba kushicilelwe — akukho ukwenza ihaba, akukho kuqamba."
+      },
+      "pointsToHim": {
+        "title": "Kukhomba kuYe",
+        "body": "Kushicilelwa ngendlela enika uJesu inkazimulo, hhayi i-P2P noma lowo oxoxayo."
+      }
+    },
+    "prose2Eyebrow": "Ukwethembeka kuqala",
+    "prose2Heading": "Azikho izindaba eziqanjiwe",
+    "prose2Body": "Leli khasi lizoba nobufakazi bangempela babantu bangempela njengoba umphakathi ukhula. Kuze kube yileso sikhathi, ngeke siqambe izindaba, izibalo noma ukubambisana ukuze nje leli khasi libonakale ligcwele ngaphezu kwalokho eliyikho."
+  },
+  "MissionsPage": {
+    "metaTitle": "Imishini",
+    "metaDescription": "Bona insimu. Yizwa indaba. Thandazela izisebenzi. Funda emsebenzini. Hamba lapho uNkulunkulu akuthumela khona.",
+    "heroEyebrow": "Imishini",
+    "heroTitle": "Bona umsebenzi. Yizwa indaba.",
+    "heroSubtitle": "Thandazela izisebenzi. Funda emsebenzini. Hamba lapho uNkulunkulu akuthumela khona.",
+    "prose1Eyebrow": "Akusona isinqumo se-P2P",
+    "prose1Heading": "I-P2P ayinqumi ubizo lwakho",
+    "prose1Body": "Umsebenzi wokuthunywa ungokaNkulunkulu, wenziwa ngebandla lendawo nangabantu abathumayo. Indima ye-P2P imane nje ingukusiza amakholwa ukuba abone insimu, afunde kahle, athandaze ngokuqondile, futhi ahlale exhumene nalokho akwenzayo — akusoze kwaba ukunquma ubizo lomuntu esikhundleni sakhe.",
+    "prose2Eyebrow": "Ukulungiselela kubalulekile",
+    "prose2Heading": "Ukwethembeka, hhayi ukuphuthuma kuphela",
+    "prose2Body": "Inhliziyo yemishini ayanele yodwa — izisebenzi eziqhubeka isikhathi eside yilezo ezazilungiselele kahle: emiBhalweni, esimilweni, ekuzithobeni phakathi kwamasiko ahlukene, nasekuziphenduleleni ngempela ebandleni elizithumayo. Indlela yobufundi ye-P2P ikhona ngokwengxenye ukuze yakhe leso sisekelo ngaphambi kokuba noma ubani ahambe.",
+    "closingBody": "Thandazela izisebenzi. Nikela ngokusemandleni akho. Hamba lapho Yena akuthumela khona.",
+    "closingCta": "Qala ngobufundi",
+    "journey": {
+      "field": {
+        "title": "INSIMU",
+        "body": "Bona lapho uNkulunkulu esebenza khona emhlabeni wonke."
+      },
+      "story": {
+        "title": "INDABA",
+        "body": "Yizwa ukuthi usebenza kanjani, kuxoxwa ngokwethembeka futhi ngaphandle kwehaba."
+      },
+      "scripture": {
+        "title": "IMIBHALO",
+        "body": "Sekela wonke umsebenzi wokuthunywa eZwini, hhayi ekuphuthumeni kuphela."
+      },
+      "prayer": {
+        "title": "UMTHANDAZO",
+        "body": "Thandazela izisebenzi ngokuqondile, hhayi isidingo kuphela."
+      },
+      "learning": {
+        "title": "UKUFUNDA",
+        "body": "Funda ukuthi umsebenzi wokuthunywa othembekile phakathi kwamasiko ahlukene udingani ngempela."
+      },
+      "response": {
+        "title": "UKUPHENDULA",
+        "body": "Phendula njengoba uNkulunkulu ekuhola — ngomthandazo, ngokunikela noma ngokuhamba."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Okwamabandla",
+    "metaDescription": "Indlela i-P2P esekela ngayo amabandla nemiphakathi yawo yobufundi — mahhala kuwo wonke amabandla.",
+    "heroEyebrow": "Okwamabandla",
+    "heroTitle": "Sikhonza ibandla lendawo.",
+    "heroSubtitle": "I-P2P isekela amabandla nemiphakathi yawo yobufundi. Ayilokothi ithathe indawo yawo.",
+    "prose1Eyebrow": "Isithembiso esiyisisekelo",
+    "prose1Heading": "Mahhala kuwo wonke amabandla.",
+    "prose1Body1": "I-P2P imahhala kumabandla — nakubantu ngabanye, imindeni, izikole, izinhlangano, imiphakathi namanye amaqembu nezikhungo. Akukho ukubhalisa okukhokhelwayo, akukho zinga elikhokhelwayo, akukho sici esivalelwe ngemuva kwenkokhelo. Elincane noma elikhulu, ibandla lasekhaya noma ibandla elizinzile, wonke amabandla amukelekile.",
+    "prose1Body2": "I-P2P ikhona ukuze ikhonze ibandla lendawo, hhayi ukuze idayise kulo.",
+    "prose2Eyebrow": "Umbuzo obaluleke kakhulu",
+    "prose2Heading": "Ingabe ngempela senza abafundi?",
+    "prose2Body1": "Wonke umfundisi uyawazi lo mbuzo. Ababekhona enkonzweni bangabalwa. Ubufundi kunzima kakhulu ukububona: ukuthi abantu bayabunjwa yini yiZwi, ukuthi amakholwa amasha ahamba nomuntu yini, nokuthi ukhona yini ohlonyiselwa ukusiza omunye ukuba akhule.",
+    "prose2Body2": "I-P2P isiza ibandla ukuba lihlakulele ubudlelwano bobufundi kuwo wonke umphakathi walo — abantu abasiza abantu ukuba bakhule, ngaphansi kokunakekelwa ngabaholi bebandla uqobo.",
+    "experienceEyebrow": "Okwebandla ku-app",
+    "experienceHeading": "Lokho ingxenye yebandla ekuhlanganisayo",
+    "features": {
+      "people": {
+        "title": "Abantu nobudlelwano",
+        "body": "Umphakathi webandla, nobudlelwano bobufundi obuphakathi kwawo."
+      },
+      "shepherds": {
+        "title": "Umalusi noMalusi Osizayo",
+        "body": "Izindima ezibonisa ubuholi bebandla uqobo nokunakekela kwalo abantu balo."
+      },
+      "learning": {
+        "title": "Ukufunda nohlelo lwezifundo",
+        "body": "Ukufunda okuhlanganyelwe komphakathi webandla, kuhlanganise ne-Kingdom School."
+      },
+      "bible": {
+        "title": "IBhayibheli nokutadisha",
+        "body": "Ukufunda imiBhalo nokutadisha iBhayibheli komphakathi wonke."
+      },
+      "prayer": {
+        "title": "Umthandazo",
+        "body": "Ukuthandazelana nokuthandaza ndawonye."
+      },
+      "communication": {
+        "title": "Ukuxhumana nezingcingo",
+        "body": "Imilayezo nezingcingo zomphakathi webandla."
+      },
+      "media": {
+        "title": "Imidiya",
+        "body": "Izithombe, amavidiyo nemisindo okwabelwana ngakho phakathi komphakathi webandla."
+      },
+      "assignments": {
+        "title": "Imisebenzi nokuzindla",
+        "body": "Imisebenzi yokufunda, nendawo yokuzindla komuntu siqu."
+      },
+      "custom": {
+        "title": "Izifundo zebandla ngqo",
+        "body": "Okuqukethwe kokufunda okwenzelwe isimo sebandla ngalinye."
+      }
+    },
+    "noteBody": "Leli khasi lichaza indlela ingxenye yebandla ehlelelwe ukusebenza ngayo. Amathuluzi athile obuholi nezimvume kuchazwa ngaphakathi ku-app njengoba kutholakala.",
+    "privacyEyebrow": "Ubumfihlo",
+    "privacyHeading": "Ukuzindla okuyimfihlo kuhlala kuyimfihlo.",
+    "privacyBody1": "Ukuzindla okuyimfihlo kuhlala kuyimfihlo ngokuzenzakalelayo. I-P2P ayibaniki abaholi bebandla ithuba lokubona okuqukethwe ukuzindla okuyimfihlo komuntu.",
+    "privacyBody2": "Amaqembu ayimfihlo ngokuzenzakalelayo — angangenwa kuphela abantu abengeziwe noma abamenyiwe, futhi abanemvume.",
+    "ctaEyebrow": "Qala",
+    "ctaHeading": "Yethula i-P2P ebandleni lakho.",
+    "ctaBody": "Qala ngokuqonda ukuthi i-P2P isebenza kanjani, bese uyizizwela ku-app. Imahhala kuwo wonke amabandla.",
+    "ctaButton": "Zizwele i-P2P",
+    "ctaSecondary": "Indlela i-P2P esebenza ngayo",
+    "heroImageAlt": "Umbhoshongo webandla phambi kwesibhakabhaka esicwebile"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Imindeni",
+    "metaDescription": "Isiyingi Somndeni sisekela ubufundi obuhlanganyelwe nobudlelwano emndenini — ukuhlangana, ukufunda, umthandazo nokukhula ndawonye.",
+    "heroEyebrow": "Imindeni",
+    "heroTitle": "Ubufundi buqala lapho sihlala khona",
+    "heroSubtitle": "Ngaphambi kokuba kwenzeke eqenjini noma ezifundweni, ubufundi benzeka etafuleni lasekhaya.",
+    "prose1Eyebrow": "Ikilasi lokuqala",
+    "prose1Heading": "Umndeni uyindawo yokuqala yobufundi",
+    "prose1Body": "UDuteronomi 6 ubeka umthwalo wokudlulisela ukholo ekhaya ngokucacile — ukukhuluma ngeZwi likaNkulunkulu «lapho uhlezi endlini yakho, nalapho uhamba endleleni, nalapho ulala phansi, nalapho uvuka». I-P2P ayizami ukuthatha indawo yalokho. Iyakusekela, ngeSiyingi Somndeni: indawo ehlanganyelwe yobufundi nobudlelwano emndenini.",
+    "prose2Eyebrow": "Akuyona enye i-app okufanele uyiphathe",
+    "prose2Heading": "Imikhuba, hhayi izimfuneko",
+    "prose2Body": "Akukho kulokhu okuhloselwe ukwengeza ingcindezi emakhaya asevele ematasa. Inhloso yimikhuba emincane engaphindwa — imizuzu embalwa, izikhathi ezimbalwa ngesonto — hhayi esinye isibopho esincintisana nesikhathi somndeni.",
+    "rows": {
+      "gather": {
+        "title": "HLANGANANI",
+        "body": "Qala umhlangano, noma ujoyine okhona — indlela elula yokuthi umndeni uhlangane ndawonye uzungeze imiBhalo, etafuleni, emotweni noma ngaphambi kokulala."
+      },
+      "learn": {
+        "title": "QHUBEKANI NIFUNDA",
+        "body": "Qhubekani nifunda ndawonye lapho nigcine khona, ukuze ukukhula ekhaya kuqhubeke kungaphazamiseki."
+      },
+      "pray": {
+        "title": "THANDAZANI NDAWONYE",
+        "body": "Umthandazo womndeni — ukusho okunzima, nokubonga uNkulunkulu ngokuhle."
+      },
+      "connect": {
+        "title": "HLALANI NIXHUMENE",
+        "body": "Ingxoxo yomndeni nabantu abaseSiyingini Somndeni wakho, ukuze ubudlelwano buhlale buseduze isonto lonke."
+      },
+      "remember": {
+        "title": "KHUMBULANI UHAMBO",
+        "body": "Umlando nezikhathi ezivelele — ukubheka emuva kulokho uNkulunkulu akwenzile emndenini wakho."
+      }
+    },
+    "circleEyebrow": "Isiyingi Somndeni",
+    "circleHeading": "Indawo ehlanganyelwe yomndeni wonke",
+    "circleItems": [
+      "Joyina umhlangano",
+      "Qhubeka ufunda",
+      "Qala umhlangano",
+      "Ingxoxo yomndeni",
+      "Ukufunda",
+      "Umthandazo",
+      "Abantu",
+      "Umlando nezikhathi ezivelele"
+    ],
+    "heroImageAlt": "Umndeni uhlezi ndawonye useduze ekhaya"
+  },
+  "GiftsPage": {
+    "metaTitle": "Izipho nenkonzo",
+    "metaDescription": "Injini yoMzimba kaKristu: indlela izipho zomsebenzi, zobuciko nezenkonzo ezingakhonza ngayo uMbuso.",
+    "heroEyebrow": "Izipho nenkonzo",
+    "heroTitle": "Wonke ikholwa linezipho",
+    "heroSubtitle": "Ubufundi abukhona nje ukwamukela. Bungukufunda nokunikela ngalokho uNkulunkulu akubeke kuwe.",
+    "prose1Eyebrow": "UMzimba kaKristu",
+    "prose1Heading": "Okungaphezu kwezifundo zeBhayibheli",
+    "prose1Body1": "Ikholwa alilona nje umfundi wemiBhalo. Lingumelaphi, umakhi wezinhlelo zekhompyutha, umphathi, umdwebi, uthisha, umholi wokukhonza — umuntu onamakhono angempela nezipho zangempela ezingaqinisa uMbuso, hhayi nje umsebenzi wakhe siqu.",
+    "prose1Body2": "Lokho okufundayo kungalolonga indlela okhonza ngayo. Lokho uNkulunkulu akubeke kuwe kungaqinisa omunye.",
+    "prose2Eyebrow": "Imingcele",
+    "prose2Heading": "Inkonzo, hhayi isikhundla",
+    "prose2Body": "Lena ngamabomu akuyona indawo yethonya, yokuqhudelana noma yezimpawu zokuthi «onikele kakhulu». Okuwukuphela kwegama elibalulekile lapha <strong>yinkonzo</strong>. Futhi lapho ukunakekela kuthinta izindawo ezibucayi — ukwelulekwa, impilo yengqondo, izindaba zezempilo — iziqu zobuchwepheshe nemingcele efanele kuhlale kubalulekile; ukukhuthazwa ngokomoya akuthathi indawo yokwelashwa ngochwepheshe, futhi kokubili kungahamba ndawonye.",
+    "heroImageAlt": "Amavolontiya epakisha amabhokisi ezimpahla ndawonye"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Ubufundi",
+    "metaDescription": "Indlela yobufundi ye-P2P: ukufunda ndawonye njengamakholwa alinganayo, ukukhula, ukuholwa nokwanda, kusekelwe ku-2 Thimothewu 2:2.",
+    "heroEyebrow": "Ubufundi",
+    "heroTitle": "Wonke umuntu ufunda kothile",
+    "heroSubtitle": "Wonke umuntu usiza othile ukuba akhule. Leyo yindlela ye-P2P iyonke.",
+    "prose1Eyebrow": "Isibonelo seBhayibheli",
+    "prose1Heading": "Le ndlela isebhayibhelini",
+    "prose1Body1": "UPawulu wafundisa uThimothewu. UThimothewu wabizwa ukuba aphathise lokho akwamukela abantu abathembekileyo, nabo ababezofundisa nabanye. Lokho akusona isakhiwo sezikhundla zokuphatha — kungumxhanga wobudlelwano nokwethembeka imiBhalo ethatha ngokuthi uzoqhubeka, isizukulwane ngesizukulwane.",
+    "prose1Body2": "I-P2P ikhona ukuze yenze leyo ndlela isebenze empilweni: imiBhalo, umthandazo nomphakathi kuhlelwe kuzungeze ubudlelwano bangempela, hhayi ukubuka nje okuqukethwe ungenzi lutho.",
+    "prose2Eyebrow": "Ukuholwa, hhayi izikhundla",
+    "prose2Heading": "Umhlahlandlela, hhayi umfundisi",
+    "prose2Body": "Ku-P2P, «umhlahlandlela» ngumuntu ohamba eceleni kwakho — hhayi umuntu onesikhundla ophezu kwakho, futhi hhayi othatha indawo yomfundisi wakho. Ukuhola othile kumane kungukwabelana naye ngalokho owakufundiswa, ebudlelwaneni. <strong>Noma ubani osekhulile angasiza omunye ukuba akhule.</strong>",
+    "beginJourney": "Qala uhambo",
+    "heroImageAlt": "Izandla ziphumule phezu kwamaBhayibheli avuliwe njengoba abantu befunda imiBhalo ndawonye"
+  },
+  "FounderNote": {
+    "eyebrow": "Ukwamukela okuvela kuMthuthukisi",
+    "heading": "Wamukelekile ku-P2P Global",
+    "p1": "Ikusasa lesizukulwane ngasinye libunjwa yilokho esikufundayo nangabantu abatshala ekukhuleni kwaso. Kuwo wonke umlando, ukholo ludluliswe lusuka kumuntu oyedwa luya komunye, lusuka esizukulwaneni esisodwa luya kwesilandelayo. I-P2P Global yakhelwe phezu kwalesi sisekelo seBhayibheli: wonke umuntu ufunda kothile futhi usiza othile ukuba akhule.",
+    "p2": "Iphupho lami ukubona umhlaba ugcwele ukwazi inkazimulo kaNkulunkulu. Uthando lwami lungukubona abantu bethanda uNkulunkulu ngenxa yokuthi unguYe, hhayi nje ngenxa yalokho akwenzayo. Ngikholwa ukuthi lokhu kuqala ngokumazi ngempela nangokujula eZwini laKhe.",
+    "p3": "I-P2P Global ikhona ngenxa yalabo abalangazelela imithombo ejulile. Ngokufunda okusekelwe emiBhalweni nangobufundi obusuka kumuntu buye komunye, i-app isiza amakholwa ukuba akhule kuKristu futhi iwahlomise ukuze asize abanye bakhule.",
+    "p4": "Umbono wethu ukwenza lezi zinsiza zibe mahhala ngokuphelele, ukuze kungabikho muntu onqatshelwa ithuba lokukhula ngenxa yesimo sakhe sezimali. Ekugcineni, ngifuna ukwakha izinhlelo ezikhonza uMbuso kaNkulunkulu futhi zenze ukukhula ngokomoya kufinyeleleke kuzo zonke izizukulwane.",
+    "p5": "Lokhu kungaphezu kwe-app; kuyisibopho sokukhulisa izizukulwane ezazi uNkulunkulu futhi ezisiza abanye ukuba bamazi.",
+    "closing": "Wamukelekile ku-P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "UMthuthukisi noMholi we-Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, umsunguli we-P2P Global"
+  },
+  "AboutPage": {
+    "metaTitle": "Mayelana nathi",
+    "metaDescription": "Kungani i-P2P ikhona, isisekelo sayo semfundiso yenkolo, nokuhlobana kwayo nemiBhalo nebandla lendawo.",
+    "heroEyebrow": "Mayelana nathi",
+    "heroTitle": "Kungani i-P2P ikhona",
+    "heroSubtitle": "Akuyona inkundla enkulu kakhulu. Iyithuluzi elithembekile lendlela endala kakhulu.",
+    "prose1Eyebrow": "Isisekelo semfundiso",
+    "prose1Heading": "UJesu Kristu enkabeni",
+    "prose1Body": "I-P2P akuyona iqhawe lendaba yayo. Ayithathi indawo kaJesu Kristu, imiBhalo, uMoya oNgcwele, ibandla lendawo, noma abefundisi nobuholi bebandla obusemthethweni. Ikhona njengethuluzi elilodwa phakathi kwamaningi uNkulunkulu angawasebenzisa ukusiza amakholwa ukuba afunde, akhule, ahambe nabanye, akhonze futhi ande.",
+    "prose2Eyebrow": "Indlela yethu yobufundi",
+    "prose2Heading": "Kusuka kumuntu kuya komunye, hhayi kusuka phezulu kuya phansi",
+    "prose2Body": "Leli gama alikhethwanga ngengozi. I-P2P ithatha ngokuthi ukukhula ngokomoya kusekelwe ebudlelwaneni futhi kungokwabo bonke — wonke umuntu ufunda kothile, futhi wonke umuntu, noma ngabe usanda kufika okholweni, unokuthile angakunika omunye. Umhlahlandlela yikholwa elikanye nawe eselihambe ibanga elide, hhayi umuntu onegunya okude naye.",
+    "prose3Eyebrow": "Ukuhlobana nemiBhalo",
+    "prose3Heading": "IZwi linezwi lokugcina",
+    "prose3Body": "Lonke uhlelo lokutadisha, umbuzo nokuqukethwe ku-P2P kuhloselwe ukubuyisela umuntu eBhayibhelini uqobo, hhayi ukuthatha indawo yalo. Uma noma yini lapha ibonakala yengeza noma iphikisana nalokho okushiwo yimiBhalo, imiBhalo iyanqoba — i-P2P iyithuluzi lokusebenza nombhalo, akusoze kwaba yigunya elithatha indawo yawo.",
+    "prose4Eyebrow": "Ukuhlobana neBandla",
+    "prose4Heading": "Ithuluzi elisekelayo, hhayi elithatha indawo",
+    "prose4Body": "I-P2P ithatha ngokuthi wonke ikholwa eliyisebenzisayo lingelebandla lendawo, noma liyakhuthazwa ukuba libe ngelebandla — elinobuholi balo, amasakramente alo nokuziphendulela kwalo. Akukho lutho lapha olwenzelwe ukuba lube ngumphakathi kuphela womuntu ongokomoya. Bona ukuthi lokhu kusebenza kanjani emakhasini athi <churches>Okwamabandla</churches> nathi <families>Imindeni</families>.",
+    "prose5Eyebrow": "Sibheke phambili",
+    "prose5Heading": "Umbono osaqhubeka uvela",
+    "prose5Body": "Okunye okuchazwe kule sayithi kuyindlela i-P2P ehlose ukuya ngayo, hhayi isimangalo sokuthi yonke ingxenye isitholakala. Njengoba i-P2P ikhula, le sayithi izobuyekezwa ukuze ibonise okukhona ngempela, futhi iphawule ngokucacile okusazayo.",
+    "prose6Eyebrow": "Abantu, hhayi imishini",
+    "prose6Heading": "Abantu basiza abantu ukuba bakhule",
+    "prose6Body": "I-P2P ayiyethuli i-AI njengothisha, umeluleki, umalusi noma umhloli ongokomoya. Ubuchwepheshe busebenzela ubudlelwano; abuthathi indawo yabo."
+  },
+  "VisionPage": {
+    "metaTitle": "Umbono",
+    "metaDescription": "Ngokuba umhlaba uyakugcwala ukwazi inkazimulo kaJehova, njengamanzi esibekela ulwandle. Umbono ongemuva kwe-P2P.",
+    "heroEyebrow": "Umbono",
+    "heroTitle": "Umhlaba ogcwele inkazimulo yaKhe",
+    "heroSubtitle": "UHabakuki 2:14 akusona isiqubulo se-P2P — ungumkhathizwe okukhonjwe kuwo konke okwenziwa lapha.",
+    "prose1Eyebrow": "Lapho lokhu kuqala khona",
+    "prose1Heading": "Umbono omkhulu kunenkundla",
+    "prose1Body1": "Ekugcineni i-P2P ayikhona ukwakha inkundla enkulu, inani elikhulu labasebenzisi, noma umkhiqizo ohlaba umxhwele. Ingokuba nengxenye — ngendlela encane, evamile nethembekile — ekusakazekeni kokwazi inkazimulo kaJehova kuwo wonke amadolobha nezizwe.",
+    "prose1Body2": "Lokho kusho ukuthi isilinganiso sempumelelo akusoze kwaba yinethiwekhi uqobo. Kungukuthi ingabe abantu bayamazi ngempela uJesu Kristu ngokujulile, futhi basize omunye ukuba enze okufanayo.",
+    "prose2Eyebrow": "UJesu enkabeni",
+    "prose2Heading": "Akuwona umsebenzi wethu. Ngumsebenzi waKhe.",
+    "prose2Body": "I-P2P iyithuluzi — iqoqo lamathuluzi nobudlelwano okusiza amakholwa ukuba afunde, akhule, ahambe nabanye, akhonze, enze abafundi futhi ande. Ayithathi indawo kaJesu, imiBhalo, uMoya oNgcwele, noma ibandla lendawo. Lapho lo mbono uphumelela khona, inkazimulo ingeyaKhe, hhayi ngeyenkundla.",
+    "heroImageAlt": "Ilanga liphuma phezu kolwandle oluzolile"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Indlela esebenza ngayo",
+    "metaDescription": "Indlela i-P2P Global esebenza ngayo — ubufundi obusuka kumuntu buye komunye, ukufunda, iBhayibheli, Isihlahla Esiphilayo, abahlahlandlela, imindeni, amabandla ne-app ye-P2P.",
+    "heroEyebrow": "Indlela esebenza ngayo",
+    "heroTitle": "Indlela i-P2P esebenza ngayo",
+    "heroSubtitle": "Kusukela esinyathelweni sakho sokuqala kuze kube yilapho usiza omunye ukuba akhule.",
+    "proseEyebrow": "Qonda, bese uzizwela",
+    "proseHeading": "Le webhusayithi iyachaza. Ku-app yilapho ubamba khona iqhaza.",
+    "proseBody": "Ingxenye ngayinye ye-P2P ichazwe lapha ngolimi olulula, ukuze lapho uvula i-app usuvele uqonda ukuthi ungenaphi. Funda okuphathelene nawe — noma ufunde konke.",
+    "topicsEyebrow": "Hlola ingxenye ngayinye",
+    "topicsHeading": "Indlela izingxenye ezihlangana ngayo"
+  },
+  "BiblePage": {
+    "metaTitle": "IBhayibheli noKufunda Okujulile",
+    "metaDescription": "Ukufunda iBhayibheli kuyingxenye eyinhloko ye-P2P, enendawo yayo ku-app — futhi Ukufunda Okujulile kunikeza indlela ehlukile yokutadisha imiBhalo ngokujulile.",
+    "heroEyebrow": "IBhayibheli",
+    "heroTitle": "IZwi lisenkabeni.",
+    "heroSubtitle": "Ukufunda iBhayibheli kuyingxenye eyinhloko ye-P2P — ngakho linendawo yalo ku-app, alifihlwanga ngaphakathi kokuthi Ukufunda.",
+    "prose1Eyebrow": "Kungani limi lodwa",
+    "prose1Heading": "ImiBhalo akuyona nje into eyodwa phakathi kwezinye eziningi",
+    "prose1Body": "Yonke ingxenye ye-P2P ihloselwe ukubuyisela abantu eBhayibhelini uqobo. Yingakho iBhayibheli lihlala liyindawo eyinhloko ku-app, elihlukile engxenyeni ejwayelekile yokuthi Ukufunda.",
+    "featuresEyebrow": "Ukufunda imiBhalo",
+    "featuresHeading": "Lokho ingxenye yeBhayibheli eyakhelwe phezu kwakho",
+    "features": {
+      "text": {
+        "title": "Umbhalo weBhayibheli",
+        "body": "Funda imiBhalo uqobo, isahluko ngesahluko."
+      },
+      "audio": {
+        "title": "IBhayibheli elilalelwayo",
+        "body": "Ukulalela imiBhalo, lapho okuqoshiwe okunelayisensi sekufakiwe khona."
+      },
+      "translations": {
+        "title": "Ukukhetha inguqulo",
+        "body": "Ukukhetha inguqulo yeBhayibheli, kulezo i-app enelayisensi yokuzinikeza."
+      },
+      "navigation": {
+        "title": "Ukuya esahlukweni nasevesini",
+        "body": "Iya ngqo endimeni oyifunayo."
+      },
+      "search": {
+        "title": "Ukusesha emiBhalweni",
+        "body": "Thola izindima kuyo yonke imiBhalo."
+      },
+      "compare": {
+        "title": "Ukuqhathanisa izinguqulo",
+        "body": "Ukufunda indima ngenguqulo engaphezu kweyodwa etholakalayo."
+      },
+      "highlight": {
+        "title": "Ukugqamisa",
+        "body": "Gqamisa amavesi owakhethile."
+      },
+      "deeper": {
+        "title": "Ukutadisha ngokujulile",
+        "body": "Indlela esuka ekufundeni iye ekutadisheni umbhalo ngokucophelela."
+      }
+    },
+    "deepEyebrow": "Ukufunda Okujulile",
+    "deepHeading": "Indawo ehlukile yokujula kakhudlwana",
+    "deepBody1": "Ukufunda Okujulile kuyingxenye ehlukile ngaphakathi kokutadisha iBhayibheli. Kwehlukile ekufundeni iBhayibheli okujwayelekile — kwezikhathi lapho ufuna ukwehlisa ijubane futhi utadishe indima ngokucophelela.",
+    "deepBody2": "Ukufunda Okujulile akuthathi indawo yokufunda iBhayibheli okujwayelekile. Ukufunda imiBhalo njalo, ngobulula nangomthandazo kuhlala kuyinhliziyo yohambo.",
+    "availabilityNote": "Izinguqulo ezithile zeBhayibheli nokuqoshiwe kwalo kuvela ku-app kuphela lapho sekufakiwe khona futhi amalayisensi akuvumela. Le webhusayithi ayibali izinguqulo ezithile."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Imbewu ehlumayo",
+      "body": "Imbewu imunca amanzi bese iyavuka ebuthongweni bayo."
+    },
+    "rootTip": {
+      "title": "Isihloko sempande esikhulayo",
+      "body": "Isihloko sempande yokuqala singena phansi enhlabathini."
+    },
+    "youngRoots": {
+      "title": "Izimpande ezintsha",
+      "body": "Izimpande ezincane ziqala ukumunca amanzi nokudla kwesitshalo."
+    },
+    "rootDevelopment": {
+      "title": "Ukukhula kwezimpande",
+      "body": "Izimpande ziyasabalala futhi ziqinise isihlahla emhlabathini."
+    },
+    "shootEmergence": {
+      "title": "Ukuphuma kwehlumela",
+      "body": "Ihlumela eliluhlaza liqhamuka enhlabathini libheke ekukhanyeni."
+    },
+    "leafDevelopment": {
+      "title": "Ukukhula kwamaqabunga",
+      "body": "Amaqabunga okuqala angempela ayavuleka futhi aqale ukondla isitshalo."
+    },
+    "branchDevelopment": {
+      "title": "Ukukhula kwamagatsha",
+      "body": "Amagatsha ayeluleka futhi akhe isimo sesihlahla."
+    },
+    "blossom": {
+      "title": "Ukuqhakaza",
+      "body": "Isihlahla siyaqhakaza."
+    },
+    "fruitDevelopment": {
+      "title": "Ukukhula kwezithelo",
+      "body": "Izimbali ezithole impova ziyavuvukala ziba ama-aphula akhulayo."
+    },
+    "matureTree": {
+      "title": "Isihlahla esivuthiwe",
+      "body": "Isihlahla esivuthiwe sithela izithelo isizini ngesizini, siphethe imbewu yalokho okuzayo."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Asifunde Ndawonye",
+    "metaDescription": "I-Asifunde Ndawonye iyindlela yokufunda okuhlanganyelwe esekela i-Kingdom School, ukutadisha iBhayibheli, i-Kingdom Stories nohambo lokufunda olubanzi.",
+    "heroEyebrow": "Asifunde Ndawonye",
+    "heroTitle": "Ukufunda kungcono uma kuhlanganyelwe.",
+    "heroSubtitle": "Indlela yokufunda okuhlanganyelwe engasekela yonke ingxenye yohambo lokufunda.",
+    "prose1Eyebrow": "Iyini",
+    "prose1Heading": "Ukufunda okuhlanganyelwe, hhayi ukufunda wedwa",
+    "prose1Body1": "I-Asifunde Ndawonye ivumela abantu ukuba bafunde eceleni kwabanye — befunda, bexoxa, bebuza imibuzo futhi besebenzisa ndawonye lokho abakufundayo. Ingasekela izingxenye ezahlukene zokufunda ku-P2P: i-Kingdom School, ukutadisha iBhayibheli, i-Kingdom Stories nokunye.",
+    "prose1Body2": "I-Asifunde Ndawonye inendawo yayo yokuxhumana ngaphakathi ku-P2P, ukuze izingxoxo zihlale zihlobene nalokho okufundwayo.",
+    "supportsEyebrow": "Lapho isiza khona",
+    "supportsHeading": "Indlela eyodwa yokufunda, izingxenye eziningi",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Ukwenza izifundo ze-Kingdom School ndawonye."
+      },
+      "bible": {
+        "title": "Ukutadisha iBhayibheli",
+        "body": "Ukutadisha indima yemiBhalo ndawonye."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Ukufunda indaba yeBandla ndawonye."
+      },
+      "community": {
+        "title": "Imindeni namabandla",
+        "body": "Ukufunda ndawonye njengomndeni noma njengomphakathi webandla."
+      }
+    },
+    "privateEyebrow": "Kuyimfihlo ngokuzenzakalelayo",
+    "privateHeading": "Kuhlanganyelwe, kodwa akusobala",
+    "privateBody": "Amaqembu ayimfihlo ngokuzenzakalelayo — angangenwa kuphela abantu abengeziwe noma abamenyiwe, futhi abanemvume. Ukufunda ndawonye akulokothi kushintshe indlela ukufunda komuntu ngamunye okuhlolwa ngayo — isifundo ngasinye sisahlolwa ngokwaso."
+  },
+  "LearningPage": {
+    "metaTitle": "Ukufunda",
+    "metaDescription": "Indlela abantu abafunda, abaqonda, ababamba iqhaza nabakhula ngayo nge-P2P — izindlela zokufunda, Isikhungo Sokufunda nendlela ukufunda okuhlolwa ngayo.",
+    "heroEyebrow": "Ukufunda",
+    "heroTitle": "Ukufunda okuholela ekukhuleni.",
+    "heroSubtitle": "Ukuqonda, ukubamba iqhaza, ukuhlolwa nokusebenzisa — mahhala, ngesivinini sakho, kusekelwe emiBhalweni futhi kwabelwana ngakho nabanye."
+  },
+  "Faq": {
+    "eyebrow": "Imibuzo",
+    "heading": "Imibuzo evame ukubuzwa",
+    "items": {
+      "whatIsP2p": {
+        "q": "Iyini i-P2P?",
+        "a": "I-P2P Global — i-Peer to Peer Global Discipleship Network — ihlomisa amakholwa ukuba akhule kuKristu. Wonke umuntu ufunda kothile, futhi wonke umuntu usiza othile ukuba akhule. Isekelwe emiBhalweni, igxile kuJesu, futhi ikhona ngenkazimulo yaKhe."
+      },
+      "whoBuilt": {
+        "q": "Ubani owakha i-P2P?",
+        "a": "I-P2P Global Discipleship Network ixhaswa yi-Amen Kingdom Tech Ministry — inkonzo yobuchwepheshe eklama futhi yakhe amawebhusayithi, ama-app nezinhlelo zedijithali zamabandla, izinhlangano namabhizinisi."
+      },
+      "whatIsAmen": {
+        "q": "Iyini i-Amen Kingdom Tech Ministry?",
+        "a": "Iyinkonzo yobuchwepheshe enenhloso, eyasungulwa ngokulalela ubizo lukaNkulunkulu kule nkathi yedijithali, ekhona ukuze imele Yena ngokwethembeka ezindaweni ezahlukene ezinethonya emkhakheni wobuchwepheshe. Igama elithi AMEN libonisa ukuvumelana nalokho uNkulunkulu akwenzayo ngezinhlelo ezakhiwayo — ziholwa nguMoya oNgcwele kunokuba ziholwe yimikhuba yesikhathi kuphela, futhi zakhiwe ngobuhle obuphezulu, ngokunemba nangobuqotho."
+      },
+      "commercial": {
+        "q": "Ingabe i-P2P ingumkhiqizo wezentengiselwano owakhiwe yi-Amen Kingdom Tech?",
+        "a": "Cha. I-P2P iyinkonzo evela kulobo bizo olufanayo, hhayi ibhizinisi — yingakho zonke izici zayo zimahhala."
+      },
+      "replaceChurch": {
+        "q": "Ingabe i-P2P ithatha indawo yebandla lami lendawo?",
+        "a": "Cha. I-P2P yakhelwe ukuqinisa ibandla lendawo, hhayi ukuncintisana nalo. Ayithathi indawo yabefundisi noma yobuholi bebandla obusemthethweni. Ubulungu, ukunakekelwa ngumfundisi namasakramente kuhlala lapho kufanele khona — ebandleni lakho."
+      },
+      "therapyReplacement": {
+        "q": "Ingabe i-P2P ithatha indawo yokwelashwa noma yokwelulekwa ngochwepheshe?",
+        "a": "Cha. Lapho i-P2P ithinta ukunakekelwa nokuphila kahle, kungukukhuthazana kwamakholwa eceleni kosizo lochwepheshe, akusoze kwathatha indawo yalo. Noma ubani osenkingeni enkulu kufanele athintane nochwepheshe onelayisensi noma nezinsiza zezimo eziphuthumayo zendawo."
+      },
+      "giftsMarketplace": {
+        "q": "Ingabe i-Gifts & Service Network iyimakethe lapho ngikhokhela khona usizo?",
+        "a": "Cha. Kungumbono wendlela amakholwa angakhonzana ngayo ngezipho zawo — hhayi imakethe yezentengiselwano, inkundla yabasebenza ngokuzimela noma uhlu lwezinsiza ezikhokhelwayo. Noma yisiphi isici sokuthola izipho singadinga ukuvikelwa, ubumfihlo nokuqashelwa okufanele lokho okunikezwayo."
+      },
+      "whoCanJoin": {
+        "q": "Ubani ongajoyina i-P2P?",
+        "a": "Noma ubani ofuna ukukhula njengomfundi kaJesu futhi asize omunye enze okufanayo — amakholwa amasha kanye nalawo asekade ekholwa. Umhlahlandlela ngumuntu nje osehambe ibanga elide kancane kule ndlela, hhayi umuntu onegunya okude naye."
+      },
+      "cost": {
+        "q": "Ingabe kuyakhokhelwa ukujoyina?",
+        "a": "Cha — i-P2P imahhala kubantu ngabanye, imindeni, amabandla, izikole, izinhlangano, imiphakathi namanye amaqembu nezikhungo. Akukho ukubhalisa okukhokhelwayo, akukho bulungu obukhethekile obukhokhelwayo, futhi akukho okuvalelwe ngemuva kwenkokhelo. Lokhu akusilo uhlelo lwebhizinisi; kuyinkonzo, eyenziwa ngokulandela umbono kaNkulunkulu wokuthi umhlaba uyakugcwala ukwazi inkazimulo kaJehova, njengamanzi esibekela ulwandle (Habakuki 2:14)."
+      },
+      "whyFree": {
+        "q": "Kungani konke kumahhala?",
+        "a": "Ngoba i-P2P ikhona ukuze isebenzele lowo mbono, hhayi ukuze yenze imali ngawo. Ukukhokhisa abantu ngobufundi, ngomthandazo, noma ngamathuluzi okusiza omunye ukuba akhule kungaphikisana nakhona lokho le nethiwekhi eyakhelwe ukukwenza."
+      },
+      "churchFree": {
+        "q": "Ingabe nebandla lami lingasebenzisa i-P2P mahhala?",
+        "a": "Yebo. Amabandla, izikole, izinhlangano, imindeni nabantu ngabanye bonke basebenzisa inethiwekhi efanayo yamahhala — akukho zinga elikhokhelwayo, akukho hlelo olukhethekile olukhokhelwayo, futhi akukho lutho oluvalelwe ngemuva kwenkokhelo."
+      },
+      "websiteVsApp": {
+        "q": "Le webhusayithi yehluke kanjani ku-app ye-P2P?",
+        "a": "Le webhusayithi ikusiza ukuba uqonde i-P2P — iyini, kungani ikhona nokuthi isebenza kanjani. I-app yeselula yilapho uyizizwela khona: imiBhalo, ukufunda, ubudlelwano, umthandazo, imindeni namabandla. Lapho okuthile okuchazwe lapha kuyindlela esihlose ukuya ngayo kunokuba kube yisici esesikhona, isayithi iyakusho lokho."
+      },
+      "peerGuide": {
+        "q": "Uyini umhlahlandlela?",
+        "a": "Umhlahlandlela yikholwa elikanye nawe elihamba eceleni kwakho — elabelana nawe ngalokho elikufundile, likusize ukuba uqonde futhi usebenzise imiBhalo, futhi likukhuthaze ukuba uqhubeke ukhula uze ukwazi ukuhola omunye. Umhlahlandlela akathathi indawo yomfundisi wakho noma yebandla lakho lendawo."
+      },
+      "livingTree": {
+        "q": "Siyini Isihlahla Esiphilayo?",
+        "a": "Isihlahla Esiphilayo sibonisa ukukhula kwakho ebufundini kanye nobufakazi bakho — ukubamba kwakho iqhaza, ukufunda, ukusebenzisa nenkonzo. Asiluphawu lwesikhundla, umdlalo, ukulinganiswa ngokomoya, noma isilinganiso sokubaluleka kwakho."
+      },
+      "growthStages": {
+        "q": "Yiziphi izigaba zokukhula?",
+        "a": "Imbewu Elele, Uhlumela, Isihlahla Esisakhula, Isihlahla Esithelayo, Umakhi Wehlathi kanye neHlathi Lezizwe. Obambe iqhaza udlula kuzo njengoba ubufakazi bokubamba iqhaza, ukufunda, ukusebenzisa nenkonzo buqongelela — hhayi ngesikhathi esichithiwe noma ngemizamo eyenziwe. Ihlathi Lezizwe yilokho esikubhekile embonweni, hhayi isimangalo sokuthi i-P2P isifinyelele kuzo zonke izizwe."
+      },
+      "grain": {
+        "q": "Luyini Uhlamvu?",
+        "a": "Uhlamvu ngumlando wakho wesivuno. Wonke umuntu ojoyina i-P2P Global ngesixhumanisi sakho sokumema wengeza Uhlamvu olulodwa kuphrofayela yakho. Lokhu kusekelwe kuJohane 12:24 — uhlamvu lukakolweni oluwela emhlabathini lufe luthela izithelo eziningi."
+      },
+      "kingdomSchool": {
+        "q": "Iyini i-Kingdom School?",
+        "a": "I-Kingdom School iyingxenye ehlelekile yokufunda ubufundi ku-P2P. Iqala nge-Core Foundations, njengamanje enezifundo ezishicilelwe ezingu-188 ezifundweni ezintathu — IVangeli nensindiso (izifundo ezingu-84), Isisekelo sobuKristu (izifundo ezingu-98) kanye neSingeniso se-Peer-to-Peer (izifundo ezingu-6) — ezilandelelwa kusukela ekuqaleni kohambo lokukhula lomuntu obambe iqhaza, futhi ukufunda kuqhubeka ngale kwayo, kanye nokutadisha iBhayibheli, i-Kingdom Stories nezinye izindlela zokufunda."
+      },
+      "languages": {
+        "q": "I-P2P itholakala ngaziphi izilimi?",
+        "a": "Le webhusayithi ingabukwa ngezilimi eziningi, futhi ukuhunyushwa kusaqhubeka — lapho ikhasi lingakahunyushwa, liboniswa ngesiNgisi. Inhloso ukuthi abantu bakwazi ukufunda ngolimi abaluqonda kangcono."
+      },
+      "generationalForest": {
+        "q": "Liyini Ihlathi Lezizukulwane?",
+        "a": "Ihlathi Lezizukulwane limele ubudlelwano bobufundi nendlela obanda ngayo isizukulwane ngesizukulwane — abantu abasiza othile ukuba akhule, kanye nabantu nabo abasizayo. Liyisithombe sobudlelwano, hhayi imephu yabantu noma yezizwe esezifinyelelwe."
+      },
+      "isAiTeacher": {
+        "q": "Ingabe i-AI iyafundisa noma ihlole abantu ku-P2P?",
+        "a": "Cha. I-P2P ayiyethuli i-AI njengothisha, umeluleki, umalusi noma umhloli ongokomoya. Indlela yethu ngabantu abasiza abantu ukuba bakhule — ngemiBhalo, ukufunda, ubudlelwano, ukusebenzisa nenkonzo."
+      },
+      "peerGuideChange": {
+        "q": "Kwenzekani uma umhlahlandlela wami eshintsha?",
+        "a": "Wonke obambe iqhaza unomhlahlandlela oyedwa ngesikhathi kubudlelwano obuyinhloko bokuholwa, nakuba umhlahlandlela angahamba nabantu abaningana. Abanye abantu, abefundisi nabelusi nabo bangaba nesandla ekukhuleni kwakho. Ukushintsha umhlahlandlela akwenzi ukuthi ukukhula kwakho kuqale phansi."
+      },
+      "evaluation": {
+        "q": "Ukufunda kuhlolwa kanjani?",
+        "a": "Obambe iqhaza uqeda isifundo nokuhlolwa kwaso, okubhekwa ngabantu abafanelekayo — amakholwa akanye naye. Imibuzo yokuhlola kufanele igunyazwe ngokuzimela ngaphambi kokuba isifundo sibalwe njengesihloliwe, futhi ukuhlola kuphathelene naleso sifundo ngqo. Abantu abaqede futhi baphumelela esifundweni esithile bangafaneleka ukuhlola leso sifundo. Ukuthumela umzamo akukona ukuphumelela, imizamo engaphumelelanga ayiboniswa njengokukhula, futhi i-AI ayiyena umhloli."
+      },
+      "bibleDeepStudy": {
+        "q": "Ingabe iBhayibheli liyingxenye yokuthi Ukufunda?",
+        "a": "Cha — iBhayibheli liyingxenye eyinhloko enendawo yalo ku-app, elihlukile ekuthini Ukufunda, ngoba imiBhalo isenkabeni yakho konke ku-P2P. Lihlanganisa ukufunda imiBhalo okujwayelekile nokutadisha iBhayibheli okusekelwayo. Ukufunda Okujulile kuyingxenye ehlukile ngaphakathi kokutadisha iBhayibheli ukuze ujule kakhudlwana; akuthathi indawo yokufunda iBhayibheli okujwayelekile."
+      },
+      "p2pMail": {
+        "q": "Iyini i-P2P Mail?",
+        "a": "I-P2P Mail yibhokisi lemilayezo elisemthethweni le-P2P — indawo yalo ngaphakathi kweMilayezo, ehlukaniswe nezingxoxo zakho zomuntu siqu. Akuyona i-akhawunti ye-imeyili evamile futhi ayithathi indawo yezinsiza ze-imeyili zangaphandle."
+      },
+      "privacy": {
+        "q": "Ingabe abaholi bebandla bangakubona ukuzindla kwami okuyimfihlo?",
+        "a": "Cha. Ukuzindla okuyimfihlo kuhlala kuyimfihlo ngokuzenzakalelayo. Amaqembu ayimfihlo ngokuzenzakalelayo — angangenwa kuphela abantu abengeziwe noma abamenyiwe, futhi abanemvume."
+      }
+    }
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "UMLANDO WEBHAYIBHELI",
+      "body": "Indaba exoxwa yimiBhalo — indalo, okhokho, u-Israyeli, amakhosi, abaprofethi nokuthunjwa.",
+      "article": [
+        "IBhayibheli lixoxa indaba eyodwa eqhubekayo. Liqala ngoNkulunkulu edala izulu nomhlaba, nabantu benziwe ngomfanekiso waKhe, bese lishesha liphendukela eqinisweni lesono nemiphumela yaso. Kusukela kuGenesise 12 kuqhubeke, indaba igxila endodeni eyodwa, u-Abrahama, uNkulunkulu amthembisa ukuthi ngenzalo yakhe yonke imindeni yomhlaba iyobusiswa.",
+        "Leso sithembiso sidlula emlandweni wenzalo ka-Abrahama: u-Isaka, uJakobe noJosefa; ubugqila buka-Israyeli eGibithe nokuphuma kwabo ngaphansi kukaMose; isivumelwano esanikwa eSinayi; ukungena eKhanani; nesikhathi sabahluleli. Kwalandela umbuso wamakhosi akwa-Israyeli ngaphansi kukaSawule, uDavide noSolomoni, futhi uNkulunkulu wathembisa uDavide umbuso ohlala njalo.",
+        "Emva kukaSolomoni umbuso wahlukana. Abaprofethi babiza u-Israyeli noJuda ukuba babuyele ekwethembekeni futhi baxwayisa ngokwahlulelwa; umbuso wasenyakatho wawela ku-Asiriya, kwathi kamuva iJerusalema lawela eBabele. Nokho abaprofethi abafanayo bakhuluma ngokubuyiselwa nangeNkosi ezayo, futhi emva kokuthunjwa insali yabuya ukuze yakhe kabusha. ITestamente Elidala liphela lisalindele ukugcwaliseka kwaleso sithembiso."
+      ]
+    },
+    "jesus-christ": {
+      "title": "UJESU KRISTU",
+      "body": "Ungubani uJesu, lokho akufundisa nakwenza, ukufa nokuvuka kwaKhe — umongo wayo yonke indaba.",
+      "article": [
+        "AmaVangeli amane — uMathewu, uMarku, uLuka noJohane — axoxa indaba kaJesu waseNazaretha, owazalelwa eBetlehema wakhulela eGalile. Amveza njengokugcwaliseka kwezithembiso ezenziwa ku-Abrahama nakuDavide: uMesiya, iNdodana kaNkulunkulu.",
+        "UJesu washumayela ukuthi umbuso kaNkulunkulu usondele. Wabiza abafundi ukuba bamlandele, wafundisa ngegunya, waphilisa abagulayo futhi wamukela izoni — futhi wanikela ngengxenye enkulu yenkonzo yaKhe ekutshaleni eqenjini elincane labayishumi nambili, indlela yobufundi eyabumba konke okwalandela.",
+        "AmaVangeli anikeza isikhathi eside kakhulu ngesonto laKhe lokugcina: ukungena kwaKhe eJerusalema, ukuboshwa kwaKhe, nokubethelwa kwaKhe ngaphansi kombusi waseRoma uPontiyu Pilatu. Ngosuku lwesithathu, bayafakaza, wavuka kwabafileyo wabonakala kubalandeli baKhe, wabathuma ukuba benze izizwe zonke abafundi (Mathewu 28:19–20). Ukholo lobuKristu lumi kulobo bufakazi: uJesu Kristu obethelwa, ovukile, oyiNkosi."
+      ]
+    },
+    "early-church": {
+      "title": "IBANDLA LOKUQALA NABAPHOSTOLI",
+      "body": "IPhentekoste, abaphostoli, nokusakazeka kweVangeli okulotshwe kuzEnzo nasezincwadini zeTestamente Elisha.",
+      "article": [
+        "Incwadi yezEnzo iqala lapho amaVangeli ephela khona. Emva kokwenyuka kukaJesu, uMoya oNgcwele wathululelwa phezu kwabalandeli baKhe ngePhentekoste eJerusalema; uPetru washumayela, futhi abantu abacishe babe yizinkulungwane ezintathu babhapathizwa (IzEnzo 2). Amakholwa okuqala azinikela ekufundiseni kwabaphostoli, ekuhlanganyeleni, ekuhlephuleni isinkwa nasemikhulekweni.",
+        "Ukushushiswa kwahlakaza amakholwa ngaphesheya kweJerusalema, futhi iVangeli lafinyelela eSamariya, esikhulwini saseTopiya, nasendlini yenduna yamabutho aseRoma uKorneliyu. Ukuphenduka kukaSawulu waseTarsu — umphostoli uPawulu — kwaholela ohambweni lwezithunywa e-Asiya Mncane naseGrisi, futhi kwasungulwa amabandla emadolobheni afana ne-Antiyokiya, iFilipi, iKorinte ne-Efesu.",
+        "Izincwadi zeTestamente Elisha zabhalelwa amaningi alawa mabandla amasha — zifundisa imfundiso ephilileyo, zilungisa amaphutha futhi zikhuthaza ukuphila ngokwethembeka. Umyalo kaPawulu kuThimothewu, wokuthi aphathise lokho akuzwile abantu abathembekileyo abazofundisa nabanye (2 Thimothewu 2:2), uveza kahle indlela yobudlelwano neyezizukulwane esenhliziyweni ye-P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "UBUKRISTU BOKUQALA NOBABA BEBANDLA",
+      "body": "Izizukulwane ezalandela abaphostoli, ezalugcina ukholo, zaluchaza ngokucophelela futhi zaludlulisela phambili.",
+      "article": [
+        "Izizukulwane ezalandela abaphostoli zivame ukubizwa ngokuthi oBaba beBandla bokuqala. Abanye babo — njengoClement waseRoma, u-Ignatiyu wase-Antiyokiya noPolikarpu waseSmirna — babhala izincwadi ngasekuqaleni kwekhulu lesibili leminyaka ezisafundwa nanamuhla, bekhuthaza amabandla ukuba ahlale emanyene futhi ethembekile ngaphansi kwengcindezi.",
+        "Ngekhulu lesibili nelesithathu leminyaka, ababhali abafana noJustin uMfel'ukholo, u-Irenaeyu waseLyon noTertullian bachaza futhi bavikela ukholo ekungaqondini nasezimfundisweni zamanga. U-Irenaeyu ikakhulukazi wagcizelela ukuqhubeka kokufundisa kwabaphostoli, okwadluliselwa ngamabandla.",
+        "Emva kokuba ubuKristu buvunyelwe ngokomthetho eMbusweni WaseRoma ekuqaleni kwekhulu lesine leminyaka, iBandla lahlangana emikhandlwini ukuze lisho ngokucacile isivumo salo esihlanganyelwe. UMkhandlu waseNicaea ngo-325 waqinisekisa ukuthi iNdodana inguNkulunkulu ngokuphelele — isivumo u-Athanasiyu asivikela ngokuzidela okukhulu. Laba bantu bafundwa hhayi ngoba babengenaphutha, kodwa ngoba badlulisela ngokwethembeka lokho ababekwamukele."
+      ]
+    },
+    "christian-history": {
+      "title": "UMLANDO WOBUKRISTU",
+      "body": "Indaba ende yeBandla, kusukela ezivumweni zokholo zokuqala kuze kube namuhla.",
+      "article": [
+        "Indaba yeBandla iqala ekhulwini lokuqala leminyaka neqembu elincane labafundi eJerusalema, futhi incwadi yezEnzo ilandisa ukuthi ivangeli lasakazeka kanjani ngokushesha emigwaqweni yezohwebo yaseRoma ngohambo lwezithunywa lukaPawulu nabanye, lafinyelela engxenyeni enkulu yezwe laseMedithera emashumini ambalwa eminyaka.",
+        "Amakhulu eminyaka okuqala abunjwa yizikhathi zokushushiswa ngamaRoma kanye nomsebenzi oqhubekayo wokucacisa izinkolelo eziyinhloko zobuKristu. Imikhandlu efana neyaseNicaea (325) neyaseChalcedon (451) yaveza izivumo zokholo ezisashiwo emabandleni emhlabeni wonke namuhla, eziqinisekisa isivumo esihlanganyelwe sebandla mayelana nokuthi ungubani uJesu.",
+        "Emakhulwini eminyaka alandela, imiphakathi yezindela yalondoloza ulwazi nemiBhalo phakathi neNkathi Ephakathi, amabandla aseMpumalanga naseNtshonalanga ahlukana ngokusemthethweni ngo-1054, futhi iNguquko yekhulu le-16 leminyaka — eyaqalwa yinselelo kaMartin Luther eBandleni eWittenberg ngo-1517 — yavuselela ubizo lokubuyela emiBhalweni njengegunya lokugcina lebandla. Kusukela lapho, ivangeli laqhubeka lisakazeka ngezinhlangano zezithunywa zamakhulu eminyaka alandela, okuyilapho isigaba esilandelayo siqhubeka khona."
+      ]
+    },
+    "revival": {
+      "title": "UKUVUSELELWA",
+      "body": "Izikhathi lapho uNkulunkulu asebenza ngezindlela ezingavamile, ezabonwa ngabaningi.",
+      "article": [
+        "Umlando weBandla uhlanganisa izikhathi eziphindaphindayo lapho ukuqiniseka okuvuselelwe nomthandazo kwasakazeka emiphakathini yonke ngokushesha kunalokho noma yimuphi umuntu oyedwa angakuhlela. I-First Great Awakening (Ukuvuselelwa Okukhulu Kokuqala) yadlula eBrithani nasemakoloni aseMelika ngeminyaka yawo-1730 kuya kowe-1740 ngaphansi kwabashumayeli abafana noGeorge Whitefield noJonathan Edwards, kwalandela i-Second Great Awakening (Ukuvuselelwa Okukhulu Kwesibili) ekuqaleni kweminyaka yawo-1800.",
+        "Ukuvuselelwa kwaseWales ngo-1904–05, okuhlotshaniswa nomvangeli osemusha okuthiwa ngu-Evan Roberts, kwabona ukuphenduka okuningi nomthandazo esidlangalaleni kulo lonke elaseWales, okwabikwa emaphephandabeni aleso sikhathi. Ngemuva kwesikhashana, ukuvuselelwa kwase-Azusa Street kwaqala eLos Angeles ngo-1906 ngaphansi kukaWilliam J. Seymour, umhlangano izazi-mlando eziningi ezithi uyisiqalo senhlangano yanamuhla yamaPentekoste emhlabeni wonke.",
+        "Ukuvuselelwa okufana nokwaseMpumalanga Afrika kusukela ngeminyaka yawo-1930 kwaguqula amabandla ezifunda zonke, egxile ekuvumeni izono, ekubuyisaneni nasebufundini obuvuselelwe. Lokho okufanayo kulezi zikhathi akusiyo indlela ethile ebekiwe — ngamakholwa avamile esabela emuzweni omkhulu wokuthi uNkulunkulu useduze, ngezindlela ezahlala isikhathi eside ngaphezu kwaleso sikhathi uqobo."
+      ]
+    },
+    "global-church": {
+      "title": "IBANDLA LOMHLABA WONKE",
+      "body": "Indlela amakholwa emasikweni nasemazwekazini ahlukene aphila ngayo ukholo olufanayo.",
+      "article": [
+        "Olunye loshintsho olubaluleke kakhulu emlandweni webandla wanamuhla luphathelene nendawo: abacwaningi abalandelela ubuKristu emhlabeni wonke — kuhlanganise ne-Center for the Study of Global Christianity ne-Pew Research Center — sebeqophe amashumi eminyaka ukuthi isizinda sebandla sisuke kanjani eYurophu naseNyakatho Melika sibheke e-Afrika, e-Asiya naseLatin America, lapho ukukhula okushesha kakhulu kwenzeke khona ekhulwini leminyaka elidlule.",
+        "Lokho kusho ukuthi umKristu «ojwayelekile» namuhla akuvamile ukuba ngowaseYurophu noma waseNyakatho Melika kunanoma yisiphi isikhathi kusukela ebandleni lokuqala, futhi kungenzeka kakhulu ukuba akhonze ngolimi, ngendlela nasesimweni esibunjwe yisiko elihluke kakhulu kulawo athumela izithunywa zokuqala zanamuhla.",
+        "Lokho okuhlanganisa leli bandla lomhlaba wonke elinamasiko ahlukene akukona ukufana — kungukuvuma okuhlanganyelwe ngoJesu Kristu, okuvezwa ngezilimi, ngomculo nangezindlela zokuhlangana ezihluke ngokumangalisayo. Indlela ye-P2P yobufundi obusuka kumuntu buye komunye ibonisa leyo nkolelo efanayo: ukholo luhamba ngobudlelwano, hhayi ngokuthi lube ngolwesiko elithile elilodwa."
+      ]
+    },
+    "missions": {
+      "title": "IMISHINI",
+      "body": "Labo abathunywa ukuyisa ivangeli ngaphesheya kwamasiko nemingcele.",
+      "article": [
+        "Umsebenzi wokuthunywa wobuKristu ubuyela emuva eTestamenteni Elisha uqobo, kodwa inhlangano yanamuhla yezithunywa ivame ukuthiwa yaqala ngoWilliam Carey, umlungisi wezicathulo waseNgilandi owaba yisithunywa, owathi ngencwajana yakhe yango-1792 nangomsebenzi wakhe olandelayo eNdiya wasiza ukuqalisa igagasi lezinhlangano zezithunywa zamaProthestani ezathumela izisebenzi emhlabeni wonke phakathi nekhulu le-19 leminyaka.",
+        "Abantu abafana noHudson Taylor, owasungula i-China Inland Mission ngo-1865 futhi waqala indlela yokuthi izithunywa zigqoke futhi ziphile ngamasiko endawo kunokuphoqelela isiko laseNtshonalanga, babumba indlela izizukulwane zakamuva ezacabanga ngayo ngokuyisa ivangeli kwamanye amasiko ngenhlonipho kunokuba kube ngukwelulwa kwamandla obukoloni.",
+        "Namuhla, enye yezinto ezicace kakhulu emsebenzini wokuthunywa emhlabeni wonke ukuthi isimo sesiphendukile: amabandla ase-Afrika, e-Asiya naseLatin America — amaningi awo asungulwa yizithunywa zekhulu le-19 nele-20 leminyaka — manje athumela izithunywa zawo eziningi emhlabeni wonke, kuhlanganise nasemazweni aseNtshonalanga ayengamaKristu ngokomlando. Umsebenzi wokuthunywa usube yinto ibandla lomhlaba wonke eliyenza ndawonye, kuzo zonke izinhlangothi."
+      ]
+    },
+    "people": {
+      "title": "ABANTU",
+      "body": "Abantu abakholo lwabo lwabumba iBandla elabalandela.",
+      "article": [
+        "Umlando weBandla uqhutshekiswa ngabantu abathile izimpilo zabo ezisafundwa nanamuhla. U-Augustine waseHippo (354–430) wabumba imfundiso yenkolo yaseNtshonalanga iminyaka engaphezu kwenkulungwane emva kokuphenduka kwakhe nemibhalo yakhe ngomusa, isono nobunjalo bebandla. U-Athanasiyu wachitha isikhathi esiningi sempilo yakhe evikela ukuqonda kukaKristu kweNicaea ekuphikisweni okunamandla, ngokuzidela okukhulu.",
+        "UFrancis wase-Assisi ekhulwini le-13 leminyaka waphila impilo elula nokunakekela abampofu ngendlela esalolonga indlela amaKristu acabanga ngayo ngempahla nangendalo. INguquko yaveza uMartin Luther kamuva noJohn Calvin, kwathi ukuvuselelwa kwamaWesile ekhulwini le-18 leminyaka ngaphansi kukaJohn noCharles Wesley kwashiya hhayi nje amaculo asaculwa nanamuhla, kodwa nendlela ephelele yobufundi ngamaqembu amancane eyakhelwe ekuziphenduleleni komunye nomunye.",
+        "Izithunywa ezifana noHudson Taylor no-Amy Carmichael, owachitha amashumi eminyaka ekhonza izingane ezisengozini eNdiya, ziyasikhumbuza ukuthi ukwethembeka kuvame ukulinganiswa ngamashumi eminyaka omsebenzi ongaziwa, hhayi ngezikhathi ezimbalwa ezimangalisayo. Akekho kulaba bantu owayengenaphutha — kodwa izimpilo zabo ziyingxenye yefa wonke ikholwa lanamuhla elilamukele."
+      ]
+    },
+    "movements": {
+      "title": "IZINHLANGANO",
+      "body": "Izikhathi lapho ubufundi banda ngokushesha kunalokho obekulindelwe yinoma ubani.",
+      "article": [
+        "Eceleni kwabantu ngabanye, umlando webandla uhlanganisa izinhlangano zonke ezakhelwe phezu kwendlela ethile yokwenza abafundi. Ubundela bokuqala, obahlelwa nguMthetho kaBenedict waseNursia ekhulwini lesi-6 leminyaka, bakha imiphakathi ehlelwe kuzungeze umthandazo ohlanganyelwe, umsebenzi nemiBhalo, eyalondoloza ukholo phakathi namakhulu eminyaka angazinzile.",
+        "Inhlangano yamaWesile (amaMethodist) ekhulwini le-18 leminyaka ngaphansi kukaJohn Wesley yahlela abaphendukile «emihlanganweni yamakilasi» emincane yabantu abacishe babe yishumi nambili ababehlangana masonto onke ukuze baziphendulele komunye nomunye futhi bakhuthazane okholweni — isakhiwo izazi-mlando ezithi saqhubekisa ukukhula okusheshayo kwamaWesile, futhi izindlela zanamuhla zobufundi obusuka kumuntu buye komunye zifunda kuso ngqo.",
+        "Muva nje, inhlangano yamabandla asemakhaya eyaqinisa ibandla laseShayina phakathi namashumi eminyaka yokuvinjelwa, nokusakazeka emhlabeni wonke kwezinkonzo zasemanyuvesi nezindlela zobufundi zamaqembu amancane noma zamaseli, konke kunento eyodwa efanayo: ukholo lwanda ngokushesha kakhulu hhayi ngezikhungo kuphela, kodwa ngamakholwa avamile azinikela ngamabomu ekutshaleni kwabanye abambalwa."
+      ]
+    },
+    "persecution": {
+      "title": "UKUSHUSHISWA NOKUBEKEZELA",
+      "body": "Inani amanye amakholwa alikhokhayo, nokholo olubaqinisayo.",
+      "article": [
+        "Ukushushiswa kuyingxenye yendaba yebandla kusukela ezinsukwini zalo zokuqala — incwadi yezEnzo ilandisa ngokukhandwa ngamatshe kukaStefanu, othathwa ngabaningi njengomfel' ukholo wokuqala wobuKristu, futhi ababusi baseRoma abafana noNero kamuva noDiocletian benza ukushushisa okuhleliwe emakhulwini amathathu eminyaka okuqala ngaphambi kokuba ubuKristu buvunyelwe ngokomthetho embusweni.",
+        "Ubaba webandla lokuqala uTertullian wabhala ukuthi «igazi labafel' ukholo liyimbewu yebandla» — indlela izazi-mlando eziyibone iziphinda kusukela lapho: ukushushiswa kuvame ukuhambisana nokukhula kunokuqeda ibandla ebelihlaselwa.",
+        "Ukushushiswa kwamaKristu kusaqhubeka ezingxenyeni ezithile zomhlaba namuhla, futhi izinhlangano ezifana ne-Open Doors ne-Voice of the Martyrs ziqopha lezi zimo ngemininingwane kunoma ubani ofuna ukuqonda noma ukuthandaza ngokuqondile. Ngeke sifake lapha izibalo ezithile noma izimangalo esingaziqinisekisile — kodwa siyaliqaphela iqiniso, futhi libumba indlela i-P2P ecabanga ngayo ngomthandazo webandla elishushiswayo njengengxenye yobufundi obuvamile, hhayi indaba ehlukile."
+      ]
+    },
+    "christianity-today": {
+      "title": "UBUKRISTU NAMUHLA",
+      "body": "Lokho uNkulunkulu akwenzayo eBandleni manje, kuxoxwa ngokwethembeka.",
+      "article": [
+        "UbuKristu buseyinkolo enkulu kunazo zonke emhlabeni ngenani labalandeli bayo, futhi — njengoba isigaba esingenhla seBandla lomhlaba wonke sikuthinta — izifunda zabo ezikhula ngokushesha kakhulu namuhla zise-Global South (amazwe aseningizimu yomhlaba) kunaseNtshonalanga eyayingeyobuKristu ngokomlando, lapho izindawo eziningi ziqhubeka zishiya inkolo, noma ukufika kwabantu bamanye amazwe nezinhlangano zokuvuselela kuletha izinguquko zakho.",
+        "Amathuluzi edijithali aguqule indlela amakholwa amaningi asebenza ngayo nemiBhalo, nemfundiso nomphakathi, kokuhle nokubi — ubuchwepheshe obufanayo obuvumela ikholwa lezwe elithile ukuba lifunde eceleni komhlahlandlela wakwelinye izwe bungenza futhi ukholo lube njengento umuntu ayisebenzisa yedwa kunokuba aluphile emphakathini. Lokho kungqubuzana kuyingxenye yesizathu sokuthi i-P2P ikhona: ukusebenzisa ubuchwepheshe ukuze bukhonze ubudlelwano bangempela, hhayi ukuthatha indawo yabo.",
+        "Akukho kulokhu okuyindaba esiphelile. Noma yini enye eyiqiniso ngalesi sikhathi emlandweni webandla, ubufundi obuvamile — umuntu oyedwa esiza omunye ukuba alandele uJesu — busatholakala futhi busadingeka ngendlela efanayo ncamashi nasekhulwini lokuqala."
+      ]
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "Ngaphakathi ku-Kingdom Stories",
+    "topic": "Isihloko {n}",
+    "chapterCount": "Izahluko ezingu-{count}",
+    "readIntroduction": "Funda isingeniso",
+    "readChapterOne": "Funda isahluko 1",
+    "body": "Lena yindaba yangempela ye-Kingdom Stories evela ku-app ye-P2P Global, nemidwebo yayo yokuqala nokulandisa kwayo. Funda futhi ulalele isingeniso nesahluko 1 lapha — indaba esele iqhubeka ku-app.",
+    "heroAlt": "Ukukhanya kwegolide kuqhamuka emafwini amnyama phezu kolwandle",
+    "coverAlt": "Ingadi enezintaba, ulwandle, izilwane nabantu ababili — isembozo sendaba ethi «Creation: The Beginning of Everything» (Indalo: Ukuqala kwakho konke)",
+    "overviewAlt": "Ilanga liphuma phezu kolwandle olumnyama ngaphansi kwesibhakabhaka esinamafu",
+    "imageCredit": "Isithombe: {credit}",
+    "contents": "Okuqukethwe",
+    "introduction": "Isingeniso",
+    "chapterLabel": "Isahluko {n}",
+    "onWebsite": "Funda futhi ulalele lapha",
+    "continueInApp": "Qhubeka ku-app",
+    "readerLabel": "Indawo yokufunda indaba",
+    "listenIntroduction": "Lalela isingeniso",
+    "listenChapter": "Lalela lesi sahluko",
+    "centralTheme": "Umongo wendaba",
+    "primaryScripture": "Umbhalo oyinhloko",
+    "reflection": "Ukuzindla",
+    "lessons": "Izifundo ezivela kulesi sahluko",
+    "reflectionQuestions": "Imibuzo yokuzindla",
+    "reflectionPrivate": "Ku-app, ukuzindla kwakho kuyimfihlo — nguwe kuphela ongakubona.",
+    "comprehensiveCheck": "Ukuhlolwa kokuqonda",
+    "comprehensiveCheckNote": "Ku-app, ikholwa elikanye nawe eselisiqedile lesi sahluko lifunda impendulo yakho futhi liphendule — impendulo ivela kumakholwa akanye nawe, hhayi ku-AI.",
+    "upNext": "Okulandelayo · Isahluko {n}",
+    "continuesNote": "{remaining, plural, one {Isahluko esisele siqhubeka} other {Izahluko ezingu-# ezisele ziqhubeka}} ku-app ye-P2P Global, lapho ungafunda khona, ulalele, uzindle futhi nifunde ndawonye.",
+    "lockedNote": "Lesi sahluko siqhubeka ku-app ye-P2P Global, lapho ungasifunda khona, usilalele futhi uzindle ngaso.",
+    "backToChapterOne": "Buyela esahlukweni 1",
+    "moreEyebrow": "Ezinye izindaba ze-Kingdom Stories",
+    "moreHeading": "Qhubeka nezinye izindaba ku-app",
+    "inAppBadge": "Ku-app",
+    "closing": "Thola indaba. Hlola iqiniso. Qhubeka nohambo lwakho ku-app ye-P2P Global.",
+    "cta": "Zizwele i-Kingdom Stories ku-app"
   }
 }

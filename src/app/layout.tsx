@@ -4,8 +4,11 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages, getTranslations } from "next-intl/server";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
+import BackToTop from "@/components/layout/BackToTop";
+import ScrollFx from "@/components/motion/ScrollFx";
 import { siteUrl } from "@/lib/site";
 import { defaultOgImage } from "@/lib/seo";
+import { getExploreIndex } from "@/lib/exploreIndex";
 import { getLocaleDir } from "@/i18n/locales";
 import "./globals.css";
 
@@ -55,11 +58,29 @@ export async function generateMetadata(): Promise<Metadata> {
   };
 }
 
+const clientNamespaces = [
+  "Brand",
+  "ErrorPage",
+  "FilmPlayer",
+  "Films",
+  "Footer",
+  "Hero",
+  "KingdomStoriesExperience",
+  "LanguageSwitcher",
+  "Nav",
+];
+
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const locale = await getLocale();
-  const messages = await getMessages();
+  const allMessages = await getMessages();
+  // Only the namespaces that interactive (client) components read travel to the browser; everything else is
+  // rendered on the server. Add a namespace here when a client component starts using it.
+  const messages = Object.fromEntries(
+    Object.entries(allMessages).filter(([ns]) => clientNamespaces.includes(ns)),
+  );
   const dir = getLocaleDir(locale);
   const skipLabel = (await getTranslations("Nav"))("skipToContent");
+  const explore = await getExploreIndex();
 
   return (
     <html lang={locale} dir={dir} data-scroll-behavior="smooth" className={`${display.variable} ${body.variable} h-full`}>
@@ -68,9 +89,11 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
           {skipLabel}
         </a>
         <NextIntlClientProvider messages={messages}>
-          <Nav />
-          <main id="main" className="flex-1">{children}</main>
+          <Nav explore={explore} />
+          <main id="main" tabIndex={-1} className="flex-1 outline-none">{children}</main>
           <Footer />
+          <BackToTop />
+          <ScrollFx />
         </NextIntlClientProvider>
       </body>
     </html>

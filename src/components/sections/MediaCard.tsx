@@ -15,7 +15,7 @@ export default function MediaCard({ mediaKey, href, imgHeight = "h-48", tone = "
   const inner = (
     <div className={`overflow-hidden rounded-lg ${tone === "dark" ? "bg-ink text-paper" : "bg-paper text-ink"} ${className}`}>
       <div className={`relative ${imgHeight}`}>
-        <CinematicMedia mediaKey={mediaKey} grain={false} vignette={false} />
+        <CinematicMedia mediaKey={mediaKey} grain={false} vignette={false} sizes="(min-width: 1024px) 50vw, 100vw" parallax={0.08} />
       </div>
       <div className="p-6">{children}</div>
     </div>

@@ -12,14 +12,15 @@
     "positioning": "Shirya masu bi su yi girma cikin Almasihu. Kowa yana koyo daga wani. Kowa yana taimaka wa wani ya yi girma. Kafe cikin Nassi. Yesu a tsakiya. Domin ɗaukakarsa.",
     "centerLine1": "Ba aikinmu ba ne. Aikinsa ne.",
     "centerLine2": "Ba ɗaukakarmu ba ce. Ɗaukakarsa ce.",
-    "centerLine3": "Yesu Almasihu a tsakiya."
+    "centerLine3": "Yesu Almasihu a tsakiya.",
+    "navName": "P2P Global"
   },
   "Nav": {
     "vision": "Wahayi",
-    "howItWorks": "Yadda Yake Aiki",
+    "howItWorks": "Yadda yake aiki",
     "learning": "Koyo",
     "stories": "Kingdom Stories",
-    "explore": "San P2P",
+    "explore": "Bincika P2P",
     "experienceP2p": "Gwada P2P",
     "openMenu": "Buɗe menu",
     "closeMenu": "Rufe menu",
@@ -28,7 +29,13 @@
     "discipleship": "Almajirantarwa",
     "community": "Al'umma",
     "films": "Fina-finai",
-    "questions": "Tambayoyi"
+    "questions": "Tambayoyi",
+    "exploreShort": "Bincika",
+    "searchLabel": "Nemo kuma bincika P2P",
+    "searchPlaceholder": "Nemo surori da Kingdom Stories",
+    "noResults": "Ba a sami komai ba. Gwada wata kalma.",
+    "results": "Sakamako: {count}",
+    "backToTop": "Koma sama"
   },
   "Footer": {
     "groupUnderstand": "Fahimci P2P",
@@ -36,11 +43,11 @@
     "groupCommunity": "Al'umma",
     "groupAbout": "Game da mu",
     "vision": "Wahayi",
-    "howItWorks": "Yadda Yake Aiki",
+    "howItWorks": "Yadda yake aiki",
     "discipleship": "Almajirantarwa",
     "missions": "Aikin bishara",
     "kingdomStories": "Kingdom Stories",
-    "kingdomWins": "Nasarorin Mulki",
+    "kingdomWins": "Kingdom Wins",
     "families": "Iyalai",
     "churches": "Ikilisiyoyi",
     "faq": "Tambayoyin da ake yawan yi",
@@ -49,9 +56,9 @@
     "contact": "Tuntuɓe mu",
     "poweredBy": "Amen Kingdom Tech Ministry ne ke tallafa masa",
     "kingdomSchool": "Kingdom School",
-    "bible": "Littafi Mai Tsarki da nazari mai zurfi",
+    "bible": "Littafi Mai Tsarki da Nazari Mai Zurfi",
     "livingTree": "Itace Mai Rai",
-    "peerGuide": "Masu jagora",
+    "peerGuide": "Jagorori abokan tafiya",
     "gifts": "Baiwa da hidima",
     "messaging": "Saƙonni da P2P Mail",
     "about": "Game da P2P",
@@ -69,9 +76,9 @@
     "tagline2": "Kafe cikin Nassi. Yesu a tsakiya. Domin ɗaukakarsa.",
     "description": "P2P Global hanyar sadarwa ce ta almajirantarwa daga mutum zuwa mutum — mutane da ke taimaka wa wasu su yi girma ta wurin Nassi, koyo, dangantaka, aiwatarwa da hidima.",
     "ctaExperience": "Gwada P2P",
-    "ctaVision": "San wahayin",
+    "ctaVision": "Duba wahayin",
     "understandLine1": "Wannan gidan yanar gizo yana taimaka maka ka fahimci P2P.",
-    "understandLine2": "A cikin manhajar ne kake fuskantar sa.",
+    "understandLine2": "A cikin manhajar ne kake rayuwa da shi.",
     "discoverJourney": "Gano tafiyar ↓",
     "imageAlt": "Mutane zaune a da'ira suna nazarin Littafi Mai Tsarki da aka buɗe tare"
   },
@@ -86,7 +93,7 @@
     "steps": {
       "learn": {
         "title": "Koya daga wani",
-        "body": "Kowane mahalarci yana tafiya tare da mai jagora — ɗan'uwa ko 'yar'uwa cikin bangaskiya wanda ke raba abin da ya koya kuma yana taimakawa a fahimci Nassi a kuma aiwatar da shi."
+        "body": "Kowane mahalarci yana tafiya tare da jagora abokin tafiya — ɗan'uwa ko 'yar'uwa cikin bangaskiya wanda ke raba abin da ya koya, yana kuma taimaka masa ya fahimci Nassi ya kuma aiwatar da shi."
       },
       "grow": {
         "title": "Yi girma cikin Almasihu",
@@ -105,33 +112,33 @@
   },
   "ExploreFurther": {
     "eyebrow": "Shiga cikin zurfi",
-    "heading": "Fahimci kowane sashe kafin ka fuskance shi.",
-    "body": "An bayyana kowane sashe na P2P a shafinsa. Karanta abin da ke da muhimmanci a gare ka yanzu, ko ka dawo daga baya — a cikin manhajar ne kake fuskantar sa."
+    "heading": "Ka fahimci kowane sashe kafin ka gwada shi.",
+    "body": "An bayyana kowane sashe na P2P a shafinsa. Karanta abin da ke da muhimmanci a gare ka yanzu, ko ka dawo daga baya — a cikin manhajar ne kake rayuwa da shi."
   },
   "HowItWorksTopics": {
     "gettingStarted": {
       "title": "Farawa",
-      "description": "Yadda tafiyar ke farawa — daga rajista zuwa tafiya tare da mai jagora."
+      "description": "Yadda tafiyar ke farawa — daga shiga har zuwa tafiya tare da jagora abokin tafiya."
     },
     "kingdomSchool": {
       "title": "Kingdom School",
-      "description": "Horon Mulki mai tsari, yana farawa da Core Foundations (darussa fiye da 180, kuma suna ƙaruwa)."
+      "description": "Horon Mulkin Allah mai tsari, yana farawa da Core Foundations (darussa fiye da 180, kuma suna ƙaruwa)."
     },
     "bible": {
-      "title": "Littafi Mai Tsarki da nazari mai zurfi",
-      "description": "Karatun Nassi na yau da kullum, nazarin Littafi Mai Tsarki tare da jagora, da nazari mai zurfi don fahimta mai zurfi."
+      "title": "Littafi Mai Tsarki da Nazari Mai Zurfi",
+      "description": "Karatun Nassi na yau da kullum, nazarin Littafi Mai Tsarki mai taimako, da Nazari Mai Zurfi domin zurfafawa."
     },
     "livingTree": {
       "title": "Itace Mai Rai",
       "description": "Yadda girma ke bayyana: halarta, koyo, aiwatarwa da hidima."
     },
     "peerGuide": {
-      "title": "Masu jagora",
+      "title": "Jagorori abokan tafiya",
       "description": "Tafiya tare da wani — da zama mai iya jagorantar wani."
     },
     "studyTogether": {
-      "title": "Mu yi nazari tare",
-      "description": "Ƙwarewar koyo ta haɗin gwiwa da ke tallafa wa kowane fannin koyo."
+      "title": "Nazari Tare",
+      "description": "Koyo tare da wasu, wanda ke tallafa wa kowane sashe na koyo."
     },
     "generationalForest": {
       "title": "Kurmin Tsararraki",
@@ -139,11 +146,11 @@
     },
     "messaging": {
       "title": "Saƙonni da P2P Mail",
-      "description": "Tattaunawa ta sirri, ƙungiyoyi na sirri, kira, da akwatin saƙo na hukuma P2P Mail."
+      "description": "Tattaunawa ta sirri, ƙungiyoyi na sirri, kira, da akwatin saƙo na hukuma, P2P Mail."
     },
     "prayer": {
       "title": "Addu'a",
-      "description": "Addu'a da aka saƙa cikin almajirantarwa ta yau da kullum, akwai ta a manhajar ƙarƙashin «Ƙari»."
+      "description": "Addu'a a matsayin sashe na almajirantarwa ta yau da kullum; tana ƙarƙashin «Ƙari» a cikin manhajar."
     },
     "profile": {
       "title": "Bayanan martabata",
@@ -155,7 +162,7 @@
     },
     "learning": {
       "title": "Koyo",
-      "description": "Yadda mutane ke koyo, fahimta, halarta da girma — Cibiyar Koyo, nazari tare da jarrabawa."
+      "description": "Yadda mutane ke koyo, fahimta, halarta da girma — Cibiyar Koyo, Nazari Tare, da kimantawa."
     }
   },
   "JesusCenter": {
@@ -201,8 +208,8 @@
       "body": "Almajirai suna yawaita daga tsara zuwa tsara. Almajiri ɗaya yana taimaka wa wani, wanda shi kuma yake taimaka wa wani. Tsarin ya zama na tsararraki."
     },
     "continents": {
-      "stage": "Kurmi sun bazu a nahiyoyi",
-      "title": "KURMI SUN BAZU A NAHIYOYI",
+      "stage": "Kurmomi sun bazu a nahiyoyi",
+      "title": "KURMOMI SUN BAZU A NAHIYOYI",
       "body": "Birane da al'ummai cike da masu bi. Wannan ne wahayin — ba iƙirari ba ne game da adadin yanzu."
     },
     "glory": {
@@ -218,7 +225,7 @@
     "steps": {
       "learn": {
         "title": "INA KOYO",
-        "body": "Karɓa daga mai jagora — Nassi, tattaunawa da koyo."
+        "body": "Karɓa daga jagora abokin tafiya — Nassi, tattaunawa da koyo."
       },
       "grow": {
         "title": "INA GIRMA",
@@ -230,18 +237,18 @@
       },
       "theyHelp": {
         "title": "SU MA SUNA TAIMAKA WA WANI YA YI GIRMA",
-        "body": "Tsara ta biyu ta almajirantarwa ta fara."
+        "body": "Yanzu almajirantarwa ta kai ga tsara ta gaba."
       },
       "multiply": {
         "title": "ALMAJIRAI SUNA YAWAITA",
-        "body": "Tasirin tsararraki yana faɗaɗa."
+        "body": "Albarkar tana ƙara yaɗuwa daga tsara zuwa tsara."
       },
       "nations": {
         "title": "AL'UMMAI",
         "body": "Wahayin: duniya cike da sanin ɗaukakar Ubangiji."
       }
     },
-    "ctaPeerGuide": "Masu jagora",
+    "ctaPeerGuide": "Jagorori abokan tafiya",
     "ctaForest": "Kurmin Tsararraki"
   },
   "TreeJourney": {
@@ -280,7 +287,7 @@
       },
       "forestNations": {
         "title": "KURMIN AL'UMMAI",
-        "body": "Wahayin Habakuk 2:14 — sararin wahayi ne, ba iƙirari ba ne game da yaɗuwar yanzu."
+        "body": "Wahayin Habakuk 2:14 — sakamako a matakin wahayi, ba iƙirari ba ne game da yaɗuwar yanzu."
       }
     }
   },
@@ -294,7 +301,7 @@
     "categories": {
       "care": {
         "title": "KULAWA DA LAFIYA",
-        "examples": "Ilimin halayyar ɗan adam, jinya, ba da shawara, tallafin lafiyar hankali, kulawar zamantakewa",
+        "examples": "Ilimin halayyar ɗan adam, jinyar lafiyar hankali, ba da shawara, tallafin lafiyar hankali, kulawar zamantakewa",
         "outcome": "ƘUNGIYOYIN WARKARWA DA ƘARFAFAWA"
       },
       "practical": {
@@ -309,11 +316,11 @@
       },
       "leadership": {
         "title": "SHUGABANCI DA GUDANARWA",
-        "examples": "Gudanarwa, sarrafa ayyuka, kuɗi, ayyukan yau da kullum, dabaru",
+        "examples": "Gudanarwa, jagorantar ayyuka, harkokin kuɗi, tafiyar da al'amura, tsara dabaru",
         "outcome": "TSARI DA FAƊAƊAWA"
       },
       "creative": {
-        "title": "FASAHAR ƘIRƘIRA DA KAFOFIN YAƊA LABARAI",
+        "title": "FASAHA DA KAFOFIN WATSA LABARAI",
         "examples": "Kiɗa, ɗaukar hoto, rubutu, ƙira, bidiyo, ba da labari",
         "outcome": "ABUN CIKI DA BA DA LABARI"
       },
@@ -330,7 +337,7 @@
     },
     "examples": {
       "therapist": {
-        "title": "MAI JINYA + ALMAJIRI",
+        "title": "MAI KULA DA LAFIYAR HANKALI + ALMAJIRI",
         "tags": [
           "Ba da shawara",
           "Almajirantarwa"
@@ -343,12 +350,12 @@
           "Shirye-shiryen kwamfuta",
           "Wa'azin bishara"
         ],
-        "body": "Yana taimakawa wajen gina kayan aikin dijital, yana jagorantar masu haɓaka manhajoji, kuma yana tallafa wa wa'azi ta yanar gizo."
+        "body": "Yana taimakawa wajen gina kayan aikin dijital, yana horar da masu haɓaka manhajoji, kuma yana tallafa wa wa'azi ta yanar gizo."
       },
       "administrator": {
         "title": "MAI GUDANARWA + MAI JAGORA",
         "tags": [
-          "Ayyukan yau da kullum",
+          "Tafiyar da al'amura",
           "Shugabanci"
         ],
         "body": "Yana taimakawa wajen tsara rukunonin almajirai, haɗa ƙungiyoyin aiki, da tallafa wa shirye-shiryen addu'a."
@@ -368,7 +375,7 @@
     "heading": "Baiwarka za ta iya biya wata bukata",
     "intro": "Jikin Almasihu ya fi ƙarfi sa'ad da mutane ba su tambaya kawai «Me zan iya karɓa?» ba, amma kuma suke tambaya «Me zan iya bayarwa?»",
     "lookingForHelp": "Ana neman taimako",
-    "offeringGift": "Ana ba da baiwarka",
+    "offeringGift": "Bayar da baiwarka",
     "queries": {
       "programmers": "Nemo Kiristoci masu shirye-shiryen kwamfuta kusa da ni",
       "translator": "Ana bukatar mai fassara don abun cikin almajirantarwa",
@@ -390,7 +397,7 @@
   "Ecosystem": {
     "eyebrow": "Inda ake rayuwar almajirantarwa",
     "heading": "Iyalai. Ikilisiyoyi. Al'ummomi.",
-    "intro": "Almajirantarwa ta dogara da dangantaka. P2P tana tallafa mata a inda mutane suke tun asali — a gida, a ikilisiyar gida, da kuma a al'ummomin da suke yi wa hidima.",
+    "intro": "Almajirantarwa ta dogara da dangantaka. P2P yana tallafa mata a inda mutane suke tun dā — a gida, a ikilisiyar gida, da kuma a al'ummomin da suke yi wa hidima.",
     "explore": "Bincika",
     "items": {
       "family": {
@@ -399,10 +406,10 @@
       },
       "church": {
         "title": "IKILISIYA",
-        "body": "P2P tana yi wa ikilisiyar gida da al'ummar almajiranta hidima. Ba ta maye gurbinta."
+        "body": "P2P yana yi wa ikilisiyar gida da al'ummar almajiranta hidima. Ba ya maye gurbinta."
       },
       "study": {
-        "title": "MU YI NAZARI TARE",
+        "title": "NAZARI TARE",
         "body": "Koyo na haɗin gwiwa da ke tallafa wa kowane mataki na tafiyar koyo."
       },
       "prayer": {
@@ -411,7 +418,7 @@
       },
       "missions": {
         "title": "AIKIN BISHARA",
-        "body": "Ga gonar. Ji labarin. Yi addu'a domin ma'aikata."
+        "body": "Ka ga filin aiki. Ka ji labarin. Ka yi addu'a domin ma'aikata."
       },
       "stories": {
         "title": "KINGDOM STORIES",
@@ -421,9 +428,9 @@
   },
   "GlobalCommunity": {
     "eyebrow": "Al'ummar duniya",
-    "headingLine1": "Jiki Ɗaya.",
-    "headingLine2": "Mutane Da Yawa.",
-    "headingLine3": "Ubangiji Ɗaya.",
+    "headingLine1": "Jiki ɗaya.",
+    "headingLine2": "Mutane da yawa.",
+    "headingLine3": "Ubangiji ɗaya.",
     "journeyEyebrow": "Tafiyarka ta almajirantarwa",
     "journeySteps": {
       "discover": "GANO",
@@ -439,7 +446,7 @@
   },
   "KingdomStoriesPreview": {
     "eyebrow": "Kingdom Stories",
-    "heading": "Koyi labarin mutanen Allah",
+    "heading": "Koyon labarin mutanen Allah",
     "body": "Daga tarihin Littafi Mai Tsarki da rayuwar Yesu zuwa Ikilisiyar farko, Ubannin Ikilisiya, tarihin Kirista da yaɗuwar bishara — an faɗa da kulawa, domin a fahimta, ba kawai a duba a wuce ba.",
     "readStory": "Karanta labarin",
     "exploreAll": "Bincika Kingdom Stories"
@@ -459,40 +466,40 @@
     "items": {
       "bible": {
         "title": "Littafi Mai Tsarki",
-        "body": "Littafi Mai Tsarki babban sashe ne na manhajar, dabam da koyo — karatun Nassi na yau da kullum, nazari tare da jagora, da nazari mai zurfi don fahimta mai zurfi."
+        "body": "Littafi Mai Tsarki babban sashe ne na manhajar, dabam da Koyo — karatun Nassi na yau da kullum, nazarin Littafi Mai Tsarki mai taimako, da Nazari Mai Zurfi domin zurfafawa."
       },
       "kingdomSchool": {
         "title": "Kingdom School",
-        "body": "Koyon almajirantarwa mai tsari, yana farawa da Core Foundations — a yanzu darussa 188 da aka wallafa a cikin kwasa-kwasai uku, ana karanta su tun farkon tafiyar — kuma yana ci gaba fiye da haka."
+        "body": "Koyon almajirantarwa mai tsari, yana farawa da Core Foundations — a yanzu darussa 188 da aka wallafa a cikin kwasa-kwasai uku, ana bin diddiginsu tun farkon tafiyar — kuma yana ci gaba bayan haka."
       },
       "stories": {
         "title": "Kingdom Stories",
         "body": "Koyon labarin mutanen Allah — daga tarihin Littafi Mai Tsarki da rayuwar Yesu zuwa Ikilisiyar farko, tarihin Kirista da yaɗuwar bishara."
       },
       "studyTogether": {
-        "title": "Mu yi nazari tare",
-        "body": "Koyo tare da wasu, domin a raba fahimta, a gwada ta, a kuma aiwatar da ita — ba kawai a cinye ta kai kaɗai ba."
+        "title": "Nazari Tare",
+        "body": "Koyo tare da wasu, domin a raba fahimta, a yi tambayoyi a kanta, a kuma aiwatar da ita — ba a karɓe ta kai kaɗai kawai ba."
       }
     },
     "ctaLearning": "Bincika Kingdom School",
-    "ctaBible": "Littafi Mai Tsarki da nazari mai zurfi"
+    "ctaBible": "Littafi Mai Tsarki da Nazari Mai Zurfi"
   },
   "AppExperience": {
-    "eyebrow": "Fahimce shi a nan. Fuskance shi a cikin manhajar.",
+    "eyebrow": "Ka fahimta a nan. Ka gwada a cikin manhajar.",
     "heading": "Inda ake rayuwar P2P",
     "body": "Wannan gidan yanar gizo yana bayyana P2P. A cikin manhajar waya ne mutane ke halarta da gaske — a cikin Nassi, koyo, dangantaka, addu'a, iyali da ikilisiya. Ga manyan sassanta:",
     "areas": {
       "home": {
         "title": "Gida",
-        "body": "Wurin farawa naka — ci gaba da tafiyarka ta almajirantarwa, ga abin da ke da muhimmanci yanzu, ka kuma isa manyan sassan P2P."
+        "body": "Wurin farawa naka — ci gaba da tafiyarka ta almajirantarwa, ka ga abin da ya shafe ka yanzu, ka kuma isa manyan sassan P2P."
       },
       "learning": {
         "title": "Koyo",
-        "body": "Babban sashen koyo: Kingdom School, Kingdom Stories, Cibiyar Koyo, nazari tare, da sauran ƙwarewar koyo tare da jagora."
+        "body": "Babban sashen koyo: Kingdom School, Kingdom Stories, Cibiyar Koyo, Nazari Tare, da sauran hanyoyin koyo."
       },
       "bible": {
         "title": "Littafi Mai Tsarki",
-        "body": "Nassi yana da wurinsa, dabam da koyo — karatun Littafi Mai Tsarki na yau da kullum da nazari tare da jagora, har da nazari mai zurfi."
+        "body": "Nassi yana da wurinsa na kansa, dabam da Koyo — karatun Littafi Mai Tsarki na yau da kullum da nazarin Littafi Mai Tsarki mai taimako, har da Nazari Mai Zurfi."
       },
       "messages": {
         "title": "Saƙonni",
@@ -513,7 +520,7 @@
     "metaTitle": "Ba a sami shafin ba",
     "eyebrow": "404",
     "heading": "Ba a sami wannan shafi ba.",
-    "body": "Wataƙila an motsa shafin. Za ka iya komawa gida ko ka duba yadda P2P ke aiki.",
+    "body": "Wataƙila an mayar da shafin wani wuri. Za ka iya komawa gida ko ka duba yadda P2P ke aiki.",
     "home": "Koma gida",
     "howItWorks": "Yadda P2P ke aiki"
   },
@@ -525,9 +532,9 @@
   },
   "Films": {
     "metaTitle": "Fina-finai game da P2P",
-    "metaDescription": "Gajerun fina-finai goma sha ɗaya da ke gabatar da P2P Global — wahayi, masu jagora, ikilisiyoyi, iyalai, Littafi Mai Tsarki, koyo da rayuwar da ke fitowa daga gare shi.",
+    "metaDescription": "Gajerun fina-finai goma sha ɗaya da ke gabatar da P2P Global — wahayi, jagorori abokan tafiya, ikilisiyoyi, iyalai, Littafi Mai Tsarki, koyo, da yadda ake rayuwa da shi.",
     "heroEyebrow": "Game da P2P",
-    "heroTitle": "San wahayi, manufa da ƙwarewar P2P Global.",
+    "heroTitle": "Gano wahayi, manufa da sassan P2P Global.",
     "heroSubtitle": "Fina-finai goma sha ɗaya — daga «The Habakkuk 2:14 Movement» zuwa yadda koyo ke zama rayuwa.",
     "featuredEyebrow": "Fim na musamman",
     "groupEyebrow": "Sashe na {n}",
@@ -540,16 +547,16 @@
     "playLabel": "Kunna {title}",
     "close": "Rufe",
     "filmLabel": "Fim",
-    "watch": "Kalla · {duration}",
+    "watch": "Kalli · {duration}",
     "languageNote": "Yi amfani da maɓallin harshe a na'urar kunnawa don zaɓar murya da rubutun fassara. Ƙarin harsuna za su bayyana yayin da ake duba su ana kuma wallafa su.",
     "homeEyebrow": "The Habakkuk 2:14 Movement",
     "homeHeading": "Kamar yadda ruwa yake rufe teku",
-    "homeBody": "Fara da fim ɗin da ke gabatar da motsin — bukatar ruhaniya, kiran sanin Kalmar Allah da rayuwa da ita, nauyin miƙa ta ga wasu, da wahayin duniya cike da ɗaukakarsa. Wasu gajerun fina-finai goma suna bayyana kowane sashe na P2P.",
+    "homeBody": "Fara da fim ɗin da ke gabatar da wannan yunƙuri — bukatar ruhaniya, kiran sanin Kalmar Allah da rayuwa da ita, nauyin miƙa ta ga wasu, da wahayin duniya cike da ɗaukakarsa. Wasu gajerun fina-finai goma suna bayyana kowane sashe na P2P.",
     "homeCta": "Kalli dukan fina-finai goma sha ɗaya",
     "items": {
       "01": {
         "title": "The Habakkuk 2:14 Movement",
-        "description": "Motsin P2P — wahayinsa, tushensa a Littafi Mai Tsarki, da manufarsa ta almajirantarwa a duniya."
+        "description": "Yunƙurin P2P — wahayinsa, tushensa a Littafi Mai Tsarki, da manufarsa ta almajirantarwa a duniya."
       },
       "02": {
         "title": "Wahayin P2P Global",
@@ -557,22 +564,22 @@
       },
       "03": {
         "title": "Barka da zuwa P2P",
-        "description": "Maraba zuwa P2P da ƙwarewa ta asali ta hanyar sadarwar."
+        "description": "Barka da zuwa P2P, da yadda hanyar sadarwar ke aiki a taƙaice."
       },
       "04": {
-        "title": "Wane ne mai jagora?",
-        "description": "Rakiya daga mutum zuwa mutum: dangantakar mai jagora da mai koyo, da yadda dangantakar almajirantarwa ke aiki."
+        "title": "Wane ne jagora abokin tafiya?",
+        "description": "Jagoranci tsakanin 'yan'uwa: dangantakar jagora da mai koyo, da yadda dangantakar almajirantarwa ke aiki."
       },
       "05": {
         "title": "Ikilisiya mai almajirantarwa",
         "description": "Yadda P2P ke tallafa wa ikilisiyoyi da al'ummomin almajiransu."
       },
       "06": {
-        "title": "Littafi Mai Tsarki da nazari mai zurfi",
-        "description": "Ƙwarewar Littafi Mai Tsarki a cikin P2P, da nazari mai zurfi don fahimta mai zurfi."
+        "title": "Littafi Mai Tsarki da Nazari Mai Zurfi",
+        "description": "Sashen Littafi Mai Tsarki a cikin P2P, da Nazari Mai Zurfi domin zurfafawa."
       },
       "07": {
-        "title": "Koyo tare da P2P",
+        "title": "Koyo a cikin P2P",
         "description": "Yadda koyo ke aiki a cikin P2P."
       },
       "08": {
@@ -592,7 +599,7 @@
         "description": "Yadda koyo ke kaiwa ga aiwatarwa, dangantakar da ta canja, da hidima."
       },
       "12": {
-        "title": "Jagoran Manhajar P2P Global",
+        "title": "Yadda ake amfani da manhajar P2P Global",
         "description": "Kowane ɓangare na manhajar, mataki-mataki: daga matakan farko zuwa koyo, addu'a, aikin bishara da girma."
       }
     }
@@ -606,7 +613,7 @@
         "Nauyinmu na miƙa ta ga wasu — ta wurin dangantaka da kuma daga tsara zuwa tsara.",
         "Wahayin duniya cike da sanin ɗaukakar Ubangiji."
       ],
-      "action": "Duba dukan fina-finai"
+      "action": "Kalli dukan fina-finai"
     },
     "02": {
       "learn": [
@@ -619,16 +626,16 @@
     "03": {
       "learn": [
         "Abin da P2P yake, da maraba da yake bayarwa.",
-        "Ƙwarewa ta asali ta hanyar sadarwar.",
+        "Yadda hanyar sadarwar ke aiki a taƙaice.",
         "Inda tafiyarka ke farawa."
       ],
       "action": "Gwada P2P"
     },
     "04": {
       "learn": [
-        "Wane ne mai jagora, da dalilin da ya sa rakiya daga mutum zuwa mutum take.",
-        "Dangantakar mai jagora da mai koyo, da yadda take tallafa wa almajirantarwa.",
-        "Cewa mai jagora ba ya taɓa maye gurbin Almasihu, Nassi, Ruhu Mai Tsarki ko ikilisiyar gida."
+        "Wane ne jagora abokin tafiya, da dalilin da ya sa ake da irin wannan jagoranci.",
+        "Dangantakar jagora da mai koyo, da yadda take tallafa wa almajirantarwa.",
+        "Cewa jagora abokin tafiya ba ya taɓa maye gurbin Almasihu, Nassi, Ruhu Mai Tsarki ko ikilisiyar gida."
       ],
       "action": "Duba yadda almajirantarwa ke yawaita"
     },
@@ -642,8 +649,8 @@
     },
     "06": {
       "learn": [
-        "Ƙwarewar Littafi Mai Tsarki a cikin P2P.",
-        "Mene ne nazari mai zurfi, da yadda ya bambanta da karatun Littafi Mai Tsarki na yau da kullum.",
+        "Sashen Littafi Mai Tsarki a cikin P2P.",
+        "Mene ne Nazari Mai Zurfi, da yadda ya bambanta da karatun Littafi Mai Tsarki na yau da kullum.",
         "Dalilin da ya sa Nassi yake a tsakiyar kome a cikin P2P."
       ],
       "action": "Duba yadda koyo ke aiki"
@@ -691,8 +698,8 @@
     "12": {
       "learn": [
         "Yadda za ka buɗe asusunka ka kuma zagaya cikin manhajar.",
-        "Yadda za ka koyo, ka karanta ka kuma saurari Littafi Mai Tsarki, ka yi addu'a, ka ci gaba da hulɗa.",
-        "Yadda za ka raba aikin bishara, ka bi diddigin girmanka, ka kuma kasance lafiya."
+        "Yadda za ka koya, ka karanta ka kuma saurari Littafi Mai Tsarki, ka yi addu'a, ka kuma ci gaba da hulɗa.",
+        "Yadda za ka ba da labarin aikin bishara, ka bi diddigin girmanka, ka kuma kasance lafiya."
       ],
       "action": "Shiga P2P Global"
     }
@@ -723,8 +730,1153 @@
     "watchAgain": "Sake kallo",
     "error": "Ba a iya kunna bidiyon ba. Duba haɗin intanet ɗinka ka sake gwadawa. An adana wurin da ka tsaya.",
     "retry": "Sake gwadawa",
-    "englishOnly": "Wannan fim yana cikin Turanci. Sauran harsuna za su bayyana a nan da zarar an wallafa su.",
+    "englishOnly": "Wannan fim da Turanci yake. Sauran harsuna za su bayyana a nan da zarar an wallafa su.",
     "audioMissing": "Murya a harshen {lang} ba ta samu tukuna ba — sauti na asali tare da rubutun fassara a harshen {lang}.",
     "allMissing": "Wannan bidiyo bai samu a harshen {lang} tukuna ba — sauti na asali da rubutun fassara na Turanci."
+  },
+  "GenerationalForestPage": {
+    "metaTitle": "Kurmin Tsararraki",
+    "metaDescription": "Yadda almajirantarwa ke yawaita daga tsara zuwa tsara ta wurin dangantaka — ƙa'idar 2 Timoti 2:2.",
+    "heroEyebrow": "Kurmin Tsararraki",
+    "heroTitle": "Almajirantarwa daga tsara zuwa tsara.",
+    "heroSubtitle": "Mutum ɗaya yana taimaka wa wani ya yi girma — shi kuma yana taimaka wa wani.",
+    "prose1Eyebrow": "Abin da yake nufi",
+    "prose1Heading": "Kurmi na dangantaka",
+    "prose1Body": "Itace Mai Rai yana nuna girman mahalarci ɗaya. Kurmin Tsararraki kuwa yana nuna dangantakar da ke tsakanin mahalarta, da yadda almajirantarwa ke yawaita daga tsara zuwa tsara — waɗanda suka taimaki wani ya yi girma, da waɗanda shi kuma yake taimaka wa.",
+    "layersEyebrow": "Ƙa'idar tsararraki",
+    "layersHeading": "2 Timoti 2:2, tsara bayan tsara",
+    "prose2Eyebrow": "Hoto na gaskiya",
+    "prose2Heading": "Dangantaka ce, ba allon maki ba",
+    "prose2Body": "Kurmin Tsararraki ba taswirar mutane ko ƙasashen da aka kai musu ba ne, kuma ba ma'aunin muhimmancin wani ba ne. Yana nuna dangantakar almajirantarwa ta gaske. P2P ba zai yi iƙirarin yaɗuwa ko sakamakon da ba a tabbatar ba."
+  },
+  "ForestLayers": {
+    "learns": {
+      "label": "Mutum ɗaya yana koyo",
+      "detail": "Wani yana karɓar abin da aka raba masa — Nassi, fahimta da ƙarfafawa."
+    },
+    "grows": {
+      "label": "Mutum ɗaya yana girma",
+      "detail": "Abin da ya koya yana kafa saiwa, yana kuma aiwatar da shi a rayuwa da hidima."
+    },
+    "helps": {
+      "label": "Mutum ɗaya yana taimaka wa wani ya yi girma",
+      "detail": "Wanda ya yi girma yana tafiya tare da wani."
+    },
+    "continues": {
+      "label": "Shi kuma yana taimaka wa wani ya yi girma",
+      "detail": "Tsarin yana ci gaba, kuma tsara ta gaba ta almajirantarwa ta fara."
+    }
+  },
+  "GrainPage": {
+    "metaTitle": "Hatsi da Gayyata",
+    "metaDescription": "Littafin girbinka na kanka, da yadda za ka gayyaci wasu zuwa Kingdom School.",
+    "heroEyebrow": "Hatsi da Gayyata",
+    "heroTitle": "Ƙwayar alkama da ta faɗi ƙasa.",
+    "heroSubtitle": "Tarihinka na kanka na waɗanda ka gayyata cikin wannan tafiya — da kuma 'ya'yan da suke biyowa.",
+    "prose1Eyebrow": "Mene ne Hatsi",
+    "prose1Heading": "Ba maki ba ne. Shaida ce.",
+    "prose1Body1": "Duk mutumin da ya shiga P2P Global ta wurin mahaɗin gayyatarka na kanka yana ƙara Hatsi ɗaya a bayanan martabarka. An ɗauko wannan daga Yohanna 12:24 — ƙwayar alkama da ta faɗi ƙasa ta mutu tana ba da amfani da yawa. Hatsi ba lamba ba ce ta gasa, ba kuma kuɗi ba ne da kake kashewa. Tarihi ne mai natsuwa, na dindindin, na waɗanda ka kawo cikin tafiyar tare da kai.",
+    "prose1Body2": "Mahaɗin gayyatarka na kanka yana cikin bayanan martabarka. Ka aika wa wani, kuma idan ya shiga, wannan Hatsi ne — ƙaramin tunawa na musamman cewa ƙarin mutum ɗaya yanzu yana tafiya a wannan hanya."
+  },
+  "ProfilePage": {
+    "metaTitle": "Bayanan martabata",
+    "metaDescription": "Bayanan martabata yana tattara tafiyar almajirantarwa ta mahalarci wuri ɗaya — har da Itace Mai Rai nasa, matakin girmansa da muhimman matakansa.",
+    "heroEyebrow": "Bayanan martabata",
+    "heroTitle": "Tafiyarka, a wuri ɗaya.",
+    "heroSubtitle": "Hangen girmanka na kanka — ba nuni a gaban jama'a ba.",
+    "prose1Eyebrow": "Abin da yake",
+    "prose1Heading": "Tarihin girma na kanka",
+    "prose1Body": "Bayanan martabata ɗaya ne daga cikin manyan sassan manhajar. Yana tattara tafiyarka ta almajirantarwa wuri ɗaya, har da Itace Mai Rai naka da muhimman matakan da ke nuna yadda kake girma — abin da ka cim ma, da abin da ke gaba.",
+    "featuresEyebrow": "A cikin bayanan martabarka",
+    "featuresHeading": "Abin da Bayanan martabata ke tattarawa"
+  },
+  "ProfileFeatures": {
+    "tree": {
+      "title": "Itace Mai Rai naka",
+      "body": "Hoton ci gabanka a almajirantarwa, da shaidun da ke bayansa."
+    },
+    "stage": {
+      "title": "Matakin girmanka",
+      "body": "Inda kake a cikin tafiyar, tun daga Iri Mai Barci zuwa gaba — da kuma dalili."
+    },
+    "milestones": {
+      "title": "Muhimman matakai",
+      "body": "Abin da ka cim ma, abin da ya rage, da yadda halarta, koyo, aiwatarwa da hidima kowannensu ke ba da gudummawa."
+    }
+  },
+  "PrayerPage": {
+    "metaTitle": "Addu'a",
+    "metaDescription": "Addu'ar mai zunubi, ɗakin addu'o'i, mai tsara furci, da littafin addu'a a cikin P2P Global.",
+    "heroEyebrow": "Addu'a",
+    "heroTitle": "Addu'a sashe ne na manhajar, ba ƙari da aka liƙa ba.",
+    "heroSubtitle": "Addu'a a matsayin sashe na almajirantarwa ta yau da kullum — a kusa, ba a ɓoye ba.",
+    "prose1Eyebrow": "Dalilin da ya sa take nan",
+    "prose1Heading": "Addu'a ta zama halarta",
+    "prose1Body": "Almajirantarwa ba tare da addu'a ba, bayani ne kawai. A cikin manhajar, Addu'a tana ƙarƙashin «Ƙari» — a kusa tare da sauran abubuwa, a matsayin sashe na almajirantarwa ta yau da kullum.",
+    "toolsEyebrow": "Kayan aikin addu'a",
+    "toolsHeading": "Hanyoyi huɗu na yin addu'a"
+  },
+  "PrayerFeatures": {
+    "sinnersPrayer": {
+      "title": "Addu'ar mai zunubi",
+      "body": "Shafi mai tsarki — kullum a buɗe yake. Addu'ar miƙa kai ce ga duk wanda yake so ya fara rayuwa tare da Yesu, ko ya sake miƙa rayuwarsa gare shi. Idan ka yi wannan addu'a, za ka iya gaya wa jagoranka abokin tafiya nan take."
+    },
+    "library": {
+      "title": "Ɗakin addu'o'i",
+      "body": "Rukuni huɗu — Alheri da jinƙai, Tagomashi, Warkarwa, da Furci da shela. Addu'o'i bisa ga Littafi Mai Tsarki, da suka kafu cikin Nassi, a kowane lokaci."
+    },
+    "confessionBuilder": {
+      "title": "Mai tsara furci",
+      "body": "Tsara furcinka na kanka na kowace rana. Zaɓi ayoyi. Jera su. Saita sanarwa ta safiya. Ka farka da kalmominka na bangaskiya."
+    },
+    "journal": {
+      "title": "Littafin addu'a",
+      "body": "Rubuta addu'o'inka. Yi musu alama idan an amsa su. Addu'o'inka da aka amsa sun zama tarihin shaidarka — tabbacin amincin Allah a rayuwarka."
+    }
+  },
+  "PeerGuidePage": {
+    "metaTitle": "Jagorori abokan tafiya",
+    "metaDescription": "Wane ne jagora abokin tafiya, yadda dangantakar take aiki, da yadda kowane mahalarci zai iya zama mai iya jagorantar wani.",
+    "heroEyebrow": "Jagorori abokan tafiya",
+    "heroTitle": "Wani da ke tafiya a gefenka.",
+    "heroSubtitle": "Ɗan'uwa ko 'yar'uwa cikin bangaskiya wanda ke raba abin da ya koya — yana kuma taimaka maka ka zama mai iya taimaka wa wani.",
+    "prose1Eyebrow": "Wane ne jagora abokin tafiya",
+    "prose1Heading": "Ɗan'uwa mai bi, mai tafiya tare da kai",
+    "prose1Body": "Bulus ya koya wa Timoti. Timoti kuma zai danƙa abin da ya karɓa ga amintattun mutane, waɗanda za su koya wa waɗansu kuma. Wannan sarƙa ta dangantaka ce, ba ta hukuma ba — kuma P2P yana nan domin ya sa wannan tsari ya yiwu a aikace a yau.",
+    "whatTheyDoEyebrow": "Abin da suke yi",
+    "whatTheyDoHeading": "Abin da jagora abokin tafiya yake yi",
+    "relationshipEyebrow": "Yadda dangantakar take aiki",
+    "relationshipHeading": "A sarari, kuma mai dorewa",
+    "churchEyebrow": "Tare da ikilisiya",
+    "churchHeading": "Ba ya maye gurbin shugabancin fastoci",
+    "churchBody": "Dangantakar jagora abokin tafiya tana tallafa wa ikilisiyar gida. Ba ta maye gurbin fastoci, makiyaya ko halaltattun shugabannin ikilisiya, kuma ba ta taɓa ɗaukar wurin kulawar da jama'ar ikilisiya ke bayarwa.",
+    "becomingEyebrow": "Zama jagora",
+    "becomingHeading": "Abin da ka karɓa, kana miƙa shi ga wani"
+  },
+  "PeerGuideExplainer": {
+    "definition": "Jagora abokin tafiya ɗan'uwa mahalarci ne wanda ke tafiya tare da wani mahalarci a tafiyarsa ta almajirantarwa. Ba fasto ba ne, kuma ba shugaba ne da ke da iko a kanka ba — ɗan'uwa ne da ke raba abin da ya koya.",
+    "whatTheyDo": [
+      "Yana tafiya tare da wani mahalarci",
+      "Yana raba abin da ya koya",
+      "Yana taimaka wa ɗayan ya fahimci Nassi ya kuma aiwatar da shi",
+      "Yana ƙarfafa ci gaba da koyo da girma",
+      "Yana taimaka wa mahalarcin ya zama mai iya jagorantar wani"
+    ],
+    "relationship": {
+      "oneActive": {
+        "title": "Jagora abokin tafiya ɗaya a lokaci ɗaya",
+        "body": "Kowane mahalarci yana da jagora abokin tafiya ɗaya a lokaci guda, domin dangantakar ta kasance a sarari."
+      },
+      "multiple": {
+        "title": "Jagora zai iya tafiya tare da mutane da yawa",
+        "body": "Jagora abokin tafiya zai iya tallafa wa mahalarci fiye da ɗaya."
+      },
+      "many": {
+        "title": "Wasu ma suna ba da gudummawa",
+        "body": "Wasu mutane — har da fastoci da makiyaya — suna iya ba da gudummawa ga ci gaban mahalarci, yayin da babbar dangantaka da jagoransa abokin tafiya ke nan a sarari."
+      },
+      "lasting": {
+        "title": "Ci gaba ba ya komawa sifili",
+        "body": "Canja jagora abokin tafiya ba ya share ci gaban mahalarci. Girmansa da tarihin gudummawarsa suna nan."
+      }
+    },
+    "becomingAGuide": "Burin kowace dangantaka ta jagora abokin tafiya shi ne mahalarcin ya zama mai iya jagorantar wani. Mutum ɗaya yana koyo. Mutum ɗaya yana girma. Mutum ɗaya yana taimaka wa wani ya yi girma. Shi kuma yana taimaka wa wani ya yi girma. Wannan ne tsarin 2 Timoti 2:2."
+  },
+  "MessagingPage": {
+    "metaTitle": "Saƙonni da P2P Mail",
+    "metaDescription": "Tattaunawa ta sirri, ƙungiyoyi na sirri, sadarwa ta iyali da ta ikilisiya, kira, da akwatin saƙo na hukuma, P2P Mail.",
+    "heroEyebrow": "Saƙonni",
+    "heroTitle": "Sadarwa da ke yi wa almajirantarwa hidima.",
+    "heroSubtitle": "Tattaunawa ta sirri da dangantaka — an gina su domin tafiya tare da juna, ba domin kafar sada zumunta ba.",
+    "featuresEyebrow": "Hanyoyin haɗuwa",
+    "featuresHeading": "Saƙonni, ƙungiyoyi da kira",
+    "mailEyebrow": "P2P Mail",
+    "mailHeading": "Akwatin saƙo na hukuma na P2P",
+    "mailBody1": "P2P Mail shi ne sashen sadarwa na hukuma a cikin Saƙonni. A nan ne ake karɓar saƙonnin hukuma daga P2P — dabam da tattaunawarka ta kanka.",
+    "mailBody2": "P2P Mail ba asusun imel na yau da kullum ba ne, kuma ba ya maye gurbin sauran ayyukan imel na waje.",
+    "crisisBody": "P2P hanyar sadarwa ce ta almajirantarwa tsakanin 'yan'uwa masu bi, ba hukumar agajin gaggawa ba ce. Duk wanda ke cikin haɗari ko matsala mai tsanani a yanzu ya tuntuɓi hukumomin agajin gaggawa na yankinsa ko ƙwararre mai lasisi kai tsaye."
+  },
+  "MessagingFeatures": {
+    "direct": {
+      "title": "Saƙonni tsakanin mutum biyu",
+      "body": "Tattaunawa ta sirri da mutanen da kake tafiya tare da su, har da jagoranka abokin tafiya."
+    },
+    "groups": {
+      "title": "Ƙungiyoyi na sirri",
+      "body": "Ƙungiyoyi na sirri ne tun asali — sai waɗanda aka ƙara ko aka gayyata, kuma aka ba su izini, ne kaɗai za su iya shiga."
+    },
+    "familyChurch": {
+      "title": "Iyali da ikilisiya",
+      "body": "Sadarwa domin Da'irar Iyalinka da al'ummar ikilisiyarka."
+    },
+    "studyTogether": {
+      "title": "Nazari Tare",
+      "body": "Tattaunawa da ke da alaƙa da abin da kuke koyo tare."
+    },
+    "audio": {
+      "title": "Kiran murya",
+      "body": "Yi magana da mutanen da kake tafiya tare da su."
+    },
+    "video": {
+      "title": "Kiran bidiyo",
+      "body": "Ku haɗu fuska da fuska, ko ina kuke."
+    },
+    "group": {
+      "title": "Kiran ƙungiya",
+      "body": "Kira tare da mutane da yawa, inda akwai wannan dama."
+    }
+  },
+  "KingdomSchoolPage": {
+    "metaTitle": "Kingdom School",
+    "metaDescription": "Kingdom School shi ne horon Mulkin Allah mai tsari na P2P, yana farawa da Core Foundations — darussa fiye da 180, kuma suna ƙaruwa.",
+    "heroEyebrow": "Kingdom School",
+    "heroTitle": "Tushe mai ƙarfi bisa Littafi Mai Tsarki.",
+    "heroSubtitle": "Horon Mulkin Allah mai tsari — darussa, jarrabawa da horo mai zurfi, kyauta kuma yadda ya dace da saurinka.",
+    "prose1Eyebrow": "Muhallin koyo",
+    "prose1Heading": "Hanyoyin koyo da yawa. Manufa ɗaya.",
+    "prose1Body": "Koyo a cikin P2P bai tsaya ga kwas ɗaya ko irin abun ciki ɗaya ba. Sashen Koyo na manhajar yana haɗa abubuwa da yawa wuri ɗaya. Littafi Mai Tsarki ba ɗaya daga cikinsu ba ne — babban sashe ne mai wurinsa na kansa kusa da Koyo. Kome yana nuni ga manufa ɗaya: fahimtar Nassi da rayuwa da shi.",
+    "experiencesEyebrow": "A cikin Koyo",
+    "experiencesHeading": "Yadda sassan koyo ke da alaƙa da juna",
+    "experiences": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Koyon almajirantarwa mai tsari. Yana farawa da Core Foundations, ya kuma ci gaba da ƙarin koyo a Kingdom School."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Koyon labarin mutanen Allah — tarihin Littafi Mai Tsarki, Yesu Almasihu, Ikilisiyar farko, tarihin Kirista da yaɗuwar bishara."
+      },
+      "learningCentre": {
+        "title": "Cibiyar Koyo",
+        "body": "Inda aka tsara koyonka, domin ka ga abin da za ka yi na gaba da abin da ke jiran bita."
+      },
+      "studyTogether": {
+        "title": "Nazari Tare",
+        "body": "Nazari tare da wasu, haɗe da sauran hanyoyin koyo masu taimako."
+      }
+    },
+    "foundationsEyebrow": "Core Foundations",
+    "foundationsHeading": "Darussa fiye da 180, kuma suna ƙaruwa.",
+    "foundationsBody1": "Core Foundations shi ne babban tsarin karatun almajirantarwa na Kingdom School. Yana da darussa fiye da 180 a cikin kwasa-kwasai uku, kuma suna ƙaruwa. Ana bin diddiginsa tun daga farkon tafiyar girman mahalarci.",
+    "foundationsBody2": "Core Foundations tushe ne, ba ƙarshen tsere ba. Mutane suna ci gaba da koyo bayansa — ta ƙarin koyo a Kingdom School, karatu da nazarin Littafi Mai Tsarki, Kingdom Stories, shirye-shiryen koyo da sauran hanyoyin koyo.",
+    "coursesLabel": "Kwasa-kwasai uku",
+    "courses": {
+      "gospel": "Bishara da ceto",
+      "foundation": "Tushen rayuwar Kirista",
+      "orientation": "Gabatarwa ga P2P"
+    },
+    "lessonsCount": "darussa {count}",
+    "totalLabel": "Jimillar darussa",
+    "workflowEyebrow": "Cibiyar Koyo",
+    "workflowHeading": "Tsarin aiki a sarari, mai tsari",
+    "workflowBody": "Cibiyar Koyo tana tsara koyo bisa ga matakai huɗu masu sauƙi:",
+    "workflow": {
+      "todo": {
+        "title": "Abin yi",
+        "body": "Koyon da ke shirye domin ka yi aiki a kai."
+      },
+      "submitted": {
+        "title": "An miƙa",
+        "body": "Aikin da ka gama ka kuma miƙa."
+      },
+      "feedback": {
+        "title": "Ra'ayi",
+        "body": "Amsoshin da ke taimaka maka ka fahimta ka kuma ci gaba da girma."
+      },
+      "waiting": {
+        "title": "Ana jiran bita",
+        "body": "Ayyukan da aka miƙa waɗanda har yanzu suke jiran a duba su."
+      }
+    },
+    "evalEyebrow": "Kimantawa",
+    "evalHeading": "Yadda ake ƙidaya koyo",
+    "evalPoints": [
+      "Mahalarci yana kammala koyon da ya dace da jarrabawarsa.",
+      "'Yan'uwa mahalarta da suka cancanta ne ke duba jarrabawar, ba na'ura ba.",
+      "Dole ne a amince da tambayoyin jarrabawa daban kafin a ƙidaya koyon a matsayin wanda aka jarraba.",
+      "Kimantawa tana dogara ne a kan takamaiman darasin.",
+      "Waɗanda suka kammala wani darasi suka kuma ci shi suna iya cancanta su duba wannan darasi.",
+      "Miƙa ƙoƙari ba nasara ba ne, kuma ba a taɓa nuna ƙoƙarin da bai yi nasara ba a matsayin girma.",
+      "AI ba shi ne mai kimantawa ba. Mutane ne ke taimaka wa mutane su yi girma."
+    ],
+    "continueEyebrow": "Ci gaba da dubawa",
+    "totalValue": "Fiye da 180, kuma suna ƙaruwa",
+    "introEyebrow": "Mene ne Kingdom School",
+    "introHeading": "Horon Mulkin Allah mai tsari",
+    "introBody": "Kingdom School shi ne sashen koyo mai tsari a cikin P2P: darussan da aka jera cikin kwasa-kwasai, kowanne da jarrabawarsa, waɗanda ke gina tushe mai ƙarfi bisa Littafi Mai Tsarki. Yana farawa da Core Foundations, ya kuma ci gaba da ƙarin koyo a Kingdom School."
+  },
+  "LivingTreePage": {
+    "metaTitle": "Itace Mai Rai",
+    "metaDescription": "Yadda girma ke bayyana a P2P — halarta, koyo, aiwatarwa da hidima — da matakai daga Iri Mai Barci zuwa Kurmin Al'ummai.",
+    "heroEyebrow": "Itace Mai Rai",
+    "heroTitle": "Girma, da shaidar da ke nuna shi.",
+    "heroSubtitle": "Hoton ci gaba a almajirantarwa — ba matsayi ba, ba wasa ba, ba kuma jerin gwanaye ba.",
+    "prose1Eyebrow": "Mene ne Itace Mai Rai",
+    "prose1Heading": "Hoton tafiya ta gaske",
+    "prose1Body1": "Itace Mai Rai yana nuna ci gaban mahalarci a almajirantarwa, da shaidar halartarsa, koyonsa, aiwatarwarsa da hidimarsa.",
+    "prose1Body2": "Ba alamar matsayi ba ne, ba wasa ba ne, ba jerin matsayi na ruhaniya ba ne, kuma ba ma'aunin darajar mutum ba ne. Girma na ruhaniya ba gasa ba ne. Itacen yana taimaka wa mahalarci ya ga inda yake, abin da ya taimaka masa, da abin da ke gaba.",
+    "dimensionsEyebrow": "Fannonin girma",
+    "dimensionsHeading": "Fannoni huɗu na girma",
+    "dimensionsBody": "Girma yana dogara ne a kan shaida — ba a kan yawan aiki kawai ba, kuma ba a kan ƙoƙarin da bai yi nasara ba.",
+    "dimensions": {
+      "participation": {
+        "title": "Halarta",
+        "body": "Halarta mai ma'ana a tafiyar almajirantarwa da kuma a cikin dangantakar almajirantarwa."
+      },
+      "learning": {
+        "title": "Koyo",
+        "body": "Koyon da aka kammala, aka kuma ci jarrabawarsa da aka amince da ita. A yanzu Core Foundations yana da darussa 188 da aka wallafa a cikin kwasa-kwasai uku, kuma wasu hanyoyin koyo da aka amince da su ma suna ba da gudummawa ga faɗin tafiyar koyo."
+      },
+      "application": {
+        "title": "Aiwatarwa",
+        "body": "Ayyuka na zahiri, dabam-dabam, da aka tabbatar, waɗanda ke nuna cewa ana aiwatar da abin da aka koya. Aiwatarwa tana taruwa — ba a taɓa auna ta da mintunan da aka ɓata, fom ɗin da aka cika ko yawan aiki ba."
+      },
+      "service": {
+        "title": "Hidima",
+        "body": "Gudummawa masu ma'ana da aka amince da su. Ba a ƙidaya gudummawar da aka maimaita ko marasa muhimmanci a matsayin hidima mai ma'ana ta dabam."
+      }
+    },
+    "stagesEyebrow": "Matakan girma",
+    "stagesHeading": "Matakai shida na girman mahalarci",
+    "stageOf": "Mataki na {n} cikin 6",
+    "milestonesEyebrow": "Muhimman matakai",
+    "milestonesHeading": "Ci gaban da za ka iya fahimta",
+    "milestonesBody": "Maimakon maki guda, ana bayyana ci gaban mahalarci ta muhimman matakai:",
+    "milestones": [
+      "Abin da aka riga aka cim ma.",
+      "Shaidar da ta kai ga matakin yanzu.",
+      "Abin da ya rage a cim ma.",
+      "Muhimman matakan da ake bukata domin a ci gaba.",
+      "Yadda halarta, koyo, aiwatarwa da hidima kowannensu ke ba da gudummawa."
+    ],
+    "milestonesNote": "Ana bayyana wa mahalarta ƙa'idodin a cikin manhajar. Ba a wallafa cikakkun ma'aunai na ciki a nan ba.",
+    "treeEyebrow": "Yadda itacen ke girma",
+    "treeHeading": "Rayuwar itacen tuffa ta halitta",
+    "treeBody": "Itace Mai Rai yana bin ainihin girman itacen tuffa — daga irin da ke tsirowa zuwa cikakken itace.",
+    "relationEyebrow": "Tsare-tsare biyu masu alaƙa",
+    "relationHeading": "Girman itacen da girman mahalarci ba ɗaya ba ne",
+    "relationBody1": "Yadda hoton itacen tuffa ke girma da fannonin girman mahalarci suna da alaƙa, amma ba tsari ɗaya ba ne. Matakan halitta na itacen suna bayyana yadda hoton ke girma. Matakan mahalarci kuwa — daga Iri Mai Barci zuwa Kurmin Al'ummai — suna bayyana ci gaba a almajirantarwa bisa ga shaida.",
+    "relationBody2": "Matakin halitta ba ƙarin girma ba ne, kuma matakin mahalarci ba bayanin tsiro ba ne. Itacen yana taimakawa a ga girma; shaida ce ke tabbatar da shi."
+  },
+  "GrowthStages": {
+    "seed": {
+      "title": "IRI MAI BARCI",
+      "headline": "Tafiyar ta fara.",
+      "body": "An shuka wani abu. Mahalarcin ya fara tafiyar almajirantarwa, kuma shaidar girma tana nan tafe."
+    },
+    "sprout": {
+      "title": "TOHO",
+      "headline": "Girma ya fara.",
+      "body": "Alamomin farko na girma sun bayyana — halarta a cikin tafiyar, da koyon da ya fara kafa saiwa."
+    },
+    "youngTree": {
+      "title": "ƘARAMIN ITACE",
+      "headline": "Saiwoyi suna ƙara zurfi.",
+      "body": "Koyo yana ƙaruwa ana kuma aiwatar da shi. Girma yana ƙara tsayawa daram a fanni fiye da ɗaya."
+    },
+    "fruitfulTree": {
+      "title": "ITACE MAI 'YA'YA",
+      "headline": "Yana ba da 'ya'ya.",
+      "body": "Ana aiwatar da abin da aka koya a rayuwar yau da kullum, ana kuma raba shi cikin hidima mai ma'ana. 'Ya'yan almajirantarwa suna bayyana — ba ga mahalarcin kaɗai ba, amma ta wurinsa ga wasu."
+    },
+    "forestBuilder": {
+      "title": "MAI GINA KURMI",
+      "headline": "Yana taimaka wa wasu su yi girma.",
+      "body": "Mahalarcin yana taimaka wa wasu su yi girma, kuma almajirantarwa ta fara yawaita ta wurin dangantaka — tsarin 2 Timoti 2:2."
+    },
+    "forestOfNations": {
+      "title": "KURMIN AL'UMMAI",
+      "headline": "Wahayin Habakuk 2:14.",
+      "body": "Sakamako a matakin wahayi: almajirantarwa tana yawaita daga tsara zuwa tsara da al'umma zuwa al'umma, har duniya ta cika da sanin ɗaukakar Ubangiji. Ba iƙirari ba ne cewa P2P ya riga ya kai ga kowace al'umma."
+    }
+  },
+  "GettingStartedPage": {
+    "metaTitle": "Farawa",
+    "metaDescription": "Yadda tafiyar P2P ke farawa — shiga, tafiya tare da jagora abokin tafiya, da fara Core Foundations.",
+    "heroEyebrow": "Farawa",
+    "heroTitle": "Yadda tafiyar ke farawa.",
+    "heroSubtitle": "Babu ƙayyadadden lokaci. Babu matsi. Hoto a sarari na abin da ke faruwa da farko.",
+    "proseEyebrow": "Abin da ke biye",
+    "proseHeading": "Kai ne ke riƙe da tafiyar",
+    "proseBody": "Daga nan tafiyar mai sauƙi ce: Nassi, koyo, aiwatarwa da hidima, mataki-mataki, tare da jagoranka abokin tafiya — har ka shirya ka taimaka wa wani ya yi girma."
+  },
+  "KingdomStoriesPage": {
+    "metaTitle": "Kingdom Stories",
+    "metaDescription": "Kingdom Stories hanya ce ta koyo: tarihin Littafi Mai Tsarki, Yesu Almasihu, Ikilisiyar farko, Ubannin Ikilisiya, tarihin Kirista da yaɗuwar bishara.",
+    "heroEyebrow": "Kingdom Stories",
+    "heroTitle": "Koyon labarin mutanen Allah",
+    "heroSubtitle": "Nassi, tarihin Littafi Mai Tsarki, Yesu Almasihu, Ikilisiyar farko, da labarin Ikilisiya da ke ci gaba.",
+    "introEyebrow": "Hanyar koyo",
+    "introHeading": "Fiye da sautuka da bidiyoyi masu ƙarfafawa",
+    "introBody1": "Kingdom Stories sashe ne na Koyo a cikin P2P. Yana taimaka wa mutane su fahimci Nassi, tarihin Littafi Mai Tsarki, Yesu Almasihu, Ikilisiyar farko, tarihin Kirista da labarin Ikilisiya da ke ci gaba.",
+    "introBody2": "Fahimta ta fi dubawa kawai muhimmanci. Isa ga wani rukuni ko buɗe wani labari kaɗai ba ya nuna an koyi wani abu — abin da ke da muhimmanci shi ne abin da aka fahimta aka kuma kai cikin rayuwa.",
+    "areasEyebrow": "Abubuwan da ake bayarwa",
+    "areasHeading": "Sassa shida na labarin",
+    "areas": {
+      "biblicalHistory": "Tarihin Littafi Mai Tsarki",
+      "jesusChrist": "Yesu Almasihu",
+      "earlyChurch": "Ikilisiyar farko da manzanni",
+      "churchFathers": "Kiristanci na farko da Ubannin Ikilisiya",
+      "globalChurch": "Tarihin Kirista da Ikilisiya a duniya",
+      "missions": "Aikin bishara da yaɗuwar bishara"
+    },
+    "moreEyebrow": "Ƙarin karatu",
+    "moreHeading": "Ƙari daga labarin Ikilisiya",
+    "readStory": "Karanta labarin",
+    "prose1Eyebrow": "Game da sahihanci",
+    "prose1Heading": "Labaran da aka faɗa da kulawa",
+    "prose1Body1": "Wannan ɗakin karatu ne da ke ƙaruwa, ba wurin ƙirƙirarrun ƙididdiga ko iƙirarin da ba a tabbatar ba. Duk inda aka ba da labari, muna ƙoƙari mu faɗe shi daidai mu kuma ba da cikakken bayani — tarihin Kirista ya cancanci gaskiya irin wadda za mu so a yi game da namu.",
+    "prose1Body2": "Kowane taƙaitawa a nan mafari ne, ba kalmar ƙarshe a kan batun ba. Koyo mai zurfi a kowane sashe yana faruwa a cikin Kingdom Stories da ke cikin manhajar."
+  },
+  "KingdomStorySlugPage": {
+    "backToStories": "Koma zuwa Kingdom Stories"
+  },
+  "PrivacyPage": {
+    "metaTitle": "Sirri",
+    "metaDescription": "Manufar sirri ta P2P.",
+    "eyebrow": "Doka",
+    "heading": "Manufar sirri",
+    "body": "Za a wallafa cikakkiyar manufar sirri a nan kafin P2P ya tattara kowane bayanin mutum ta wannan gidan yanar gizo. A yanzu babu abin da wannan shafi ke adanawa na bayanan mutum sai abin da burauzarka ke riƙewa a na'urarka."
+  },
+  "TermsPage": {
+    "metaTitle": "Sharuɗɗa",
+    "metaDescription": "Sharuɗɗan amfani da P2P.",
+    "eyebrow": "Doka",
+    "heading": "Sharuɗɗan amfani",
+    "body": "Za a wallafa cikakkun sharuɗɗan amfani a nan yayin da fasalolin P2P suka fara aiki. Wannan gidan yanar gizo shafi ne na bayani da ke bayyana P2P Global Discipleship Network."
+  },
+  "GettingStartedSteps": {
+    "account": {
+      "title": "Shiga P2P",
+      "body": "Sauke manhajar ka buɗe asusunka. Tafiyarka tana farawa daga Gida — wurin farawa naka a cikin P2P."
+    },
+    "peerGuide": {
+      "title": "Yi tafiya tare da jagora abokin tafiya",
+      "body": "Almajirantarwa a cikin P2P ta dangantaka ce. Jagora abokin tafiya yana tafiya tare da kai yayin da kake koyo — jagora ɗaya a lokaci guda."
+    },
+    "foundations": {
+      "title": "Fara Core Foundations",
+      "body": "Ana bin diddigin Core Foundations tun daga farkon tafiyar girmanka. Koya yadda ya dace da saurinka, ka kammala kowane darasi da jarrabawarsa, ka kuma aiwatar da abin da ka koya."
+    },
+    "rhythm": {
+      "title": "Ci gaba da girma — ka kuma taimaki wani",
+      "body": "Karanta Nassi, ci gaba da koyo, yi hidima inda za ka iya. Da lokaci, za ka iya tafiya tare da wani."
+    }
+  },
+  "JoinPage": {
+    "metaTitle": "Gwada P2P",
+    "metaDescription": "Yadda za ka gwada P2P Global a cikin manhajar — inda take samuwa a yanzu, da yadda tafiyar ke farawa.",
+    "eyebrow": "Gwada {name}",
+    "heading": "Wa za ka taimaka ya yi girma?",
+    "androidComingSoon": "Android — tana zuwa nan ba da daɗewa ba",
+    "iosComingSoon": "iOS ma tana zuwa nan ba da daɗewa ba",
+    "storeNote": "Manhajar ba ta fito a Play Store tukuna ba — mun gwammace mu faɗi gaskiya da mu sa mahaɗi zuwa wurin da babu shi.",
+    "beforeEyebrow": "Kafin ka fara",
+    "beforeHeading": "Yadda tafiyar ke farawa",
+    "understandMore": "Kana so ka ƙara fahimta tukuna?",
+    "forChurches": "Domin ikilisiyoyi",
+    "freeNote": "Kyauta ne ga mutane ɗaiɗai, iyalai, ikilisiyoyi, makarantu, ƙungiyoyi, al'ummomi da sauran rukunoni da cibiyoyi."
+  },
+  "FaqPage": {
+    "metaTitle": "Tambayoyin da ake yawan yi",
+    "metaDescription": "Amsoshin tambayoyin da ake yawan yi game da P2P — abin da yake, abin da ba shi ba, da dangantakarsa da ikilisiyarka.",
+    "heroEyebrow": "Tambayoyin da ake yawan yi",
+    "heroTitle": "Tambayoyin da ake yawan yi"
+  },
+  "KingdomWinsPage": {
+    "metaTitle": "Kingdom Wins",
+    "metaDescription": "Ku duba abin da Allah ya yi — wuri ne da masu bi ke ba da labarin aikinsa a rayuwarsu.",
+    "heroEyebrow": "Kingdom Wins",
+    "heroTitle": "Ku duba abin da Allah ya yi",
+    "heroSubtitle": "Wuri ne da al'umma ke ba da labarin abin da yake yi — da kalmomi, hotuna da bidiyo.",
+    "prose1Eyebrow": "Ɗaukakar wane ne",
+    "prose1Heading": "Labarin ba game da P2P ba ne",
+    "prose1Body": "Sa'ad da wani ya ba da labarin nasarar Mulkin Allah, manufar ba girma ko yaɗuwar P2P ba ce ko kaɗan. Labarin kullum yana nuni ga Yesu — abin da ya yi a rayuwar mutum, a iyali, ko a cikin al'umma.",
+    "shapeEyebrow": "Irin nasarorin",
+    "shapeHeading": "Abin da ake rabawa a nan",
+    "shapeBody": "Waɗannan irin labaran da wannan shafi zai ƙunsa ne — rukunoni, ba iƙirari ba. Ba a wallafa wata takamaiman nasara ba tukuna.",
+    "categories": {
+      "prayer": {
+        "title": "ADDU'AR DA AKA AMSA",
+        "outcome": "Allah ya yi aiki a kan wata takamaiman bukata."
+      },
+      "life": {
+        "title": "RAYUWAR DA TA CANJA",
+        "outcome": "Wani ya san Yesu, ko yana girma a cikinsa."
+      },
+      "family": {
+        "title": "IYALIN DA AKA MAIDO",
+        "outcome": "Sulhu, warkarwa, sabon bege a gida."
+      },
+      "group": {
+        "title": "ƘUNGIYAR DA AKA KAFA",
+        "outcome": "Masu bi sun sami juna kuma sun fara girma tare."
+      },
+      "church": {
+        "title": "IKILISIYAR DA AKA ƘARFAFA",
+        "outcome": "Ikilisiyar gida da aka ƙarfafa ko aka shirya."
+      },
+      "sent": {
+        "title": "WANDA AKA AIKA",
+        "outcome": "Mai bi da ya fara hidima ko aikin bishara."
+      }
+    },
+    "howEyebrow": "Yadda zai yi aiki",
+    "howHeading": "Hanya mai sauƙi, ta gaskiya",
+    "steps": {
+      "share": {
+        "title": "Rabawa",
+        "body": "Mai bi yana ba da labarin abin da Allah ya yi — da kalmomi, hoto, ko gajeren bidiyo."
+      },
+      "reviewed": {
+        "title": "Dubawa",
+        "body": "Ana duba shi da gaskiya, da cikakken bayani, kafin a wallafa — ba ƙari, ba ƙirƙira."
+      },
+      "pointsToHim": {
+        "title": "Yana nuni gare shi",
+        "body": "Ana wallafa shi ta hanyar da ke ba Yesu ɗaukaka, ba P2P ko mai ba da labarin ba."
+      }
+    },
+    "prose2Eyebrow": "Gaskiya tukuna",
+    "prose2Heading": "Babu ƙirƙirarrun labarai",
+    "prose2Body": "Wannan shafi zai ƙunshi shaidu na gaske daga mutane na gaske yayin da al'ummar ke girma. Kafin nan, ba za mu ƙirƙiri labarai, adadi, ko haɗin gwiwa ba don kawai shafin ya yi kamar ya cika fiye da yadda yake."
+  },
+  "MissionsPage": {
+    "metaTitle": "Aikin bishara",
+    "metaDescription": "Ka ga filin aiki. Ka ji labarin. Ka yi addu'a domin ma'aikata. Ka koya daga aikin. Ka tafi inda Allah ya aike ka.",
+    "heroEyebrow": "Aikin bishara",
+    "heroTitle": "Ka ga aikin bishara. Ka ji labarin.",
+    "heroSubtitle": "Ka yi addu'a domin ma'aikata. Ka koya daga aikin. Ka tafi inda Allah ya aike ka.",
+    "prose1Eyebrow": "Ba P2P ne ke yanke shawara ba",
+    "prose1Heading": "P2P ba ya ƙayyade kiranka",
+    "prose1Body": "Aikin bishara na Allah ne, ana yin sa ta wurin ikilisiyar gida da mutanen da yake aikawa. Aikin P2P shi ne kawai ya taimaka wa masu bi su ga filin aiki, su koya da kyau, su yi addu'a takamaimai, su kuma ci gaba da sanin abin da yake yi — ba zai taɓa yanke wa wani shawarar kiransa ba.",
+    "prose2Eyebrow": "Shiri yana da muhimmanci",
+    "prose2Heading": "Aminci, ba gaggawa kaɗai ba",
+    "prose2Body": "Zuciya ga aikin bishara ita kaɗai ba ta isa ba — ma'aikatan da suke dawwama su ne waɗanda suka shirya sosai: a cikin Nassi, a cikin hali, cikin tawali'u game da al'adun wasu, da kuma riƙon amana na gaske ga ikilisiyar da ta aike su. Tafarkin almajirantarwa na P2P yana nan, a wani ɓangare, domin gina wannan tushe kafin kowa ya tafi.",
+    "closingBody": "Ka yi addu'a domin ma'aikata. Ka bayar gwargwadon iyawarka. Ka tafi inda ya aike ka.",
+    "closingCta": "Fara da almajirantarwa",
+    "journey": {
+      "field": {
+        "title": "FILIN AIKI",
+        "body": "Ka ga inda Allah yake aiki a duniya."
+      },
+      "story": {
+        "title": "LABARI",
+        "body": "Ka ji yadda yake aiki, an faɗa da gaskiya kuma ba tare da ƙari ba."
+      },
+      "scripture": {
+        "title": "NASSI",
+        "body": "Ka kafa kowane aikin bishara a kan Kalmar Allah, ba a kan gaggawa kawai ba."
+      },
+      "prayer": {
+        "title": "ADDU'A",
+        "body": "Ka yi addu'a takamaimai domin ma'aikata, ba domin bukatar kaɗai ba."
+      },
+      "learning": {
+        "title": "KOYO",
+        "body": "Ka koyi abin da aikin bishara na aminci a cikin wasu al'adu yake bukata da gaske."
+      },
+      "response": {
+        "title": "AMSA KIRA",
+        "body": "Ka amsa yadda Allah ya bishe ka — cikin addu'a, bayarwa, ko tafiya."
+      }
+    }
+  },
+  "ChurchesPage": {
+    "metaTitle": "Domin ikilisiyoyi",
+    "metaDescription": "Yadda P2P ke tallafa wa ikilisiyoyi da al'ummomin almajiransu — kyauta ga kowace ikilisiya.",
+    "heroEyebrow": "Domin ikilisiyoyi",
+    "heroTitle": "Yi wa ikilisiyar gida hidima.",
+    "heroSubtitle": "P2P yana tallafa wa ikilisiyoyi da al'ummomin almajiransu. Ba ya taɓa maye gurbinsu.",
+    "prose1Eyebrow": "Babban alkawari",
+    "prose1Heading": "Kyauta ga kowace ikilisiya.",
+    "prose1Body1": "P2P kyauta ne ga ikilisiyoyi — da kuma ga mutane ɗaiɗai, iyalai, makarantu, ƙungiyoyi, al'ummomi da sauran rukunoni da cibiyoyi. Babu biyan kuɗi na wata-wata, babu matakin da ake biya, babu fasalin da aka ɓoye sai an biya. Ƙarama ko babba, ikilisiyar da ke taruwa a gida ko kafaffiyar ikilisiya, kowace ikilisiya ana maraba da ita.",
+    "prose1Body2": "P2P yana nan domin ya yi wa ikilisiyar gida hidima, ba domin ya sayar mata da wani abu ba.",
+    "prose2Eyebrow": "Tambaya mafi muhimmanci",
+    "prose2Heading": "Shin da gaske muna almajirantarwa kuwa?",
+    "prose2Body1": "Kowane fasto ya san wannan tambaya. Ana iya ƙidaya masu halartar ibada. Amma almajirantarwa tana da wuyar gani: ko ana gina mutane cikin Kalmar Allah, ko sababbin masu bi suna tafiya tare da wani, da ko ana shirya wani ya taimaka wa wani ya yi girma.",
+    "prose2Body2": "P2P yana taimaka wa ikilisiya ta raya dangantakar almajirantarwa a cikin al'ummarta — mutane suna taimaka wa mutane su yi girma, ƙarƙashin kulawar shugabannin ikilisiyar.",
+    "experienceEyebrow": "Sashen ikilisiya",
+    "experienceHeading": "Abin da sashen ikilisiya ke tattarawa",
+    "features": {
+      "people": {
+        "title": "Mutane da dangantaka",
+        "body": "Al'ummar ikilisiya, da dangantakar almajirantarwa da ke cikinta."
+      },
+      "shepherds": {
+        "title": "Makiyayi da mataimakin makiyayi",
+        "body": "Matsayin da ke nuna shugabancin ikilisiyar da kulawarta ga mutanenta."
+      },
+      "learning": {
+        "title": "Koyo da tsarin karatu",
+        "body": "Koyo tare domin al'ummar ikilisiya, har da Kingdom School."
+      },
+      "bible": {
+        "title": "Littafi Mai Tsarki da nazari",
+        "body": "Karatun Nassi da nazarin Littafi Mai Tsarki ga dukan al'umma."
+      },
+      "prayer": {
+        "title": "Addu'a",
+        "body": "Yin addu'a domin juna da tare da juna."
+      },
+      "communication": {
+        "title": "Sadarwa da kira",
+        "body": "Saƙonni da kira ga al'ummar ikilisiya."
+      },
+      "media": {
+        "title": "Kafofin watsa labarai",
+        "body": "Hotuna, sauti da bidiyo da ake rabawa a cikin al'ummar ikilisiya."
+      },
+      "assignments": {
+        "title": "Ayyuka da tunani",
+        "body": "Ayyukan koyo, da wuri domin tunani na kanka."
+      },
+      "custom": {
+        "title": "Koyo na musamman ga ikilisiya",
+        "body": "Abubuwan koyo da aka tsara domin yanayin ikilisiyar kanta."
+      }
+    },
+    "noteBody": "Wannan shafi yana bayyana sashen ikilisiya kamar yadda aka nufa shi. Ana bayyana takamaiman kayan aikin shugabanci da izini a cikin manhajar yayin da suke samuwa.",
+    "privacyEyebrow": "Sirri",
+    "privacyHeading": "Tunani na sirri suna zama na sirri.",
+    "privacyBody1": "Tunanin mutum na sirri suna zama na sirri tun asali. P2P ba ya ba shugabannin ikilisiya damar ganin abin da ke cikin tunanin mutum na sirri.",
+    "privacyBody2": "Ƙungiyoyi na sirri ne tun asali — sai waɗanda aka ƙara ko aka gayyata, kuma aka ba su izini, ne kaɗai za su iya shiga.",
+    "ctaEyebrow": "Fara",
+    "ctaHeading": "Gabatar da P2P ga ikilisiyarka.",
+    "ctaBody": "Ka fara da fahimtar yadda P2P ke aiki, sa'an nan ka gwada shi a cikin manhajar. Kyauta ne ga kowace ikilisiya.",
+    "ctaButton": "Gwada P2P",
+    "ctaSecondary": "Yadda P2P ke aiki",
+    "heroImageAlt": "Hasumiyar coci a ƙarƙashin sararin sama mai haske"
+  },
+  "FamiliesPage": {
+    "metaTitle": "Iyalai",
+    "metaDescription": "Da'irar Iyali tana tallafa wa almajirantarwa tare da dangantaka a cikin iyali — taruwa, koyo, addu'a da girma tare.",
+    "heroEyebrow": "Iyalai",
+    "heroTitle": "Almajirantarwa tana farawa a inda muke zaune",
+    "heroSubtitle": "Kafin ta faru a cikin ƙungiya ko a tsarin karatu, almajirantarwa tana faruwa a kan teburin cin abinci.",
+    "prose1Eyebrow": "Aji na farko",
+    "prose1Heading": "Iyali, wurin farko na almajirantarwa",
+    "prose1Body": "Kubawar Shari'a 6 ta ɗora nauyin miƙa bangaskiya ga gida kai tsaye — a riƙa maganar Kalmar Allah «sa'ad da kake zaune a gidanka, da sa'ad da kake tafiya a hanya, da sa'ad da kake kwance, da sa'ad da ka tashi.» P2P ba ya ƙoƙarin maye gurbin wannan. Yana tallafa masa ta wurin Da'irar Iyali: wuri ɗaya domin almajirantarwa da dangantaka a cikin iyali.",
+    "prose2Eyebrow": "Ba wata manhaja ce da za ka sarrafa ba",
+    "prose2Heading": "Al'adu na yau da kullum, ba wajibai ba",
+    "prose2Body": "Ba a nufi wannan ya ƙara matsi ga gidajen da suka riga suka cika da aiki ba. Manufar ita ce ƙananan al'adu da za a iya maimaitawa — 'yan mintuna, sau kaɗan a mako — ba ƙarin wani nauyi da zai yi gasa da lokacin iyali ba.",
+    "rows": {
+      "gather": {
+        "title": "TARUWA",
+        "body": "Fara taro, ko ka shiga wani — hanya mai sauƙi domin iyali su taru kewaye da Nassi, a teburi, a cikin mota, ko kafin barci."
+      },
+      "learn": {
+        "title": "CI GABA DA KOYO",
+        "body": "Ku ci gaba da koyo tare daga inda kuka tsaya, domin girma a gida ya kasance a jere."
+      },
+      "pray": {
+        "title": "KU YI ADDU'A TARE",
+        "body": "Addu'ar iyali — a faɗi abin da ke da wuya, a kuma gode wa Allah domin abin da ke da kyau."
+      },
+      "connect": {
+        "title": "KU CI GABA DA HULƊA",
+        "body": "Hirar iyali da mutanen da ke cikin Da'irar Iyalinka, domin dangantaka ta kasance kusa a cikin mako."
+      },
+      "remember": {
+        "title": "KU TUNA DA TAFIYAR",
+        "body": "Tarihi da muhimman lokuta — duba baya ga abin da Allah ya yi a iyalinka."
+      }
+    },
+    "circleEyebrow": "Da'irar Iyali",
+    "circleHeading": "Wuri ɗaya ga dukan iyali",
+    "circleItems": [
+      "Shiga taro",
+      "Ci gaba da koyo",
+      "Fara taro",
+      "Hirar iyali",
+      "Koyo",
+      "Addu'a",
+      "Mutane",
+      "Tarihi da muhimman lokuta"
+    ],
+    "heroImageAlt": "Iyali zaune kusa da juna a gida"
+  },
+  "GiftsPage": {
+    "metaTitle": "Baiwa da hidima",
+    "metaDescription": "Injin Jikin Almasihu: yadda baiwar sana'a, ta fasaha da ta hidima za su iya yi wa Mulkin Allah hidima.",
+    "heroEyebrow": "Baiwa da hidima",
+    "heroTitle": "Kowane mai bi yana da baiwa",
+    "heroSubtitle": "Almajirantarwa ba karɓa ba ce kawai. Har ila yau koyon bayar da abin da Allah ya sa a cikinka ce.",
+    "prose1Eyebrow": "Jikin Almasihu",
+    "prose1Heading": "Fiye da darussan Littafi Mai Tsarki",
+    "prose1Body1": "Mai bi ba ɗalibin Nassi ne kawai ba. Yana iya zama mai ba da shawara ta ƙwararru, mai haɓaka manhajoji, mai gudanarwa, mai fasaha, malami, shugaban sujada — mutum mai ƙwarewa ta gaske da baiwa ta gaske da za su iya ƙarfafa Mulkin Allah, ba aikinsa kaɗai ba.",
+    "prose1Body2": "Abin da kake koya zai iya tsara yadda kake hidima. Abin da Allah ya sa a cikinka zai iya ƙarfafa wani.",
+    "prose2Eyebrow": "Iyakoki",
+    "prose2Heading": "Hidima, ba matsayi ba",
+    "prose2Body": "Da gangan wannan ba wuri ne na neman tasiri, jerin matsayi, ko lambar yabo ta «babban mai ba da gudummawa» ba. Kalma ɗaya kaɗai ce ke da muhimmanci a nan: <strong>hidima</strong>. Kuma inda kulawa ta shafi abubuwa masu laushi — ba da shawara, lafiyar hankali, batutuwan likita — cancantar ƙwararru da iyakoki masu dacewa kullum suna da muhimmanci; ƙarfafawa ta ruhaniya ba ta maye gurbin jinyar ƙwararru, kuma su biyun za su iya tafiya tare.",
+    "heroImageAlt": "Masu aikin sa kai suna haɗa akwatunan kayan agaji tare"
+  },
+  "DiscipleshipPage": {
+    "metaTitle": "Almajirantarwa",
+    "metaDescription": "Tsarin almajirantarwa na P2P: koyo tsakanin 'yan'uwa masu bi, girma, jagoranci, da yawaitawa da suka kafu cikin 2 Timoti 2:2.",
+    "heroEyebrow": "Almajirantarwa",
+    "heroTitle": "Kowa yana koyo daga wani",
+    "heroSubtitle": "Kowa yana taimaka wa wani ya yi girma. Wannan ne dukan tsarin P2P.",
+    "prose1Eyebrow": "Tsarin Littafi Mai Tsarki",
+    "prose1Heading": "Tsarin daga Littafi Mai Tsarki yake",
+    "prose1Body1": "Bulus ya koya wa Timoti. An kira Timoti ya danƙa abin da ya karɓa ga amintattun mutane, waɗanda su kuma za su koya wa waɗansu. Wannan ba tsarin shugabanci na ofis ba ne — sarƙar aminci ce ta dangantaka, wadda Nassi ya nufa ta ci gaba, tsara bayan tsara.",
+    "prose1Body2": "P2P yana nan domin ya sa wannan tsari ya yiwu a aikace: Nassi, addu'a da zumunci da aka gina a kan dangantaka ta gaske, ba kallon abubuwa a zaune kawai ba.",
+    "prose2Eyebrow": "Jagoranci, ba matsayi ba",
+    "prose2Heading": "Jagora, ba fasto ba",
+    "prose2Body": "A cikin P2P, «jagora abokin tafiya» mutum ne da ke tafiya a gefenka — ba mai sarauta da ke tsaye a kanka ba, kuma ba wanda ke maye gurbin fastonka ba. Jagorantar wani shi ne kawai ka raba abin da aka koya maka, cikin dangantaka. <strong>Duk wanda ya yi girma zai iya taimaka wa wani ya yi girma.</strong>",
+    "beginJourney": "Fara tafiyar",
+    "heroImageAlt": "Hannaye a kan buɗaɗɗun Littattafai Masu Tsarki yayin da mutane ke nazarin Nassi tare"
+  },
+  "FounderNote": {
+    "eyebrow": "Maraba daga mai haɓaka manhajar",
+    "heading": "Barka da zuwa P2P Global",
+    "p1": "Makomar kowace tsara tana dogara ne a kan abin da take koya da kuma waɗanda ke ba da kansu domin girmanta. A cikin dukan tarihi, an miƙa bangaskiya daga mutum ɗaya zuwa wani, daga tsara ɗaya zuwa ta gaba. An gina P2P Global a kan wannan tushe na Littafi Mai Tsarki: kowa yana koyo daga wani, yana kuma taimaka wa wani ya yi girma.",
+    "p2": "Burina shi ne in ga duniya ta cika da sanin ɗaukakar Allah. Muradina shi ne in ga mutane suna ƙaunar Allah saboda ko wane ne shi, ba saboda abin da yake yi kawai ba. Na gaskata wannan yana farawa ne da sanin sa da gaske da kuma zurfafa cikin Kalmarsa.",
+    "p3": "P2P Global yana nan domin waɗanda ke ƙishin rijiyoyi masu zurfi. Ta wurin koyo bisa Nassi da almajirantarwa tsakanin 'yan'uwa masu bi, manhajar tana taimaka wa masu bi su yi girma cikin Almasihu, tana kuma shirya su su taimaki wasu su yi girma.",
+    "p4": "Wahayinmu shi ne mu sa waɗannan abubuwa su zama kyauta gaba ɗaya, domin kada a hana kowa damar girma saboda halin kuɗinsa. A ƙarshe, ina so in gina tsare-tsaren da za su yi wa Mulkin Allah hidima, su kuma sa girma na ruhaniya ya kasance a hannun kowace tsara.",
+    "p5": "Wannan ya fi manhaja; alkawari ne na tayar da tsararrakin da suka san Allah, suke kuma taimaka wa wasu su san shi.",
+    "closing": "Barka da zuwa P2P Global.",
+    "name": "Peter Victor Eze",
+    "role": "Mai haɓaka manhajar kuma shugaban Amen Kingdom Tech Ministry",
+    "photoAlt": "Peter Victor Eze, wanda ya kafa P2P Global"
+  },
+  "AboutPage": {
+    "metaTitle": "Game da mu",
+    "metaDescription": "Dalilin da ya sa P2P yake, tushensa na tauhidi, da dangantakarsa da Nassi da ikilisiyar gida.",
+    "heroEyebrow": "Game da mu",
+    "heroTitle": "Dalilin da ya sa P2P yake",
+    "heroSubtitle": "Ba babban dandali ba. Kayan aiki mai aminci domin wani tsohon tsari.",
+    "prose1Eyebrow": "Tushen tauhidi",
+    "prose1Heading": "Yesu Almasihu a tsakiya",
+    "prose1Body": "P2P ba jarumin labarinsa ba ne. Ba ya maye gurbin Yesu Almasihu, Nassi, Ruhu Mai Tsarki, ikilisiyar gida, ko fastoci da halaltattun shugabannin ikilisiya. Yana nan a matsayin kayan aiki ɗaya cikin da yawa da Allah zai iya amfani da su domin taimaka wa masu bi su koya, su yi girma, su yi tafiya tare da wasu, su yi hidima, su kuma yawaita.",
+    "prose2Eyebrow": "Ra'ayinmu game da almajirantarwa",
+    "prose2Heading": "Daga mutum zuwa mutum, ba daga sama zuwa ƙasa ba",
+    "prose2Body": "Sunan ba haka kawai aka zaɓe shi ba. P2P yana ɗauka cewa girma na ruhaniya na dangantaka ne kuma na juna ne — kowa yana koyo daga wani, kuma kowa, ko da sabon shiga ne cikin bangaskiya, yana da abin da zai ba wani. Jagora ɗan'uwa ne da ya ɗan riga ka a tafiyar, ba shugaba mai nisa ba.",
+    "prose3Eyebrow": "Dangantaka da Nassi",
+    "prose3Heading": "Kalmar Allah ce ke da kalmar ƙarshe",
+    "prose3Body": "An nufi kowane shirin nazari, kowace tambaya, da kowane abu a cikin P2P ya mai da mutum ga Littafi Mai Tsarki kansa, ba ya ɗauki wurinsa ba. Duk inda wani abu a nan ya yi kamar yana ƙara wa abin da Nassi ya faɗa ko yana sāɓa masa, Nassi ne ke da gaskiya — P2P kayan aiki ne na shiga cikin Kalmar, ba iko ne da ke sama da ita ba.",
+    "prose4Eyebrow": "Dangantaka da ikilisiya",
+    "prose4Heading": "Kayan tallafi, ba maye gurbi ba",
+    "prose4Body": "P2P yana ɗauka cewa kowane mai bi da ke amfani da shi yana cikin ikilisiyar gida, ko ana nuna masa hanyar shiga ɗaya — mai shugabanninta, sakramentai da riƙon amana. Babu abin da aka tsara a nan domin ya zama zumuncin ruhaniya kaɗai na mutum. Duba yadda wannan ke aiki a zahiri a shafukan <churches>Ikilisiyoyi</churches> da <families>Iyalai</families>.",
+    "prose5Eyebrow": "Duba gaba",
+    "prose5Heading": "Wahayi da har yanzu yake bayyana",
+    "prose5Body": "Wasu daga cikin abubuwan da aka bayyana a wannan shafi alkiblar da aka nufa ce ga P2P, ba iƙirari ba ne cewa kowane sashe ya riga ya samu. Yayin da P2P ke girma, za a sabunta wannan shafi domin ya nuna abin da yake na gaske, ya kuma bayyana a sarari abin da ke nan gaba.",
+    "prose6Eyebrow": "Mutane, ba na'urori ba",
+    "prose6Heading": "Mutane ne ke taimaka wa mutane su yi girma",
+    "prose6Body": "P2P ba ya gabatar da AI a matsayin malami, mai ba da shawara, makiyayi ko mai auna ruhaniya ba. Fasaha tana yi wa dangantaka hidima; ba ta maye gurbinta."
+  },
+  "VisionPage": {
+    "metaTitle": "Wahayi",
+    "metaDescription": "Gama duniya za ta cika da sanin ɗaukakar Ubangiji, kamar yadda ruwa yake rufe teku. Wahayin da ke bayan P2P.",
+    "heroEyebrow": "Wahayi",
+    "heroTitle": "Duniya cike da ɗaukakarsa",
+    "heroSubtitle": "Habakuk 2:14 ba take ba ne kawai ga P2P — shi ne sararin da kome a nan ke nufa.",
+    "prose1Eyebrow": "Inda wannan ke farawa",
+    "prose1Heading": "Wahayi da ya fi dandali girma",
+    "prose1Body1": "A ƙarshe, P2P ba game da gina babban dandali, ƙarin masu amfani, ko kaya mai ban sha'awa ba ne. Game da shiga ne — cikin ƙaramar hanya, ta yau da kullum, ta aminci — a yaɗa sanin ɗaukakar Ubangiji a kowane birni da kowace al'umma.",
+    "prose1Body2": "Wannan yana nufin ma'aunin nasara ba hanyar sadarwar kanta ba ce. Ma'aunin shi ne ko da gaske mutane suna ƙara sanin Yesu Almasihu sosai, suna kuma taimaka wa wani ya yi haka.",
+    "prose2Eyebrow": "Yesu a tsakiya",
+    "prose2Heading": "Ba aikinmu ba ne. Aikinsa ne.",
+    "prose2Body": "P2P kayan aiki ne — tarin kayan aiki da dangantaka da ke taimaka wa masu bi su koya, su yi girma, su yi tafiya tare da wasu, su yi hidima, su yi almajirantarwa, su kuma yawaita. Ba ya maye gurbin Yesu, Nassi, Ruhu Mai Tsarki, ko ikilisiyar gida. Inda wannan wahayi ya yi nasara, ɗaukakar tasa ce, ba ta wani dandali ba.",
+    "heroImageAlt": "Rana tana fitowa bisa teku mai natsuwa"
+  },
+  "HowItWorksPage": {
+    "metaTitle": "Yadda yake aiki",
+    "metaDescription": "Yadda P2P Global ke aiki — almajirantarwa daga mutum zuwa mutum, koyo, Littafi Mai Tsarki, Itace Mai Rai, jagorori abokan tafiya, iyalai, ikilisiyoyi da manhajar P2P.",
+    "heroEyebrow": "Yadda yake aiki",
+    "heroTitle": "Yadda P2P ke aiki",
+    "heroSubtitle": "Daga matakinka na farko har zuwa taimaka wa wani ya yi girma.",
+    "proseEyebrow": "Ka fahimta, sa'an nan ka gwada",
+    "proseHeading": "Wannan gidan yanar gizo yana bayani. A cikin manhajar ne kake halarta.",
+    "proseBody": "An bayyana kowane sashe na P2P a nan da harshe mai sauƙi, domin sa'ad da ka buɗe manhajar ka riga ka fahimci abin da kake shiga. Karanta abin da ya shafe ka — ko ka karanta duka.",
+    "topicsEyebrow": "Duba kowane sashe",
+    "topicsHeading": "Yadda sassan suke haɗuwa"
+  },
+  "BiblePage": {
+    "metaTitle": "Littafi Mai Tsarki da Nazari Mai Zurfi",
+    "metaDescription": "Karatun Littafi Mai Tsarki babban sashe ne na P2P, mai wurinsa na kansa a cikin manhajar — kuma Nazari Mai Zurfi yana ba da hanya ta dabam ta zurfafa nazarin Nassi.",
+    "heroEyebrow": "Littafi Mai Tsarki",
+    "heroTitle": "Kalmar Allah a tsakiya.",
+    "heroSubtitle": "Karatun Littafi Mai Tsarki babban sashe ne na P2P — saboda haka yana da wurinsa na kansa a cikin manhajar, ba a ɓoye cikin Koyo ba.",
+    "prose1Eyebrow": "Dalilin da ya sa yake shi kaɗai",
+    "prose1Heading": "Nassi ba fasali ɗaya ba ne cikin da yawa",
+    "prose1Body": "An nufi kowane sashe na P2P ya mai da mutane ga Littafi Mai Tsarki kansa. Shi ya sa Littafi Mai Tsarki ke zama babban wuri a cikin manhajar, dabam da sashen Koyo.",
+    "featuresEyebrow": "Karatun Nassi",
+    "featuresHeading": "Abin da aka gina sashen Littafi Mai Tsarki a kai",
+    "features": {
+      "text": {
+        "title": "Rubutun Littafi Mai Tsarki",
+        "body": "Karanta Nassi kansa, babi bayan babi."
+      },
+      "audio": {
+        "title": "Littafi Mai Tsarki na sauti",
+        "body": "Sauraron Nassi, inda aka saka rikodin sauti masu lasisi."
+      },
+      "translations": {
+        "title": "Zaɓin fassara",
+        "body": "Zaɓar fassarar Littafi Mai Tsarki, daga cikin waɗanda manhajar ke da lasisin bayarwa."
+      },
+      "navigation": {
+        "title": "Zuwa babi da aya",
+        "body": "Je kai tsaye zuwa nassin da kake nema."
+      },
+      "search": {
+        "title": "Binciken Nassi",
+        "body": "Nemo ayoyi a cikin dukan Nassi."
+      },
+      "compare": {
+        "title": "Kwatanta fassarori",
+        "body": "Karanta nassi a cikin fassara fiye da ɗaya da ake da su."
+      },
+      "highlight": {
+        "title": "Haskaka ayoyi",
+        "body": "Haskaka ayoyin da ka zaɓa."
+      },
+      "deeper": {
+        "title": "Nazari mai zurfi",
+        "body": "Hanya daga karatu zuwa nazarin rubutun sosai."
+      }
+    },
+    "deepEyebrow": "Nazari Mai Zurfi",
+    "deepHeading": "Wuri na dabam domin zurfafawa",
+    "deepBody1": "Nazari Mai Zurfi sashe ne na dabam a cikin Nazarin Littafi Mai Tsarki. Ya bambanta da karatun Littafi Mai Tsarki na yau da kullum — domin lokutan da kake so ka rage sauri ka yi nazarin wani nassi sosai.",
+    "deepBody2": "Nazari Mai Zurfi ba ya maye gurbin karatun Littafi Mai Tsarki na yau da kullum. Karanta Nassi a kai a kai, a sauƙaƙe kuma cikin addu'a, shi ne zuciyar tafiyar.",
+    "availabilityNote": "Takamaiman fassarori, juyi da rikodin sauti na Littafi Mai Tsarki suna bayyana a cikin manhajar ne kawai inda aka saka su kuma lasisinsu ya ba da izini. Wannan gidan yanar gizo ba ya lissafa takamaiman juyi."
+  },
+  "TreeBiology": {
+    "germinatingSeed": {
+      "title": "Iri mai tsirowa",
+      "body": "Irin yana shan ruwa ya kuma farka daga barci."
+    },
+    "rootTip": {
+      "title": "Ƙarshen saiwa mai aiki",
+      "body": "Ƙarshen saiwa na farko yana kutsawa cikin ƙasa."
+    },
+    "youngRoots": {
+      "title": "Ƙananan saiwoyi",
+      "body": "Siraran saiwoyi suna fara zuƙar ruwa da abinci."
+    },
+    "rootDevelopment": {
+      "title": "Girman saiwoyi",
+      "body": "Saiwoyin suna bazuwa suna kuma riƙe itacen daram."
+    },
+    "shootEmergence": {
+      "title": "Fitowar tsiro",
+      "body": "Koren tsiro yana fasa ƙasa ya nufi haske."
+    },
+    "leafDevelopment": {
+      "title": "Girman ganye",
+      "body": "Ganyaye na farko suna buɗewa suna fara ciyar da tsiron."
+    },
+    "branchDevelopment": {
+      "title": "Girman rassa",
+      "body": "Rassa suna miƙewa suna kuma ba itacen siffarsa."
+    },
+    "blossom": {
+      "title": "Furanni",
+      "body": "Itacen yana yin furanni."
+    },
+    "fruitDevelopment": {
+      "title": "Girman 'ya'ya",
+      "body": "Furannin suna kumbura su zama tuffa masu girma."
+    },
+    "matureTree": {
+      "title": "Cikakken itace",
+      "body": "Cikakken itace yana ba da 'ya'ya kowane yanayi, yana kuma ɗauke da iri domin abin da zai zo nan gaba."
+    }
+  },
+  "StudyTogetherPage": {
+    "metaTitle": "Nazari Tare",
+    "metaDescription": "Nazari Tare hanya ce ta koyo tare da ke tallafa wa Kingdom School, Nazarin Littafi Mai Tsarki, Kingdom Stories da dukan tafiyar koyo.",
+    "heroEyebrow": "Nazari Tare",
+    "heroTitle": "Koyo ya fi daɗi idan an yi shi tare.",
+    "heroSubtitle": "Hanyar koyo tare da za ta iya tallafa wa kowane sashe na tafiyar koyo.",
+    "prose1Eyebrow": "Abin da yake",
+    "prose1Heading": "Koyo tare, ba karatu kai kaɗai ba",
+    "prose1Body1": "Nazari Tare yana ba mutane damar koyo tare da juna — karatu, tattaunawa, yin tambayoyi da aiwatar da abin da suka koya tare. Zai iya tallafa wa sassan koyo dabam-dabam a cikin P2P: Kingdom School, Nazarin Littafi Mai Tsarki, Kingdom Stories da sauransu.",
+    "prose1Body2": "Nazari Tare yana da hanyar sadarwarsa a cikin P2P, domin tattaunawa ta kasance da alaƙa da abin da ake koyo.",
+    "supportsEyebrow": "Inda yake taimakawa",
+    "supportsHeading": "Hanyar koyo ɗaya, sassa da yawa",
+    "supports": {
+      "kingdomSchool": {
+        "title": "Kingdom School",
+        "body": "Yin karatun Kingdom School tare."
+      },
+      "bible": {
+        "title": "Nazarin Littafi Mai Tsarki",
+        "body": "Nazarin wani nassi na Littafi Mai Tsarki tare."
+      },
+      "stories": {
+        "title": "Kingdom Stories",
+        "body": "Koyon labarin Ikilisiya tare."
+      },
+      "community": {
+        "title": "Iyalai da ikilisiyoyi",
+        "body": "Koyo tare a matsayin iyali ko al'ummar ikilisiya."
+      }
+    },
+    "privateEyebrow": "Na sirri tun asali",
+    "privateHeading": "Tare, amma ba a fili ba",
+    "privateBody": "Ƙungiyoyi na sirri ne tun asali — sai waɗanda aka ƙara ko aka gayyata, kuma aka ba su izini, ne kaɗai za su iya shiga. Nazari tare ba ya canja yadda ake kimanta koyon kowane mutum — har yanzu ana kimanta kowane darasi shi kaɗai."
+  },
+  "LearningPage": {
+    "metaTitle": "Koyo",
+    "metaDescription": "Yadda mutane ke koyo, fahimta, halarta da girma ta wurin P2P — hanyoyin koyo, Cibiyar Koyo da yadda ake kimanta koyo.",
+    "heroEyebrow": "Koyo",
+    "heroTitle": "Koyon da ke kaiwa ga girma.",
+    "heroSubtitle": "Fahimta, halarta, jarrabawa da aiwatarwa — kyauta, yadda ya dace da saurinka, kafe cikin Nassi kuma tare da wasu."
+  },
+  "Faq": {
+    "eyebrow": "Tambayoyi",
+    "heading": "Tambayoyin da ake yawan yi",
+    "items": {
+      "whatIsP2p": {
+        "q": "Mene ne P2P?",
+        "a": "P2P Global — Peer to Peer Global Discipleship Network — yana shirya masu bi su yi girma cikin Almasihu. Kowa yana koyo daga wani, kuma kowa yana taimaka wa wani ya yi girma. Ya kafu cikin Nassi, Yesu ne a tsakiya, kuma domin ɗaukakarsa ne."
+      },
+      "whoBuilt": {
+        "q": "Wa ya gina P2P?",
+        "a": "Amen Kingdom Tech Ministry ne ke tallafa wa P2P Global Discipleship Network — hidimar fasaha ce da ke tsarawa da gina gidajen yanar gizo, manhajoji da tsarin dijital ga ikilisiyoyi, ƙungiyoyi da kasuwanci."
+      },
+      "whatIsAmen": {
+        "q": "Mene ne Amen Kingdom Tech Ministry?",
+        "a": "Hidimar fasaha ce mai manufa, wadda aka kafa ta wurin biyayya ga kiran Allah a wannan zamani na dijital, domin a wakilce shi da aminci a fannoni dabam-dabam na tasiri a duniyar fasaha. Sunan AMEN yana nuna yarda da abin da Allah yake yi ta wurin tsarin da take ginawa — Ruhu Mai Tsarki ne ke bishe ta, ba yayin zamani kaɗai ba, kuma ana gina su da nagarta, daidaito da gaskiya."
+      },
+      "commercial": {
+        "q": "Shin P2P kaya ne na kasuwanci da Amen Kingdom Tech ya gina?",
+        "a": "A'a. P2P hidima ce da ke fitowa daga wannan kira, ba kasuwanci ba — shi ya sa kowane fasali kyauta ne."
+      },
+      "replaceChurch": {
+        "q": "Shin P2P yana maye gurbin ikilisiyata ta gida?",
+        "a": "A'a. An gina P2P domin ya ƙarfafa ikilisiyar gida, ba domin ya yi gasa da ita ba. Ba ya maye gurbin fastoci ko halaltattun shugabannin ikilisiya. Zama memba, kulawar makiyaya da sakramentai suna nan a wurinsu — a cikin ikilisiyarka."
+      },
+      "therapyReplacement": {
+        "q": "Shin P2P yana maye gurbin jinya ko shawarar ƙwararru?",
+        "a": "A'a. Inda P2P ya shafi kulawa da lafiya, ƙarfafawa ce daga 'yan'uwa tare da taimakon ƙwararru, ba ta taɓa maye gurbinsa. Duk wanda ke cikin matsala mai tsanani ya tuntuɓi ƙwararre mai lasisi ko hukumomin agajin gaggawa na yankinsa."
+      },
+      "giftsMarketplace": {
+        "q": "Shin Baiwa da hidima kasuwa ce inda nake biyan kuɗi domin taimako?",
+        "a": "A'a. Wahayi ne game da yadda masu bi za su iya yi wa juna hidima da baiwarsu — ba kasuwar kasuwanci ba ce, ba dandalin masu aikin kansu ba ne, kuma ba jerin ayyukan da ake biya ba ne. Duk wani fasali na gano baiwa zai bukaci kariya, sirri da kulawa da suka dace da abin da ake bayarwa."
+      },
+      "whoCanJoin": {
+        "q": "Wa zai iya shiga P2P?",
+        "a": "Duk wanda yake so ya yi girma a matsayin almajirin Yesu, ya kuma taimaka wa wani ya yi haka — sababbin masu bi da waɗanda suka daɗe cikin bangaskiya duka. Jagora abokin tafiya mutum ne kawai da ya ɗan riga ka a hanya, ba shugaba mai nisa ba."
+      },
+      "cost": {
+        "q": "Akwai kuɗin shiga?",
+        "a": "A'a — P2P kyauta ne ga mutane ɗaiɗai, iyalai, ikilisiyoyi, makarantu, ƙungiyoyi, al'ummomi da sauran rukunoni da cibiyoyi. Babu biyan kuɗi na wata-wata, babu membobin musamman na kuɗi, babu abin da aka ɓoye sai an biya. Wannan ba tsarin kasuwanci ba ne; hidima ce, da ake yi domin bin wahayin Allah cewa duniya za ta cika da sanin ɗaukakar Ubangiji, kamar yadda ruwa yake rufe teku (Habakuk 2:14)."
+      },
+      "whyFree": {
+        "q": "Me ya sa kome kyauta ne?",
+        "a": "Domin P2P yana nan ne don ya yi wa wannan wahayi hidima, ba don ya sami kuɗi daga gare shi ba. Karɓar kuɗi domin almajirantarwa, addu'a, ko kayan aikin taimaka wa wani ya yi girma zai yi gāba da ainihin abin da aka gina wannan hanyar sadarwa domin shi."
+      },
+      "churchFree": {
+        "q": "Ikilisiyata ma za ta iya amfani da P2P kyauta?",
+        "a": "I. Ikilisiyoyi, makarantu, ƙungiyoyi, iyalai da mutane ɗaiɗai duk suna amfani da hanyar sadarwa ɗaya ta kyauta — babu matakin da ake biya, babu shiri na musamman na kuɗi, babu kuma abin da aka ɓoye sai an biya."
+      },
+      "websiteVsApp": {
+        "q": "Yaya wannan gidan yanar gizo ya bambanta da manhajar P2P?",
+        "a": "Wannan gidan yanar gizo yana taimaka maka ka fahimci P2P — abin da yake, dalilin da ya sa yake, da yadda yake aiki. A cikin manhajar waya ne kake gwada shi: Nassi, koyo, dangantaka, addu'a, iyalai da ikilisiyoyi. Inda wani abu da aka bayyana a nan alkibla ce maimakon fasalin da ke akwai yanzu, shafin yana faɗin haka."
+      },
+      "peerGuide": {
+        "q": "Wane ne jagora abokin tafiya?",
+        "a": "Jagora abokin tafiya ɗan'uwa ne ko 'yar'uwa cikin bangaskiya da ke tafiya tare da kai — yana raba abin da ya koya, yana taimaka maka ka fahimci Nassi ka kuma aiwatar da shi, yana kuma ƙarfafa ka ka ci gaba da girma har ka iya jagorantar wani. Jagora abokin tafiya ba ya maye gurbin fastonka ko ikilisiyarka ta gida."
+      },
+      "livingTree": {
+        "q": "Mene ne Itace Mai Rai?",
+        "a": "Itace Mai Rai yana nuna ci gabanka a almajirantarwa da shaidar da ke bayansa — halartarka, koyonka, aiwatarwarka da hidimarka. Ba alamar matsayi ba ne, ba wasa ba ne, ba jerin matsayi na ruhaniya ba ne, kuma ba ma'aunin darajarka ba ne."
+      },
+      "growthStages": {
+        "q": "Waɗanne ne matakan girma?",
+        "a": "Iri Mai Barci, Toho, Ƙaramin Itace, Itace Mai 'Ya'ya, Mai Gina Kurmi da Kurmin Al'ummai. Mahalarci yana wucewa ta cikinsu yayin da shaidar halarta, koyo, aiwatarwa da hidima ke taruwa — ba ta yawan lokacin da aka ɓata ko ƙoƙarin da aka yi ba. Kurmin Al'ummai sakamako ne a matakin wahayi, ba iƙirari ba ne cewa P2P ya kai ga kowace al'umma."
+      },
+      "grain": {
+        "q": "Mene ne Hatsi?",
+        "a": "Hatsi shi ne littafin girbinka. Duk mutumin da ya shiga P2P Global ta wurin mahaɗin gayyatarka na kanka yana ƙara Hatsi ɗaya a bayanan martabarka. An ɗauko shi daga Yohanna 12:24 — ƙwayar alkama da ta faɗi ƙasa ta mutu tana ba da amfani da yawa."
+      },
+      "kingdomSchool": {
+        "q": "Mene ne Kingdom School?",
+        "a": "Kingdom School shi ne koyon almajirantarwa mai tsari na P2P. Yana farawa da Core Foundations, wanda a yanzu yake da darussa 188 da aka wallafa a cikin kwasa-kwasai uku — Bishara da ceto (darussa 84), Tushen rayuwar Kirista (darussa 98) da Gabatarwa ga P2P (darussa 6) — ana bin diddiginsa tun farkon tafiyar girman mahalarci, kuma koyo yana ci gaba bayansa, tare da nazarin Littafi Mai Tsarki, Kingdom Stories da sauran hanyoyin koyo."
+      },
+      "languages": {
+        "q": "P2P yana cikin waɗanne harsuna?",
+        "a": "Ana iya karanta wannan gidan yanar gizo a cikin harsuna da yawa, kuma har yanzu ana kammala fassarori — inda ba a fassara shafi ba tukuna, ana nuna shi da Turanci. Burin shi ne mutane su iya koyo a cikin harshen da suka fi fahimta."
+      },
+      "generationalForest": {
+        "q": "Mene ne Kurmin Tsararraki?",
+        "a": "Kurmin Tsararraki yana nuna dangantakar almajirantarwa da yadda take yawaita daga tsara zuwa tsara — waɗanda suka taimaki wani ya yi girma, da waɗanda shi kuma yake taimaka wa. Hoton dangantaka ne, ba taswirar mutane ko ƙasashen da aka kai musu ba ne."
+      },
+      "isAiTeacher": {
+        "q": "Shin AI ne ke koyarwa ko kimanta mutane a P2P?",
+        "a": "A'a. P2P ba ya gabatar da AI a matsayin malami, mai ba da shawara, makiyayi ko mai auna ruhaniya ba. Tsarin shi ne mutane suna taimaka wa mutane su yi girma — ta wurin Nassi, koyo, dangantaka, aiwatarwa da hidima."
+      },
+      "peerGuideChange": {
+        "q": "Me zai faru idan jagorana abokin tafiya ya canja?",
+        "a": "Kowane mahalarci yana da jagora abokin tafiya ɗaya a lokaci guda domin babbar dangantakar jagoranci, ko da yake jagora zai iya tafiya tare da mutane da yawa. Wasu mutane, fastoci da makiyaya ma suna iya ba da gudummawa ga girmanka. Canja jagora abokin tafiya ba ya share ci gabanka."
+      },
+      "evaluation": {
+        "q": "Yaya ake kimanta koyo?",
+        "a": "Mahalarci yana kammala koyon da jarrabawarsa, kuma 'yan'uwa mahalarta da suka cancanta ne ke duba ta, ba na'ura ba. Dole ne a amince da tambayoyin jarrabawa daban kafin a ƙidaya koyon a matsayin wanda aka jarraba, kuma kimantawa tana shafar wannan takamaiman darasi ne. Waɗanda suka kammala wani darasi suka kuma ci shi suna iya cancanta su duba wannan darasi. Miƙa ƙoƙari ba nasara ba ne, ba a nuna ƙoƙarin da bai yi nasara ba a matsayin girma, kuma AI ba shi ne mai kimantawa ba."
+      },
+      "bibleDeepStudy": {
+        "q": "Shin Littafi Mai Tsarki sashe ne na Koyo?",
+        "a": "A'a — Littafi Mai Tsarki babban sashe ne mai wurinsa na kansa a cikin manhajar, dabam da Koyo, domin Nassi ne a tsakiyar kome a cikin P2P. Ya ƙunshi karatun Nassi na yau da kullum da nazarin Littafi Mai Tsarki mai taimako. Nazari Mai Zurfi sashe ne na dabam a cikin Nazarin Littafi Mai Tsarki domin zurfafawa; ba ya maye gurbin karatun Littafi Mai Tsarki na yau da kullum."
+      },
+      "p2pMail": {
+        "q": "Mene ne P2P Mail?",
+        "a": "P2P Mail shi ne akwatin saƙo na hukuma na P2P — sashe ne na kansa a cikin Saƙonni, dabam da tattaunawarka ta kanka. Ba asusun imel na yau da kullum ba ne, kuma ba ya maye gurbin sauran ayyukan imel na waje."
+      },
+      "privacy": {
+        "q": "Shin shugabannin ikilisiya za su iya ganin tunanina na sirri?",
+        "a": "A'a. Tunani na sirri suna zama na sirri tun asali. Ƙungiyoyi na sirri ne tun asali — sai waɗanda aka ƙara ko aka gayyata, kuma aka ba su izini, ne kaɗai za su iya shiga."
+      }
+    }
+  },
+  "KingdomStoriesExperience": {
+    "eyebrow": "A cikin Kingdom Stories",
+    "topic": "Batu na {n}",
+    "chapterCount": "babi {count}",
+    "readIntroduction": "Karanta gabatarwa",
+    "readChapterOne": "Karanta babi na 1",
+    "body": "Wannan labari ne na gaske na Kingdom Stories daga manhajar P2P Global, da hotunansa da muryar mai karatu na asali. Karanta ka kuma saurari gabatarwa da babi na 1 a nan — sauran labarin yana ci gaba a cikin manhajar.",
+    "heroAlt": "Haske mai launin zinariya yana ratsa baƙaƙen gizagizai bisa teku",
+    "coverAlt": "Lambu mai duwatsu, teku, dabbobi, da mutane biyu — bangon labarin «Halitta: Farkon kome»",
+    "overviewAlt": "Rana tana fitowa bisa teku mai duhu ƙarƙashin sararin sama mai gizagizai",
+    "imageCredit": "Hoto: {credit}",
+    "contents": "Abubuwan da ke ciki",
+    "introduction": "Gabatarwa",
+    "chapterLabel": "Babi na {n}",
+    "onWebsite": "Karanta ka kuma saurara a nan",
+    "continueInApp": "Ci gaba a cikin manhajar",
+    "readerLabel": "Mai karanta labari",
+    "listenIntroduction": "Saurari gabatarwa",
+    "listenChapter": "Saurari wannan babi",
+    "centralTheme": "Babban jigo",
+    "primaryScripture": "Babban nassi",
+    "reflection": "Tunani",
+    "lessons": "Darussa daga wannan babi",
+    "reflectionQuestions": "Tambayoyin tunani",
+    "reflectionPrivate": "A cikin manhajar, tunaninka na sirri ne — kai kaɗai ne za ka iya gani.",
+    "comprehensiveCheck": "Gwajin fahimta",
+    "comprehensiveCheckNote": "A cikin manhajar, wani ɗan'uwa mahalarci da ya gama wannan babi ne ke karanta amsarka ya kuma ba ka amsa — ra'ayin yana fitowa daga 'yan'uwa, ba daga AI ba.",
+    "upNext": "Na gaba · Babi na {n}",
+    "continuesNote": "{remaining, plural, one {Babin da ya rage yana ci gaba} other {Sauran babi # suna ci gaba}} a cikin manhajar P2P Global, inda za ka iya karantawa, saurara, yin tunani, da nazari tare.",
+    "lockedNote": "Wannan babi yana ci gaba a cikin manhajar P2P Global, inda za ka iya karanta shi, saurare shi, ka kuma yi tunani a kansa.",
+    "backToChapterOne": "Koma zuwa babi na 1",
+    "moreEyebrow": "Ƙarin Kingdom Stories",
+    "moreHeading": "Ci gaba da ƙarin labarai a cikin manhajar",
+    "inAppBadge": "A cikin manhajar",
+    "closing": "Gano labarin. Bincika gaskiyar. Ci gaba da tafiyarka a cikin manhajar P2P Global.",
+    "cta": "Gwada Kingdom Stories a cikin manhajar"
+  },
+  "KingdomStoryCategories": {
+    "biblical-history": {
+      "title": "TARIHIN LITTAFI MAI TSARKI",
+      "body": "Labarin da Nassi yake bayarwa — halitta, kakannin Isra'ila, Isra'ila, sarakuna, annabawa da bauta a ƙasar waje.",
+      "article": [
+        "Littafi Mai Tsarki yana ba da labari ɗaya da ke ci gaba. Yana farawa da Allah yana halittar sammai da ƙasa, da ɗan adam da aka halitta cikin kamanninsa, sa'an nan nan da nan ya juya ga gaskiyar zunubi da sakamakonsa. Daga Farawa 12 zuwa gaba, labarin ya mai da hankali ga mutum ɗaya, Ibrahim, wanda Allah ya yi masa alkawari cewa ta wurin zuriyarsa za a albarkaci dukan iyalan duniya.",
+        "Wannan alkawari yana gudana cikin tarihin zuriyar Ibrahim: Ishaku, Yakubu da Yusufu; bautar Isra'ila a Masar da Fitowa ƙarƙashin Musa; alkawarin da aka bayar a Dutsen Sina'i; shiga ƙasar Kan'ana; da zamanin alƙalai. Sa'an nan sarautar Isra'ila ta biyo ƙarƙashin Saul, Dawuda da Sulemanu, kuma Allah ya yi wa Dawuda alkawarin mulki na har abada.",
+        "Bayan Sulemanu, mulkin ya rabu biyu. Annabawa sun kira Isra'ila da Yahuza su koma ga aminci, suka kuma yi gargaɗin hukunci; mulkin arewa ya faɗa hannun Assuriya, daga baya kuma Urushalima ta faɗa hannun Babila. Duk da haka, annabawan nan sun yi magana game da maidowa da kuma Sarki mai zuwa, kuma bayan bauta a ƙasar waje, ragowar mutane sun komo domin su sake gini. Tsohon Alkawari yana ƙarewa har yanzu ana jiran cikar wannan alkawari."
+      ]
+    },
+    "jesus-christ": {
+      "title": "YESU ALMASIHU",
+      "body": "Ko wane ne Yesu, abin da ya koyar ya kuma yi, mutuwarsa da tashinsa daga matattu — tsakiyar dukan labarin.",
+      "article": [
+        "Linjila huɗu — Matiyu, Markus, Luka da Yohanna — suna ba da labarin Yesu Banazare, wanda aka haifa a Baitalami aka kuma rene shi a Galili. Suna gabatar da shi a matsayin cikar alkawuran da aka yi wa Ibrahim da Dawuda: Almasihu, Ɗan Allah.",
+        "Yesu ya yi shelar cewa Mulkin Allah ya kusato. Ya kira almajirai su bi shi, ya koyar da iko, ya warkar da marasa lafiya, ya kuma karɓi masu zunubi — kuma ya ba da yawancin hidimarsa wajen zuba lokaci a cikin ƙaramin rukuni na mutum goma sha biyu, tsarin almajirantarwa da ya tsara dukan abin da ya biyo baya.",
+        "Linjila sun fi ba da hankali ga makonsa na ƙarshe: shigarsa Urushalima, kama shi, da gicciye shi ƙarƙashin gwamnan Roma, Fontiyus Bilatus. A rana ta uku, kamar yadda suka shaida, ya tashi daga matattu ya kuma bayyana ga masu bin sa, ya umarce su su almajirtar da dukan al'ummai (Matiyu 28:19–20). Bangaskiyar Kirista tana tsaye a kan wannan shaida: Yesu Almasihu, wanda aka gicciye, ya tashi, kuma shi ne Ubangiji."
+      ]
+    },
+    "early-church": {
+      "title": "IKILISIYAR FARKO DA MANZANNI",
+      "body": "Fentakos, manzanni, da yaɗuwar bishara kamar yadda aka rubuta a Ayyukan Manzanni da wasiƙun Sabon Alkawari.",
+      "article": [
+        "Littafin Ayyukan Manzanni yana farawa inda Linjila suka ƙare. Bayan hawan Yesu zuwa sama, an zubo Ruhu Mai Tsarki a kan masu bin sa a ranar Fentakos a Urushalima; Bitrus ya yi wa'azi, kuma kusan mutane dubu uku aka yi musu baftisma (Ayyukan Manzanni 2). Masu bi na farko sun himmantu ga koyarwar manzanni, da zumunci, da gutsuttsura gurasa, da kuma addu'a.",
+        "Tsanantawa ta watsar da masu bi zuwa wajen Urushalima, kuma bishara ta kai Samariya, ga wani babban jami'in Habasha, da gidan Karniliyus, shugaban sojan Roma. Tubar Shawulu na Tarsus — manzo Bulus — ta kai ga tafiye-tafiyen bishara a ƙasar Asiya Ƙarama da Girka, kuma aka kafa ikilisiyoyi a birane kamar Antakiya, Filibi, Korinti da Afisa.",
+        "An rubuta wasiƙun Sabon Alkawari zuwa ga yawancin waɗannan sababbin ikilisiyoyi — suna koyar da sahihiyar koyarwa, suna gyara kuskure, suna kuma ƙarfafa rayuwa ta aminci. Umarnin Bulus ga Timoti, cewa ya danƙa abin da ya ji ga amintattun mutane waɗanda za su koya wa waɗansu kuma (2 Timoti 2:2), yana nuna tsarin dangantaka da na tsararraki da ke zuciyar P2P."
+      ]
+    },
+    "church-fathers": {
+      "title": "KIRISTANCI NA FARKO DA UBANNIN IKILISIYA",
+      "body": "Tsararrakin da suka biyo bayan manzanni, waɗanda suka kiyaye bangaskiya, suka bayyana ta da kyau, suka kuma miƙa ta ga na baya.",
+      "article": [
+        "Tsararrakin da suka biyo bayan manzanni ana yawan kiran su Ubannin Ikilisiya na farko. Wasu daga cikinsu — kamar Clement na Roma, Ignatius na Antakiya da Polycarp na Smirna — sun rubuta wasiƙu a wajen farkon ƙarni na biyu waɗanda ake karantawa har yau, suna ƙarfafa ikilisiyoyi su kasance da haɗin kai da aminci a cikin matsi.",
+        "A ƙarni na biyu da na uku, marubuta kamar Justin Shahidi, Irenaeus na Lyon da Tertullian sun bayyana bangaskiya suka kuma kāre ta daga rashin fahimta da koyarwar ƙarya. Irenaeus musamman ya nanata ci gaban koyarwar manzanni, wadda aka miƙa ta wurin ikilisiyoyi.",
+        "Bayan da aka halatta Kiristanci a Daular Roma a farkon ƙarni na huɗu, Ikilisiya ta yi taruka domin ta bayyana furcinta na bai ɗaya a sarari. Taron Nikiya a shekara ta 325 ya tabbatar cewa Ɗan cikakken Allah ne — furcin da Athanasius ya kāre ko da ya jawo masa wahala mai yawa. Ana nazarin waɗannan mutane ba don ba su da laifi ba, amma domin sun miƙa abin da suka karɓa da aminci."
+      ]
+    },
+    "christian-history": {
+      "title": "TARIHIN KIRISTA",
+      "body": "Dogon labarin Ikilisiya, daga furce-furcen bangaskiya na farko zuwa yau.",
+      "article": [
+        "Labarin Ikilisiya yana farawa a ƙarni na farko da ƙaramin rukunin almajirai a Urushalima, kuma littafin Ayyukan Manzanni ya rubuta yadda bishara ta yaɗu da sauri ta hanyoyin kasuwanci na Roma ta wurin tafiye-tafiyen bishara na Bulus da wasu, har ta kai yawancin ƙasashen Bahar Rum cikin 'yan shekaru goma-goma.",
+        "Ƙarnonin farko sun kasance da lokutan tsanantawa daga Roma, tare da aiki mai dorewa na fayyace muhimman abubuwan da Kiristoci suka gaskata. Taruka kamar na Nikiya (325) da Kalsedon (451) sun fitar da furce-furcen bangaskiya da ake karantawa a ikilisiyoyi a dukan duniya har yau, suna tabbatar da furcin Ikilisiya na bai ɗaya game da ko wane ne Yesu.",
+        "A ƙarnonin da suka biyo baya, al'ummomin zuhudu sun kiyaye ilimi da Nassi a tsakiyar zamani, Ikilisiyoyin Gabas da na Yamma sun rabu a hukumance a shekara ta 1054, kuma Gyaran Ikilisiya (Reformation) na ƙarni na 16 — wanda ƙalubalen da Martin Luther ya yi wa Ikilisiya a Wittenberg a 1517 ya tayar — ya sabunta kiran komawa ga Nassi a matsayin iko na ƙarshe na Ikilisiya. Daga nan, bishara ta ci gaba da yaɗuwa ta wurin ƙungiyoyin aikin bishara na ƙarnonin da suka biyo baya, kuma a nan ne rukuni na gaba ke ci gaba."
+      ]
+    },
+    "revival": {
+      "title": "FARFAƊOWA",
+      "body": "Lokutan da Allah ya yi aiki ta hanyoyi na musamman da mutane da yawa suka shaida.",
+      "article": [
+        "Tarihin Ikilisiya yana da lokuta da ke maimaituwa inda sabon tuba da addu'a suka yaɗu cikin dukan al'ummomi fiye da yadda wani mutum ɗaya zai iya shiryawa. Babbar Farfaɗowa ta Farko ta mamaye Biritaniya da yankunan Amurka a shekarun 1730 zuwa 1740 ƙarƙashin masu wa'azi kamar George Whitefield da Jonathan Edwards, sa'an nan Babbar Farfaɗowa ta Biyu ta biyo a farkon shekarun 1800.",
+        "Farfaɗowar Wales ta 1904–05, wadda ke da alaƙa da wani matashin mai wa'azin bishara mai suna Evan Roberts, ta ga tuba mai yawa da addu'a a fili a dukan Wales, wadda jaridun lokacin suka ruwaito. Ba da daɗewa ba, Farfaɗowar Azusa Street ta fara a Los Angeles a 1906 ƙarƙashin William J. Seymour, taron da masana tarihi da yawa ke ɗauka a matsayin mafarin ƙungiyar Fentakostal ta zamani a duniya.",
+        "Farfaɗowa kamar Farfaɗowar Gabashin Afirka daga shekarun 1930 zuwa gaba ta sake fasalta dukan ikilisiyoyin yankin kewaye da furta zunubi, sulhu, da sabunta almajirantarwa. Abin da waɗannan lokuta suke da shi tare ba dabara ba ce — masu bi ne na yau da kullum da suka amsa wani babban jin cewa Allah yana kusa, ta hanyoyin da suka daɗe fiye da lokacin kansa."
+      ]
+    },
+    "global-church": {
+      "title": "IKILISIYA A DUNIYA",
+      "body": "Yadda masu bi a al'adu da nahiyoyi dabam-dabam ke rayuwa da bangaskiya ɗaya.",
+      "article": [
+        "Ɗaya daga cikin manyan sauye-sauye a tarihin Ikilisiya na zamani ya shafi wuri ne: masu bincike da ke bin diddigin Kiristanci a duniya — har da Center for the Study of Global Christianity da Pew Research Center — sun rubuta shekaru da yawa yadda cibiyar Ikilisiya ta ƙaura daga Turai da Arewacin Amurka zuwa Afirka, Asiya da Latin Amurka, inda aka fi samun ci gaba mafi sauri a cikin ƙarni da ya wuce.",
+        "Wannan yana nufin cewa a yau, fiye da kusan kowane lokaci tun Ikilisiyar farko, Kirista «na yau da kullum» ba lallai ba ne ya zama mutumin Turai ko na Arewacin Amurka; yana yiwuwa ya yi sujada a harshe, salo da yanayin da wata al'ada dabam sosai ta tsara — dabam da al'adun da suka aiko masu wa'azin bishara na farko na zamani.",
+        "Abin da ke haɗa wannan Ikilisiya ta duniya mai al'adu dabam-dabam ba kamanceceniya ba ce — furci ne na bai ɗaya game da Yesu Almasihu, da ake bayyanawa cikin harsuna, waƙoƙi da hanyoyin taruwa masu bambanci sosai. Tsarin P2P na daga mutum zuwa mutum yana nuna wannan bangaskiya: bangaskiya tana tafiya ta wurin dangantaka, ba ta wurin mallakar wata al'ada ɗaya ba."
+      ]
+    },
+    "missions": {
+      "title": "AIKIN BISHARA",
+      "body": "Waɗanda aka aika su kai bishara ketare al'adu da iyakoki.",
+      "article": [
+        "Aikin bishara na Kirista ya samo asali ne daga Sabon Alkawari kansa, amma ana yawan danganta ƙungiyar aikin bishara ta zamani da William Carey, wani ɗan Ingila mai gyaran takalma da ya zama mai wa'azin bishara, wanda ƙasidarsa ta 1792 da aikinsa daga baya a Indiya suka taimaka wajen kafa ƙungiyoyin aikin bishara na Furotesta da yawa, waɗanda suka aika ma'aikata a dukan duniya a ƙarni na 19.",
+        "Mutane kamar Hudson Taylor, wanda ya kafa China Inland Mission a 1865 kuma ya fara sa masu wa'azin bishara su sa tufafi da bin al'adun gida maimakon tilasta al'adun Yamma, sun tsara yadda tsararraki na baya suka yi tunani game da kai bishara ga wasu al'adu cikin ladabi, ba a matsayin faɗaɗa ikon mulkin mallaka ba.",
+        "A yau, ɗaya daga cikin abubuwa mafi bayyana a aikin bishara a duniya shi ne yadda abin ya juya: ikilisiyoyi a Afirka, Asiya da Latin Amurka — da yawa daga cikinsu masu wa'azin bishara na ƙarni na 19 da na 20 ne suka kafa su — yanzu suna aika masu wa'azin bishara nasu da yawa zuwa dukan duniya, har ma zuwa ƙasashen Yamma da suka daɗe da Kiristanci. Aikin bishara ya zama abin da dukan Ikilisiya ta duniya ke yi tare, ta kowace fuska."
+      ]
+    },
+    "people": {
+      "title": "MUTANE",
+      "body": "Mutanen da bangaskiyarsu ta tsara Ikilisiyar da ta biyo bayansu.",
+      "article": [
+        "Wasu mutane na musamman ne ke ɗauke da tarihin Ikilisiya gaba, waɗanda ake nazarin rayuwarsu har yau. Augustine na Hippo (354–430) ya tsara tauhidin Yamma fiye da shekara dubu bayan tubansa da rubuce-rubucensa game da alheri, zunubi, da halin Ikilisiya. Athanasius ya ɓata yawancin rayuwarsa yana kāre fahimtar Nikiya game da Almasihu daga hamayya mai zafi, kuma hakan ya jawo masa wahala ta gaske.",
+        "Francis na Assisi a ƙarni na 13 ya nuna rayuwa ta sauƙi da kula da matalauta ta hanyar da har yanzu ke tsara yadda Kiristoci ke tunani game da dukiya da halitta. Gyaran Ikilisiya ya fito da Martin Luther daga baya kuma John Calvin, yayin da farfaɗowar Wesley ta ƙarni na 18 ƙarƙashin John da Charles Wesley ta bar ba waƙoƙin yabo kaɗai da ake rerawa har yau ba, amma dukan tsarin almajirantarwa a ƙananan ƙungiyoyi da aka gina a kan riƙon amana ga juna.",
+        "Masu wa'azin bishara kamar Hudson Taylor da Amy Carmichael, wadda ta yi shekaru da yawa tana hidima ga yara marasa ƙarfi a Indiya, suna tunatar da mu cewa yawanci ana auna aminci da shekaru da yawa na aiki marar shahara, ba lokaci ɗaya mai ban mamaki ba. Babu ɗaya daga cikin waɗannan mutane da ba shi da kasawa — amma rayuwarsu sashe ne na gādon da kowane mai bi a yau ya karɓa."
+      ]
+    },
+    "movements": {
+      "title": "ƘUNGIYOYI",
+      "body": "Lokutan da almajirantarwa ta yawaita fiye da yadda kowa ya zata.",
+      "article": [
+        "Ban da mutane ɗaiɗai, tarihin Ikilisiya yana da dukan ƙungiyoyi da aka gina a kan wata hanya ta musamman ta almajirantarwa. Zuhudu na farko, wanda Ƙa'idar Benedict na Nursia ta tsara a ƙarni na 6, ya kafa al'ummomin da aka shirya kewaye da addu'a tare, aiki, da Nassi, waɗanda suka kiyaye bangaskiya a cikin ƙarnoni marasa kwanciyar hankali.",
+        "Ƙungiyar Methodist ta ƙarni na 18 ƙarƙashin John Wesley ta shirya sababbin tuba cikin ƙananan «taron aji» na mutum kusan goma sha biyu da ke haɗuwa kowane mako domin riƙon amana ga juna da ƙarfafawa cikin bangaskiya — tsarin da masana tarihi ke cewa ya riƙe saurin girman Methodism, kuma tsarin almajirantarwa daga mutum zuwa mutum na yau suna koyo daga gare shi kai tsaye.",
+        "Kwanan nan kuma, ƙungiyar ikilisiyoyin gida da ta riƙe Ikilisiyar Sin cikin shekaru da yawa na takurawa, da yaɗuwar hidimomin makarantu da tsarin almajirantarwa ta ƙananan ƙungiyoyi a dukan duniya, duk suna da abu ɗaya tare: bangaskiya tana yawaita da sauri ba ta wurin hukumomi kaɗai ba, amma ta wurin masu bi na yau da kullum da suke ba da kansu da gangan ga 'yan mutane kaɗan."
+      ]
+    },
+    "persecution": {
+      "title": "TSANANTAWA DA JURIYA",
+      "body": "Wahalar da wasu masu bi ke ɗauka, da bangaskiyar da ke riƙe su.",
+      "article": [
+        "Tsanantawa sashe ne na labarin Ikilisiya tun daga farkon kwanakinta — littafin Ayyukan Manzanni ya rubuta jifan Istifanus, wanda ake ɗauka a matsayin shahidin Kirista na farko, kuma sarakunan Roma kamar Nero da kuma daga baya Diocletian sun yi tsanantawa da aka shirya a ƙarnoni uku na farko kafin a halatta Kiristanci a daular.",
+        "Tertullian, ɗaya daga cikin Ubannin Ikilisiya na farko, ya rubuta cewa «jinin shahidai irin Ikilisiya ne» — tsarin da masana tarihi suka lura yana maimaituwa tun daga lokacin: sau da yawa tsanantawa tana tafiya tare da girma maimakon ta kashe Ikilisiyar da take kai wa hari.",
+        "Har yanzu ana tsananta wa Kiristoci a wasu sassan duniya, kuma ƙungiyoyi kamar Open Doors da Voice of the Martyrs suna rubuta waɗannan yanayi dalla-dalla ga duk wanda yake so ya fahimta ko ya yi addu'a takamaimai. Ba za mu sa takamaiman ƙididdiga ko iƙirari a nan da ba mu tabbatar ba — amma muna riƙe wannan gaskiya a zuciya, kuma tana tsara yadda P2P ke ɗaukar addu'a domin Ikilisiyar da ake tsanantawa a matsayin sashe na almajirantarwa ta yau da kullum, ba wani abu dabam ba."
+      ]
+    },
+    "christianity-today": {
+      "title": "KIRISTANCI A YAU",
+      "body": "Abin da Allah yake yi a cikin Ikilisiya a yanzu, an faɗa da gaskiya.",
+      "article": [
+        "Kiristanci har yanzu shi ne addini mafi girma a duniya a yawan mabiya, kuma — kamar yadda rukunin Ikilisiya a Duniya da ke sama ya ambata — yankunansa da ke girma mafi sauri a yau suna Kudancin Duniya ne maimakon ƙasashen Yamma da suka daɗe da Kiristanci, inda a wurare da yawa ake ci gaba da ganin mutane suna barin addini, ko da yake ƙaura da ƙungiyoyin farfaɗowa suna kawo nasu canje-canje.",
+        "Kayan aikin dijital sun canja yadda masu bi da yawa ke hulɗa da Nassi, koyarwa da zumunci, da kyau da kuma marar kyau — fasahar da ke ba mai bi a wata ƙasa damar yin nazari tare da jagora abokin tafiya a wata ƙasa, ita ce kuma za ta iya sa bangaskiya ta zama kamar abin da ake amfani da shi kai kaɗai maimakon a rayu da ita cikin zumunci. Wannan tashin hankali yana cikin dalilin da ya sa P2P yake: domin a yi amfani da fasaha a hidimar dangantaka ta gaske, ba a matsayin maye gurbinta ba.",
+        "Babu ɗaya daga cikin waɗannan da ya zama labari da aka gama. Ko mene ne gaskiya game da wannan lokaci a tarihin Ikilisiya, almajirantarwa ta yau da kullum — mutum ɗaya yana taimaka wa wani ya bi Yesu — tana nan a samu kuma ana bukatar ta daidai yadda take a ƙarni na farko."
+      ]
+    }
   }
 }

@@ -1,5 +1,6 @@
 import CinematicMedia from "@/components/media/CinematicMedia";
 import Reveal from "@/components/motion/Reveal";
+import ScrollWords from "@/components/motion/ScrollWords";
 import FilmCard from "@/components/films/FilmCard";
 import type { FilmId } from "@/content/films";
 
@@ -25,14 +26,18 @@ export default function ScriptureFull({ eyebrow, reference, text, mediaKey, foot
             <FilmCard id={filmId} variant="poster" tone="dark" />
           </Reveal>
         ) : (
-          <Reveal className="relative aspect-square w-full shrink-0 overflow-hidden rounded-2xl md:w-[46%]">
-            <CinematicMedia mediaKey={mediaKey} kenBurns grain={false} />
-          </Reveal>
+          <div data-reveal="wipe" className="relative aspect-square w-full shrink-0 overflow-hidden rounded-2xl md:w-[46%]">
+            <div className="absolute inset-0">
+              <CinematicMedia mediaKey={mediaKey} grain={false} parallax={0.1} sizes="(min-width: 768px) 46vw, 100vw" />
+            </div>
+          </div>
         )}
 
         <Reveal delay={0.1} className="md:flex-1">
           <p className="type-eyebrow text-sage">{eyebrow}</p>
-          <blockquote className="type-scripture mt-6 text-3xl text-paper sm:text-4xl lg:text-[2.75rem]">&ldquo;{text}&rdquo;</blockquote>
+          <blockquote className="type-scripture mt-6 text-3xl text-paper sm:text-4xl lg:text-[2.75rem]">
+            <ScrollWords text={`\u201C${text}\u201D`} />
+          </blockquote>
           <p className="type-eyebrow mt-6 text-gold">{reference}</p>
           {footer && <p className="type-lead mt-10 max-w-xl border-t border-paper/15 pt-8 text-paper/80">{footer}</p>}
 

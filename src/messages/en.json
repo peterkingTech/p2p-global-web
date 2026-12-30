@@ -33,7 +33,13 @@
     "discipleship": "Discipleship",
     "community": "Community",
     "films": "Films",
-    "questions": "Questions"
+    "questions": "Questions",
+    "exploreShort": "Explore",
+    "searchLabel": "Search and explore P2P",
+    "searchPlaceholder": "Search chapters and Kingdom Stories",
+    "noResults": "No matches. Try another word.",
+    "results": "Results: {count}",
+    "backToTop": "Back to top"
   },
   "Footer": {
     "groupUnderstand": "Understand P2P",

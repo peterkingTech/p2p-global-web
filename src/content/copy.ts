@@ -23,6 +23,40 @@ export const navItems = [
   { key: "questions", href: "/#faq" },
 ] as const;
 
+/**
+ * Every chapter of the one-page site, in page order, for the Explore panel (search + chapter list) and the
+ * "you are here" marker. `ns` is the chapter's message namespace: its heroEyebrow is the short name and its
+ * metaDescription what search matches against. `label` overrides the name with another message key.
+ */
+export const chapterIndex = [
+  { id: "vision", ns: "VisionPage", group: "groupUnderstand" },
+  { id: "about", ns: "AboutPage", group: "groupUnderstand" },
+  { id: "founder", ns: "FounderNote", group: "groupUnderstand", label: "FounderNote.eyebrow", description: "FounderNote.heading" },
+  { id: "how-it-works", ns: "HowItWorksPage", group: "groupUnderstand" },
+  { id: "getting-started", ns: "GettingStartedPage", group: "groupUnderstand" },
+  { id: "profile", ns: "ProfilePage", group: "groupUnderstand" },
+  { id: "messaging", ns: "MessagingPage", group: "groupUnderstand" },
+  { id: "prayer", ns: "PrayerPage", group: "groupUnderstand" },
+  { id: "study-together", ns: "StudyTogetherPage", group: "groupUnderstand" },
+  { id: "grain", ns: "GrainPage", group: "groupUnderstand" },
+  { id: "discipleship", ns: "DiscipleshipPage", group: "groupUnderstand" },
+  { id: "peer-guide", ns: "PeerGuidePage", group: "groupUnderstand" },
+  { id: "living-tree", ns: "LivingTreePage", group: "groupUnderstand" },
+  { id: "generational-forest", ns: "GenerationalForestPage", group: "groupUnderstand" },
+  { id: "learning", ns: "LearningPage", group: "groupLearn" },
+  { id: "kingdom-school", ns: "KingdomSchoolPage", group: "groupLearn" },
+  { id: "bible", ns: "BiblePage", group: "groupLearn" },
+  { id: "stories", ns: "KingdomStoriesPage", group: "groupLearn" },
+  { id: "kingdom-wins", ns: "KingdomWinsPage", group: "groupLearn" },
+  { id: "families", ns: "FamiliesPage", group: "groupCommunity" },
+  { id: "churches", ns: "ChurchesPage", group: "groupCommunity" },
+  { id: "gifts", ns: "GiftsPage", group: "groupCommunity" },
+  { id: "missions", ns: "MissionsPage", group: "groupCommunity" },
+  { id: "films", ns: "Films", group: "groupAbout", label: "Nav.films" },
+  { id: "faq", ns: "FaqPage", group: "groupAbout" },
+  { id: "join", ns: "JoinPage", group: "groupAbout", label: "Nav.experienceP2p" },
+] as const;
+
 /** Secondary "Explore" list shown in the mobile menu — public-facing pages, never the app's tabs. */
 export const exploreLinks = [
   { key: "vision", href: "/#vision" },
