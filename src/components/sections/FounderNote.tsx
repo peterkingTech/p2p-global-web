@@ -5,7 +5,8 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import Reveal from "@/components/motion/Reveal";
 
-const PHOTO = "/media/photos/founder-peter-victor-eze.jpg";
+// 2027-01-01 (owner): the photo on the app's "P2P GLOBAL" lettering, not the plain studio grey.
+const PHOTO = "/media/photos/founder-peter-victor-eze-p2p.webp";
 
 export default async function FounderNote() {
   const t = await getTranslations("FounderNote");
@@ -20,8 +21,8 @@ export default async function FounderNote() {
           <div className="mt-6 space-y-5 text-pretty text-lg leading-relaxed text-ink/75">
             {/* Phone only: photo floated right, text flows around and under it */}
             <figure className="float-right mb-3 ml-4 w-[54%] md:hidden">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-ink/5">
-                <Image src={PHOTO} alt={t("photoAlt")} fill sizes="54vw" className="object-cover object-[50%_12%]" />
+              <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-ink">
+                <Image src={PHOTO} alt={t("photoAlt")} fill sizes="54vw" className="object-cover object-[50%_35%]" />
               </div>
               <figcaption className="mt-2 leading-tight">
                 <span className="block font-display text-lg text-ink">{t("name")}</span>
@@ -38,8 +39,8 @@ export default async function FounderNote() {
 
         <Reveal className="hidden md:block">
           <figure className="mx-auto w-full max-w-sm md:sticky md:top-28">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-ink/5">
-              <Image src={PHOTO} alt={t("photoAlt")} fill sizes="24rem" className="object-cover object-[50%_12%]" />
+            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-ink shadow-xl shadow-ink/20">
+              <Image src={PHOTO} alt={t("photoAlt")} fill sizes="24rem" className="object-cover object-[50%_35%]" />
             </div>
             <figcaption className="mt-5">
               <p className="font-display text-2xl text-ink">{t("name")}</p>

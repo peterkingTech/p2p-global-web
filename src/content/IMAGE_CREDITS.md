@@ -10,6 +10,7 @@ locally; nothing is hot-linked.
 | File (`public/media/photos/`) | Used for | Photographer | Source |
 | --- | --- | --- | --- |
 | `founder-peter-victor-eze.jpg` | Founder's welcome (/#founder) | Supplied by Peter Victor Eze (own photo) | Owner-provided, 2026-12-24 |
+| `founder-peter-victor-eze-p2p.webp` | Founder's welcome (/#founder) | The photo above, cut out and set on the app's "P2P GLOBAL" lettering (made locally) | Owner-provided, 2027-01-01 |
 | `hero-two-reading-bible.jpg` | Homepage hero; social share image | Ben White | https://unsplash.com/photos/YS3Q5vroxtg |
 | `discipleship-conversation.jpg` | Discipleship page hero | Small Group Network | https://unsplash.com/photos/bxiOjnbjRM0 |
 | `church-congregation.jpg` | Churches page hero | Benito sanity | https://unsplash.com/photos/bJnndmmymW8 |
