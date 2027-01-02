@@ -6,6 +6,7 @@ import PinnedSteps from "@/components/motion/PinnedSteps";
 import WordRise from "@/components/motion/WordRise";
 import { gettingStartedStepKeys, gettingStartedStepNumbers } from "@/content/copy";
 import TopicFilm from "@/components/films/TopicFilm";
+import HowToLibrary from "@/components/howto/HowToLibrary";
 
 export default async function GettingStartedChapter() {
   const t = await getTranslations("GettingStartedPage");
@@ -38,6 +39,9 @@ export default async function GettingStartedChapter() {
 
       {/* The short How-To guides (film 13) lead; the complete App Manual (film 12, 32 min) is the option below it. */}
       <TopicFilm id="13" actionHref="/#join" also="12" />
+
+      {/* The same short task clips as the app's "How do I…?" screen (2027-01-02). */}
+      <HowToLibrary />
 
       <Prose eyebrow={t("proseEyebrow")} heading={t("proseHeading")} tone="dark">
         <p>{t("proseBody")}</p>

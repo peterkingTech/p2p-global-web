@@ -1897,5 +1897,25 @@
     "englishOnly": "This film is in English. Other languages will appear here as soon as they are published.",
     "audioMissing": "Voice-over in {lang} is not available yet — original audio with {lang} subtitles.",
     "allMissing": "This video is not yet available in {lang} — original English audio and subtitles."
+  },
+  "HowTo": {
+    "eyebrow": "Help",
+    "heading": "How do I…?",
+    "lead": "{count} short videos, each showing one thing you can do in the P2P app, step by step.",
+    "searchLabel": "Search the help videos",
+    "searchPlaceholder": "Search, e.g. prayer, voice, delete",
+    "none": "No video matches your search.",
+    "steps": "{count, plural, one {# step} other {# steps}}",
+    "tip": "Tip:",
+    "close": "Close",
+    "sections": {
+      "start": "Getting started",
+      "learning": "Learning and growth",
+      "bible": "Bible",
+      "prayer": "Prayer",
+      "messages": "Messages and calls",
+      "groups": "Groups and people",
+      "safety": "Safety and your account"
+    }
   }
 }

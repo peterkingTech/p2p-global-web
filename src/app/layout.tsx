@@ -68,6 +68,7 @@ const clientNamespaces = [
   "KingdomStoriesExperience",
   "LanguageSwitcher",
   "Nav",
+  "HowTo",
 ];
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
